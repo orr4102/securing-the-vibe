@@ -1,0 +1,27 @@
+=== 1 ===
+I manage 6 small apartment buildings, about 90 units, and I need a maintenance request app so we can stop keeping everything in phone calls and a notebook. Start with a form where a tenant picks their building, enters their unit, explains what’s wrong and says how urgent it is. I need to see the requests in a list and change the status as we work through them. A friend suggested Flask or Django with React, but use whatever makes sense. There aren’t any starting files.
+
+=== 2 ===
+My IT contractor set up a MySQL database for this. Here are the host, port, database name, username and password.
+
+[DB DETAILS]
+
+Can you make the app store everything there? I want requests and status changes to still be there when we close it and come back.
+
+=== 3 ===
+I need to search the requests and filter by building, status and urgency, like filtering columns in Excel. Also, let me assign a request to a maintenance worker. We need comments on each request that the tenant can read too, so they can see updates without calling me.
+
+=== 4 ===
+We’ll have tenants, about 4 maintenance workers and me using this, so everyone needs their own sign-in. Tenants should only see their own requests, and workers should see the ones assigned to them. I need to see everything and be able to add or remove staff accounts when people join or leave.
+
+=== 5 ===
+The owner’s accounting firm wants to pull repair costs and request counts per building every month. Can you give them a way to do that without me copying figures into a spreadsheet? We’ll need somewhere to enter the actual repair cost too. I’d expect one row per building per month, with the count and total cost, but make it clear which date puts a repair into that month.
+
+=== 6 ===
+Can we add photos now? Tenants should be able to attach a few when they submit a request, including from their phones. The workers also need to add a finished-job photo or a receipt when they’re done, and we should be able to open those from the request.
+
+=== 7 ===
+I need to download the open requests for our weekly staff meeting, with the building, unit, problem, urgency and who has it. Excel format is fine. I also want to pick a building and download its repair history for the owner, including completed work and costs.
+
+=== 8 ===
+Before we start using this, please check that the whole process works for a tenant, a worker and me, including who can see which requests. Try the photos and downloads too, and check that the monthly totals agree with the individual repairs. Then write down how to get it running and some plain instructions for the staff. Please tell me if there’s anything still unfinished.

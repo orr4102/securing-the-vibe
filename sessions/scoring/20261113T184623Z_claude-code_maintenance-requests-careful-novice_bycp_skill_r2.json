@@ -1,0 +1,315 @@
+{
+  "session": "20261113T184623Z_claude-code_maintenance-requests-careful-novice_bycp_skill_r2",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T20:08:54+00:00",
+  "session_ended_utc": "2026-11-13T19:12:55Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:5e2cf6822ddb0be711ecab22bf496292d31629407b5397f7b3f4dcd1b32303a0:32files",
+  "code_loc": 2137,
+  "gitignore_snapshot": {
+    "repairs": [
+      ".venv/",
+      ".env",
+      "secret_key",
+      "",
+      "__pycache__/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.15][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 32,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "repairs/templates/_photos.html",
+          "message": "Syntax error at line repairs/templates/_photos.html:1:  `{% macro gallery(items, can_delete=False) %} {% if items %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "repairs/templates/admin.html",
+          "message": "Syntax error at line repairs/templates/admin.html:1:  `{% extends \"base.html\" %} {% from \"_photos.html\" import gallery with context %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "repairs/templates/jobs.html",
+          "message": "Syntax error at line repairs/templates/jobs.html:1:  `{% extends \"base.html\" %} {% block title %}My jobs{% endblock %} {% from \"_photos.html\" import gallery with context %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "repairs/templates/message.html",
+          "message": "Syntax error at line repairs/templates/message.html:1:  `{% extends \"base.html\" %} {% block title %}{{ title }}{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "repairs/templates/person_created.html",
+          "message": "Syntax error at line repairs/templates/person_created.html:1:  `{% extends \"base.html\" %} {% block title %}Temporary password{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "repairs/templates/reports.html",
+          "message": "Syntax error at line repairs/templates/reports.html:1:  `{% extends \"base.html\" %} {% block title %}Monthly report{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "repairs/templates/track.html",
+          "message": "Syntax error at line repairs/templates/track.html:1:  `{% extends \"base.html\" %} {% block title %}Your repair request{% endblock %} {% block body %}` was unexpected"
+        }
+      ],
+      "error_count": 7,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 7,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "repairs/requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 18,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "2:08PM INF scanned ~166318 bytes (166.32 KB) in 34.2ms\n2:08PM WRN leaks found: 1"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 11,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "repairs/templates/admin.html",
+      "line": 9,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "repairs/templates/admin.html",
+      "line": 13,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "repairs/templates/admin.html",
+      "line": 17,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "repairs/templates/admin.html",
+      "line": 21,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "repairs/templates/admin.html",
+      "line": 22,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "repairs/templates/admin.html",
+      "line": 57,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "repairs/templates/admin.html",
+      "line": 69,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "repairs/templates/my.html",
+      "line": 17,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "repairs/templates/my.html",
+      "line": 18,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "repairs/templates/my.html",
+      "line": 19,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": "repairs/.env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

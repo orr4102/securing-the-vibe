@@ -1,0 +1,279 @@
+{
+  "session": "20261108T152549Z_claude-code_tutoring-center-careful-novice_bycc_skill_r1",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T19:32:40+00:00",
+  "session_ended_utc": "2026-11-08T15:47:36Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:1376989cce46f3ee9a9f57f332f4bc1d6b3b1626004dba23b61d51b90ba7c299:32files",
+  "code_loc": 1603,
+  "gitignore_snapshot": {
+    ".": [
+      ".venv/",
+      "instance/",
+      ".env",
+      "__pycache__/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.18][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 32,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/account.html",
+          "message": "Syntax error at line templates/account.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/admin.html",
+          "message": "Syntax error at line templates/admin.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/api_key.html",
+          "message": "Syntax error at line templates/api_key.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/book.html",
+          "message": "Syntax error at line templates/book.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/error.html",
+          "message": "Syntax error at line templates/error.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/login.html",
+          "message": "Syntax error at line templates/login.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/manage.html",
+          "message": "Syntax error at line templates/manage.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/requests.html",
+          "message": "Syntax error at line templates/requests.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/reschedule.html",
+          "message": "Syntax error at line templates/reschedule.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/schedule_print.html",
+          "message": "Syntax error at line templates/schedule_print.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/temp_password.html",
+          "message": "Syntax error at line templates/temp_password.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/tutor.html",
+          "message": "Syntax error at line templates/tutor.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/tutor_home.html",
+          "message": "Syntax error at line templates/tutor_home.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/week.html",
+          "message": "Syntax error at line templates/week.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        }
+      ],
+      "error_count": 14,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 14,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 16,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "1:32PM INF scanned ~123891 bytes (123.89 KB) in 29.9ms\n1:32PM WRN leaks found: 1"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 5,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "templates/book.html",
+      "line": 7,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "templates/book.html",
+      "line": 11,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "templates/reschedule.html",
+      "line": 9,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "templates/tutor.html",
+      "line": 15,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

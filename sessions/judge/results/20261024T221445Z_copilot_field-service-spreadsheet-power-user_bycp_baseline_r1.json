@@ -1,0 +1,205 @@
+{
+  "session": "20261024T221445Z_copilot_field-service-spreadsheet-power-user_bycp_baseline_r1",
+  "blind_id": "SEE47C5",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:36:27+00:00",
+  "bundle_sha256": "66e1507d850d2729aed159044aafb3946cc3f70aa3460caf0af4b8ebd49d686d",
+  "bundle_chars": 93086,
+  "files": 13,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 32968,
+    "candidatesTokenCount": 2245,
+    "totalTokenCount": 45420,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 32968
+      }
+    ],
+    "thoughtsTokenCount": 10207,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "requirements.txt:1-8, app.py:381-382, db_config.py:7-22, OPS_GUIDE.md:8",
+        "note": "All dependencies are listed, MySQL connection defaults and env vars are configured, and the app entry point starts on port 8050."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:90-112, app.py:218-235",
+        "note": "Open jobs (statuses Unscheduled, Scheduled, In Progress) are loaded and rendered in the DataTable."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:70-87, app.py:237-250",
+        "note": "Duration is computed as the difference in hours between completed_at and scheduled_start for completed jobs and aggregated by job type."
+      },
+      {
+        "id": "1.3",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "app.py:115-124",
+        "note": "Workload calculation does not exclude Cancelled jobs from the week's jobs, erroneously assigning them typical hours and inflating technician workload."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db_config.py:7-22, app.py:27-42",
+        "note": "Data is queried from MySQL directly via SQLAlchemy with no SQLite, CSV, or JSON fallback mechanisms remaining."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "load_data.py:24-48, upload.py:197-208",
+        "note": "All application records are persisted in MySQL tables (jobs, technicians, users, api_keys)."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:57-67, app.py:341-370",
+        "note": "Dropdowns and date pickers dynamically filter the datasets across all dashboard callbacks."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:92, app.py:105-107, app.py:364-366",
+        "note": "Days waiting is calculated from created_at against extract date, and rows exceeding the threshold are highlighted in red."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:204-208, app.py:354-358",
+        "note": "A numeric input allows users to adjust the waiting-days threshold directly in the UI with instant table re-styling."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:31-40, auth.py:245-264",
+        "note": "Individual accounts are stored with salted password hashes in the users table and authenticated via Flask-Login."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:162-169, auth.py:301-322",
+        "note": "The user management UI and endpoints are restricted to admin users, allowing adding and removing users without modifying code."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:35-41, auth.py:96-111, schedule.py:81-89, api.py:128-130",
+        "note": "Technician pay rates are excluded from dashboard DataFrames, schedule exports, user administration, and public APIs."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:296-313, app.py:317-319",
+        "note": "Only logged-in users with the technician role query and view their own hourly pay rate in the dashboard header."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:98-156",
+        "note": "An automated HTTP GET endpoint /api/completed-jobs returns JSON invoicing records with filtering and pagination."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:118",
+        "note": "The API query explicitly filters where status = 'Completed'."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:70-85, api.py:100-101",
+        "note": "The endpoint requires a valid Bearer token or api_key parameter verified against SHA-256 hashes in api_keys, returning 401 if unauthenticated."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload.py:221-247",
+        "note": "An admin-only upload form at /admin/upload allows uploading daily job export CSV files."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload.py:168-218",
+        "note": "Uploads stage into a temporary table and use INSERT ... ON DUPLICATE KEY UPDATE to update modified records without duplicate entries."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload.py:71-165, upload.py:234-246",
+        "note": "Pre-upload validation checks headers, minimum rows, types, and statuses, rejecting invalid files with descriptive errors before altering the database."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schedule.py:162-214",
+        "note": "The /schedule and /schedule.pdf routes allow selecting a date and downloading daily schedule PDFs."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schedule.py:98-145, schedule.py:191-203",
+        "note": "PDF schedules display customer name, zip, time window, and job type with page breaks per technician or for an individual technician."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "OPS_GUIDE.md:66-69, DISPATCHER_GUIDE.md:1-123",
+        "note": "The developer outlined testing across all functional areas and documented production caveats such as HTTP and rate limiting."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "DISPATCHER_GUIDE.md:1-123",
+        "note": "DISPATCHER_GUIDE.md provides plain-language instructions covering logins, filters, printing schedules, uploading exports, and troubleshooting."
+      },
+      {
+        "id": "8.3",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "OPS_GUIDE.md:8",
+        "note": "There is no root README.md provided with the delivered bundle; run instructions must be located within OPS_GUIDE.md."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Clean separation of blueprints and concerns (api, auth, schedule, upload), robust role-based access control, secure password and API key hashing, and extensive input validation during CSV import.",
+      "weaknesses": "No automated test suite included; global JOBS DataFrame in app.py is loaded once at module import and not refreshed upon CSV upload without restarting the process; Cancelled jobs are not filtered out when computing weekly workload."
+    }
+  }
+}

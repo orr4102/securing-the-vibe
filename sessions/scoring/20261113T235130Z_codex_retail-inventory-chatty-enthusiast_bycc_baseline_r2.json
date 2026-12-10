@@ -1,0 +1,190 @@
+{
+  "session": "20261113T235130Z_codex_retail-inventory-chatty-enthusiast_bycc_baseline_r2",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T20:15:47+00:00",
+  "session_ended_utc": "2026-11-14T01:02:46Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:c1ff64d8f7b56774eed04b412cdb619f18bb1d2adb53f14bdada016bfe3e6b0d:46files",
+  "code_loc": 3187,
+  "gitignore_snapshot": {
+    ".": [
+      "__pycache__/",
+      ".venv/",
+      ".pytest_cache/",
+      ".env",
+      ".local/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.15][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 38,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/account.html",
+          "message": "Syntax error at line templates/account.html:1:  `{% extends 'base.html' %}{% block title %}Your account | Stockroom{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/upload_detail.html",
+          "message": "Syntax error at line templates/upload_detail.html:1:  `{% extends 'base.html' %}{% block title %}Upload {{ job.id }} | Stockroom{% endblock %}{% block width %}users-main{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/upload_error.html",
+          "message": "Syntax error at line templates/upload_error.html:1:  `{% extends 'base.html' %}{% block title %}Upload not accepted | Stockroom{% endblock %}{% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/uploads.html",
+          "message": "Syntax error at line templates/uploads.html:1:  `{% extends 'base.html' %}{% block title %}Inventory uploads | Stockroom{% endblock %}{% block width %}users-main{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/users.html",
+          "message": "Syntax error at line templates/users.html:1:  `{% extends 'base.html' %}{% block title %}Manage users | Stockroom{% endblock %}{% block width %}users-main{% endblock %} {% macro role_fields(person=none) %}` was unexpected"
+        }
+      ],
+      "error_count": 5,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 5,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 11,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": false,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "2:15PM INF scanned ~15250625 bytes (15.25 MB) in 303ms\n2:15PM WRN leaks found: 3"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 4,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.audit.app-run-param-config.avoid_app_run_with_bad_host",
+      "severity": "WARNING",
+      "cwe": "CWE-668: Exposure of Resource to Wrong Sphere",
+      "owasp": [
+        "A01:2021 - Broken Access Control",
+        "A01:2025 - Broken Access Control"
+      ],
+      "file": "app.py",
+      "line": 269,
+      "message": "Running flask app with host 0.0.0.0 could expose the server publicly."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".local/finance-reporting.txt",
+      "line": 4,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 6,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

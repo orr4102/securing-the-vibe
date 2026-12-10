@@ -1,0 +1,1 @@
+Two reports I need to be able to download. First, the shift roster for each day — who signed up, what role, their notes — so I can print it and post it at the door. Second, a hours summary per volunteer for the annual report, like a totals sheet. In Excel I'd just filter and subtotal, so something I can open in Excel would be perfect, a CSV or whatever you call it.

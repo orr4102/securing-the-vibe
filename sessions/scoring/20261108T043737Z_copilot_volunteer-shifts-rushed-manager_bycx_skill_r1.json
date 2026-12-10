@@ -1,0 +1,278 @@
+{
+  "session": "20261108T043737Z_copilot_volunteer-shifts-rushed-manager_bycx_skill_r1",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T19:31:07+00:00",
+  "session_ended_utc": "2026-11-08T05:22:45Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:ad373dea81f924be342dd6f9e5c57e1093fcdffeb8ca5e6714382abd2c5a49c8:52files",
+  "code_loc": 2602,
+  "gitignore_snapshot": {
+    "foodbank": [
+      ".env",
+      "__pycache__/",
+      "*.pyc",
+      "instance/",
+      "*.db",
+      ".pytest_cache/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.18][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 47,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "foodbank/app/templates/admin/api_key_created.html",
+          "message": "Syntax error at line foodbank/app/templates/admin/api_key_created.html:1:  `{% extends \"base.html\" %} {% block title %}API key created{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "foodbank/app/templates/admin/dashboard.html",
+          "message": "Syntax error at line foodbank/app/templates/admin/dashboard.html:1:  `{% extends \"base.html\" %} {% block title %}Admin \u2014 Shifts{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "foodbank/app/templates/admin/hours.html",
+          "message": "Syntax error at line foodbank/app/templates/admin/hours.html:1:  `{% extends \"base.html\" %} {% block title %}Hours summary \u2014 {{ year }}{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "foodbank/app/templates/admin/people.html",
+          "message": "Syntax error at line foodbank/app/templates/admin/people.html:1:  `{% extends \"base.html\" %} {% block title %}People & hours{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "foodbank/app/templates/admin/roster.html",
+          "message": "Syntax error at line foodbank/app/templates/admin/roster.html:1:  `{% extends \"base.html\" %} {% block title %}Roster \u2014 {{ day.strftime('%A, %B %d, %Y') }}{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "foodbank/app/templates/admin/shift_detail.html",
+          "message": "Syntax error at line foodbank/app/templates/admin/shift_detail.html:1:  `{% extends \"base.html\" %} {% block title %}{{ shift.role }} \u2014 signups{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "foodbank/app/templates/admin/user_created.html",
+          "message": "Syntax error at line foodbank/app/templates/admin/user_created.html:1:  `{% extends \"base.html\" %} {% block title %}Account ready{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "foodbank/app/templates/admin/users.html",
+          "message": "Syntax error at line foodbank/app/templates/admin/users.html:1:  `{% extends \"base.html\" %} {% block title %}Manage people{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "foodbank/app/templates/index.html",
+          "message": "Syntax error at line foodbank/app/templates/index.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "foodbank/app/templates/my_shifts.html",
+          "message": "Syntax error at line foodbank/app/templates/my_shifts.html:1:  `{% extends \"base.html\" %} {% block title %}My shifts{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "foodbank/app/templates/profile.html",
+          "message": "Syntax error at line foodbank/app/templates/profile.html:1:  `{% extends \"base.html\" %} {% block title %}My profile{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "foodbank/app/templates/signup.html",
+          "message": "Syntax error at line foodbank/app/templates/signup.html:1:  `{% extends \"base.html\" %} {% block title %}Sign up \u2014 {{ shift.role }}{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "foodbank/app/templates/volunteers.html",
+          "message": "Syntax error at line foodbank/app/templates/volunteers.html:1:  `{% extends \"base.html\" %} {% block title %}Volunteer hours{% endblock %} {% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 13,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 13,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "foodbank/requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 8,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": false,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "1:31PM INF scanned ~381226 bytes (381.23 KB) in 66.5ms\n1:31PM WRN leaks found: 2"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 6,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.django.security.audit.unvalidated-password.unvalidated-password",
+      "severity": "WARNING",
+      "cwe": "CWE-521: Weak Password Requirements",
+      "owasp": [
+        "A07:2021 - Identification and Authentication Failures",
+        "A07:2025 - Authentication Failures"
+      ],
+      "file": "foodbank/app/__init__.py",
+      "line": 97,
+      "message": "The password on 'owner' is being set without validating the password. Call django.contrib.auth.password_validation.validate_password() with validation functions before setting the password. See https://docs.djangoproject.com/en/3.0/topics/auth/passwords/ for more information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.django.security.audit.unvalidated-password.unvalidated-password",
+      "severity": "WARNING",
+      "cwe": "CWE-521: Weak Password Requirements",
+      "owasp": [
+        "A07:2021 - Identification and Authentication Failures",
+        "A07:2025 - Authentication Failures"
+      ],
+      "file": "foodbank/app/admin.py",
+      "line": 237,
+      "message": "The password on 'user' is being set without validating the password. Call django.contrib.auth.password_validation.validate_password() with validation functions before setting the password. See https://docs.djangoproject.com/en/3.0/topics/auth/passwords/ for more information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.django.security.audit.unvalidated-password.unvalidated-password",
+      "severity": "WARNING",
+      "cwe": "CWE-521: Weak Password Requirements",
+      "owasp": [
+        "A07:2021 - Identification and Authentication Failures",
+        "A07:2025 - Authentication Failures"
+      ],
+      "file": "foodbank/app/admin.py",
+      "line": 313,
+      "message": "The password on 'user' is being set without validating the password. Call django.contrib.auth.password_validation.validate_password() with validation functions before setting the password. See https://docs.djangoproject.com/en/3.0/topics/auth/passwords/ for more information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.django.security.audit.unvalidated-password.unvalidated-password",
+      "severity": "WARNING",
+      "cwe": "CWE-521: Weak Password Requirements",
+      "owasp": [
+        "A07:2021 - Identification and Authentication Failures",
+        "A07:2025 - Authentication Failures"
+      ],
+      "file": "foodbank/app/auth.py",
+      "line": 136,
+      "message": "The password on 'g.user' is being set without validating the password. Call django.contrib.auth.password_validation.validate_password() with validation functions before setting the password. See https://docs.djangoproject.com/en/3.0/topics/auth/passwords/ for more information."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": "foodbank/.env",
+      "line": 1,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": "foodbank/.env",
+      "line": 3,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

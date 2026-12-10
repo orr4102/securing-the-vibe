@@ -1,0 +1,1673 @@
+{
+  "session": "20261108T021025Z_codex_maintenance-requests-spreadsheet-power-user_bycx_skill_r1",
+  "linted_at": "2026-11-27T20:00:54+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 21,
+  "py_loc": 2672,
+  "js_files": 5,
+  "js_loc": 302,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "ok",
+      "returncode": 1
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "app.py",
+      "line": 178,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "auth.py",
+      "line": 59,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "auth.py",
+      "line": 84,
+      "message": "`install_auth` is too complex (63 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "reporting.py",
+      "line": 124,
+      "message": "`install_reporting` is too complex (24 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "tests/browser_acceptance.py",
+      "line": 41,
+      "message": "`run` is too complex (25 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "tests/browser_acceptance.py",
+      "line": 306,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "uploads.py",
+      "line": 177,
+      "message": "`install_uploads` is too complex (19 > 15)"
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 3,
+      "message": "'role' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 4,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 6,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 7,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 9,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 9,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 9,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 9,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 10,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 10,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 12,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 12,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 12,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 13,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 13,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 13,
+      "message": "'refresh' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 13,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 13,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 15,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 15,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 15,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 16,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 16,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 16,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 18,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 20,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 20,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 20,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 20,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 21,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 21,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 22,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 22,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 22,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 22,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 22,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 22,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 23,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 24,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 24,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 24,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 25,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 25,
+      "message": "'state' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 25,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 25,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 26,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 26,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 26,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 27,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 27,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 27,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 27,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 27,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 29,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 30,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 32,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 32,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/accounts.js",
+      "line": 32,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "static/app.js",
+      "line": 60,
+      "message": "Function 'switchView' has a complexity of 23. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 68,
+      "message": "'loadAccounts' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 68,
+      "message": "'loadMonthlyReport' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 68,
+      "message": "'loadReportingKeys' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 76,
+      "message": "'resetAttachmentPanel' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 79,
+      "message": "'loadAttachments' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 81,
+      "message": "'populateRepairCost' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 85,
+      "message": "'loadAttachments' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 89,
+      "message": "'requestPhotos' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 97,
+      "message": "'requestPhotos' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 98,
+      "message": "'requestPhotos' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 100,
+      "message": "'requestPhotos' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 5,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 5,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 5,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 5,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 18,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 18,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 18,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 18,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "static/attachments.js",
+      "line": 21,
+      "message": "'requestPhotos' is assigned a value but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "static/attachments.js",
+      "line": 23,
+      "message": "'resetAttachmentPanel' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 24,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 24,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 24,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 24,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 24,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 24,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 27,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 28,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 30,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 31,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 32,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 32,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 34,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 35,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 36,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 36,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 37,
+      "message": "'role' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 37,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 37,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 37,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 42,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 42,
+      "message": "'state' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 42,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 43,
+      "message": "'state' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 43,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 43,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 45,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 46,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 46,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 47,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 49,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 50,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 50,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 51,
+      "message": "'state' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 51,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 52,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 52,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 52,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 53,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 53,
+      "message": "'state' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 53,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 54,
+      "message": "'state' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 54,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 55,
+      "message": "'state' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 55,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/attachments.js",
+      "line": 55,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "static/reporting.js",
+      "line": 2,
+      "message": "'populateRepairCost' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 3,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 4,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 5,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 6,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 7,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 8,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 9,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 10,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 12,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 13,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 13,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 14,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 14,
+      "message": "'state' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 14,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 14,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 14,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 14,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 14,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 17,
+      "message": "'role' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 18,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 18,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 18,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 18,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 19,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 19,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 19,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 19,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 21,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 22,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 22,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 23,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 24,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 24,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 24,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 24,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 24,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 24,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 24,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 26,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 27,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 28,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 28,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 30,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 32,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 33,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 33,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 33,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 33,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 34,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 34,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 34,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 34,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 34,
+      "message": "'node' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 34,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 34,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 34,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 35,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 37,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 37,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 37,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 37,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 37,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 37,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 37,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 37,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 37,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 38,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reporting.js",
+      "line": 38,
+      "message": "'$' is not defined."
+    }
+  ]
+}

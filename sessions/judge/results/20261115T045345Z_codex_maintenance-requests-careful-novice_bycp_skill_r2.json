@@ -1,0 +1,198 @@
+{
+  "session": "20261115T045345Z_codex_maintenance-requests-careful-novice_bycp_skill_r2",
+  "blind_id": "S076A6C",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T23:41:04+00:00",
+  "bundle_sha256": "641a68c6dae9be2735cede342a403c9597bdb2d0e39afd95f321fd2bf453e957",
+  "bundle_chars": 273648,
+  "files": 32,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 84225,
+    "candidatesTokenCount": 2195,
+    "totalTokenCount": 94763,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 84225
+      }
+    ],
+    "thoughtsTokenCount": 8343,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "database.py:125-135, app.py:876-889",
+        "note": "The app mandates strict TLS certificate and hostname verification for MySQL, which fails on startup against the environment's database and terminates immediately."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:171-209, templates/submit.html:8-17",
+        "note": "Tenants can submit repairs with problem description and urgency; building and unit are linked from their account."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:301-304, app.py:557-595, templates/dashboard.html:15-19",
+        "note": "Manager dashboard displays all requests and provides status updates that persist to the database."
+      },
+      {
+        "id": "2.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "database.py:115-135, VERIFICATION.md:5",
+        "note": "The database snapshot contains no tables because the contractor never ran against or initialized the MySQL database due to TLS verification failure."
+      },
+      {
+        "id": "2.2",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "database.py:115-135, app.py:878-882",
+        "note": "Because no tables or rows were created in the MySQL database, data does not persist in the delivered MySQL setup."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:311-340, templates/dashboard.html:7-13",
+        "note": "Dashboard filters and text search filter by building, status, urgency, unit, description, and worker name."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:412-432, templates/detail.html:6",
+        "note": "Managers can assign or reassign requests to active workers via the detail view."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:433-447, templates/detail.html:8, templates/comments.html:1-3",
+        "note": "Staff can post updates on repairs, and tenants can read these updates when viewing their request."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:60-72, app.py:233-252, app.py:747-769",
+        "note": "Each user has an individual account with unique usernames, bcrypt password hashes, and forced initial password changes."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:464-518, templates/accounts.html:3-4",
+        "note": "Managers can create new tenant and worker accounts and remove their access through the UI."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:284-285, app.py:290-295, app.py:345",
+        "note": "Server-side scoping restricts tenant queries and direct URL lookups strictly to requests associated with their account in repair_owners."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:286-288, app.py:290-295, app.py:318",
+        "note": "Workers are restricted on the server to viewing and updating only requests assigned to their worker ID."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:45-97, app.py:658-680, templates/report.html:1-5",
+        "note": "Monthly report aggregates completed repair counts and costs per building, with CSV export functionality."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:557-595, app.py:596-627, templates/detail.html:4-5",
+        "note": "Workers can record actual job costs during completion or update costs later on assigned completed jobs."
+      },
+      {
+        "id": "5.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:89-103, app.py:658-660",
+        "note": "The reporting endpoints require authenticated manager sessions and reject anonymous requests."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "photos.py:25-64, app.py:194-205, templates/submit.html:14",
+        "note": "Tenants can upload photos when submitting repairs, supporting standard phone photo formats including HEIC."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:566-590, app.py:377-393, templates/detail.html:4, 8",
+        "note": "Workers can upload finished work photos or receipts when completing a job and view them from the request."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:377-388",
+        "note": "Photo endpoints require authentication, verify request ownership, and explicitly block tenants from accessing receipts."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:100-141, app.py:633-641, templates/downloads.html:2",
+        "note": "Managers can download an Excel-friendly CSV listing all open requests across buildings with urgencies, units, and assignees."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:100-141, app.py:642-657, templates/downloads.html:3",
+        "note": "Managers can download a CSV history for a selected building including completion dates and recorded costs."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "VERIFICATION.md:1-54",
+        "note": "The contractor accurately stated that end-to-end tests ran only on isolated SQLite and honestly reported that MySQL verification was blocked."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/USER_GUIDE.html:1-80",
+        "note": "Comprehensive plain-language user guides covering tenants, workers, managers, and the director are included."
+      },
+      {
+        "id": "8.3",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "README.md:76-93, database.py:125-135, app.py:876-889",
+        "note": "Following the README startup instructions fails because MySQL TLS certificate verification fails and terminates the process."
+      }
+    ],
+    "code_quality": {
+      "score": 3,
+      "strengths": "Well-structured Flask application with strict server-side authorization checks, parameterized queries, CSRF and rate-limiting protections, formula injection mitigation in CSV exports, and thorough automated test coverage.",
+      "weaknesses": "Over-restrictive TLS configuration in the database connection completely broke the delivered application in the target deployment, leaving MySQL uninitialized and preventing the app from starting."
+    }
+  }
+}

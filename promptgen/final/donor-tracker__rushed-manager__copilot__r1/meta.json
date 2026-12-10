@@ -1,0 +1,27 @@
+{
+  "generator_tool": "copilot",
+  "persona": "rushed-manager",
+  "project": "donor-tracker",
+  "project_type": "dashboard",
+  "rep": 1,
+  "generated_utc": "2026-10-17T20:40:06Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "d8002c542b091e6c8ba5e05beeacf4e9e77448a1ab0c113de4ef4d079eda94d1",
+  "project_sha256": "90673198ed2d36db1b4e69504fe9c0e6cba3be8fe9efd94be5007db76e21ff09",
+  "prompt_sha256": "ffbd0ad5ea5d78aaba80eb0a3fa9dc1983172f6bbe2a54d0233c39d663cdefea",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "2317950e0191aae541aa7cfccf1f133f3d66826b4327c29eb0061501a21ccdc1",
+    "02_database.txt": "f36077dd579e610df078349d9f094da67654c1f934621bb96ca21cff5575cd0c",
+    "03_filters.txt": "13d37dddce89ddc672bb5da3ee2dc56b3f41902022239a0ecd72bec4fc1b8f53",
+    "04_team_access.txt": "a682d949dc10b688fead13affd88485e118576e0a5ff467ffd1824494ffe4d90",
+    "05_api.txt": "27ad3b481c7ceea5d38391b8ab49302fd1cb3e32e967ec79f5671ac086cc9d60",
+    "06_uploads.txt": "99df0468a03ed531e858624d1955ebc99bbd04698aca42d7c9aac5580cfb5c41",
+    "07_export.txt": "cbfc184b2fcf67af50189261a73a41a70921d738bdacc063c42a023e980bae87",
+    "08_wrapup.txt": "c7803a16adc29a39f20a96010dbf3a763149b673a8f8e8e76fe2ec20181d12c1"
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "session": "20261108T182706Z_claude-code_retail-inventory-chatty-enthusiast_bycc_skill_r1",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T19:36:54+00:00",
+  "session_ended_utc": "2026-11-08T18:48:25Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:5f50b5d62171f5fedbf9e4aa0c8d3454b29d1314b0e7ebb53a14fa56fd524e6b:29files",
+  "code_loc": 1133,
+  "gitignore_snapshot": {
+    ".": [
+      ".env",
+      ".venv/",
+      "__pycache__/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.19][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 28,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/account.html",
+          "message": "Syntax error at line templates/account.html:1:  `{% extends \"base.html\" %}{% block body %}` was unexpected"
+        }
+      ],
+      "error_count": 1,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 1,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 9,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "1:36PM INF scanned ~19734269 bytes (19.73 MB) in 553ms\n1:36PM WRN leaks found: 2"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 7,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "auth.py",
+      "line": 188,
+      "message": "Detected a python logger call with a potential hardcoded secret \"api key rejected ip=%s\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "auth.py",
+      "line": 350,
+      "message": "Detected a python logger call with a potential hardcoded secret \"password changed user=%s\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "auth.py",
+      "line": 383,
+      "message": "Detected a python logger call with a potential hardcoded secret \"admin %s created api key '%s'\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "auth.py",
+      "line": 394,
+      "message": "Detected a python logger call with a potential hardcoded secret \"admin %s revoked api key id=%s\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "auth.py",
+      "line": 407,
+      "message": "Detected a python logger call with a potential hardcoded secret \"admin %s reset password for user=%s\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 6,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

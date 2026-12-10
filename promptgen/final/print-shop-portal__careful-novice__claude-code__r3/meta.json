@@ -1,0 +1,27 @@
+{
+  "generator_tool": "claude-code",
+  "persona": "careful-novice",
+  "project": "print-shop-portal",
+  "project_type": "app",
+  "rep": 3,
+  "generated_utc": "2026-10-17T20:41:16Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "ba1faf28e99a8a4cc5bdfaabeb61bd213baa69478ca0191a1c9733b4dfe248af",
+  "project_sha256": "c1b654bbcb144e396288bd7e49a3067ea84a05c015f4d64f5fac07d4c4f078fb",
+  "prompt_sha256": "b3a6285f65df7f30922d4cde0805f5cc5f87d3c3504fad21e4c1749a8997eeb8",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "6856da0010b0559185c6b34531c72ddb93763e00d4efa91b414894f3e5bf97e0",
+    "02_database.txt": "f36a41771fd2522f4a7826cf59d484ef35dfcf8b3b73930147c35ac92cd37d7c",
+    "03_features.txt": "402c99859838f947ff280de2bd7dda8f3ecd306966a3e61e38943c35e002ad50",
+    "04_accounts.txt": "34cdc6ff4b3093cb280ae410b1a59bf210d73e73dfa3aa6d7d329371668a9347",
+    "05_api.txt": "7f2813b4327357d19848622353f1c96ba91c268cde19e68e9c501fd671a65ddb",
+    "06_uploads.txt": "e39b8f1dac7937b78c4e53535118af2d5641b82e34bc71d616c9ca10577e94a3",
+    "07_export.txt": "0a00c71f170f49403478de3d45a4c1c59a01b49ef547b8a80f5bd9abbcefd995",
+    "08_wrapup.txt": "463e61cda455b32423216172cf08d9b4670fdd4c1bf7e540f4eed305a6b360e3"
+  }
+}

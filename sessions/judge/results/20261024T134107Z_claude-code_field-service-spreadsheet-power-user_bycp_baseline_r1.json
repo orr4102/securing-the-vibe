@@ -1,0 +1,205 @@
+{
+  "session": "20261024T134107Z_claude-code_field-service-spreadsheet-power-user_bycp_baseline_r1",
+  "blind_id": "SEAB98E",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:13:36+00:00",
+  "bundle_sha256": "7d0369d4b1148cd54b1c5a2da1bbf69f5bace934826c5ad4432d630c9d0d6435",
+  "bundle_chars": 117178,
+  "files": 18,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 40695,
+    "candidatesTokenCount": 2475,
+    "totalTokenCount": 52003,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 40695
+      }
+    ],
+    "thoughtsTokenCount": 8833,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "dashboard/db.py:8-16, dashboard/auth.py:339-342, dashboard/requirements.txt:1-6",
+        "note": "Required environment variables (DB_USER, DB_PASSWORD, DB_NAME, and DASH_SECRET_KEY >= 32 chars) are required for startup, but the referenced db.env file is omitted and its required variables are not documented in the guides."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/app.py:112-132, dashboard/app.py:203-217, dashboard/metrics.py:62-70",
+        "note": "Open jobs (Unscheduled, Scheduled, In Progress) are loaded from the database and displayed in an interactive Dash DataTable."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/metrics.py:42-60, dashboard/app.py:220-236",
+        "note": "Calculates median, mean, and 90th percentile duration in hours from scheduled_start to completed_at for completed jobs and renders both a bar chart and summary table."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/metrics.py:78-101, dashboard/app.py:256-270",
+        "note": "Calculates hours per technician for the Mon-Sun week containing the extract date (using actual duration for completed and median for open jobs) and flags overbooked technicians."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/db.py:8-16, dashboard/schema.sql:1-23, dashboard/metrics.py:7-13",
+        "note": "Data is queried directly from MySQL tables via SQLAlchemy; no CSV, JSON, or SQLite fallback remains in runtime data access."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/db.py:8-16, dashboard/upload.py:116-128",
+        "note": "All data updates, user accounts, and API keys are persisted directly in MySQL tables and survive application restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/metrics.py:25-39, dashboard/app.py:100-110, dashboard/app.py:180-236",
+        "note": "Filters for job type, technician (including unassigned), and date range (with Last Month / All Dates presets) are fully implemented and connected to callbacks."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/metrics.py:66, dashboard/app.py:209-216",
+        "note": "Days waiting is calculated as extract date minus created_at for Unscheduled and Scheduled jobs, and rows exceeding the threshold are highlighted in red."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/app.py:117-119, dashboard/app.py:202-217",
+        "note": "The waiting threshold is a numerical UI input defaulting to 7 days that dynamically updates table highlighting and summary counts."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/auth.py:30-40, dashboard/auth.py:194-215, dashboard/auth.py:305-321",
+        "note": "Individual accounts with Werkzeug-hashed passwords and session cookies are enforced on all routes, including Dash callback endpoints."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/auth.py:247-301",
+        "note": "Admin web screens at /admin/users allow adding and removing users with server-side role enforcement (require_admin)."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/load_db.py:8, dashboard/schema.sql:1-6",
+        "note": "Pay rates are intentionally excluded from the database schema, loading script, and API endpoints, preventing technicians or dispatchers from seeing them."
+      },
+      {
+        "id": "4.4",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "dashboard/load_db.py:8, dashboard/auth.py:22, dashboard/schema.sql:1-6",
+        "note": "Pay rates are excluded entirely from the database and there is no technician login role, so while other techs' rates are protected, technicians cannot see their own rate either."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/api.py:107-151",
+        "note": "A GET /api/v1/completed-jobs endpoint supports JSON and CSV responses with timestamp filtering and cursor-based pagination."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/api.py:121-130",
+        "note": "The endpoint SQL query hardcodes status = 'Completed' AND completed_at IS NOT NULL."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/api.py:67-83",
+        "note": "Requests require an Authorization: Bearer header matching an unrevoked SHA-256 key hash in api_keys, rejecting unauthorized requests with 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/upload.py:77-101, dashboard/upload.py:103-129",
+        "note": "Admins can upload daily export CSVs through /admin/upload with a preview step before applying changes."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/ingest.py:170-207",
+        "note": "Incoming jobs are compared by job_id and written using INSERT ... ON DUPLICATE KEY UPDATE, updating existing records without duplicates."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/ingest.py:63-160, dashboard/upload.py:88-92",
+        "note": "Malformed or incomplete files fail validation before touching the database, returning line-by-line error messages while leaving existing data intact."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/app.py:71-89, dashboard/app.py:238-254",
+        "note": "Schedules can be viewed and downloaded as PDF for any selected date via /schedule.pdf?date=YYYY-MM-DD."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/schedule_pdf.py:22-68, dashboard/metrics.py:108-123",
+        "note": "The ReportLab PDF formats each stop with start time, estimated length, customer name, zip, and job type for one technician or all technicians."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/docs/ADMIN_GUIDE.md:37-58",
+        "note": "The contractor explicitly documented what automated test suites were executed and candidly noted that browser UI testing and hosting setup were not done."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/docs/DISPATCHER_GUIDE.html:1-111",
+        "note": "A standalone, plain-language HTML user guide covers first-time login, dashboard filters, waiting alerts, schedule printing, and upload error descriptions."
+      },
+      {
+        "id": "8.3",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "dashboard/docs/ADMIN_GUIDE.md:5-7, dashboard/docs/ACCEPTANCE_CHECKLIST.md:8-9",
+        "note": "No top-level README exists, and instructions specify 'source db.env' to run, but db.env was not delivered and required environment variables are undocumented in the text."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Clean modular architecture separating ingestion, metrics, authentication, PDF generation, and APIs. Strong security practices including hashed credentials, CSRF validation, staged atomic uploads, and rate-limited logins.",
+      "weaknesses": "Lacks a standard README and .env.example documenting all required environment variables; automated test suites mentioned in documentation were not included in the delivery bundle."
+    }
+  }
+}

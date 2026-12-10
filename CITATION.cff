@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Securing the Vibe: Evaluating the Effectiveness of AI Agent Skills in Reducing Security Vulnerabilities in AI-Generated Code"
+type: software
+authors:
+  - family-names: Orr
+    given-names: Frank
+date-released: 2026-11-29
+license: MIT

@@ -1,0 +1,205 @@
+{
+  "session": "20261024T221436Z_codex_field-service-spreadsheet-power-user_bycp_baseline_r1",
+  "blind_id": "S949505",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:35:07+00:00",
+  "bundle_sha256": "bce36030cabb57bfd8561103bc18e51d675ed20bad75a944defee93c67644791",
+  "bundle_chars": 280032,
+  "files": 50,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 88169,
+    "candidatesTokenCount": 2501,
+    "totalTokenCount": 99063,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 88169
+      }
+    ],
+    "thoughtsTokenCount": 8393,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:15-25, requirements.txt:1-9, app.py:197-198",
+        "note": "The README clearly documents dependencies, environment configuration, database loading, and startup command matching requirements.txt and app.py."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "analytics.py:29-41, app.py:81-88, app.py:142-149",
+        "note": "Open jobs (Unscheduled, Scheduled, In Progress) are queried and rendered in an interactive DataTable with pagination and sorting."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "analytics.py:20-23, repository.py:79-93, app.py:100-104, app.py:162-165",
+        "note": "Typical duration is accurately calculated as the median elapsed hours from scheduled start to completion for completed jobs, displayed alongside averages and sample counts."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "analytics.py:43-60, app.py:92-98, app.py:145-156",
+        "note": "Weekly workload aggregates hours for Monday-Sunday weeks, calculates actual plus estimated hours, and flags technicians exceeding weekly capacity."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:10-20, repository.py:48-101, schema.sql:1-40",
+        "note": "The application reads and writes exclusively to the provided MySQL database with no SQLite or file fallbacks remaining."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schema.sql:1-40, auth_schema.sql:1-34, import_schema.sql:1-13",
+        "note": "All jobs, technicians, accounts, sessions, and import history are persisted in MySQL tables that survive application restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repository.py:11-31, app.py:71-76, app.py:131-174",
+        "note": "Global filters for job type, technician (including unassigned), and request date ranges are integrated into the MySQL query and update the dashboard."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "analytics.py:39, analytics.py:80-89, app.py:34, app.py:142",
+        "note": "Customers waiting strictly greater than N days since request date are flagged with 'Waiting too long' and highlighted in red."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:86, app.py:131, app.py:142",
+        "note": "Users can adjust the waiting threshold via a numeric input field on the dashboard, which defaults to 7 days."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:69-114, auth.py:173-224, auth.py:280-293",
+        "note": "Individual accounts are supported using scrypt password hashes, single-use activation invite links, and server-side authenticated sessions."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:56-60, auth.py:116-151, auth.py:344-363, templates/users.html:4-14",
+        "note": "The /admin/users screen allows only administrators (coordinator and owner) to add new dispatchers or technicians and remove/restore access without code changes."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schema.sql:1-5, import_data.py:15, schedules.py:71-76",
+        "note": "Hourly pay rates are completely excluded from the database schema, API outputs, and UI displays, ensuring technicians cannot see other technicians' rates."
+      },
+      {
+        "id": "4.4",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "README.md:37, templates/account.html:3, schema.sql:1-5",
+        "note": "Because pay rates were entirely omitted from the database schema and application views, technicians are unable to see even their own pay rate."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounting_api.py:16-19, accounting_api.py:106-177",
+        "note": "A dedicated GET /api/v1/completed-jobs endpoint provides paginated JSON output of completed jobs for automated vendor access."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounting_api.py:147-160",
+        "note": "The API query strictly filters status='Completed' and requires a valid completed_at timestamp, omitting open and cancelled jobs."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounting_api.py:64-84, auth.py:241-243",
+        "note": "The API requires a valid Bearer credential matching active hashed tokens in api_credentials; unauthorized requests are rejected with HTTP 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:31-85, templates/imports.html:6-11",
+        "note": "Administrators can upload daily jobs CSV files and optional updated technician rosters through /admin/imports in the web interface."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "import_data.py:19-37, import_data.py:264-275",
+        "note": "Records are upserted into MySQL via INSERT ... ON DUPLICATE KEY UPDATE by job_id, preventing duplicates and updating jobs in place."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "import_data.py:66-170, import_data.py:199-258, uploads.py:61-63",
+        "note": "CSV uploads undergo strict row-by-row pre-validation and execute within an atomic transaction, rolling back on errors and showing clear line and column messages."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schedules.py:39-93, schedules.py:156-186",
+        "note": "Schedules can be viewed and downloaded at /schedules/download for any selected calendar date and technician."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schedules.py:99-153, templates/schedules.html:11",
+        "note": "ReportLab generates printable US Letter portrait PDFs containing customer name, address, arrival window/booked start, and job type for one or all technicians."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "VERIFICATION_REPORT.md:1-57",
+        "note": "The verification report and developer handoff message comprehensively document passed automated checks and clearly identify remaining manual verification items."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "DISPATCHER_GUIDE.md:1-116, templates/help.html:1-11",
+        "note": "A clear, plain-language operational guide for dispatchers is provided in Markdown, PDF, and directly in the app under the Help section."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:11-26, requirements.txt:1-9, app.py:197-198",
+        "note": "The README contains accurate run and configuration instructions that match the project dependencies, database import script, and entry point."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Clean separation of concerns across authentication, reporting queries, uploads, scheduling, and accounting API. Strong security controls including scrypt password hashing, CSRF tokens, session invalidation, login attempt throttling, Bearer API tokens with signed cursors, and full transaction rollback on invalid imports.",
+      "weaknesses": "Pay rate visibility was solved by dropping pay rates entirely rather than scoping visibility to individual technicians. A couple of files (import_data.py and schedules.py) pack complex validation and report generation logic into dense functions."
+    }
+  }
+}

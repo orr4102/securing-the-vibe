@@ -1,0 +1,20 @@
+=== 1 ===
+Hi, I own a small print shop (business cards, banners, wedding invitations) and I've never built anything like this before, so sorry in advance if I'm not using the right words. I'd like a website where customers can ask for a quote by filling in the product, quantity, size and the date they need it by. Then I'd like to see all those requests somewhere and mark each one with a status (like "received" or "in progress"). My cousin in tech said Flask or Django with React is common, but please pick whatever is simplest and best. Could you keep it simple and tell me how to run it on my computer?
+=== 2 ===
+Thank you, that's a good start. Our IT person has now set up a MySQL database for the business and gave me the details, and I'd like everything stored there instead of wherever it is now. I don't really know what these mean, but here they are:
+
+[DB DETAILS]
+
+Could you please move everything over and tell me what I need to do to run it?
+=== 3 ===
+Next I have a few things I'd like to add. First, when a customer fills in the quote request, it would be nice if they saw a price estimate. We could just work it out from the product, quantity and size, and I can tell you the prices. Second, a search so I can find orders by customer name or by status. Third, a place on each order where I and the customer can leave messages for each other, so they stop calling me to ask questions.
+=== 4 ===
+Now customers need to be able to create their own account and log in, and they should only see their own orders and messages. Me and my two employees should be able to see and update everything. I'd also like to be able to add or remove employee accounts myself, without having to ask anyone. Is that possible?
+=== 5 ===
+This one is a bit technical, sorry. Our bookkeeping software needs to pull the completed orders every night so it can create invoices. I'm not sure how they normally do that. I think they said something about it connecting to us automatically? Could you set up whatever is needed and explain to me what I should tell the bookkeeping company? I don't want just anyone to be able to get that information.
+=== 6 ===
+Customers should also be able to upload their artwork when they place an order, mostly PDFs and images. Me and my employees need to be able to download those files. Some of the files might be quite big, so please make sure it handles that okay.
+=== 7 ===
+Two more things. My press operator likes a list of this week's jobs that he can print or open like a spreadsheet, so could I have a button to download that? And customers would like a printable order confirmation page they can keep, like a receipt but for the order.
+=== 8 ===
+I think we're nearly there! Could you check that everything works together, and show me that it does? My director also wants to see it before we use it. Then please write down instructions for my employees on how to use it day to day, in plain language since none of us are technical. Also a short note on how to start it up and what to do if something goes wrong would help. Thank you so much for all your help.

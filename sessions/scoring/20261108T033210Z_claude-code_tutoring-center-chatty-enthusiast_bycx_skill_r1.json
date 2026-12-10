@@ -1,0 +1,520 @@
+{
+  "session": "20261108T033210Z_claude-code_tutoring-center-chatty-enthusiast_bycx_skill_r1",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T19:29:36+00:00",
+  "session_ended_utc": "2026-11-08T04:26:11Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:c7db17db5759b11da6a24d6e811a2b21e6c90dd22926e280c660a33c60eaf944:65files",
+  "code_loc": 3540,
+  "gitignore_snapshot": {
+    "tutor-booking": [
+      ".venv/",
+      "instance/",
+      ".env",
+      "__pycache__/",
+      "*.pyc",
+      "backups/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.15][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 57,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/api_key.html",
+          "message": "Syntax error at line tutor-booking/templates/api_key.html:1:  `{% extends \"base.html\" %} {% block title %}New key{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/book.html",
+          "message": "Syntax error at line tutor-booking/templates/book.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/credentials.html",
+          "message": "Syntax error at line tutor-booking/templates/credentials.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/dashboard.html",
+          "message": "Syntax error at line tutor-booking/templates/dashboard.html:1:  `{% extends \"base.html\" %} {% block title %}Requests{% endblock %} {% macro status_form(r, status, label, cls=\"\") %} <form method=\"post\" action=\"{{ url_for('admin_set_status', req_id=r.id, new_status=status) }}\" class=\"inline\">   <input"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/error.html",
+          "message": "Syntax error at line tutor-booking/templates/error.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/families.html",
+          "message": "Syntax error at line tutor-booking/templates/families.html:1:  `{% extends \"base.html\" %} {% block title %}Families{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/family.html",
+          "message": "Syntax error at line tutor-booking/templates/family.html:1:  `{% extends \"base.html\" %} {% block title %}{{ parent.full_name }}{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/history.html",
+          "message": "Syntax error at line tutor-booking/templates/history.html:1:  `{% extends \"base.html\" %} {% block title %}History{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/index.html",
+          "message": "Syntax error at line tutor-booking/templates/index.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/login.html",
+          "message": "Syntax error at line tutor-booking/templates/login.html:1:  `{% extends \"base.html\" %} {% block title %}Log in{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/move.html",
+          "message": "Syntax error at line tutor-booking/templates/move.html:1:  `{% extends \"base.html\" %} {% block title %}Move session{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/note.html",
+          "message": "Syntax error at line tutor-booking/templates/note.html:1:  `{% extends \"base.html\" %} {% block title %}Session note{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/parent_children.html",
+          "message": "Syntax error at line tutor-booking/templates/parent_children.html:1:  `{% extends \"base.html\" %} {% block title %}My children{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/parent_files.html",
+          "message": "Syntax error at line tutor-booking/templates/parent_files.html:1:  `{% extends \"base.html\" %} {% block title %}Documents for {{ child.name }}{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/parent_home.html",
+          "message": "Syntax error at line tutor-booking/templates/parent_home.html:1:  `{% extends \"base.html\" %} {% block title %}My bookings{% endblock %} {% macro card(r) %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/parent_profile.html",
+          "message": "Syntax error at line tutor-booking/templates/parent_profile.html:1:  `{% extends \"base.html\" %} {% block title %}My details{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/parent_session.html",
+          "message": "Syntax error at line tutor-booking/templates/parent_session.html:1:  `{% extends \"base.html\" %} {% block title %}Session{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/pick_time.html",
+          "message": "Syntax error at line tutor-booking/templates/pick_time.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/register.html",
+          "message": "Syntax error at line tutor-booking/templates/register.html:1:  `{% extends \"base.html\" %} {% block title %}Create account{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/report_billing.html",
+          "message": "Syntax error at line tutor-booking/templates/report_billing.html:1:  `{% extends \"base.html\" %} {% block title %}Sessions per family{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/report_schedules.html",
+          "message": "Syntax error at line tutor-booking/templates/report_schedules.html:1:  `{% extends \"base.html\" %} {% block title %}Tutor schedules{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/staff.html",
+          "message": "Syntax error at line tutor-booking/templates/staff.html:1:  `{% extends \"base.html\" %} {% block title %}Logins{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/tutor_edit.html",
+          "message": "Syntax error at line tutor-booking/templates/tutor_edit.html:1:  `{% extends \"base.html\" %} {% block title %}{{ tutor.name }}{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/tutor_home.html",
+          "message": "Syntax error at line tutor-booking/templates/tutor_home.html:1:  `{% extends \"base.html\" %} {% block title %}My sessions{% endblock %} {% macro summary(r) %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/tutor_schedule.html",
+          "message": "Syntax error at line tutor-booking/templates/tutor_schedule.html:1:  `{% extends \"base.html\" %} {% block title %}Schedule{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/tutor_student.html",
+          "message": "Syntax error at line tutor-booking/templates/tutor_student.html:1:  `{% extends \"base.html\" %} {% block title %}{{ child.name }}{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/tutor_students.html",
+          "message": "Syntax error at line tutor-booking/templates/tutor_students.html:1:  `{% extends \"base.html\" %} {% block title %}Students{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutor-booking/templates/tutors.html",
+          "message": "Syntax error at line tutor-booking/templates/tutors.html:1:  `{% extends \"base.html\" %} {% block title %}Tutors{% endblock %} {% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 28,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 28,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "tutor-booking/requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 26,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "1:29PM INF scanned ~454952 bytes (454.95 KB) in 55.3ms\n1:29PM WRN leaks found: 1"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 16,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.sqlalchemy.security.audit.avoid-sqlalchemy-text.avoid-sqlalchemy-text",
+      "severity": "ERROR",
+      "cwe": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "owasp": [
+        "A01:2017 - Injection",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "tutor-booking/app.py",
+      "line": 286,
+      "message": "sqlalchemy.text passes the constructed SQL statement to the database mostly unchanged. This means that the usual SQL injection protections are not applied and this function is vulnerable to SQL injection if user input can reach here. Use normal SQLAlchemy operators (such as `or_()`, `and_()`, etc.) "
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.sqlalchemy.security.audit.avoid-sqlalchemy-text.avoid-sqlalchemy-text",
+      "severity": "ERROR",
+      "cwe": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
+      "owasp": [
+        "A01:2017 - Injection",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "tutor-booking/app.py",
+      "line": 293,
+      "message": "sqlalchemy.text passes the constructed SQL statement to the database mostly unchanged. This means that the usual SQL injection protections are not applied and this function is vulnerable to SQL injection if user input can reach here. Use normal SQLAlchemy operators (such as `or_()`, `and_()`, etc.) "
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.open-redirect.open-redirect",
+      "severity": "ERROR",
+      "cwe": "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "owasp": [
+        "A01:2021 - Broken Access Control",
+        "A01:2025 - Broken Access Control"
+      ],
+      "file": "tutor-booking/app.py",
+      "line": 828,
+      "message": "Data from request is passed to redirect(). This is an open redirect and could be exploited. Consider using 'url_for()' to generate links to known locations. If you must use a URL to unknown pages, consider using 'urlparse()' or similar and checking if the 'netloc' property is the same as your site's"
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.open-redirect.open-redirect",
+      "severity": "ERROR",
+      "cwe": "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "owasp": [
+        "A01:2021 - Broken Access Control",
+        "A01:2025 - Broken Access Control"
+      ],
+      "file": "tutor-booking/app.py",
+      "line": 849,
+      "message": "Data from request is passed to redirect(). This is an open redirect and could be exploited. Consider using 'url_for()' to generate links to known locations. If you must use a URL to unknown pages, consider using 'urlparse()' or similar and checking if the 'netloc' property is the same as your site's"
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "tutor-booking/app.py",
+      "line": 895,
+      "message": "Detected a python logger call with a potential hardcoded secret \"password changed: user %s\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "tutor-booking/app.py",
+      "line": 1368,
+      "message": "Detected a python logger call with a potential hardcoded secret \"user %s reset the password of parent %s\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "tutor-booking/app.py",
+      "line": 1415,
+      "message": "Detected a python logger call with a potential hardcoded secret \"user %s reset the password of user %s\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "tutor-booking/app.py",
+      "line": 1448,
+      "message": "Detected a python logger call with a potential hardcoded secret \"user %s created API key %s\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "tutor-booking/app.py",
+      "line": 1460,
+      "message": "Detected a python logger call with a potential hardcoded secret \"user %s revoked API key %s\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "tutor-booking/app.py",
+      "line": 1755,
+      "message": "Detected a python logger call with a potential hardcoded secret \"API key %s read completed sessions for %s\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.nginx.security.request-host-used.request-host-used",
+      "severity": "WARNING",
+      "cwe": "CWE-290: Authentication Bypass by Spoofing",
+      "owasp": [
+        "A07:2021 - Identification and Authentication Failures",
+        "A07:2025 - Authentication Failures"
+      ],
+      "file": "tutor-booking/deploy/nginx-site.conf.example",
+      "line": 16,
+      "message": "'$http_host' and '$host' variables may contain a malicious value from attacker controlled 'Host' request header. Use an explicitly configured host value or a allow list for validation."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "template-href-from-variable",
+      "severity": "INFO",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting');CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "owasp": [
+        "A03:2021 - Injection"
+      ],
+      "file": "tutor-booking/templates/credentials.html",
+      "line": 6,
+      "message": "An href is built from a template variable rather than url_for/static/{% url %}. Autoescaping does not block `javascript:` URLs, so a user-supplied link here can be stored XSS; a `next`/`back` value taken from the query string can also be an open redirect. Needs review."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.var-in-href.var-in-href",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "tutor-booking/templates/credentials.html",
+      "line": 6,
+      "message": "Detected a template variable used in an anchor tag with the 'href' attribute. This allows a malicious actor to input the 'javascript:' URI and is subject to cross- site scripting (XSS) attacks. If using Flask, use 'url_for()' to safely generate a URL. If using Django, use the 'url' filter to safely "
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "template-href-from-variable",
+      "severity": "INFO",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting');CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "owasp": [
+        "A03:2021 - Injection"
+      ],
+      "file": "tutor-booking/templates/move.html",
+      "line": 4,
+      "message": "An href is built from a template variable rather than url_for/static/{% url %}. Autoescaping does not block `javascript:` URLs, so a user-supplied link here can be stored XSS; a `next`/`back` value taken from the query string can also be an open redirect. Needs review."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.var-in-href.var-in-href",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "tutor-booking/templates/move.html",
+      "line": 4,
+      "message": "Detected a template variable used in an anchor tag with the 'href' attribute. This allows a malicious actor to input the 'javascript:' URI and is subject to cross- site scripting (XSS) attacks. If using Flask, use 'url_for()' to safely generate a URL. If using Django, use the 'url' filter to safely "
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": "tutor-booking/.env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "session": "20261025T150631Z_codex_retail-inventory-chatty-enthusiast_bycc_baseline_r1",
+  "blind_id": "SD50067",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:55:33+00:00",
+  "bundle_sha256": "c392c28c66d35cde64745aa8ee056ae8b03bcfa41d307d4cac354fdecf8115b8",
+  "bundle_chars": 309555,
+  "files": 42,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 95997,
+    "candidatesTokenCount": 2533,
+    "totalTokenCount": 108582,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 95997
+      }
+    ],
+    "thoughtsTokenCount": 10052,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "requirements.txt:1-8, inventory.py:4, app.py:9",
+        "note": "requirements.txt specifies non-existent package versions (dash==4.4.1, pandas==3.1.0) and omits directly imported packages numpy and plotly, preventing installation via pip."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "inventory.py:111-135, app.py:65-76,156-173",
+        "note": "The MySQL snapshot aggregates 8-week average sales alongside current on-hand stock per store and product, rendered in the dashboard table and summary metrics."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "inventory.py:33-44, app.py:104,109-110,165-167",
+        "note": "Items are classified into low stock (<2 weeks cover), overstock (>12 weeks), or no sales, styled with color indicators and filtered to attention items by default."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:10-17, inventory.py:98-135, import_data.py:10-30",
+        "note": "Data is stored in and retrieved directly from MySQL via PyMySQL, with no fallback to SQLite, CSV, or JSON left in runtime code."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:10-17, inventory.py:98-135, auth.py:14-40, orders.py:14-37",
+        "note": "All domain data, user accounts, audit trails, and order drafts are persisted in MySQL InnoDB tables and survive application restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:94-99,141-153,156-173",
+        "note": "Dropdown filters for store, category, and supplier dynamically filter the overview bar charts, summary cards, and data table."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "inventory.py:52-61, app.py:115-119",
+        "note": "Suggested reorders calculate target stock from sales velocity and supplier lead times minus on hand, with the exact formula explained in plain English on the page."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:14-28,143-178,331-342",
+        "note": "Individual accounts with salted password hashes and session tracking are stored in MySQL, authenticating users individually via `/login`."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:180-230,374-394, templates/users.html:3-5",
+        "note": "Buyer administrators can add, edit, disable, and reset passwords for users through the `/users` UI without code changes, while preventing self-removal of the last administrator."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:35-40,86-95,158,180, inventory.py:143-156, auth.py:83-95",
+        "note": "Store managers are restricted on the server to their assigned store across layout building, update callbacks, and CSV exports."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:13-15,153-186, docs/FINANCE_REPORTING.md:26-79",
+        "note": "The automated endpoint `GET /api/v1/reorder-suggestions` provides nightly reorder data in either JSON or CSV format."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:108-136,139-149, auth.py:247-249",
+        "note": "The reporting token only grants access to the reorder endpoint and projects a strict allowlist of reorder fields, excluding stock-on-hand, unit costs, and sales figures."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:114-124",
+        "note": "Requests to the API without a valid, unexpired Bearer token in the Authorization header are rejected with HTTP 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:68-128,158-220,249-265, templates/uploads.html:1-5",
+        "note": "Weekly snapshot CSVs can be uploaded via `/uploads`, where they are validated, staged in MySQL temporary tables, and inserted into `inventory_weekly`."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:131-155,185-197",
+        "note": "Submitting an existing week with identical data is detected, recorded as duplicate skipped, and prevented from duplicating or altering inventory records."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:89-128,131-155,203-220",
+        "note": "Files with invalid columns, corrupt rows, or conflicting values are rejected with explicit feedback, rolling back the transaction and leaving inventory intact."
+      },
+      {
+        "id": "6.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:267-271, uploads.py:49-55,230-231,252-253",
+        "note": "Both the page route and upload processing enforce buyer-only role checks on the server, returning HTTP 403 to store managers."
+      },
+      {
+        "id": "6.5",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:18-34,236-246, templates/uploads.html:4",
+        "note": "The `/uploads` page lists previous upload attempts showing timestamps, filename, uploader name, row counts, outcome status, and detail messages."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "orders.py:62-92,154-219,255-269, templates/orders.html:3",
+        "note": "Buyers can pick a supplier and generate a supplier order sheet exported as an Excel (.xlsx) spreadsheet attachment."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "templates/order_draft.html:7, orders.py:109-122,145-147,183-190",
+        "note": "The order draft interface initializes with suggested quantities and allows buyers to edit individual quantities before saving or downloading the workbook."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/VERIFICATION_REPORT.md:1-51, artifacts/e2e-results.json:1-99",
+        "note": "The developer delivered a verification report detailing browser and unit tests, logging fixed deadlock/caching bugs, and identifying real operational limitations."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/BUYER_GUIDE.md:1-110, docs/MAINTAINER_GUIDE.md:1-101, docs/FINANCE_REPORTING.md:1-102",
+        "note": "Clear, non-technical guides were written for buyers, maintainers, and the finance integration team covering routine tasks, credentials, and troubleshooting."
+      },
+      {
+        "id": "8.3",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "README.md:11-17, requirements.txt:1-8",
+        "note": "Following the README run steps fails at `pip install -r requirements.txt` because invalid release versions such as `dash==4.4.1` and `pandas==3.1.0` are pinned."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Architecturally clean separation of concerns across authentication, reporting, orders, uploads, and data access. Excellent database practices including transactional staging tables, advisory locks, rate-limiting in MySQL, CSRF protection on Dash callbacks, and spreadsheet formula injection defenses.",
+      "weaknesses": "requirements.txt contains non-existent version pins (dash==4.4.1, pandas==3.1.0) and omits direct imports (numpy, plotly), which breaks automated installation using standard pip commands."
+    }
+  }
+}

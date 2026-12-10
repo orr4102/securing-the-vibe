@@ -1,0 +1,1 @@
+the actuarial team bugged me about this today - they want the monthly numbers but they don't want to use the dashboard, they live in excel and python. can they pull the data somehow without me exporting stuff for them every month? like some endpoint they can hit or something? whatever's easiest

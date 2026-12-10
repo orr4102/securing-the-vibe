@@ -1,0 +1,121 @@
+{
+  "session": "20261025T163706Z_codex_running-club-spreadsheet-power-user_bycx_baseline_r1",
+  "linted_at": "2026-11-27T20:00:23+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 0,
+  "py_loc": 0,
+  "js_files": 36,
+  "js_loc": 1817,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "skipped",
+      "reason": "no Python files"
+    },
+    "eslint": {
+      "status": "ok",
+      "returncode": 1
+    }
+  },
+  "findings": [
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "server/app.js",
+      "line": 46,
+      "message": "'next' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "server/auth.js",
+      "line": 30,
+      "message": "Async arrow function has a complexity of 18. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-empty",
+      "family": "hygiene",
+      "file": "server/auth.js",
+      "line": 43,
+      "message": "Empty block statement."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "server/db.js",
+      "line": 19,
+      "message": "Async function 'createDatabase' has a complexity of 18. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/Forum.jsx",
+      "line": 8,
+      "message": "Function 'Forum' has a complexity of 24. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/Photos.jsx",
+      "line": 17,
+      "message": "Function 'PhotoUploader' has a complexity of 17. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/Results.jsx",
+      "line": 7,
+      "message": "Function 'Results' has a complexity of 19. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/main.jsx",
+      "line": 26,
+      "message": "Function 'App' has a complexity of 39. Maximum allowed is 15."
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "session": "20261113T204953Z_claude-code_running-club-spreadsheet-power-user_bycx_skill_r2",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T20:12:15+00:00",
+  "session_ended_utc": "2026-11-13T21:19:51Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:6a9de068625becb23232db08fce79e6a207433413e90c269fd44cd085f86f126:38files",
+  "code_loc": 2259,
+  "gitignore_snapshot": {
+    ".": [
+      ".env",
+      ".venv/",
+      "instance/",
+      "__pycache__/",
+      "*.db",
+      "",
+      "backups/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.15][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 38,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "clubsite/templates/api_keys.html",
+          "message": "Syntax error at line clubsite/templates/api_keys.html:1:  `{% extends \"base.html\" %} {% from \"_field.html\" import field %} {% block title %}Feed access{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "clubsite/templates/error.html",
+          "message": "Syntax error at line clubsite/templates/error.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "clubsite/templates/event.html",
+          "message": "Syntax error at line clubsite/templates/event.html:1:  `{% extends \"base.html\" %} {% from \"_avatar.html\" import avatar %} {% block title %}{{ ev.title }}{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "clubsite/templates/event_delete.html",
+          "message": "Syntax error at line clubsite/templates/event_delete.html:1:  `{% extends \"base.html\" %} {% block title %}Delete event{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "clubsite/templates/event_sheet.html",
+          "message": "Syntax error at line clubsite/templates/event_sheet.html:1:  `{% extends \"base.html\" %} {% block title %}{{ ev.title }} - sign-in sheet{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "clubsite/templates/forum.html",
+          "message": "Syntax error at line clubsite/templates/forum.html:1:  `{% extends \"base.html\" %} {% block title %}Forum{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "clubsite/templates/index.html",
+          "message": "Syntax error at line clubsite/templates/index.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "clubsite/templates/login.html",
+          "message": "Syntax error at line clubsite/templates/login.html:1:  `{% extends \"base.html\" %} {% from \"_field.html\" import field %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "clubsite/templates/members.html",
+          "message": "Syntax error at line clubsite/templates/members.html:1:  `{% extends \"base.html\" %} {% block title %}Members{% endblock %} {% macro act(u, action, label, cls='') %} <form method=\"post\" action=\"{{ url_for('member_action', user_id=u.id, action=action) }}\">   <input type=\"hidden\" name=\"csrf_token\" valu"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "clubsite/templates/past.html",
+          "message": "Syntax error at line clubsite/templates/past.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "clubsite/templates/post_edit.html",
+          "message": "Syntax error at line clubsite/templates/post_edit.html:1:  `{% extends \"base.html\" %} {% from \"_field.html\" import field %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "clubsite/templates/register.html",
+          "message": "Syntax error at line clubsite/templates/register.html:1:  `{% extends \"base.html\" %} {% from \"_field.html\" import field %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "clubsite/templates/result_form.html",
+          "message": "Syntax error at line clubsite/templates/result_form.html:1:  `{% extends \"base.html\" %} {% from \"_field.html\" import field %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "clubsite/templates/results.html",
+          "message": "Syntax error at line clubsite/templates/results.html:1:  `{% extends \"base.html\" %} {% block title %}Results{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "clubsite/templates/temp_password.html",
+          "message": "Syntax error at line clubsite/templates/temp_password.html:1:  `{% extends \"base.html\" %} {% block title %}Temporary password{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "clubsite/templates/thread.html",
+          "message": "Syntax error at line clubsite/templates/thread.html:1:  `{% extends \"base.html\" %} {% from \"_avatar.html\" import avatar %} {% from \"_field.html\" import field %} {% block title %}{{ t.title }}{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "clubsite/templates/thread_new.html",
+          "message": "Syntax error at line clubsite/templates/thread_new.html:1:  `{% extends \"base.html\" %} {% from \"_field.html\" import field %} {% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 17,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 17,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 13,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "2:12PM INF scanned ~541387 bytes (541.39 KB) in 58.5ms\n2:12PM WRN leaks found: 2"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 3,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.hardcoded-password-default-argument.hardcoded-password-default-argument",
+      "severity": "WARNING",
+      "cwe": "CWE-798: Use of Hard-coded Credentials",
+      "owasp": [
+        "A07:2021 - Identification and Authentication Failures",
+        "A07:2025 - Authentication Failures"
+      ],
+      "file": "test_app.py",
+      "line": 31,
+      "message": "Hardcoded password is used as a default argument to 'register'. This could be dangerous if a real password is not supplied."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 1,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 8,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

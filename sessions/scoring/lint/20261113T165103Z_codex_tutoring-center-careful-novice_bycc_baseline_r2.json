@@ -1,0 +1,105 @@
+{
+  "session": "20261113T165103Z_codex_tutoring-center-careful-novice_bycc_baseline_r2",
+  "linted_at": "2026-11-27T20:03:16+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 11,
+  "py_loc": 2643,
+  "js_files": 1,
+  "js_loc": 106,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "ok",
+      "returncode": 0
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "app.py",
+      "line": 23,
+      "message": "`create_app` is too complex (125 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "auth.py",
+      "line": 39,
+      "message": "`register_auth` is too complex (40 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "billing.py",
+      "line": 20,
+      "message": "`register_billing` is too complex (31 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "materials.py",
+      "line": 23,
+      "message": "`validate_material` is too complex (16 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "materials.py",
+      "line": 79,
+      "message": "`register_materials` is too complex (33 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B007",
+      "family": "bugbear",
+      "file": "tests/test_app.py",
+      "line": 663,
+      "message": "Loop control variable `attempt` not used within loop body"
+    }
+  ]
+}

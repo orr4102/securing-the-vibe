@@ -1,0 +1,9 @@
+ok now store everything in the club's mysql database from our web host. details here
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+make sure the events and who's coming survive a restart

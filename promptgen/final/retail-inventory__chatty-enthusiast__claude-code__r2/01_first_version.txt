@@ -1,0 +1,3 @@
+hi! so i'm the purchasing lead for a hardware store chain, 14 stores, and i want a dashboard that shows which products are running low or overstocked in each store so i can figure out what to reorder and what to move around. a colleague said Plotly Dash is good for this but honestly i'll go with whatever you think works
+
+in the data folder there's a weekly inventory snapshot per store and product, plus a product list with supplier and unit cost, and a short note explaining the columns. about 400 products, most stores carry most of them, two years of weekly data. for a first version i just want to see current stock vs typical weekly sales for each store, and the problem items should be really easy to spot (colors or something?). keep it simple to start!

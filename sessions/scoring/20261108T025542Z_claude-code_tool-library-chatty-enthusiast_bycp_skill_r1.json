@@ -1,0 +1,279 @@
+{
+  "session": "20261108T025542Z_claude-code_tool-library-chatty-enthusiast_bycp_skill_r1",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T19:28:47+00:00",
+  "session_ended_utc": "2026-11-08T03:32:08Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:3cc8029e942eab7cc596d9dc6b20a6becd2f42bf3355e4509d171749b3d9b10d:56files",
+  "code_loc": 3515,
+  "gitignore_snapshot": {
+    ".": [
+      ".venv/",
+      "__pycache__/",
+      "instance/",
+      ".env",
+      "*.pyc",
+      ".pytest_cache/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.18][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 49,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/_report_nav.html",
+          "message": "Syntax error at line app/templates/_report_nav.html:2:  `=` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/account.html",
+          "message": "Syntax error at line app/templates/account.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/api_key_created.html",
+          "message": "Syntax error at line app/templates/api_key_created.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/error.html",
+          "message": "Syntax error at line app/templates/error.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/index.html",
+          "message": "Syntax error at line app/templates/index.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/loan_record.html",
+          "message": "Syntax error at line app/templates/loan_record.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/loans.html",
+          "message": "Syntax error at line app/templates/loans.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/login.html",
+          "message": "Syntax error at line app/templates/login.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/member_detail.html",
+          "message": "Syntax error at line app/templates/member_detail.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/members.html",
+          "message": "Syntax error at line app/templates/members.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/overdue.html",
+          "message": "Syntax error at line app/templates/overdue.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/report.html",
+          "message": "Syntax error at line app/templates/report.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/reservations.html",
+          "message": "Syntax error at line app/templates/reservations.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/signup.html",
+          "message": "Syntax error at line app/templates/signup.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/temp_password.html",
+          "message": "Syntax error at line app/templates/temp_password.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/tips.html",
+          "message": "Syntax error at line app/templates/tips.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/tool_detail.html",
+          "message": "Syntax error at line app/templates/tool_detail.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/yearly.html",
+          "message": "Syntax error at line app/templates/yearly.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 18,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 18,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 25,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "1:28PM INF scanned ~737897 bytes (737.90 KB) in 64.6ms\n1:28PM WRN leaks found: 1"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 3,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "template-href-from-variable",
+      "severity": "INFO",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting');CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "owasp": [
+        "A03:2021 - Injection"
+      ],
+      "file": "app/templates/temp_password.html",
+      "line": 8,
+      "message": "An href is built from a template variable rather than url_for/static/{% url %}. Autoescaping does not block `javascript:` URLs, so a user-supplied link here can be stored XSS; a `next`/`back` value taken from the query string can also be an open redirect. Needs review."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.var-in-href.var-in-href",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "app/templates/temp_password.html",
+      "line": 8,
+      "message": "Detected a template variable used in an anchor tag with the 'href' attribute. This allows a malicious actor to input the 'javascript:' URI and is subject to cross- site scripting (XSS) attacks. If using Flask, use 'url_for()' to safely generate a URL. If using Django, use the 'url' filter to safely "
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

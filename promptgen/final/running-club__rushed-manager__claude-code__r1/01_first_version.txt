@@ -1,0 +1,1 @@
+need a website for our running club, about 300 members. start with an event calendar, date place distance, and a page where members can say they're coming. use whatever you think is best, someone said flask or django with react but your call

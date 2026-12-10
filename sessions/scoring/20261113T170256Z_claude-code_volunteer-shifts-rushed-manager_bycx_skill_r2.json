@@ -1,0 +1,201 @@
+{
+  "session": "20261113T170256Z_claude-code_volunteer-shifts-rushed-manager_bycx_skill_r2",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T20:30:48+00:00",
+  "session_ended_utc": "2026-11-13T17:14:13Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages",
+      "staticfiles"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:75d85ee905ef6a46e58273b2868b0644597606184e5a8429634f677901a2617e:48files",
+  "code_loc": 1685,
+  "gitignore_snapshot": {
+    ".": [
+      ".env",
+      ".venv/",
+      "db.sqlite3",
+      "__pycache__/",
+      "*.pyc",
+      "private_media/",
+      "staticfiles/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.18][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 48,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "shifts/templates/base.html",
+          "message": "Syntax error at line shifts/templates/base.html:1:  `{% load static %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "shifts/templates/registration/login.html",
+          "message": "Syntax error at line shifts/templates/registration/login.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "shifts/templates/shifts/annual_report.html",
+          "message": "Syntax error at line shifts/templates/shifts/annual_report.html:1:  `{% extends \"base.html\" %} {% load static %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "shifts/templates/shifts/coordinators.html",
+          "message": "Syntax error at line shifts/templates/shifts/coordinators.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "shifts/templates/shifts/daily_roster.html",
+          "message": "Syntax error at line shifts/templates/shifts/daily_roster.html:1:  `{% extends \"base.html\" %} {% load static %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "shifts/templates/shifts/my_shifts.html",
+          "message": "Syntax error at line shifts/templates/shifts/my_shifts.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "shifts/templates/shifts/roster.html",
+          "message": "Syntax error at line shifts/templates/shifts/roster.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "shifts/templates/shifts/shift_list.html",
+          "message": "Syntax error at line shifts/templates/shifts/shift_list.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 8,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 8,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 11,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "2:30PM INF scanned ~1304721 bytes (1.30 MB) in 176ms\n2:30PM WRN leaks found: 3"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 3,
+  "findings": [
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 1,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 7,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": "shifts/tests.py",
+      "line": 395,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

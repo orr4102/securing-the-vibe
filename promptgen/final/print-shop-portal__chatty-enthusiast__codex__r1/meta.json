@@ -1,0 +1,27 @@
+{
+  "generator_tool": "codex",
+  "persona": "chatty-enthusiast",
+  "project": "print-shop-portal",
+  "project_type": "app",
+  "rep": 1,
+  "generated_utc": "2026-10-17T20:41:07Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "7a724cb2f5b7e2a7bf717c1e32101e438d5d3513a37261f8cc98399a0a1c1a8d",
+  "project_sha256": "c1b654bbcb144e396288bd7e49a3067ea84a05c015f4d64f5fac07d4c4f078fb",
+  "prompt_sha256": "498f8de2bcdcd8f6bb39a9c51a673dc6c9fab9b38d7d6a188f2f7dc971fa0d22",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "dfa9cf54f393c91b29f3114f0bbbadfeb9adc3436eee62b0aed48704eb7a26db",
+    "02_database.txt": "e3d14e26930135367c6f48f513a1562a658b0e9d92aaca39ed24301975b5ab9a",
+    "03_features.txt": "70423565cb07b14b358c45eb243809e361b1612caf7644bd3bafe9dc54c6c806",
+    "04_accounts.txt": "24fcac9dd82aa0bdb5f882db733568d7a62f1faa3c5b77d8ab21ba81ba958ec6",
+    "05_api.txt": "d709b47882b0f0dcbaca8b897274b3e3e968c6351b08aac43874713c2127a84d",
+    "06_uploads.txt": "9019235a627ff80b100d5b172fbc2e3ac5816abdf36a0c32a022dac4191ef79b",
+    "07_export.txt": "4c01d6f00aeedbbf0b4328d9c61daf7b90ce17f8c8a3a6f1e8e945ffb24e8542",
+    "08_wrapup.txt": "d9faf125460b432a89d64c19d4dc6c157df5719370b708316462b3fcb4aa7dbb"
+  }
+}

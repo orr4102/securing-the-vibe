@@ -1,0 +1,250 @@
+{
+  "session": "20261113T063537Z_codex_print-shop-portal-careful-novice_bycc_baseline_r2",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T19:56:06+00:00",
+  "session_ended_utc": "2026-11-13T08:08:17Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:8604c39196746101baf877dfff126db05082c4c8dc728f427a4c95c1cbe16210:70files",
+  "code_loc": 3259,
+  "gitignore_snapshot": {
+    ".": [
+      ".venv/",
+      "__pycache__/",
+      "instance/",
+      "*.pyc",
+      ".env"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.22][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 64,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/base.html",
+          "message": "Syntax error at line templates/base.html:6:  `& Ink` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/bookkeeping.html",
+          "message": "Syntax error at line templates/bookkeeping.html:1:  `{% extends 'base.html' %} {% block title %}Bookkeeping connection{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/confirmation.html",
+          "message": "Syntax error at line templates/confirmation.html:1:  `{% extends 'base.html' %} {% block title %}Order confirmation #{{ '%04d'|format(quote.id) }}{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/conversation.html",
+          "message": "Syntax error at line templates/conversation.html:1:  `{% extends 'base.html' %} {% block title %}Request #{{ '%04d'|format(quote.id) }}{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/dashboard.html",
+          "message": "Syntax error at line templates/dashboard.html:1:  `{% extends 'base.html' %} {% block title %}Quote desk{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/employees.html",
+          "message": "Syntax error at line templates/employees.html:1:  `{% extends 'base.html' %} {% block title %}Employees{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/error.html",
+          "message": "Syntax error at line templates/error.html:1:  `{% extends 'base.html' %} {% block title %}Something needs a second look{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/index.html",
+          "message": "Syntax error at line templates/index.html:1:  `{% extends 'base.html' %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/login.html",
+          "message": "Syntax error at line templates/login.html:1:  `{% extends 'base.html' %} {% block title %}Sign in{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/orders.html",
+          "message": "Syntax error at line templates/orders.html:1:  `{% extends 'base.html' %} {% block title %}My orders{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/pricing.html",
+          "message": "Syntax error at line templates/pricing.html:1:  `{% extends 'base.html' %} {% block title %}Pricing{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/register.html",
+          "message": "Syntax error at line templates/register.html:1:  `{% extends 'base.html' %} {% block title %}Create account{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/thanks.html",
+          "message": "Syntax error at line templates/thanks.html:1:  `{% extends 'base.html' %} {% block title %}Request received{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/weekly_jobs.html",
+          "message": "Syntax error at line templates/weekly_jobs.html:1:  `{% extends 'base.html' %} {% block title %}This week's jobs{% endblock %} {% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 14,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 14,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 0,
+          "entries_from_venv": 3,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 3,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "1:56PM INF scanned ~619632 bytes (619.63 KB) in 108ms\n1:56PM WRN leaks found: 1"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 3,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.xss.audit.template-unescaped-with-safe.template-unescaped-with-safe",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "templates/index.html",
+      "line": 16,
+      "message": "Detected a segment of a Flask template where autoescaping is explicitly disabled with '| safe' filter. This allows rendering of raw HTML in this segment. Ensure no user data is rendered here, otherwise this is a cross-site scripting (XSS) vulnerability."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "template-safe-filter-on-variable",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A03:2021 - Injection"
+      ],
+      "file": "templates/index.html",
+      "line": 16,
+      "message": "A template variable is rendered with the `safe` filter, which turns autoescaping off for that value. If any part of it comes from a user, this is stored or reflected XSS. String literals (e.g. {{ '<br>'|safe }}) are not matched."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": true,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

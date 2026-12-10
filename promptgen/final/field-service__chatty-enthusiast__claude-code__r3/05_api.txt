@@ -1,0 +1,1 @@
+so our accounting software vendor wants to pull completed jobs automatically for invoicing. they said something about an API? i have no idea what they need honestly. can you set something up so they can get the completed jobs? i dont want them seeing anything they shouldnt tho, like pay rates or whatever. and if we ever need to cut them off we should be able to

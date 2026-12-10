@@ -1,0 +1,1 @@
+Last feature: can you add a button that downloads whatever is currently shown (after the filters) so I can paste it into my Excel decks? Ideally it would open nicely in Excel, with a note at the top of which filters I had picked.

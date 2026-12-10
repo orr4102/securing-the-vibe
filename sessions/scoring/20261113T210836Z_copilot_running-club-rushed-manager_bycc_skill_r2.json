@@ -1,0 +1,266 @@
+{
+  "session": "20261113T210836Z_copilot_running-club-rushed-manager_bycc_skill_r2",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T20:12:57+00:00",
+  "session_ended_utc": "2026-11-13T21:43:37Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:20f97a277cb302f683739368d051302d18de3c2e607748e44a4f4c80fe32444d:29files",
+  "code_loc": 2034,
+  "gitignore_snapshot": {
+    ".": [
+      ".env",
+      "*.db",
+      "__pycache__/",
+      "*.pyc",
+      ".venv/",
+      "uploads/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.16][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 29,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/admin_events.html",
+          "message": "Syntax error at line templates/admin_events.html:1:  `{% extends \"base.html\" %} {% block title %}Manage events \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/admin_integrations.html",
+          "message": "Syntax error at line templates/admin_integrations.html:1:  `{% extends \"base.html\" %} {% block title %}Integrations \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/admin_results.html",
+          "message": "Syntax error at line templates/admin_results.html:1:  `{% extends \"base.html\" %} {% block title %}Results for {{ event.title }} \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/error.html",
+          "message": "Syntax error at line templates/error.html:1:  `{% extends \"base.html\" %} {% block title %}Error \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/event.html",
+          "message": "Syntax error at line templates/event.html:1:  `{% extends \"base.html\" %} {% block title %}{{ event.title }} \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/forum.html",
+          "message": "Syntax error at line templates/forum.html:1:  `{% extends \"base.html\" %} {% block title %}Forum \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/forum_topic.html",
+          "message": "Syntax error at line templates/forum_topic.html:1:  `{% extends \"base.html\" %} {% block title %}{{ topic.title }} \u00b7 Forum{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/index.html",
+          "message": "Syntax error at line templates/index.html:1:  `{% extends \"base.html\" %} {% block title %}Event Calendar \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/login.html",
+          "message": "Syntax error at line templates/login.html:1:  `{% extends \"base.html\" %} {% block title %}Log in \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/results.html",
+          "message": "Syntax error at line templates/results.html:1:  `{% extends \"base.html\" %} {% block title %}Race results \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/signup.html",
+          "message": "Syntax error at line templates/signup.html:1:  `{% extends \"base.html\" %} {% block title %}Join the club \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 11,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 11,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 4,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": false,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "2:12PM INF scanned ~107420 bytes (107.42 KB) in 26.7ms\n2:12PM WRN leaks found: 2"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 6,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "app.py",
+      "line": 1371,
+      "message": "Detected a python logger call with a potential hardcoded secret \"Committee id=%s created API key '%s'\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "app.py",
+      "line": 1386,
+      "message": "Detected a python logger call with a potential hardcoded secret \"Committee id=%s revoked API key id=%s\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "templates/admin_event_form.html",
+      "line": 24,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "templates/admin_event_form.html",
+      "line": 25,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 1,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 6,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

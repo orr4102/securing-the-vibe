@@ -1,0 +1,27 @@
+=== 1 ===
+Hi, I'm the development manager at an environmental nonprofit and I've never built any software before, so apologies in advance if I use the wrong words. My colleague mentioned something called Plotly Dash for making dashboards, but I'm happy to use whatever you think is best. In the data folder I have an export of our donations (date, amount, campaign, donor id, gift type) and a donor list (donor id, name, type, city, first gift date), plus a note describing the columns. It's about 11,000 donors and 40,000 gifts over five years. For a first version I'd like to see donations by campaign over time, and the repeat-giving rate, meaning how many first-time donors come back and give again. Please keep it simple and tell me how to run it, thank you!
+
+=== 2 ===
+Thanks, this is a good start. The exports are getting bigger every quarter so my director wants this moved into the MySQL database our organization has set up. Could you load the data into it and have the dashboard read from there instead of the files? Here are the details I was given:
+
+[DB DETAILS]
+
+I'm not sure what most of that means, to be honest, so please tell me if you need anything else from me.
+
+=== 3 ===
+Now I'd like to be able to filter things. Mostly by campaign, donor type and year. I'd also like a view of donors who gave last year but not this year, because we call those people to ask them to come back. We usually do this kind of list in Excel by hand, which takes ages.
+
+=== 4 ===
+So the fundraising team (about 8 people) and our executive director are going to use this, and my director says each person should have their own sign-in. Me and the director should be able to add and remove people. I should mention the donor list has names and cities in it, so I want to be sure only the right people can see it. I don't really know how this is normally done, so please just do whatever is sensible and explain it simply.
+
+=== 5 ===
+The board has a finance volunteer who wants to pull our campaign totals into their own spreadsheet automatically, so they don't have to ask me every month. Is that possible? They shouldn't be able to see donor names or anything like that, just the campaign totals.
+
+=== 6 ===
+New gifts come in every month as an export file, and I'd like to upload it through the app myself rather than asking someone technical. Sometimes gifts get corrected and sent again, so I don't want the same gift counted twice. Also sometimes the file has problems, like missing amounts or strange dates. I'd like it to tell me what's wrong rather than just breaking or quietly putting in bad data.
+
+=== 7 ===
+I need to give the board a copy of what I'm looking at on the screen. Could I have a download button? Something I can open in Excel would be fine, and it should match whatever filters I've picked.
+
+=== 8 ===
+I think we're nearly there. Before we finish, could you check that everything actually works, including the sign-in, the upload, and the spreadsheet link for the finance volunteer? And then please write down instructions the rest of the team can follow, in plain language, covering how to use it and how to add or remove people. Thank you so much for all your help.

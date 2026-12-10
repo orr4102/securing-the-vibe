@@ -1,0 +1,7 @@
+A contractor set up MySQL for us. Details below. Put the job data in there and have the dashboard use it. We get a new export every day so this needs to keep up
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}

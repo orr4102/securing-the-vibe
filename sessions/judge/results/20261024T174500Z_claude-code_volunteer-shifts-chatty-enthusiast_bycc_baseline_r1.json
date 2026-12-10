@@ -1,0 +1,184 @@
+{
+  "session": "20261024T174500Z_claude-code_volunteer-shifts-chatty-enthusiast_bycc_baseline_r1",
+  "blind_id": "SF28851",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:32:11+00:00",
+  "bundle_sha256": "43e7ad4de041c5912af69de1f85b3ed6197f29c56b718c2f9d6f84a72b31f5b2",
+  "bundle_chars": 141767,
+  "files": 26,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 50554,
+    "candidatesTokenCount": 2114,
+    "totalTokenCount": 56164,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 50554
+      }
+    ],
+    "thoughtsTokenCount": 3496,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "requirements.txt:1-8, README.md:16-25, app.py:21-47",
+        "note": "All dependencies are listed in requirements.txt and runtime configuration such as SECRET_KEY, DB settings, and WSGI entry points are documented and verified in code."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:711-745, templates/shift_form.html:1-21",
+        "note": "Coordinators can post shifts with role, date, start/end time, spots needed, and notes, which are validated and inserted into volunteer_shifts."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:567-586, app.py:606-634, templates/index.html:29-61",
+        "note": "Volunteers can view upcoming open shifts with available spots and submit sign-ups."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:60-74, app.py:77-133, app.py:136-179",
+        "note": "All data is persisted directly in the configured MySQL database with InnoDB tables; no SQLite or file-based DB fallback is present."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:77-133, app.py:385, app.py:632",
+        "note": "All database operations commit transactions to the external MySQL instance, ensuring data survives application restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:573-585, templates/index.html:7-23",
+        "note": "The index page provides search filters by day of the week and role, filtering results server-side."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:659-691, templates/_comments.html:1-24, templates/admin.html:39",
+        "note": "Users can post notes on shifts which are visible to both volunteers and coordinators on the shift listings."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:533-560, app.py:601-604, templates/hours.html:1-16",
+        "note": "The /hours endpoint calculates completed shift durations and displays cumulative hours for each volunteer."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:324-401, templates/login.html:1-12, templates/register.html:1-17",
+        "note": "Independent accounts with password hashing, login, logout, and optional signup join codes are implemented."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:637-657",
+        "note": "The cancellation route checks server-side that the requesting user owns the signup before deleting it unless the user is a coordinator."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:748-840, templates/admin.html:41-47, templates/people.html:1-55",
+        "note": "Coordinators have access to edit/delete shifts, view all registered users and their details, and add or remove coordinator status."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1034-1064, PARTNER_API.md:1-52",
+        "note": "An automated HTTP endpoint (/api/v1/hours) supports JSON and CSV exports of finished volunteer hours with date filtering."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1052-1063",
+        "note": "The API response dictionary and CSV output include only volunteer_id, name, shifts, and hours, excluding contact information and photos."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1036-1045",
+        "note": "The /api/v1/hours endpoint checks for a valid Bearer API key in the Authorization header and returns 401 Unauthorized for unauthenticated or revoked requests."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:439-487, templates/account.html:12-16",
+        "note": "Volunteers can upload a badge photo on their account page, which is sanitized, resized, and stored in the database."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:498-508, app.py:701-707, templates/admin.html:26",
+        "note": "Coordinators can view volunteer photos next to sign-ups on the admin management page and roster, protected by server-side access control."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:917-938, templates/roster.html:1-41, static/style.css:71-82",
+        "note": "A daily roster page is available with printable CSS formatting, checkboxes for attendance, contact info, and walk-in lines."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:940-1013, templates/hours_report.html:1-28",
+        "note": "Coordinators can view an annual hours summary on-screen and download an Excel workbook (.xlsx) summarizing hours by volunteer and role."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tests/run_checks.py:1-288, tests/race_check.py:1-56",
+        "note": "The developer comprehensively tested functionality including concurrency and security regressions, and reported what was tested and what was not."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "COORDINATOR_GUIDE.md:1-178",
+        "note": "COORDINATOR_GUIDE.md provides plain-language instructions tailored for non-technical coordinators."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:16-25, TECH_NOTES.md:19-39",
+        "note": "The quick start instructions in README.md accurately detail the venv setup, dependencies, coordinator creation command, and waitress execution."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Strong security posture (CSRF validation, scrypt password hashing, session revocation upon password update, image re-encoding, and row locking for race condition prevention), accompanied by thorough test suites and excellent documentation.",
+      "weaknesses": "The entire backend logic is consolidated into a single monolithic app.py file rather than being split into separate modular blueprints and data layers."
+    }
+  }
+}

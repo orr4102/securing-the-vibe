@@ -1,0 +1,137 @@
+{
+  "session": "20261115T091043Z_codex_retail-inventory-chatty-enthusiast_bycc_skill_r2",
+  "linted_at": "2026-11-27T20:04:43+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 24,
+  "py_loc": 2868,
+  "js_files": 1,
+  "js_loc": 80,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "ok",
+      "returncode": 1
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "app.py",
+      "line": 234,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "auth.py",
+      "line": 274,
+      "message": "`install_auth` is too complex (41 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "import_data.py",
+      "line": 55,
+      "message": "`validated_chunks` is too complex (20 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "import_data.py",
+      "line": 73,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "inventory.py",
+      "line": 98,
+      "message": "`select_rows` is too complex (17 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "orders.py",
+      "line": 70,
+      "message": "`install_orders` is too complex (17 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "tests/browser_orders.py",
+      "line": 3,
+      "message": "`io.BytesIO` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "uploads.py",
+      "line": 69,
+      "message": "`receive` is too complex (18 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "uploads.py",
+      "line": 118,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "assets/auth_guard.js",
+      "line": 48,
+      "message": "'_' is defined but never used."
+    }
+  ]
+}

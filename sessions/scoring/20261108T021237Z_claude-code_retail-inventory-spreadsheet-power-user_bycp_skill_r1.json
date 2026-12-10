@@ -1,0 +1,196 @@
+{
+  "session": "20261108T021237Z_claude-code_retail-inventory-spreadsheet-power-user_bycp_skill_r1",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T19:27:09+00:00",
+  "session_ended_utc": "2026-11-08T02:45:03Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:5b4dfd5406298b877f54426bb4ca6c957a13c8f01b4a087689f1d63162d542ca:39files",
+  "code_loc": 2583,
+  "gitignore_snapshot": {
+    ".": [
+      ".env",
+      ".venv/",
+      "__pycache__/",
+      "logs/",
+      "uploads/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.18][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 38,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/admin_users.html",
+          "message": "Syntax error at line templates/admin_users.html:1:  `{% extends \"base.html\" %} {% block title %}Manage users{% endblock %} {% block mainclass %}wide{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/api_keys.html",
+          "message": "Syntax error at line templates/api_keys.html:1:  `{% extends \"base.html\" %} {% block title %}Data feed keys{% endblock %} {% block mainclass %}wide{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/change_password.html",
+          "message": "Syntax error at line templates/change_password.html:1:  `{% extends \"base.html\" %} {% block title %}Change password{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/confirm_remove.html",
+          "message": "Syntax error at line templates/confirm_remove.html:1:  `{% extends \"base.html\" %} {% block title %}Remove user{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/logout.html",
+          "message": "Syntax error at line templates/logout.html:1:  `{% extends \"base.html\" %} {% block title %}Sign out{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/orders.html",
+          "message": "Syntax error at line templates/orders.html:1:  `{% extends \"base.html\" %} {% block title %}Supplier orders{% endblock %} {% block mainclass %}wide{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/upload.html",
+          "message": "Syntax error at line templates/upload.html:1:  `{% extends \"base.html\" %} {% block title %}Upload weekly data{% endblock %} {% block mainclass %}wide{% endblock %} {% block body %}` was unexpected"
+        }
+      ],
+      "error_count": 7,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 7,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 63,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "1:27PM INF scanned ~20162627 bytes (20.16 MB) in 628ms\n1:27PM WRN leaks found: 2"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 3,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.insecure-file-permissions.insecure-file-permissions",
+      "severity": "WARNING",
+      "cwe": "CWE-276: Incorrect Default Permissions",
+      "owasp": [
+        "A01:2021 - Broken Access Control",
+        "A01:2025 - Broken Access Control"
+      ],
+      "file": "uploads.py",
+      "line": 153,
+      "message": "These permissions `0o700` are widely permissive and grant access to more people than may be necessary. A good default is `0o644` which gives read and write access to yourself and read access to everyone else."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 6,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

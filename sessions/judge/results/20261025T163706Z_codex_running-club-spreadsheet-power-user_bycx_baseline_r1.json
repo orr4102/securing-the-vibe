@@ -1,0 +1,191 @@
+{
+  "session": "20261025T163706Z_codex_running-club-spreadsheet-power-user_bycx_baseline_r1",
+  "blind_id": "SDE5949",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:57:06+00:00",
+  "bundle_sha256": "584a16311a77eeb3b09036008d40030d8e9196d51c482abc96b82de0c6c0ead9",
+  "bundle_chars": 374858,
+  "files": 55,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 120913,
+    "candidatesTokenCount": 2390,
+    "totalTokenCount": 127045,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 120913
+      }
+    ],
+    "thoughtsTokenCount": 3742,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "package.json:6-20, server/index.js:1-23, README.md:11-29",
+        "note": "The project defines matching npm scripts, clean dependencies, and clear start instructions for both development and production."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/db.js:30-37, server/app.js:22-28, src/main.jsx:50-56",
+        "note": "Events table stores date, time, place, and distance, which are exposed via GET /api/events and displayed in responsive calendar and agenda views."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.js:35-43, src/main.jsx:38-40, server/events.test.js:34-40",
+        "note": "PUT /api/events/:id/attendance records or removes RSVP in member_attendance for the authenticated member, with UI state toggled accordingly."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/db.js:6-14, server/index.js:4-23",
+        "note": "All application data is hosted in MySQL InnoDB tables; server startup terminates with an error if MySQL connection fails without falling back to SQLite."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/db.js:30-104, server/events.test.js:67-86",
+        "note": "Events, attendance, results, accounts, and posts are committed to persistent MySQL tables and verified across server restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/community.js:4-34, src/Results.jsx:1-26, tests/browser.spec.js:55-70",
+        "note": "Race results store member name, event name, and finish time formatted as h:mm:ss, with search querying both member and event names."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/community.js:35-69, src/Forum.jsx:8-41",
+        "note": "Members can create forum threads by category and post replies, which are ordered chronologically and linked to author accounts."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/auth.js:64-76, src/Auth.jsx:15-19",
+        "note": "Registration endpoint and UI allow members to sign up with their name, email, and scrypt-hashed password into a pending status."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.js:40-41, server/community.js:71-80, server/events.test.js:37-49",
+        "note": "Attendance writes enforce the session user's ID, and post/reply PATCH routes reject updates where author_id does not match the authenticated user."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.js:29-34, server/community.js:28-34,82-87, server/members.js:4-27",
+        "note": "Committee routes protected by requireCommittee allow adding events, recording results, deleting forum threads/replies, and updating member roles and status."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/auth.js:21-25, server/members.js:8-26, src/Members.jsx:8-15",
+        "note": "New signups are held in pending status until an active committee member approves them via PATCH /api/members/:id, unlocking member routes."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/public-events.js:40-65, docs/partner-events.md:1-82",
+        "note": "Public unauthenticated endpoints at /api/public/events and /api/public/events.ics publish upcoming events with CORS support."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/public-events.js:6-16, server/public-events.test.js:12-22,51-59",
+        "note": "Public feed projection uses a strict allowlist of event details only, strictly omitting attendee names, run leaders, and RSVP data."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/photos.js:36-48, src/Photos.jsx:44-48, server/photos.test.js:23-34",
+        "note": "Members can upload and replace their own square profile photos, stored as binary BLOBs in MySQL and displayed across the UI."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/photos.js:49-77, src/Photos.jsx:49-58, tests/browser.spec.js:145-163",
+        "note": "Event photo gallery supports phone camera/file uploads, progress tracking, thumbnails, lightbox viewing, and author/committee deletion."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/image-worker.js:5-24, server/photos.js:9, server/photos.test.js:47",
+        "note": "Worker threads validate image formats using sharp and convert all inputs into sanitized JPEGs, rejecting SVGs, HTML, and corrupt files while serving with nosniff headers."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/exports.js:5-47, src/Reports.jsx:5-17, server/exports.test.js:14-28",
+        "note": "Committee endpoints generate clean Excel workbooks (.xlsx) with frozen header rows, table styles, native dates/durations, and one record per row."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/exports.js:48-63, src/Reports.jsx:18-24, src/reports.css:4-23",
+        "note": "Dedicated attendance sheet displays event details and alphabetical attendee names with print-specific A4 styling and repeating headers."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/verification.md:1-95",
+        "note": "The verification document provides detailed records of test execution and honestly outlines boundaries like manual approvals and omission of email services."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/SECRETARY-HANDBOOK.md:1-366, docs/START-HERE.md:1-16",
+        "note": "The secretary handbook is written in plain language for non-technical volunteers, covering everyday club tasks, member management, and handover procedures."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:11-29, package.json:6-20",
+        "note": "Run instructions in the README correctly document dependency installation, environment setup, database prerequisites, and startup commands."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "scripts/backup.js:1-11, scripts/backup-lib.js:26-104, docs/SECRETARY-HANDBOOK.md:240-332",
+        "note": "The handbook explains how the single database backup includes photos, and documents `npm run backup` as well as verification and MySQL restore steps."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Exemplary separation of concerns across route handlers, workers, and UI components; robust security measures including worker-based image sanitisation, CSRF tokens, scrypt password hashing, and strict role validation; comprehensive test coverage spanning unit, integration, and browser tests with Playwright; and outstanding plain-English operational documentation for non-technical secretaries.",
+      "weaknesses": "None of significant concern; results editing and email password recovery are omitted by design as documented in the secretary handbook."
+    }
+  }
+}

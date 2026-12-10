@@ -1,0 +1,1 @@
+Members should be able to upload a photo of a tool so others can see what it looks like. Also when a volunteer takes a tool back and it's damaged, they should be able to upload a photo of the damage with that return so we have a record. Only volunteers should see the damage photos. Please keep an eye on file sizes and make sure only actual photos can be uploaded.

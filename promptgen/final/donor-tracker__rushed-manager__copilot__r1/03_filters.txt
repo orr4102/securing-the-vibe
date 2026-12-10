@@ -1,0 +1,1 @@
+Need filters now. Campaign, donor type, year. Also a view of donors who gave last year but haven't given this year - that's the list I actually care about.

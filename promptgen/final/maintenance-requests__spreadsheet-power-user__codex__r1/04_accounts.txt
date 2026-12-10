@@ -1,0 +1,1 @@
+We’ll have tenants, about 4 maintenance workers and me using this, so everyone needs their own sign-in. Tenants should only see their own requests, and workers should see the ones assigned to them. I need to see everything and be able to add or remove staff accounts when people join or leave.

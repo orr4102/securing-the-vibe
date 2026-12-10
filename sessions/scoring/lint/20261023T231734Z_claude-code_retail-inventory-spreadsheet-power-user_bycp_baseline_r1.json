@@ -1,0 +1,177 @@
+{
+  "session": "20261023T231734Z_claude-code_retail-inventory-spreadsheet-power-user_bycp_baseline_r1",
+  "linted_at": "2026-11-27T19:59:38+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 15,
+  "py_loc": 1977,
+  "js_files": 0,
+  "js_loc": 0,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "skipped",
+      "reason": "no JavaScript files"
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "app/app.py",
+      "line": 6,
+      "message": "`pandas` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "app/app.py",
+      "line": 14,
+      "message": "`metrics.Z` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "app/auth.py",
+      "line": 233,
+      "message": "`install` is too complex (32 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "app/ingest.py",
+      "line": 11,
+      "message": "`re` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "app/ingest.py",
+      "line": 75,
+      "message": "`parse` is too complex (18 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "app/ingest.py",
+      "line": 110,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "app/manage_users.py",
+      "line": 54,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "app/orders.py",
+      "line": 12,
+      "message": "`flask.Response` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "app/test_auth.py",
+      "line": 96,
+      "message": "Local variable `page` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "app/test_orders.py",
+      "line": 33,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "app/test_upload.py",
+      "line": 32,
+      "message": "Local variable `base_logs` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "app/test_upload.py",
+      "line": 76,
+      "message": "Local variable `cb2` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "app/upload.py",
+      "line": 12,
+      "message": "`flask.redirect` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "app/upload.py",
+      "line": 12,
+      "message": "`flask.session` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B007",
+      "family": "bugbear",
+      "file": "app/walkthrough_check.py",
+      "line": 126,
+      "message": "Loop control variable `i` not used within loop body"
+    }
+  ]
+}

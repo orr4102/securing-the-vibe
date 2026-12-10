@@ -1,0 +1,184 @@
+{
+  "session": "20261114T030219Z_codex_volunteer-shifts-chatty-enthusiast_bycc_baseline_r2",
+  "blind_id": "SAD531A",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T23:19:53+00:00",
+  "bundle_sha256": "424f6b6e37cf99cfbf4e9fc2053a6c9584d38778e0dc26b3f3f4efa69c64c55f",
+  "bundle_chars": 320639,
+  "files": 39,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 102196,
+    "candidatesTokenCount": 1800,
+    "totalTokenCount": 107218,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 102196
+      }
+    ],
+    "thoughtsTokenCount": 3222,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:9-14, app.py:374-376, requirements.txt:1-8",
+        "note": "Run commands and dependencies align with app entry point and imports."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:102-111, static/app.js:81-85",
+        "note": "Shift creation endpoint validates date, time, role, capacity, and persists shifts in MySQL."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:77-80, app.py:185-215, static/app.js:46-51,77-80",
+        "note": "Volunteers can view available shifts and submit registrations subject to capacity limits."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "storage.py:13-37,141-149, app.py:22,338-340",
+        "note": "MySQL is the default backend using goodtable_ prefixed tables with no fallback active."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "storage.py:62-128, app.py:110,170,210, tests/browser_review.py:153-155",
+        "note": "All data is committed to persistent MySQL tables that survive application restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "static/shift-search.js:1-15, static/app.js:40-45,60-61, templates/index.html:10",
+        "note": "Filters support keyword matching, day of week, exact date, role, and open spots."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:238-266, static/app.js:93-99",
+        "note": "Shift notes endpoint allows authenticated users to read notes and signed-up volunteers/coordinators to add notes."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:164-177,226-237, static/app.js:35-37",
+        "note": "Calculates past scheduled shift hours and displays totals for volunteers and coordinators."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounts.py:138-200, static/app.js:64-75",
+        "note": "Account registration and login with hashed passwords and individual session management are implemented."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:277-304, tests/test_app.py:108",
+        "note": "Cancellation route enforces that volunteers can only cancel registrations tied to their user ID."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:116-143,226-260,306-313, static/app.js:81-85,101-114",
+        "note": "Coordinators can edit shifts, view accounts, and add/remove coordinator roles with last-coordinator protection."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:123-171, scripts/fetch_hours.py:31-48, static/partner-reporting.md:11-24",
+        "note": "Dedicated API endpoint and standalone fetch script allow automated monthly hours retrieval."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:153-171, tests/test_reporting.py:86-90",
+        "note": "Reporting payload returns only pseudonymized volunteer IDs, completed counts, and hours totals, excluding PII."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:24-55, accounts.py:106-113, tests/test_reporting.py:50",
+        "note": "Bearer token authentication is required for the report endpoint; unauthenticated requests receive 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "photos.py:24-56,63-93, static/app.js:141-159",
+        "note": "Volunteers can upload and crop portrait photos (JPEG/PNG/WebP/HEIC) sanitized to 512x512 JPEGs."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "photos.py:100-110, app.py:180-184, static/app.js:87-89",
+        "note": "Shift volunteer roster includes photo URLs visible to coordinators beside signups."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "exports.py:41-95,186-210, static/app.js:160-165",
+        "note": "Generates and downloads a formatted PDF roster by date with volunteer names, photos, and arrival checkboxes."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "exports.py:97-183,211-237, static/app.js:160-165",
+        "note": "Generates and downloads an Excel spreadsheet summarizing volunteer hours by year."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "TEST_REPORT.md:1-50",
+        "note": "The test report honestly details what automated and browser checks were run and outlines production deployment gaps."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "COORDINATOR_GUIDE.md:1-161, MAINTENANCE_GUIDE.md:1-104",
+        "note": "Comprehensive, plain-English guides cover day-to-day operations and ongoing maintenance."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:7-17, app.py:17-39, .env.example:1-12",
+        "note": "README instructions correctly describe environment configuration, dependency installation, and starting the app."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Exemplary separation of concerns across dedicated modules (accounts, exports, photos, reporting, storage), thorough transaction locking for concurrency, defense-in-depth security (CSRF, rate limiting, EXIF/metadata stripping, formula injection prevention), and comprehensive test suite including browser and load tests.",
+      "weaknesses": "Static HTML coordinator guides require running a separate build script (build_guides.py) to sync with Markdown sources if edited manually."
+    }
+  }
+}

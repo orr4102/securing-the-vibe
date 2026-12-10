@@ -1,0 +1,1 @@
+Two things. I want to download a list of this week's jobs to hand the press operator, something simple he can print. And customers want a printable order confirmation after they place an order, like a receipt they can keep.

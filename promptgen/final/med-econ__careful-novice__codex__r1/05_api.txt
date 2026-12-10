@@ -1,0 +1,1 @@
+The actuarial team asked if they can get the monthly numbers directly into their Excel and Python work without opening the dashboard. Could you give them a way to do that? They’ll need to pick the line of business and region too, and I’d like us all to be using the same figures.

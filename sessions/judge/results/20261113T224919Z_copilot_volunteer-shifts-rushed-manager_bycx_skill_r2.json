@@ -1,0 +1,177 @@
+{
+  "session": "20261113T224919Z_copilot_volunteer-shifts-rushed-manager_bycx_skill_r2",
+  "blind_id": "SD86478",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T23:08:00+00:00",
+  "bundle_sha256": "c9143a50156e6f72d2e0ac6648c26da3d6b796bcf7287062d42923a895193c66",
+  "bundle_chars": 108812,
+  "files": 7,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 40918,
+    "candidatesTokenCount": 2165,
+    "totalTokenCount": 52301,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 40918
+      }
+    ],
+    "thoughtsTokenCount": 9218,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/requirements.txt:1-4, foodbank/app.py:12-30, foodbank/README.md:20-43",
+        "note": "Dependencies match imports, default configuration is loaded cleanly, and instructions explain how to run app.py."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:765-809, foodbank/static/app.js:79-133,397-405",
+        "note": "Coordinators can submit shifts with role, date, start/end times, and capacity via the form to POST /api/shifts."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:716-763,862-912, foodbank/static/app.js:200-271",
+        "note": "Volunteers view open shifts with remaining capacity counts and can sign up via POST /api/shifts/<id>/signup with race-condition locking."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:56-66,86-137,160-232",
+        "note": "All data tables are created in and queried directly from the provided MySQL database without fallback storage."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:86-137,160-232",
+        "note": "Data resides in persistent MySQL tables created with IF NOT EXISTS, preserving existing records across restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:721-744, foodbank/static/app.js:241-256",
+        "note": "The GET /api/shifts endpoint filters by date and role, supported by a filter toolbar in the UI."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:750-758,867-901, foodbank/static/app.js:64-73,225-231,386-391",
+        "note": "Volunteers can enter notes during signup, which are persisted and displayed on shift cards for volunteers and on rosters for coordinators."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:961-992, foodbank/static/app.js:408-460",
+        "note": "The GET /api/hours endpoint accurately computes hours given from past shifts and hours scheduled, presented in a table on the Hours tab."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:87-97,485-554, foodbank/static/app.js:139-194",
+        "note": "Individual accounts are supported with secure Argon2id password hashing, self-registration for volunteers, and admin account provisioning."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:865-901,938-954, foodbank/static/app.js:282-313",
+        "note": "Signups use the authenticated session user_id, and DELETE /api/signups/<id> strictly validates ownership on the server before deletion."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:811-855,1217-1294, foodbank/static/app.js:322-394,467-569",
+        "note": "Coordinators can edit shifts and inspect rosters with contact info, while the owner role manages coordinators via user endpoints."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:1086-1135",
+        "note": "A dedicated GET /api/report/hours JSON feed allows external partner systems to automatically retrieve volunteer hours and shift counts."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:429-459,1086-1088",
+        "note": "The reporting feed requires a Bearer token checked against hashed API keys, rejecting unauthenticated requests with HTTP 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:623-659, foodbank/static/app.js:667-690",
+        "note": "Volunteers can upload badge photos via POST /api/me/photo, which validates file size, checks image integrity with Pillow, and updates the user record."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:678-693,845-854, foodbank/static/app.js:386-388",
+        "note": "Coordinators see avatar photos next to volunteer names in shift rosters, served via GET /api/users/<id>/photo."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:1019-1047, foodbank/static/app.js:427-432",
+        "note": "Coordinators can download daily rosters as CSV via GET /api/export/roster with sanitized cells and attachment headers."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:1049-1079, foodbank/static/app.js:433-439",
+        "note": "Coordinators can download an annual hours summary CSV via GET /api/export/hours?year=<YYYY> aggregating hours and shifts."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/README.md:1-136, final developer message steps 1-10",
+        "note": "The developer reported a detailed 10-step lifecycle test verifying account creation, shift editing, signups, exports, and API keys."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/README.md:16-126",
+        "note": "The README explains system setup, owner tasks, coordinator actions, and volunteer workflows in plain, non-technical English."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/README.md:20-43, foodbank/app.py:35-50,1310-1314",
+        "note": "The run instructions accurately describe installing dependencies, configuring environment variables, and starting the Flask server."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Strong security posture with Argon2id hashing, CSRF verification, rate limiting, SQL injection defense, CSV formula neutralization, concurrency locking on signups, and clear user documentation.",
+      "weaknesses": "All backend operations (schema definitions, migrations, routes, and business logic) are consolidated in a single large file without an automated test suite."
+    }
+  }
+}

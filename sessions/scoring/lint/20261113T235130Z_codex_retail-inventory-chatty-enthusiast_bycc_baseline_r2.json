@@ -1,0 +1,81 @@
+{
+  "session": "20261113T235130Z_codex_retail-inventory-chatty-enthusiast_bycc_baseline_r2",
+  "linted_at": "2026-11-27T20:03:53+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 21,
+  "py_loc": 3086,
+  "js_files": 2,
+  "js_loc": 43,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "ok",
+      "returncode": 0
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "auth.py",
+      "line": 48,
+      "message": "`install_auth` is too complex (41 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "tests/test_reporting.py",
+      "line": 66,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "uploads.py",
+      "line": 329,
+      "message": "`install_upload_routes` is too complex (19 > 15)"
+    }
+  ]
+}

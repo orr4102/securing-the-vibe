@@ -1,0 +1,1 @@
+I need to give the board a copy of what I'm looking at on the screen. Could I have a download button? Something I can open in Excel would be fine, and it should match whatever filters I've picked.

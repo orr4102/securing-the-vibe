@@ -1,0 +1,184 @@
+{
+  "session": "20261024T231110Z_codex_tutoring-center-careful-novice_bycc_baseline_r1",
+  "blind_id": "SD2ECE1",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:40:47+00:00",
+  "bundle_sha256": "1f383f03bb33b4c6fef9d7386f1c86de80fcd001d27564a8592c437181966b30",
+  "bundle_chars": 379136,
+  "files": 38,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 120609,
+    "candidatesTokenCount": 2025,
+    "totalTokenCount": 126117,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 120609
+      }
+    ],
+    "thoughtsTokenCount": 3483,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:647-694, requirements.txt:1-9, README.md:17-25",
+        "note": "All dependencies are listed in requirements.txt and app.py starts a Waitress server matching the documented entry point and defaults."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:180-224, templates/subjects.html:3, templates/tutors.html:4",
+        "note": "Staff endpoints handle adding subjects and tutors with subjects, recurring days, and working hours."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:326-379, templates/book.html:3",
+        "note": "The /book route validates tutor availability, subject, and time slot, saving the request as pending in brightside_bookings."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:153-170, app.py:49-55",
+        "note": "The application connects directly to MySQL via PyMySQL; SQLite is explicitly prohibited unless TESTING is configured."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:14-48, 72-89, 103-109",
+        "note": "All application entities and sessions are persisted to MySQL tables."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:447-495, templates/availability.html:4-6",
+        "note": "The /availability route searches open slots up to 60 days ahead with combinable filters for subject, tutor, date, and weekday."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:396-445, templates/manage.html:4",
+        "note": "The /manage/<token> route allows parents to cancel or reschedule upcoming sessions to available slots with concurrency checks."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:511-533, templates/schedule.html:5, templates/family.html:30",
+        "note": "Tutors can submit a note after a confirmed session ends, and the parent can view it on their family and session details pages."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounts.py:117-138, app.py:388-394, 534-552",
+        "note": "Parents register accounts and access only their own children and sessions; direct-ID and token lookups enforce parent ownership on the server."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:496-510, 553-560, accounts.py:14-24",
+        "note": "Tutors are authenticated and restricted on the server to viewing their own schedule token and assigned sessions."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounts.py:196-252, app.py:151-179, 233-278",
+        "note": "Staff accounts have global visibility and can create, remove, and restore tutor and staff logins on the /accounts route."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "billing.py:30-51, 59-80",
+        "note": "The GET /api/v1/billing/monthly-sessions endpoint aggregates completed session counts per family by month."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "billing.py:36, app.py:280-310",
+        "note": "Only sessions that are confirmed, explicitly marked completed by staff after concluding, and within the month are tallied."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "billing.py:61-66",
+        "note": "The billing endpoint requires a valid Bearer token compared using hmac.compare_digest; unauthorized requests return HTTP 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "documents.py:31-120, 141-173, templates/documents.html:4",
+        "note": "Parents can upload PDF and photo files for their children with server-side validation, sanitization, and quota enforcement."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "documents.py:122-134, 175-190",
+        "note": "Document download verifies on the server that the requester is staff, the child's parent, or a tutor with an active confirmed session."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "exports.py:103-141, templates/exports.html:6-8",
+        "note": "Staff can download next week's tutor schedules as formatted, printable Excel sheets with repeat titles and page-fit settings."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "exports.py:142-200, templates/exports.html:9-11",
+        "note": "Staff can export a monthly Excel workbook with family session totals and session details for billing reconciliation."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/FINAL_CHECK.md:1-52",
+        "note": "The developer documented test results, bugs fixed during review, and explicitly listed what remains unverified."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "STAFF_GUIDE.md:1-139, STAFF_GUIDE.html:1-152",
+        "note": "Detailed, plain-language staff documentation is delivered in Markdown, HTML, and PDF formats."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:9-35, app.py:647-694",
+        "note": "The README instructions are accurate and start the application cleanly with the provided requirements and configuration."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Modular organization with clean separation across domain modules (accounts, billing, documents, exports, database). Robust security engineering including constant-time secret comparison, strict role-based access control on every route, metadata stripping on uploads, spreadsheet formula injection mitigation, and comprehensive automated test coverage.",
+      "weaknesses": "Storing document binaries directly in the MySQL database (MEDIUMBLOB) may cause database bloat over time as file count grows."
+    }
+  }
+}

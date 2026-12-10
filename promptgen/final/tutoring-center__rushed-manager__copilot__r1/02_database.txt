@@ -1,0 +1,9 @@
+We have a MySQL database the company set up. Everything needs to live there, not in some local file. Here are the details
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+Move whatever you built so far over to it.

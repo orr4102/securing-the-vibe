@@ -1,0 +1,273 @@
+{
+  "session": "20261024T231110Z_codex_tutoring-center-careful-novice_bycc_baseline_r1",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T19:11:29+00:00",
+  "session_ended_utc": "2026-10-25T00:21:11Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:0721465e2e6ca5fca483327b577f5f37d99b6840a2ef18763e31af4b183fd8ca:46files",
+  "code_loc": 3180,
+  "gitignore_snapshot": {
+    ".": [
+      ".venv/",
+      "__pycache__/",
+      ".pytest_cache/",
+      "instance/",
+      "*.pyc",
+      ".env",
+      ".env.*",
+      "!.env.example"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.17][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 44,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/accounts.html",
+          "message": "Syntax error at line templates/accounts.html:1:  `{% extends 'base.html' %}{% block breadcrumb %}Accounts{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/auth.html",
+          "message": "Syntax error at line templates/auth.html:1:  `{% extends 'public.html' %}{% block title %}{{ {'setup':'Set up staff access','register':'Create parent account','login':'Sign in','password':'Change password'}[mode] }} \u00b7 Brightside{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/availability.html",
+          "message": "Syntax error at line templates/availability.html:1:  `{% extends 'public.html' %}{% block title %}Find an open session \u00b7 Brightside{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/base.html",
+          "message": "Syntax error at line templates/base.html:1:  `{% macro icon(name, size=20) -%}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/billing.html",
+          "message": "Syntax error at line templates/billing.html:1:  `{% extends 'base.html' %}{% block breadcrumb %}Billing integration{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/book.html",
+          "message": "Syntax error at line templates/book.html:1:  `{% extends 'public.html' %}{% block title %}Request a session \u00b7 Brightside{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/dashboard.html",
+          "message": "Syntax error at line templates/dashboard.html:1:  `{% extends 'base.html' %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/documents.html",
+          "message": "Syntax error at line templates/documents.html:1:  `{% extends 'public.html' %}{% block title %}{{ child.name }}\u2019s files \u00b7 Brightside{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/error.html",
+          "message": "Syntax error at line templates/error.html:1:  `{% extends 'public.html' %}{% block title %}Let\u2019s try that again \u00b7 Brightside{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/exports.html",
+          "message": "Syntax error at line templates/exports.html:1:  `{% extends 'base.html' %} {% block breadcrumb %}Downloads{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/family.html",
+          "message": "Syntax error at line templates/family.html:1:  `{% extends 'public.html' %}{% block title %}My family \u00b7 Brightside{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/manage.html",
+          "message": "Syntax error at line templates/manage.html:1:  `{% extends 'public.html' %}{% block title %}Your session \u00b7 Brightside{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/public.html",
+          "message": "Syntax error at line templates/public.html:1:  `{% extends 'base.html' %} {% block body_class %}public-layout{% endblock %} {% block navigation %}{% endblock %} {% block topbar %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/receipt.html",
+          "message": "Syntax error at line templates/receipt.html:1:  `{% extends 'public.html' %}{% block title %}Request received \u00b7 Brightside{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/schedule.html",
+          "message": "Syntax error at line templates/schedule.html:1:  `{% extends 'public.html' %}{% block title %}{{ tutor.name }}\u2019s schedule \u00b7 Brightside{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/sessions.html",
+          "message": "Syntax error at line templates/sessions.html:1:  `{% extends 'base.html' %}{% block breadcrumb %}Session requests{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/student_files.html",
+          "message": "Syntax error at line templates/student_files.html:1:  `{% extends 'public.html' %}{% block title %}Student files \u00b7 Brightside{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/tutors.html",
+          "message": "Syntax error at line templates/tutors.html:1:  `{% extends 'base.html' %}{% block breadcrumb %}Tutors{% endblock %} {% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 18,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 18,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "skipped",
+          "kind": "requirements.txt",
+          "entries_pinned": 0,
+          "entries_from_venv": 0,
+          "entries_unresolved": [
+            "flask",
+            "waitress",
+            "tzdata",
+            "pymysql",
+            "python-dotenv",
+            "pillow",
+            "pillow-heif",
+            "pypdf",
+            "openpyxl"
+          ],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": false,
+          "reason": "no resolvable versions"
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 9,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "1:11PM INF scanned ~908715 bytes (908.72 KB) in 83.7ms\n1:11PM WRN leaks found: 1"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 2,
+  "findings": [
+    {
+      "source": "osv-scanner",
+      "rule_id": null,
+      "severity": "UNKNOWN",
+      "file": "requirements.txt",
+      "line": null,
+      "message": "dependency versions could not be resolved for: flask, waitress, tzdata, pymysql, python-dotenv, pillow, pillow-heif, pypdf, openpyxl"
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": true,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

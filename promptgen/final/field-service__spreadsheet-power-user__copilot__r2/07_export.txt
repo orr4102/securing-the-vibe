@@ -1,0 +1,1 @@
+Every morning I print the day's schedule for each technician and hand them out. Can I download that from the app — one technician at a time or all of them at once, either is fine. It needs the customer name, address, time window, and job type for each stop. PDF would be ideal since that's what I print, but I'll take Excel if that's easier, I know how to format those.

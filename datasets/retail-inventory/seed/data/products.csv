@@ -1,0 +1,401 @@
+sku,product_name,category,supplier,unit_cost
+HW0001,Standard Trimmer Line,Lawn & Outdoor,PipeWorks Inc,84.74
+HW0002,Standard Anchors A,Fasteners,HomeCraft Brands,2.79
+HW0003,Deluxe Ice Melt B,Lawn & Outdoor,GreenLeaf Supply,11.23
+HW0004,Multi-Pack Wire Nuts,Electrical,ProGrade Tools,15.74
+HW0005,Multi-Pack Pipe Insulation A,Plumbing,Coastal Paints,44.74
+HW0006,Premium Level C,Hand Tools,Keystone Wholesale,40.47
+HW0007,Standard Sander B,Power Tools,Coastal Paints,120.59
+HW0008,Compact Utility Knife C,Hand Tools,Ridgeline Tool Co,13.15
+HW0009,Large Brush Set,Paint,ProGrade Tools,50.39
+HW0010,Premium Wood Screws,Fasteners,Valley Plumbing Supply,5.13
+HW0011,Multi-Pack Garden Gloves A,Garden,Summit Outdoor,5.34
+HW0012,Standard P-Trap B,Plumbing,Northern Hardware Dist,23.98
+HW0013,Standard Toilet Repair Kit A,Plumbing,Coastal Paints,49.40
+HW0014,Multi-Pack Paint Roller,Paint,Atlas Fasteners,19.84
+HW0015,Economy Pliers C,Hand Tools,Keystone Wholesale,24.27
+HW0016,Multi-Pack Chisel A,Hand Tools,Atlas Fasteners,9.58
+HW0017,Heavy-Duty Wheelbarrow A,Lawn & Outdoor,Northern Hardware Dist,36.32
+HW0018,Premium Cordless Drill,Power Tools,HomeCraft Brands,153.26
+HW0019,Compact Pruning Shears A,Garden,Summit Outdoor,8.61
+HW0020,Heavy-Duty Wire Nuts,Electrical,Northern Hardware Dist,7.79
+HW0021,Heavy-Duty Washers,Fasteners,Atlas Fasteners,2.90
+HW0022,Pro Interior Paint,Paint,GreenLeaf Supply,45.11
+HW0023,Standard Drill Bit Set,Power Tools,HomeCraft Brands,69.32
+HW0024,Economy Wood Screws A,Fasteners,ProGrade Tools,5.56
+HW0025,Standard Leaf Rake,Lawn & Outdoor,BrightPath Electric,11.18
+HW0026,Economy Drywall Screws,Fasteners,Keystone Wholesale,8.59
+HW0027,Premium Level B,Hand Tools,Keystone Wholesale,44.30
+HW0028,Deluxe LED Bulb Pack B,Electrical,GreenLeaf Supply,12.12
+HW0029,Pro Pipe Fitting B,Plumbing,BrightPath Electric,24.37
+HW0030,Deluxe Garden Hose B,Garden,BrightPath Electric,7.82
+HW0031,Pro Cordless Drill,Power Tools,BrightPath Electric,89.03
+HW0032,Standard Tape Measure C,Hand Tools,PipeWorks Inc,30.48
+HW0033,Premium Impact Driver,Power Tools,Summit Outdoor,92.23
+HW0034,Economy Washers,Fasteners,HomeCraft Brands,11.27
+HW0035,Pro Sprinkler,Garden,ProGrade Tools,18.01
+HW0036,Multi-Pack Sander,Power Tools,Ridgeline Tool Co,53.43
+HW0037,Small Faucet B,Plumbing,BrightPath Electric,56.02
+HW0038,Pro Brush Set C,Paint,Northern Hardware Dist,41.24
+HW0039,Pro Faucet,Plumbing,Keystone Wholesale,8.83
+HW0040,Premium Level,Hand Tools,Atlas Fasteners,7.87
+HW0041,Pro Wheelbarrow,Lawn & Outdoor,Ridgeline Tool Co,46.66
+HW0042,Economy Fertilizer,Garden,GreenLeaf Supply,25.36
+HW0043,Heavy-Duty Sprinkler,Garden,Ridgeline Tool Co,20.01
+HW0044,Multi-Pack Wire Nuts B,Electrical,HomeCraft Brands,4.00
+HW0045,Economy Jigsaw A,Power Tools,Atlas Fasteners,168.30
+HW0046,Small Painter's Tape,Paint,BrightPath Electric,10.56
+HW0047,Pro Jigsaw,Power Tools,PipeWorks Inc,119.96
+HW0048,Deluxe Exterior Paint A,Paint,Summit Outdoor,9.00
+HW0049,Small Trimmer Line,Lawn & Outdoor,GreenLeaf Supply,12.74
+HW0050,Heavy-Duty Bolts and Nuts B,Fasteners,HomeCraft Brands,7.06
+HW0051,Deluxe Faucet C,Plumbing,Coastal Paints,39.43
+HW0052,Economy Light Switch A,Electrical,Northern Hardware Dist,8.05
+HW0053,Multi-Pack Pipe Insulation B,Plumbing,PipeWorks Inc,16.61
+HW0054,Multi-Pack Trimmer Line,Lawn & Outdoor,ProGrade Tools,59.96
+HW0055,Multi-Pack Circular Saw A,Power Tools,GreenLeaf Supply,94.81
+HW0056,Compact Screwdriver Set,Hand Tools,PipeWorks Inc,8.23
+HW0057,Standard Exterior Paint B,Paint,Summit Outdoor,44.96
+HW0058,Deluxe Drywall Screws,Fasteners,Keystone Wholesale,9.16
+HW0059,Large Pruning Shears,Garden,PipeWorks Inc,7.91
+HW0060,Heavy-Duty Chisel A,Hand Tools,Ridgeline Tool Co,43.19
+HW0061,Compact Toilet Repair Kit B,Plumbing,Northern Hardware Dist,20.60
+HW0062,Heavy-Duty Brush Set B,Paint,HomeCraft Brands,33.96
+HW0063,Standard Washers,Fasteners,PipeWorks Inc,6.53
+HW0064,Premium Tape Measure,Hand Tools,Summit Outdoor,29.39
+HW0065,Small Mower Blade A,Lawn & Outdoor,Valley Plumbing Supply,18.98
+HW0066,Small Level B,Hand Tools,Northern Hardware Dist,19.21
+HW0067,Compact Sprinkler A,Garden,BrightPath Electric,24.06
+HW0068,Pro Wire Nuts A,Electrical,Coastal Paints,25.36
+HW0069,Premium Extension Cord C,Electrical,Keystone Wholesale,29.73
+HW0070,Standard Primer,Paint,ProGrade Tools,27.53
+HW0071,Pro Circular Saw,Power Tools,BrightPath Electric,163.43
+HW0072,Compact Light Switch,Electrical,Ridgeline Tool Co,21.56
+HW0073,Deluxe Ice Melt,Lawn & Outdoor,ProGrade Tools,73.51
+HW0074,Economy Bolts and Nuts C,Fasteners,Northern Hardware Dist,8.91
+HW0075,Standard Impact Driver A,Power Tools,Coastal Paints,143.86
+HW0076,Heavy-Duty LED Bulb Pack,Electrical,Atlas Fasteners,4.82
+HW0077,Small Shutoff Valve B,Plumbing,HomeCraft Brands,56.35
+HW0078,Large Garden Gloves A,Garden,BrightPath Electric,17.58
+HW0079,Heavy-Duty Jigsaw B,Power Tools,Keystone Wholesale,156.97
+HW0080,Multi-Pack Wrench C,Hand Tools,Coastal Paints,14.85
+HW0081,Standard Sprinkler,Garden,Valley Plumbing Supply,8.96
+HW0082,Standard Drywall Screws B,Fasteners,GreenLeaf Supply,5.74
+HW0083,Economy Garden Gloves A,Garden,Atlas Fasteners,21.80
+HW0084,Small Hammer,Hand Tools,Ridgeline Tool Co,32.72
+HW0085,Deluxe Pipe Fitting C,Plumbing,Atlas Fasteners,36.89
+HW0086,Small Interior Paint B,Paint,ProGrade Tools,47.67
+HW0087,Pro Drill Bit Set C,Power Tools,Atlas Fasteners,48.97
+HW0088,Heavy-Duty Screwdriver Set B,Hand Tools,Valley Plumbing Supply,10.39
+HW0089,Premium Leaf Rake B,Lawn & Outdoor,HomeCraft Brands,8.15
+HW0090,Premium Nails,Fasteners,PipeWorks Inc,5.60
+HW0091,Standard Garden Hose C,Garden,GreenLeaf Supply,6.49
+HW0092,Large Outlet B,Electrical,BrightPath Electric,10.44
+HW0093,Economy Level,Hand Tools,Valley Plumbing Supply,35.41
+HW0094,Deluxe Primer,Paint,Ridgeline Tool Co,40.97
+HW0095,Premium Jigsaw A,Power Tools,ProGrade Tools,75.22
+HW0096,Small Drill Bit Set,Power Tools,Atlas Fasteners,63.38
+HW0097,Standard Trimmer Line B,Lawn & Outdoor,Atlas Fasteners,24.76
+HW0098,Small Drywall Screws B,Fasteners,Valley Plumbing Supply,8.37
+HW0099,Small Leaf Rake A,Lawn & Outdoor,GreenLeaf Supply,18.47
+HW0100,Large Circuit Tester C,Electrical,PipeWorks Inc,17.74
+HW0101,Multi-Pack Pipe Fitting B,Plumbing,Valley Plumbing Supply,12.78
+HW0102,Small Cordless Drill,Power Tools,ProGrade Tools,54.43
+HW0103,Compact Sander,Power Tools,Northern Hardware Dist,89.08
+HW0104,Pro Wrench,Hand Tools,Keystone Wholesale,15.35
+HW0105,Premium Hammer B,Hand Tools,BrightPath Electric,18.87
+HW0106,Heavy-Duty Washers B,Fasteners,Valley Plumbing Supply,8.03
+HW0107,Deluxe Pruning Shears A,Garden,BrightPath Electric,24.26
+HW0108,Premium Wire Nuts A,Electrical,GreenLeaf Supply,27.15
+HW0109,Standard Shutoff Valve,Plumbing,HomeCraft Brands,56.17
+HW0110,Multi-Pack Interior Paint,Paint,Northern Hardware Dist,18.29
+HW0111,Compact Primer C,Paint,PipeWorks Inc,9.01
+HW0112,Heavy-Duty Tape Measure A,Hand Tools,Ridgeline Tool Co,35.81
+HW0113,Economy Snow Shovel,Lawn & Outdoor,Atlas Fasteners,18.74
+HW0114,Economy P-Trap,Plumbing,PipeWorks Inc,52.30
+HW0115,Heavy-Duty Garden Gloves,Garden,PipeWorks Inc,7.83
+HW0116,Deluxe LED Bulb Pack A,Electrical,Summit Outdoor,5.92
+HW0117,Deluxe Utility Knife,Hand Tools,Ridgeline Tool Co,11.73
+HW0118,Premium Painter's Tape B,Paint,Northern Hardware Dist,11.41
+HW0119,Small Circular Saw C,Power Tools,Ridgeline Tool Co,37.52
+HW0120,Large Wheelbarrow,Lawn & Outdoor,Summit Outdoor,56.81
+HW0121,Premium Wheelbarrow,Lawn & Outdoor,Coastal Paints,59.13
+HW0122,Small Anchors C,Fasteners,ProGrade Tools,5.86
+HW0123,Compact Garden Hose B,Garden,PipeWorks Inc,19.81
+HW0124,Heavy-Duty Light Switch,Electrical,Atlas Fasteners,30.47
+HW0125,Small P-Trap B,Plumbing,Valley Plumbing Supply,14.66
+HW0126,Deluxe Wood Screws B,Fasteners,Valley Plumbing Supply,2.32
+HW0127,Pro Jigsaw,Power Tools,Ridgeline Tool Co,113.14
+HW0128,Premium Hammer,Hand Tools,GreenLeaf Supply,41.47
+HW0129,Pro Cordless Drill B,Power Tools,HomeCraft Brands,78.34
+HW0130,Small Drywall Screws,Fasteners,Ridgeline Tool Co,5.93
+HW0131,Compact Pruning Shears C,Garden,GreenLeaf Supply,11.20
+HW0132,Large Washers,Fasteners,Coastal Paints,12.13
+HW0133,Compact Pipe Fitting,Plumbing,PipeWorks Inc,22.24
+HW0134,Deluxe Interior Paint C,Paint,HomeCraft Brands,33.74
+HW0135,Pro Circuit Tester C,Electrical,BrightPath Electric,28.89
+HW0136,Pro Utility Knife C,Hand Tools,Valley Plumbing Supply,15.02
+HW0137,Premium Wheelbarrow,Lawn & Outdoor,PipeWorks Inc,87.45
+HW0138,Pro Pipe Fitting,Plumbing,Keystone Wholesale,44.82
+HW0139,Compact Pruning Shears B,Garden,Northern Hardware Dist,31.02
+HW0140,Economy Outlet,Electrical,Summit Outdoor,4.66
+HW0141,Standard Wrench C,Hand Tools,PipeWorks Inc,36.99
+HW0142,Small Paint Roller,Paint,Valley Plumbing Supply,30.10
+HW0143,Small Jigsaw C,Power Tools,Ridgeline Tool Co,66.87
+HW0144,Compact Circular Saw,Power Tools,Valley Plumbing Supply,163.21
+HW0145,Multi-Pack Wheelbarrow A,Lawn & Outdoor,Atlas Fasteners,10.54
+HW0146,Large Anchors C,Fasteners,Northern Hardware Dist,10.56
+HW0147,Pro Circular Saw C,Power Tools,ProGrade Tools,61.85
+HW0148,Pro Outlet C,Electrical,Coastal Paints,31.14
+HW0149,Compact Pipe Insulation C,Plumbing,Keystone Wholesale,9.13
+HW0150,Compact Impact Driver B,Power Tools,Keystone Wholesale,46.05
+HW0151,Deluxe Jigsaw A,Power Tools,GreenLeaf Supply,40.91
+HW0152,Deluxe Tape Measure,Hand Tools,Northern Hardware Dist,13.62
+HW0153,Pro Outlet B,Electrical,Atlas Fasteners,4.43
+HW0154,Small Washers,Fasteners,GreenLeaf Supply,11.27
+HW0155,Compact Sprinkler,Garden,GreenLeaf Supply,15.87
+HW0156,Compact Potting Soil,Garden,BrightPath Electric,9.75
+HW0157,Small P-Trap A,Plumbing,Summit Outdoor,28.13
+HW0158,Pro Brush Set C,Paint,Keystone Wholesale,18.76
+HW0159,Deluxe Paint Roller,Paint,Valley Plumbing Supply,39.10
+HW0160,Deluxe Screwdriver Set B,Hand Tools,Summit Outdoor,41.28
+HW0161,Multi-Pack Snow Shovel B,Lawn & Outdoor,Coastal Paints,57.01
+HW0162,Multi-Pack Fertilizer,Garden,HomeCraft Brands,36.80
+HW0163,Heavy-Duty Fertilizer B,Garden,HomeCraft Brands,25.33
+HW0164,Standard Wire Nuts C,Electrical,ProGrade Tools,8.48
+HW0165,Premium P-Trap B,Plumbing,Coastal Paints,8.88
+HW0166,Heavy-Duty Paint Roller A,Paint,ProGrade Tools,12.46
+HW0167,Deluxe Drill Bit Set,Power Tools,BrightPath Electric,99.92
+HW0168,Compact Wrench,Hand Tools,Northern Hardware Dist,14.82
+HW0169,Multi-Pack Leaf Rake C,Lawn & Outdoor,Keystone Wholesale,81.62
+HW0170,Compact Bolts and Nuts,Fasteners,PipeWorks Inc,5.19
+HW0171,Premium Bolts and Nuts B,Fasteners,Atlas Fasteners,13.08
+HW0172,Heavy-Duty Light Switch,Electrical,PipeWorks Inc,34.24
+HW0173,Deluxe Pipe Fitting,Plumbing,Northern Hardware Dist,51.43
+HW0174,Small Outlet B,Electrical,HomeCraft Brands,34.43
+HW0175,Deluxe Cordless Drill,Power Tools,Summit Outdoor,179.97
+HW0176,Large Pliers B,Hand Tools,Summit Outdoor,42.80
+HW0177,Large Circuit Tester,Electrical,Coastal Paints,25.84
+HW0178,Multi-Pack Anchors,Fasteners,Keystone Wholesale,1.33
+HW0179,Pro Potting Soil A,Garden,Coastal Paints,4.58
+HW0180,Standard Extension Cord C,Electrical,ProGrade Tools,4.09
+HW0181,Heavy-Duty Shutoff Valve B,Plumbing,HomeCraft Brands,45.86
+HW0182,Small Brush Set B,Paint,Ridgeline Tool Co,34.30
+HW0183,Economy Tape Measure A,Hand Tools,Atlas Fasteners,24.70
+HW0184,Heavy-Duty Pliers,Hand Tools,Valley Plumbing Supply,39.78
+HW0185,Small Snow Shovel A,Lawn & Outdoor,Atlas Fasteners,59.08
+HW0186,Compact Drill Bit Set C,Power Tools,Ridgeline Tool Co,38.06
+HW0187,Premium Potting Soil C,Garden,GreenLeaf Supply,34.13
+HW0188,Standard Light Switch,Electrical,BrightPath Electric,8.11
+HW0189,Premium Level,Hand Tools,PipeWorks Inc,6.01
+HW0190,Large Brush Set C,Paint,Northern Hardware Dist,45.92
+HW0191,Small Drill Bit Set,Power Tools,BrightPath Electric,72.45
+HW0192,Multi-Pack Wood Screws A,Fasteners,Northern Hardware Dist,11.24
+HW0193,Small Snow Shovel B,Lawn & Outdoor,Ridgeline Tool Co,67.77
+HW0194,Small Wood Screws A,Fasteners,Ridgeline Tool Co,8.35
+HW0195,Deluxe Sprinkler B,Garden,BrightPath Electric,34.64
+HW0196,Small Extension Cord,Electrical,PipeWorks Inc,33.94
+HW0197,Deluxe Pipe Fitting A,Plumbing,HomeCraft Brands,18.22
+HW0198,Deluxe Pipe Insulation C,Plumbing,Atlas Fasteners,49.46
+HW0199,Deluxe Drill Bit Set,Power Tools,Summit Outdoor,84.43
+HW0200,Pro Hammer,Hand Tools,Summit Outdoor,39.89
+HW0201,Pro Garden Gloves,Garden,Atlas Fasteners,14.67
+HW0202,Standard Anchors B,Fasteners,Valley Plumbing Supply,12.92
+HW0203,Economy Garden Hose C,Garden,Summit Outdoor,29.13
+HW0204,Large Brush Set A,Paint,HomeCraft Brands,9.89
+HW0205,Small Pipe Fitting,Plumbing,Coastal Paints,5.00
+HW0206,Compact Painter's Tape B,Paint,Ridgeline Tool Co,33.59
+HW0207,Compact Garden Hose,Garden,Atlas Fasteners,23.96
+HW0208,Multi-Pack Hammer C,Hand Tools,HomeCraft Brands,33.54
+HW0209,Small Leaf Rake B,Lawn & Outdoor,Ridgeline Tool Co,35.71
+HW0210,Multi-Pack Painter's Tape C,Paint,Valley Plumbing Supply,49.71
+HW0211,Standard Sprinkler,Garden,Atlas Fasteners,12.81
+HW0212,Premium Light Switch,Electrical,Valley Plumbing Supply,28.69
+HW0213,Pro LED Bulb Pack C,Electrical,Ridgeline Tool Co,26.70
+HW0214,Compact Interior Paint B,Paint,Keystone Wholesale,39.83
+HW0215,Standard Cordless Drill,Power Tools,ProGrade Tools,68.83
+HW0216,Small Painter's Tape,Paint,HomeCraft Brands,52.66
+HW0217,Pro Mower Blade A,Lawn & Outdoor,Atlas Fasteners,28.26
+HW0218,Multi-Pack Bolts and Nuts A,Fasteners,Keystone Wholesale,4.12
+HW0219,Large Painter's Tape B,Paint,GreenLeaf Supply,24.74
+HW0220,Compact Light Switch,Electrical,Valley Plumbing Supply,17.81
+HW0221,Premium Pipe Insulation C,Plumbing,GreenLeaf Supply,4.91
+HW0222,Pro Impact Driver,Power Tools,HomeCraft Brands,43.68
+HW0223,Standard Sander A,Power Tools,Summit Outdoor,64.13
+HW0224,Small Pliers B,Hand Tools,Keystone Wholesale,27.35
+HW0225,Premium Fertilizer A,Garden,Northern Hardware Dist,36.92
+HW0226,Premium Anchors C,Fasteners,PipeWorks Inc,4.49
+HW0227,Heavy-Duty Pruning Shears B,Garden,Valley Plumbing Supply,21.36
+HW0228,Small Shutoff Valve C,Plumbing,ProGrade Tools,15.79
+HW0229,Multi-Pack Faucet B,Plumbing,ProGrade Tools,7.72
+HW0230,Small Exterior Paint A,Paint,GreenLeaf Supply,28.16
+HW0231,Pro Pruning Shears B,Garden,Summit Outdoor,8.04
+HW0232,Small Level B,Hand Tools,Summit Outdoor,27.54
+HW0233,Economy Leaf Rake C,Lawn & Outdoor,Summit Outdoor,14.51
+HW0234,Large Cordless Drill,Power Tools,BrightPath Electric,124.30
+HW0235,Standard Garden Gloves C,Garden,Valley Plumbing Supply,37.69
+HW0236,Heavy-Duty Wire Nuts A,Electrical,BrightPath Electric,29.28
+HW0237,Pro Level,Hand Tools,GreenLeaf Supply,8.56
+HW0238,Multi-Pack Interior Paint B,Paint,Ridgeline Tool Co,40.98
+HW0239,Heavy-Duty Cordless Drill A,Power Tools,Ridgeline Tool Co,75.37
+HW0240,Deluxe Sprinkler,Garden,GreenLeaf Supply,9.00
+HW0241,Large Snow Shovel,Lawn & Outdoor,HomeCraft Brands,25.52
+HW0242,Premium Drywall Screws A,Fasteners,Keystone Wholesale,7.06
+HW0243,Economy Cordless Drill,Power Tools,Summit Outdoor,138.85
+HW0244,Large Light Switch,Electrical,GreenLeaf Supply,25.58
+HW0245,Heavy-Duty P-Trap,Plumbing,Valley Plumbing Supply,30.93
+HW0246,Large Shutoff Valve,Plumbing,Coastal Paints,53.61
+HW0247,Economy Jigsaw C,Power Tools,Keystone Wholesale,177.46
+HW0248,Economy Wrench,Hand Tools,Ridgeline Tool Co,16.55
+HW0249,Standard Leaf Rake,Lawn & Outdoor,Atlas Fasteners,8.54
+HW0250,Compact Bolts and Nuts,Fasteners,Northern Hardware Dist,13.31
+HW0251,Small Pruning Shears A,Garden,GreenLeaf Supply,17.35
+HW0252,Multi-Pack Bolts and Nuts,Fasteners,Ridgeline Tool Co,9.94
+HW0253,Deluxe Faucet,Plumbing,Northern Hardware Dist,38.08
+HW0254,Compact Brush Set B,Paint,Ridgeline Tool Co,34.63
+HW0255,Compact Primer,Paint,Coastal Paints,50.83
+HW0256,Small Screwdriver Set B,Hand Tools,GreenLeaf Supply,17.76
+HW0257,Pro Ice Melt,Lawn & Outdoor,HomeCraft Brands,42.00
+HW0258,Small Pliers,Hand Tools,ProGrade Tools,16.94
+HW0259,Small Potting Soil,Garden,Keystone Wholesale,6.48
+HW0260,Economy Circuit Tester,Electrical,Summit Outdoor,12.76
+HW0261,Pro Snow Shovel A,Lawn & Outdoor,ProGrade Tools,53.11
+HW0262,Deluxe Interior Paint,Paint,Atlas Fasteners,40.12
+HW0263,Large Jigsaw,Power Tools,Northern Hardware Dist,124.43
+HW0264,Premium Snow Shovel C,Lawn & Outdoor,GreenLeaf Supply,51.17
+HW0265,Multi-Pack Trimmer Line A,Lawn & Outdoor,Valley Plumbing Supply,43.67
+HW0266,Economy Washers B,Fasteners,Coastal Paints,13.65
+HW0267,Heavy-Duty Garden Hose B,Garden,Ridgeline Tool Co,37.71
+HW0268,Premium LED Bulb Pack A,Electrical,ProGrade Tools,31.20
+HW0269,Heavy-Duty P-Trap,Plumbing,ProGrade Tools,43.17
+HW0270,Premium Brush Set,Paint,HomeCraft Brands,21.59
+HW0271,Heavy-Duty Sander B,Power Tools,Ridgeline Tool Co,185.92
+HW0272,Multi-Pack Level B,Hand Tools,Keystone Wholesale,39.39
+HW0273,Premium Utility Knife,Hand Tools,Coastal Paints,22.48
+HW0274,Small Wood Screws C,Fasteners,BrightPath Electric,3.45
+HW0275,Heavy-Duty Pruning Shears,Garden,GreenLeaf Supply,10.41
+HW0276,Pro Pipe Fitting A,Plumbing,Summit Outdoor,44.24
+HW0277,Premium P-Trap,Plumbing,Keystone Wholesale,6.29
+HW0278,Standard Painter's Tape A,Paint,HomeCraft Brands,45.73
+HW0279,Compact Screwdriver Set B,Hand Tools,Summit Outdoor,21.73
+HW0280,Heavy-Duty Level,Hand Tools,Coastal Paints,6.78
+HW0281,Compact Snow Shovel,Lawn & Outdoor,Northern Hardware Dist,82.14
+HW0282,Small Cordless Drill B,Power Tools,Valley Plumbing Supply,169.91
+HW0283,Compact Garden Gloves C,Garden,Ridgeline Tool Co,24.92
+HW0284,Premium Circuit Tester B,Electrical,Summit Outdoor,18.79
+HW0285,Multi-Pack Faucet A,Plumbing,Coastal Paints,57.23
+HW0286,Large Interior Paint,Paint,Summit Outdoor,13.17
+HW0287,Deluxe Jigsaw C,Power Tools,Summit Outdoor,42.41
+HW0288,Pro Snow Shovel,Lawn & Outdoor,GreenLeaf Supply,12.70
+HW0289,Small Wheelbarrow,Lawn & Outdoor,Atlas Fasteners,9.57
+HW0290,Pro Nails B,Fasteners,Summit Outdoor,13.31
+HW0291,Pro Wood Screws,Fasteners,Keystone Wholesale,11.34
+HW0292,Pro Outlet,Electrical,GreenLeaf Supply,34.35
+HW0293,Large P-Trap,Plumbing,ProGrade Tools,15.07
+HW0294,Multi-Pack Chisel,Hand Tools,Northern Hardware Dist,8.92
+HW0295,Small Sander A,Power Tools,Keystone Wholesale,137.09
+HW0296,Multi-Pack Level B,Hand Tools,Atlas Fasteners,40.57
+HW0297,Large Hammer B,Hand Tools,ProGrade Tools,29.40
+HW0298,Small Anchors C,Fasteners,Atlas Fasteners,10.50
+HW0299,Pro Fertilizer,Garden,Atlas Fasteners,36.69
+HW0300,Compact LED Bulb Pack,Electrical,Keystone Wholesale,18.51
+HW0301,Heavy-Duty Pipe Fitting B,Plumbing,Summit Outdoor,53.74
+HW0302,Pro Paint Roller,Paint,HomeCraft Brands,11.03
+HW0303,Pro LED Bulb Pack A,Electrical,Ridgeline Tool Co,7.29
+HW0304,Large Chisel A,Hand Tools,Northern Hardware Dist,35.62
+HW0305,Standard Wheelbarrow,Lawn & Outdoor,Ridgeline Tool Co,41.45
+HW0306,Pro Wire Nuts,Electrical,Summit Outdoor,26.82
+HW0307,Compact Sprinkler C,Garden,BrightPath Electric,36.05
+HW0308,Premium Light Switch C,Electrical,Summit Outdoor,21.65
+HW0309,Heavy-Duty Cordless Drill A,Power Tools,Summit Outdoor,108.38
+HW0310,Premium Interior Paint A,Paint,Northern Hardware Dist,9.15
+HW0311,Small Sander C,Power Tools,ProGrade Tools,145.68
+HW0312,Economy Faucet B,Plumbing,ProGrade Tools,34.87
+HW0313,Small Ice Melt B,Lawn & Outdoor,Summit Outdoor,56.78
+HW0314,Heavy-Duty Wood Screws A,Fasteners,Ridgeline Tool Co,12.92
+HW0315,Economy Circular Saw A,Power Tools,HomeCraft Brands,159.69
+HW0316,Deluxe LED Bulb Pack,Electrical,Atlas Fasteners,17.38
+HW0317,Small P-Trap,Plumbing,Keystone Wholesale,7.72
+HW0318,Compact Pipe Insulation,Plumbing,Ridgeline Tool Co,3.13
+HW0319,Large Impact Driver B,Power Tools,Ridgeline Tool Co,90.65
+HW0320,Deluxe Screwdriver Set C,Hand Tools,Ridgeline Tool Co,27.20
+HW0321,Compact Drill Bit Set B,Power Tools,Summit Outdoor,104.99
+HW0322,Heavy-Duty Washers,Fasteners,Keystone Wholesale,10.20
+HW0323,Compact Garden Hose C,Garden,Atlas Fasteners,10.21
+HW0324,Economy Garden Gloves,Garden,GreenLeaf Supply,19.59
+HW0325,Heavy-Duty Pipe Fitting,Plumbing,Summit Outdoor,33.69
+HW0326,Pro Paint Roller A,Paint,Atlas Fasteners,35.86
+HW0327,Compact Extension Cord A,Electrical,Summit Outdoor,20.49
+HW0328,Large Utility Knife,Hand Tools,GreenLeaf Supply,39.99
+HW0329,Standard Snow Shovel B,Lawn & Outdoor,Valley Plumbing Supply,71.06
+HW0330,Deluxe Outlet B,Electrical,Valley Plumbing Supply,32.72
+HW0331,Multi-Pack Garden Hose,Garden,Ridgeline Tool Co,14.77
+HW0332,Standard Wire Nuts B,Electrical,ProGrade Tools,2.79
+HW0333,Standard Exterior Paint B,Paint,Northern Hardware Dist,5.72
+HW0334,Standard Painter's Tape C,Paint,Valley Plumbing Supply,41.80
+HW0335,Economy Circular Saw A,Power Tools,Northern Hardware Dist,148.95
+HW0336,Economy Exterior Paint A,Paint,Northern Hardware Dist,41.84
+HW0337,Pro Trimmer Line B,Lawn & Outdoor,Summit Outdoor,87.59
+HW0338,Small Bolts and Nuts A,Fasteners,Summit Outdoor,4.38
+HW0339,Multi-Pack Trimmer Line C,Lawn & Outdoor,GreenLeaf Supply,80.17
+HW0340,Compact Extension Cord A,Electrical,ProGrade Tools,13.93
+HW0341,Standard P-Trap B,Plumbing,GreenLeaf Supply,26.47
+HW0342,Small Pliers,Hand Tools,Summit Outdoor,31.66
+HW0343,Heavy-Duty Impact Driver,Power Tools,ProGrade Tools,95.49
+HW0344,Small Pliers C,Hand Tools,BrightPath Electric,43.57
+HW0345,Compact Light Switch A,Electrical,HomeCraft Brands,34.64
+HW0346,Compact Bolts and Nuts,Fasteners,BrightPath Electric,2.29
+HW0347,Small Sprinkler,Garden,Atlas Fasteners,7.36
+HW0348,Large Sander C,Power Tools,Coastal Paints,108.33
+HW0349,Premium P-Trap B,Plumbing,Northern Hardware Dist,14.94
+HW0350,Multi-Pack Brush Set B,Paint,BrightPath Electric,7.16
+HW0351,Multi-Pack Snow Shovel,Lawn & Outdoor,Summit Outdoor,40.44
+HW0352,Economy Utility Knife A,Hand Tools,BrightPath Electric,12.70
+HW0353,Standard Snow Shovel C,Lawn & Outdoor,BrightPath Electric,24.04
+HW0354,Premium Chisel A,Hand Tools,Summit Outdoor,28.90
+HW0355,Deluxe Potting Soil,Garden,BrightPath Electric,15.96
+HW0356,Premium Circuit Tester C,Electrical,HomeCraft Brands,8.78
+HW0357,Multi-Pack Wood Screws C,Fasteners,Coastal Paints,13.42
+HW0358,Large Painter's Tape,Paint,Summit Outdoor,47.13
+HW0359,Large Cordless Drill A,Power Tools,Valley Plumbing Supply,80.55
+HW0360,Compact Potting Soil C,Garden,Valley Plumbing Supply,24.34
+HW0361,Heavy-Duty Snow Shovel A,Lawn & Outdoor,Summit Outdoor,51.14
+HW0362,Multi-Pack Wood Screws C,Fasteners,BrightPath Electric,5.29
+HW0363,Standard P-Trap,Plumbing,Northern Hardware Dist,19.47
+HW0364,Deluxe Wire Nuts C,Electrical,ProGrade Tools,17.03
+HW0365,Multi-Pack Shutoff Valve C,Plumbing,Summit Outdoor,23.79
+HW0366,Economy Drywall Screws,Fasteners,Coastal Paints,13.28
+HW0367,Small Jigsaw B,Power Tools,Northern Hardware Dist,134.49
+HW0368,Premium Utility Knife A,Hand Tools,Summit Outdoor,14.63
+HW0369,Multi-Pack Trimmer Line B,Lawn & Outdoor,HomeCraft Brands,52.85
+HW0370,Compact Drywall Screws,Fasteners,Northern Hardware Dist,4.66
+HW0371,Standard Sprinkler C,Garden,GreenLeaf Supply,12.42
+HW0372,Compact Extension Cord,Electrical,Valley Plumbing Supply,11.55
+HW0373,Standard P-Trap,Plumbing,HomeCraft Brands,58.14
+HW0374,Pro Exterior Paint A,Paint,Coastal Paints,50.96
+HW0375,Economy Trimmer Line,Lawn & Outdoor,PipeWorks Inc,65.87
+HW0376,Premium Hammer,Hand Tools,Valley Plumbing Supply,37.64
+HW0377,Premium Trimmer Line,Lawn & Outdoor,PipeWorks Inc,42.59
+HW0378,Deluxe Impact Driver B,Power Tools,Summit Outdoor,47.90
+HW0379,Pro Garden Gloves B,Garden,Atlas Fasteners,37.30
+HW0380,Deluxe Wire Nuts C,Electrical,Keystone Wholesale,30.24
+HW0381,Deluxe Brush Set A,Paint,Atlas Fasteners,24.98
+HW0382,Large Paint Roller,Paint,Summit Outdoor,30.72
+HW0383,Compact Circular Saw C,Power Tools,Atlas Fasteners,185.33
+HW0384,Small Utility Knife C,Hand Tools,ProGrade Tools,9.81
+HW0385,Pro Leaf Rake A,Lawn & Outdoor,HomeCraft Brands,38.32
+HW0386,Heavy-Duty Drywall Screws A,Fasteners,BrightPath Electric,4.79
+HW0387,Standard Sander,Power Tools,Atlas Fasteners,161.46
+HW0388,Deluxe Extension Cord C,Electrical,Summit Outdoor,9.18
+HW0389,Heavy-Duty Pipe Fitting B,Plumbing,GreenLeaf Supply,44.11
+HW0390,Premium Ice Melt C,Lawn & Outdoor,HomeCraft Brands,88.79
+HW0391,Small Circular Saw,Power Tools,ProGrade Tools,121.99
+HW0392,Heavy-Duty Screwdriver Set,Hand Tools,Valley Plumbing Supply,33.69
+HW0393,Multi-Pack Extension Cord A,Electrical,BrightPath Electric,22.19
+HW0394,Compact Washers C,Fasteners,GreenLeaf Supply,8.90
+HW0395,Small Sprinkler,Garden,Northern Hardware Dist,27.55
+HW0396,Standard Wheelbarrow A,Lawn & Outdoor,PipeWorks Inc,89.56
+HW0397,Compact Faucet,Plumbing,Valley Plumbing Supply,55.02
+HW0398,Standard Paint Roller B,Paint,GreenLeaf Supply,44.34
+HW0399,Pro Cordless Drill,Power Tools,Ridgeline Tool Co,124.94
+HW0400,Deluxe Screwdriver Set C,Hand Tools,ProGrade Tools,9.18

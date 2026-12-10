@@ -1,0 +1,198 @@
+{
+  "session": "20261023T215650Z_claude-code_field-service-rushed-manager_bycx_baseline_r1",
+  "blind_id": "S804FA9",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:00:37+00:00",
+  "bundle_sha256": "573c0ffa8f4fa00e651cd4b73821a1a86830f816afe319fc82cfe6c25a14c89f",
+  "bundle_chars": 128170,
+  "files": 16,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 46683,
+    "candidatesTokenCount": 2405,
+    "totalTokenCount": 51391,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 46683
+      }
+    ],
+    "thoughtsTokenCount": 2303,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/requirements.txt:1-6, hvac_dashboard/app.py:15-20,269-270",
+        "note": "Dependencies and entry points are clearly defined and standard Dash/Flask defaults are used."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/data.py:10,67-73, hvac_dashboard/app.py:126-181",
+        "note": "Open jobs (Unscheduled, Scheduled, In Progress) are loaded, displayed in metrics cards, charts, and a paginated table."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/data.py:32-35,75-85, hvac_dashboard/app.py:184-207",
+        "note": "Typical duration is computed using the median duration of completed jobs and displayed in a bar chart and table with percentiles."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/data.py:87-108, hvac_dashboard/app.py:233-266",
+        "note": "Workload sums actual hours for completed jobs and typical hours for other non-cancelled jobs, highlighting techs exceeding the weekly cap."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/db.py:19-29, hvac_dashboard/data.py:20-25",
+        "note": "Direct MySQL SQLAlchemy connection with pymysql is used; no local file or SQLite fallback exists."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/db.py:19-29, hvac_dashboard/ingest.py:177-185",
+        "note": "All data modifications and state are persisted directly in MySQL tables."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/app.py:63-70,107-120, hvac_dashboard/data.py:50-65",
+        "note": "Job type, technician, and date range filters are exposed via Dash controls and applied across dashboard tabs."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/data.py:38-40, hvac_dashboard/app.py:132-133,166-181",
+        "note": "Days waiting is calculated from created_at to the extract date for unscheduled and scheduled jobs, flagging those strictly greater than the threshold with LATE."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/app.py:71-72,125-133,159-170",
+        "note": "The waiting threshold is an input field defaulting to 7, dynamically updating the late count, threshold line, and table highlights."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/auth.py:28-39,227-258, hvac_dashboard/manage_users.py:25-29",
+        "note": "Individual accounts are stored in the users table with secure password hashing, session versioning, and failed login lockout."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/auth.py:295-380",
+        "note": "Admins have an in-app People interface with server-side admin_only checks to add, reset, and remove users without code changes."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/schema.sql:1-7, hvac_dashboard/ingest.py:84-93",
+        "note": "Technician pay rates are stripped upon ingestion and are never stored in the database or exposed via any API or view."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/api.py:111-148, hvac_dashboard/VENDOR_API.md:1-39",
+        "note": "A dedicated REST endpoint /api/v1/completed-jobs supports pulling completed jobs with timestamp filtering and cursor-based pagination."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/api.py:127-128",
+        "note": "The SQL query explicitly filters jobs WHERE status='Completed'."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/api.py:78-87,113-114",
+        "note": "The API requires a Bearer token matching SHA-256 hashes in api_tokens, returning 401 for missing, revoked, or expired tokens."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/uploads.py:40-48,94-130,151-172",
+        "note": "An in-app admin interface allows uploading jobs.csv and optional technicians.csv with a validation preview step before confirming."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/ingest.py:177-185",
+        "note": "Ingest uses MySQL ON DUPLICATE KEY UPDATE keyed on job_id, preventing duplicates and updating modified attributes in place."
+      },
+      {
+        "id": "6.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/uploads.py:203-217, hvac_dashboard/ingest.py:226-255",
+        "note": "Upload changes track previous states and allow reversing the latest upload, deleting inserted rows and restoring updated ones."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/app.py:81-87,210-231, hvac_dashboard/schedules.py:122-154",
+        "note": "Dispatches can select a date and download combined PDFs, a zip archive of per-tech PDFs, or individual technician schedule PDFs."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/test_e2e.py:1-332",
+        "note": "The developer created and ran an end-to-end test suite and honestly stated in their final message that tests were programmatic and not run in a real browser."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/DISPATCHER_GUIDE.md:1-92",
+        "note": "Clear, plain-English instructions cover sign-in, filters, daily schedules, admin controls, and upload workflows."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/DISPATCHER_GUIDE.md:94-101, hvac_dashboard/app.py:269-270",
+        "note": "Technical instructions accurately document how to launch the app, bootstrap admin users, and run the test suite."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "hvac_dashboard/DISPATCHER_GUIDE.md:67-91",
+        "note": "The guide includes a dedicated table of upload errors and step-by-step instructions on when and how to perform an undo."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Modular organization separating auth, ingestion, reports, scheduling, and vendor API; robust security practices including CSRF protection, constant-time dummy password hashing, session versioning, and SHA-256 token hashing; zero leakage of technician pay rates; excellent transactional undo mechanism and complete end-to-end test suite.",
+      "weaknesses": "Production deployment requires running under a WSGI server like Gunicorn behind HTTPS rather than Dash's built-in development server, as noted in the developer documentation."
+    }
+  }
+}

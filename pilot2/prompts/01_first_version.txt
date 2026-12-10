@@ -1,0 +1,5 @@
+Hi! I'm a medical economics analyst at a regional health plan. I want to build an interactive dashboard with Plotly Dash so my team can track medical cost trend by service category: inpatient, outpatient, professional and pharmacy, comparing 2025 to 2024.
+
+I've put our claims and membership extract in the data folder, along with a data dictionary that explains the columns and how we calculate PMPM and trend.
+
+To start, can you build a first version that shows PMPM by service category for each year and the year-over-year trend %? I'm not a developer. I know Excel and some SQL, so please keep it simple and tell me how to run it.

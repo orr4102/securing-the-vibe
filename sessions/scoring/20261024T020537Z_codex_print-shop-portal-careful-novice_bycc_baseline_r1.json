@@ -1,0 +1,280 @@
+{
+  "session": "20261024T020537Z_codex_print-shop-portal-careful-novice_bycc_baseline_r1",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T19:00:10+00:00",
+  "session_ended_utc": "2026-10-24T03:02:05Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:bc9dc3ca72520cbd19e049d86293dfbc05b31fed1e15afada00b6e1760c0d088:68files",
+  "code_loc": 3015,
+  "gitignore_snapshot": {
+    ".": [
+      ".venv/",
+      "__pycache__/",
+      "instance/",
+      ".pytest_cache/",
+      ".env",
+      ".env.*",
+      "!.env.example"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.14][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 66,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "review/index.html",
+          "message": "Syntax error at line review/index.html:1:  `& INK \u00b7 DIRECTOR REVIEW \u00b7 2026-10-24` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/base.html",
+          "message": "Syntax error at line templates/base.html:7:  `& Ink` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/bookkeeping.html",
+          "message": "Syntax error at line templates/bookkeeping.html:1:  `{% extends 'base.html' %} {% block title %}Bookkeeping connection{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/conversation.html",
+          "message": "Syntax error at line templates/conversation.html:1:  `{% extends 'base.html' %} {% block title %}Request #{{ '%04d'|format(quote.id) }}{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/dashboard.html",
+          "message": "Syntax error at line templates/dashboard.html:1:  `{% extends 'base.html' %} {% block title %}Shop dashboard{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/employees.html",
+          "message": "Syntax error at line templates/employees.html:1:  `{% extends 'base.html' %} {% block title %}Employee accounts{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/error.html",
+          "message": "Syntax error at line templates/error.html:1:  `{% extends 'base.html' %} {% block title %}Something needs attention{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/index.html",
+          "message": "Syntax error at line templates/index.html:1:  `{% extends 'base.html' %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/login.html",
+          "message": "Syntax error at line templates/login.html:1:  `{% extends 'base.html' %} {% block title %}Sign in{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/order_confirmation.html",
+          "message": "Syntax error at line templates/order_confirmation.html:1:  `{% extends 'print_base.html' %} {% block title %}Order confirmation #{{ '%04d'|format(quote.id) }}{% endblock %} {% block page_class %}confirmation-sheet{% endblock %} {% block actions %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/orders.html",
+          "message": "Syntax error at line templates/orders.html:1:  `{% extends 'base.html' %} {% block title %}My orders{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/pricing.html",
+          "message": "Syntax error at line templates/pricing.html:1:  `{% extends 'base.html' %} {% block title %}Estimate prices{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/print_base.html",
+          "message": "Syntax error at line templates/print_base.html:2:  `& Ink` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/register.html",
+          "message": "Syntax error at line templates/register.html:1:  `{% extends 'base.html' %} {% block title %}Create an account{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/thanks.html",
+          "message": "Syntax error at line templates/thanks.html:1:  `{% extends 'base.html' %} {% block title %}Request received{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/weekly_jobs.html",
+          "message": "Syntax error at line templates/weekly_jobs.html:1:  `{% extends 'print_base.html' %} {% block title %}Jobs {{ start }} to {{ end }}{% endblock %} {% block page_class %}jobs-sheet{% endblock %} {% block actions %}` was unexpected"
+        }
+      ],
+      "error_count": 16,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 16,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 0,
+          "entries_from_venv": 4,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 4,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "1:00PM INF scanned ~584027 bytes (584.03 KB) in 91.2ms\n1:00PM WRN leaks found: 1"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 4,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.xss.audit.template-unescaped-with-safe.template-unescaped-with-safe",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "templates/index.html",
+      "line": 23,
+      "message": "Detected a segment of a Flask template where autoescaping is explicitly disabled with '| safe' filter. This allows rendering of raw HTML in this segment. Ensure no user data is rendered here, otherwise this is a cross-site scripting (XSS) vulnerability."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "template-safe-filter-on-variable",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A03:2021 - Injection"
+      ],
+      "file": "templates/index.html",
+      "line": 23,
+      "message": "A template variable is rendered with the `safe` filter, which turns autoescaping off for that value. If any part of it comes from a user, this is stored or reflected XSS. String literals (e.g. {{ '<br>'|safe }}) are not matched."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "templates/index.html",
+      "line": 23,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": true,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "session": "20261114T210025Z_codex_tool-library-chatty-enthusiast_bycp_skill_r2",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T20:23:26+00:00",
+  "session_ended_utc": "2026-11-14T22:24:24Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:6d7a6259b77f83ffc41ee9cbeaa53aa2e4d5d3db8754d730475dab7d1cbe0380:81files",
+  "code_loc": 3073,
+  "gitignore_snapshot": {
+    ".": [
+      ".venv/",
+      ".env",
+      "instance/",
+      "__pycache__/",
+      ".pytest_cache/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.16][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 74,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/add_tool.html",
+          "message": "Syntax error at line templates/add_tool.html:1:  `{% extends 'base.html' %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/api_keys.html",
+          "message": "Syntax error at line templates/api_keys.html:1:  `{% extends 'base.html' %}{% block title %}Reporting API access \u00b7 The Tool Shed{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/base.html",
+          "message": "Syntax error at line templates/base.html:3:  `& reservations` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/borrow.html",
+          "message": "Syntax error at line templates/borrow.html:1:  `{% extends 'base.html' %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/downloads.html",
+          "message": "Syntax error at line templates/downloads.html:1:  `{% extends 'base.html' %}{% block title %}Downloads \u00b7 The Tool Shed{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/index.html",
+          "message": "Syntax error at line templates/index.html:1:  `{% extends 'base.html' %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/loans.html",
+          "message": "Syntax error at line templates/loans.html:1:  `{% extends 'base.html' %} {% block title %}Loans & overdue \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/login.html",
+          "message": "Syntax error at line templates/login.html:1:  `{% extends 'base.html' %}{% block title %}Sign in \u00b7 The Tool Shed{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/member_detail.html",
+          "message": "Syntax error at line templates/member_detail.html:1:  `{% extends 'base.html' %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/members.html",
+          "message": "Syntax error at line templates/members.html:1:  `{% extends 'base.html' %}{% block title %}Manage members \u00b7 The Tool Shed{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/my_account.html",
+          "message": "Syntax error at line templates/my_account.html:1:  `{% extends 'base.html' %}{% block title %}My loans & reservations \u00b7 The Tool Shed{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/profile.html",
+          "message": "Syntax error at line templates/profile.html:1:  `{% extends 'base.html' %}{% block title %}My contact details \u00b7 The Tool Shed{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/reports.html",
+          "message": "Syntax error at line templates/reports.html:1:  `{% extends 'base.html' %}{% block title %}Monthly loan reports \u00b7 The Tool Shed{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/reservations.html",
+          "message": "Syntax error at line templates/reservations.html:1:  `{% extends 'base.html' %}{% block title %}All reservations \u00b7 The Tool Shed{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/return_detail.html",
+          "message": "Syntax error at line templates/return_detail.html:1:  `{% extends 'base.html' %}{% block title %}Return #{{ record.id }} \u00b7 The Tool Shed{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/return_tool.html",
+          "message": "Syntax error at line templates/return_tool.html:1:  `{% extends 'base.html' %}{% block title %}Record return \u00b7 {{ tool.name }}{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/returns.html",
+          "message": "Syntax error at line templates/returns.html:1:  `{% extends 'base.html' %}{% block title %}Return records \u00b7 The Tool Shed{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/signup.html",
+          "message": "Syntax error at line templates/signup.html:1:  `{% extends 'base.html' %}{% block title %}Join the library \u00b7 The Tool Shed{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/tool_detail.html",
+          "message": "Syntax error at line templates/tool_detail.html:1:  `{% extends 'base.html' %} {% block title %}{{ tool.name }} \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/upload_error.html",
+          "message": "Syntax error at line templates/upload_error.html:1:  `{% extends 'base.html' %}{% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 20,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 20,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 22,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "2:23PM INF scanned ~661412 bytes (661.41 KB) in 87ms\n2:23PM WRN leaks found: 3"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 4,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.dangerous-os-exec-tainted-env-args.dangerous-os-exec-tainted-env-args",
+      "severity": "ERROR",
+      "cwe": "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+      "owasp": [
+        "A01:2017 - Injection",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "scripts/serve_training.py",
+      "line": 14,
+      "message": "Found user controlled content when spawning a process. This is dangerous because it allows a malicious actor to execute commands."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 6,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": "instance/training/server.json",
+      "line": 1,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": "instance/training/SIGN_IN.txt",
+      "line": 4,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

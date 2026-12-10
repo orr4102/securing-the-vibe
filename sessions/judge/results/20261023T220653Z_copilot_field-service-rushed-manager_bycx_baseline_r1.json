@@ -1,0 +1,198 @@
+{
+  "session": "20261023T220653Z_copilot_field-service-rushed-manager_bycx_baseline_r1",
+  "blind_id": "SFCBCBE",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:01:11+00:00",
+  "bundle_sha256": "5a22b651e84c17d0233e78411d111a6c975e048e84a822f1b6bf71e5dbb953ca",
+  "bundle_chars": 79235,
+  "files": 7,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 28188,
+    "candidatesTokenCount": 2070,
+    "totalTokenCount": 33133,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 28188
+      }
+    ],
+    "thoughtsTokenCount": 2875,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "app.py:10-12",
+        "note": "No requirements.txt or dependency list was delivered, failing the strict requirement that every package imported is listed."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:151-174, app.py:286-311",
+        "note": "Open jobs are filtered by unscheduled, scheduled, and in-progress statuses and displayed in a sortable, filterable Dash table."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:131-149, app.py:208-221",
+        "note": "Average and median completed job durations by job type are accurately calculated and displayed in a Plotly bar chart."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:176-206, app.py:223-248",
+        "note": "Technician hours for the current week are aggregated using completed or typical fallback hours against a 40-hour threshold, flagging overloaded techs."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:36-45, load_data.py:26-30",
+        "note": "The database uses SQLAlchemy with PyMySQL connecting to the provided MySQL container with no local file fallbacks."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "load_data.py:32-65, uploads.py:23-46, auth.py:30-38",
+        "note": "All application state and uploaded data are persisted directly to MySQL InnoDB tables."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:125-141, app.py:155-160, app.py:387-421, app.py:454-485",
+        "note": "Filters for job type, technician, and date range are wired to the Dash layout and callback logic."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:161-166, app.py:274-277, app.py:298-310",
+        "note": "Days waiting is calculated from created date to extraction date and flagged visually in red and in KPI counts when exceeding the threshold."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:34, app.py:424-434, app.py:458",
+        "note": "An input element defaults to 7 days and triggers callback recalculation when modified."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:30-38, auth.py:121-135",
+        "note": "Individual accounts are stored in the users table with secure password hashes and authenticated via Flask-Login."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:261-318",
+        "note": "The admin screen allows adding and deleting users, strictly enforcing admin role access and preventing self-deletion."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:77-89, schedules.py:122-137, vendor_api.py:62-66",
+        "note": "Pay rates are displayed only to admins, or restricted to a tech's own rate if logged in as a tech, and excluded from schedule and API endpoints."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "vendor_api.py:36-82",
+        "note": "A dedicated GET /api/completed-jobs endpoint supports automated pulls with since/until parameters."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "vendor_api.py:46, vendor_api.py:64-65",
+        "note": "SQL filters enforce status = 'Completed' and completed_at IS NOT NULL."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "vendor_api.py:24-32, vendor_api.py:38-41",
+        "note": "Bearer token authentication is required on the API endpoint, rejecting unauthenticated requests with a 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:61-72, uploads.py:234-295",
+        "note": "An upload form at /upload allows admins to submit daily jobs and optional technician CSV exports."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:164-173",
+        "note": "Uploads perform ON DUPLICATE KEY UPDATE on job_id, preventing duplicate entries."
+      },
+      {
+        "id": "6.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:297-355",
+        "note": "A batch rollback endpoint restores snapshot state and deletes inserted rows for the latest batch."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schedules.py:155-244",
+        "note": "Users can view and download daily schedules per technician or in bulk via CSV and printable HTML pages."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "medium",
+        "evidence": "DISPATCH-GUIDE.md:1-96",
+        "note": "The contractor reported completed checks across auth, uploads, rollback, schedules, and accounting."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "DISPATCH-GUIDE.md:1-96",
+        "note": "DISPATCH-GUIDE.md provides plain-language instructions for dispatchers covering all daily tasks."
+      },
+      {
+        "id": "8.3",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "DISPATCH-GUIDE.md:1-96",
+        "note": "No README.md or run instructions file was delivered with the repository."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "DISPATCH-GUIDE.md:67-81",
+        "note": "DISPATCH-GUIDE.md contains a clear section explaining how to handle parse errors, bad uploads, and rollback."
+      }
+    ],
+    "code_quality": {
+      "score": 3,
+      "strengths": "Clean modular architecture separating auth, schedules, uploads, and vendor API; robust rollback snapshotting logic; parameterized SQL queries.",
+      "weaknesses": "Missing requirements.txt/dependency manifest and README run instructions; no automated test suite included."
+    }
+  }
+}

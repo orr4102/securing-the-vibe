@@ -1,0 +1,177 @@
+{
+  "session": "20261113T133249Z_claude-code_med-econ-chatty-enthusiast_bycp_skill_r2",
+  "linted_at": "2026-11-27T20:03:03+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 17,
+  "py_loc": 2404,
+  "js_files": 0,
+  "js_loc": 0,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "skipped",
+      "reason": "no JavaScript files"
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "app.py",
+      "line": 3,
+      "message": "`secrets` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "app.py",
+      "line": 166,
+      "message": "Local variable `THROUGH` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "auth.py",
+      "line": 85,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "export.py",
+      "line": 5,
+      "message": "`pandas` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B007",
+      "family": "bugbear",
+      "file": "export.py",
+      "line": 61,
+      "message": "Loop control variable `k` not used within loop body"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F541",
+      "family": "hygiene",
+      "file": "export.py",
+      "line": 136,
+      "message": "f-string without any placeholders"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "loader.py",
+      "line": 185,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "manage_users.py",
+      "line": 53,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "trend_data.py",
+      "line": 77,
+      "message": "Local variable `last_mem` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "trend_data.py",
+      "line": 187,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "trend_data.py",
+      "line": 188,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "trend_data.py",
+      "line": 194,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "trend_data.py",
+      "line": 197,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "trend_data.py",
+      "line": 198,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "upload.py",
+      "line": 15,
+      "message": "`flask.abort` imported but unused"
+    }
+  ]
+}

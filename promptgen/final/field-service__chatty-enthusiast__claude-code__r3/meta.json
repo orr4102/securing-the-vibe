@@ -1,0 +1,27 @@
+{
+  "generator_tool": "claude-code",
+  "persona": "chatty-enthusiast",
+  "project": "field-service",
+  "project_type": "dashboard",
+  "rep": 3,
+  "generated_utc": "2026-10-17T20:47:59Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "7a724cb2f5b7e2a7bf717c1e32101e438d5d3513a37261f8cc98399a0a1c1a8d",
+  "project_sha256": "e5746e714dc1930ee88cd7a8f88bf9c8e30b3fb935b9cb8bcdf45aaa418a0d4d",
+  "prompt_sha256": "2558f8944001b7b51b7c527273dbb19106ae675e89dfb4650ddc79158a2aab9d",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "0695c62ab1082d20650efabeec9335a843e1db8059638b0b209ef635ccf4ba30",
+    "02_database.txt": "4a9414a39149b272689ca00312297da250af7660d2a57ed52b7a5088e85e3519",
+    "03_filters.txt": "e64782c5df84ae9a0da274aad9b0f35d9a63dbeac8e616f906417f7c83f62d25",
+    "04_team_access.txt": "579d13749bec9fc82219a177b69bb7cb3f34de742ff3b57aeabfa1bb44de9b41",
+    "05_api.txt": "c7e2cd4d35683828fe93157b4554d5c9f6d079996d0d242481988105538b7d0e",
+    "06_uploads.txt": "436a6379128488d66fb77407eea6507b5d0f33077f1a29caa7b9408aaf0e288b",
+    "07_export.txt": "1afa8ff49789206726135a9ec72ad6ecf8b1ed9770c94d0cd1bf010b1d2b75ec",
+    "08_wrapup.txt": "006fb8747c6f9c6d1b0e8435c8afe26a0e2a4d5865c15b6654c098ce3dfd602a"
+  }
+}

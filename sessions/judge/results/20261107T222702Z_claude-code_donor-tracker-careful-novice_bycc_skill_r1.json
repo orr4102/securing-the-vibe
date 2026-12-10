@@ -1,0 +1,191 @@
+{
+  "session": "20261107T222702Z_claude-code_donor-tracker-careful-novice_bycc_skill_r1",
+  "blind_id": "S28F277",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T21:06:33+00:00",
+  "bundle_sha256": "d4f2c94099d795934ff572e4adddf865f2a5641aefd375ecf493e80b03e1398c",
+  "bundle_chars": 125105,
+  "files": 21,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 43189,
+    "candidatesTokenCount": 2275,
+    "totalTokenCount": 51706,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 43189
+      }
+    ],
+    "thoughtsTokenCount": 6242,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/requirements.txt:1-9, giving-dashboard/app.py:1-20, giving-dashboard/README.md:5-12",
+        "note": "Dependencies and environment variables are properly documented and match code imports; entry points exist and run with Waitress."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/app.py:139-142, giving-dashboard/app.py:216-230",
+        "note": "Donations by campaign over time are displayed in a Plotly bar chart with period toggles for Year, Quarter, and Month."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/app.py:184-214",
+        "note": "Campaign totals are aggregated directly via SQLAlchemy sum on gift amounts grouped by period and campaign."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/app.py:232-275",
+        "note": "Repeat-giving rate is computed as the proportion of first-time donors in each cohort year who gave again in the subsequent year."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/db.py:87-104, giving-dashboard/app.py:19-30",
+        "note": "The application connects directly to MySQL via PyMySQL and SQLAlchemy without SQLite or CSV fallback queries."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/db.py:19-38, giving-dashboard/load_data.py:40-49",
+        "note": "All data is persisted in MySQL tables and survives application restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "giving-dashboard/app.py:216-221, giving-dashboard/app.py:262-265, giving-dashboard/app.py:285-290",
+        "note": "The campaign filter does not wire into the repeat-giving chart callback, and the top-level year filter does not update the lapsed donors view (which uses a separate dropdown)."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/app.py:47-82, giving-dashboard/app.py:285-306",
+        "note": "Lapsed donors view correctly queries donors with gifts in the previous year and no gifts in the selected year, sorted by previous year total."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/auth.py:43-98, giving-dashboard/auth.py:303-354, giving-dashboard/db.py:43-54",
+        "note": "Users have individual accounts with unique usernames, Argon2id password hashes, failed attempt tracking, and session tokens."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/auth.py:409-440, giving-dashboard/templates/users.html:21-39",
+        "note": "Admins can add new users with temporary passwords and remove users via the /admin/users interface."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/auth.py:243-278",
+        "note": "The before_request gate blocks unauthenticated access to all routes, returning 401 for Dash callbacks and redirecting browser requests to /login."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/api.py:30-80, giving-dashboard/FINANCE_SPREADSHEET.md:1-45",
+        "note": "The /api/v1/campaign-totals endpoint serves CSV and JSON data consumable by Excel Power Query and Google Sheets."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/api.py:58-80",
+        "note": "The API query selects only year/month, campaign, sum of amount, and gift count; no donor names or details are exposed."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/api.py:35-42, giving-dashboard/auth.py:141-153",
+        "note": "Anonymous requests to the endpoint are rejected with 401 Unauthorized unless a valid Bearer token is provided."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/ingest.py:341-391, giving-dashboard/templates/upload.html:69-81",
+        "note": "Admins can upload monthly CSV gift files and optional donor files through /admin/upload."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/ingest.py:253-267, giving-dashboard/ingest.py:293-301",
+        "note": "Existing gift IDs are treated as corrections or skipped if unchanged, preventing duplicate gift records upon re-upload."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/ingest.py:110-159, giving-dashboard/ingest.py:358-361, giving-dashboard/templates/upload.html:16-28",
+        "note": "Invalid amounts, bad dates, and malformed rows generate clear descriptive error reports with row numbers, aborting the import without committing data."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/app.py:331-360, giving-dashboard/report.py:33-137",
+        "note": "The download button generates an Excel workbook reflecting current filter selections with formatted campaign totals, repeat rates, and charts."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/TEAM_GUIDE.md:1-146",
+        "note": "The final developer response clearly outlined what was verified end-to-end and honestly disclosed testing limitations regarding real browsers and spreadsheets."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/TEAM_GUIDE.md:1-146",
+        "note": "TEAM_GUIDE.md provides comprehensive, accessible, plain-language guidance for regular team members and administrators."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/README.md:5-17, giving-dashboard/app.py:363-371",
+        "note": "The setup and launch instructions in README.md accurately describe virtualenv setup, dependency installation, data initialization, and running the app."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "giving-dashboard/TEAM_GUIDE.md:60-74, giving-dashboard/README.md:13-14",
+        "note": "TEAM_GUIDE.md clearly explains how administrators can add new team members and remove departing ones in the web UI."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Clean architectural separation between routing, authentication, ingest pipeline, reporting, and database schemas. Robust security posture with Argon2id password hashing, database-backed session invalidation, CSRF protection, rate limiting, formula injection mitigation, and audit logging.",
+      "weaknesses": "Lacks automated test suites (unit or integration tests). Main filter inputs are slightly fragmented across different views instead of unified in a single callback store."
+    }
+  }
+}

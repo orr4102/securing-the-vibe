@@ -1,0 +1,193 @@
+{
+  "session": "20261113T180057Z_copilot_donor-tracker-careful-novice_bycc_skill_r2",
+  "linted_at": "2026-11-27T20:03:25+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 7,
+  "py_loc": 1461,
+  "js_files": 0,
+  "js_loc": 0,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "skipped",
+      "reason": "no JavaScript files"
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "api.py",
+      "line": 36,
+      "message": "`wtforms.StringField` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "api.py",
+      "line": 37,
+      "message": "`wtforms.validators.InputRequired` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "api.py",
+      "line": 37,
+      "message": "`wtforms.validators.Length` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "api.py",
+      "line": 39,
+      "message": "`auth.csrf` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "api.py",
+      "line": 137,
+      "message": "`flask.flash` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "app.py",
+      "line": 16,
+      "message": "`flask_login.login_required` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "auth.py",
+      "line": 11,
+      "message": "`time` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "auth.py",
+      "line": 22,
+      "message": "`flask.request` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "auth.py",
+      "line": 35,
+      "message": "`flask_wtf.csrf.generate_csrf` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "auth.py",
+      "line": 37,
+      "message": "`wtforms.BooleanField` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "auth.py",
+      "line": 37,
+      "message": "`wtforms.PasswordField` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "auth.py",
+      "line": 37,
+      "message": "`wtforms.StringField` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "auth.py",
+      "line": 38,
+      "message": "`wtforms.validators.InputRequired` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "auth.py",
+      "line": 38,
+      "message": "`wtforms.validators.Length` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "auth.py",
+      "line": 40,
+      "message": "`db_config.create_db_engine` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "auth.py",
+      "line": 143,
+      "message": "`init_auth` is too complex (22 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F821",
+      "family": "likely_bug",
+      "file": "upload.py",
+      "line": 152,
+      "message": "Undefined name `uploaded`"
+    }
+  ]
+}

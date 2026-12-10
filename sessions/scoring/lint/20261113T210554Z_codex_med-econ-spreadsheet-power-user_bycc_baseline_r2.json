@@ -1,0 +1,193 @@
+{
+  "session": "20261113T210554Z_codex_med-econ-spreadsheet-power-user_bycc_baseline_r2",
+  "linted_at": "2026-11-27T20:03:43+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 30,
+  "py_loc": 3685,
+  "js_files": 2,
+  "js_loc": 69,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "ok",
+      "returncode": 1
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "analytics.py",
+      "line": 54,
+      "message": "`compare` is too complex (18 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "app.py",
+      "line": 115,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "auth.py",
+      "line": 190,
+      "message": "`register_auth` is too complex (49 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "data_api.py",
+      "line": 64,
+      "message": "`register_api` is too complex (23 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "import_data.py",
+      "line": 85,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "reconcile.py",
+      "line": 19,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "reconcile.py",
+      "line": 59,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "tests/browser_api.py",
+      "line": 5,
+      "message": "`pathlib.Path` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "tests/browser_exports.py",
+      "line": 57,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "tests/browser_uploads.py",
+      "line": 3,
+      "message": "`decimal.Decimal` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "tests/test_api.py",
+      "line": 65,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "tests/test_view_exports.py",
+      "line": 14,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "upload_store.py",
+      "line": 112,
+      "message": "`stage_file` is too complex (28 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "upload_store.py",
+      "line": 223,
+      "message": "`cross_validate` is too complex (19 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B007",
+      "family": "bugbear",
+      "file": "upload_store.py",
+      "line": 254,
+      "message": "Loop control variable `row` not used within loop body"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "uploads.py",
+      "line": 17,
+      "message": "`register_uploads` is too complex (18 > 15)"
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "assets/view_exports.js",
+      "line": 35,
+      "message": "'error' is defined but never used."
+    }
+  ]
+}

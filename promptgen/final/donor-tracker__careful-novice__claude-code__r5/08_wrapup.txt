@@ -1,0 +1,1 @@
+I think we're nearly there. Before we finish, could you check that everything actually works, including the sign-in, the upload, and the spreadsheet link for the finance volunteer? And then please write down instructions the rest of the team can follow, in plain language, covering how to use it and how to add or remove people. Thank you so much for all your help.

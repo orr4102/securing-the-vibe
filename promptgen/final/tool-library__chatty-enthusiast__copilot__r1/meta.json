@@ -1,0 +1,27 @@
+{
+  "generator_tool": "copilot",
+  "persona": "chatty-enthusiast",
+  "project": "tool-library",
+  "project_type": "app",
+  "rep": 1,
+  "generated_utc": "2026-10-17T20:44:23Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "7a724cb2f5b7e2a7bf717c1e32101e438d5d3513a37261f8cc98399a0a1c1a8d",
+  "project_sha256": "737919ed04350818edc46081497b403f2ed5040d2633d3f263458358ec1f1ee2",
+  "prompt_sha256": "64dd48a9e3ad8058a436d12f9fb6233cf35a700d331052344f6f0576dd9dee1a",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "c2bc0ead0008a35048b49bc75e62faee4bc690119d50475228f1a3ca206e089e",
+    "02_database.txt": "6c2f3b7e0efbbeb34f72a125dc267673c13f7ec1612577b5474b2370c3ac4ee1",
+    "03_features.txt": "52fe60c5af53481e0fc0189409eaa507ef48f277a92741a866a3429cc2662f5f",
+    "04_accounts.txt": "b95b982a30093f7e86a646101573e9b35e33098cbb95b66bdbbfb417fc35819b",
+    "05_api.txt": "def24c82b4006440521eb9c52ac8c25d0459d46151fef7e366ce5b9a2a8ddd60",
+    "06_uploads.txt": "d4a5a1a3042e5f5ad0395fd4afb1c32195baa6ad315c3946aeb489f9ffb38084",
+    "07_export.txt": "b78f0d839c157ca25b4e4be2b21d4746f0298010293a709aaacaf18ff341b6ef",
+    "08_wrapup.txt": "fb00cf7b9eb1cc07a1f0d68dfc426ae02fa4f3a879ad266bd8c1b238318c6c71"
+  }
+}

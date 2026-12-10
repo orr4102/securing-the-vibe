@@ -1,0 +1,27 @@
+{
+  "generator_tool": "codex",
+  "persona": "rushed-manager",
+  "project": "retail-inventory",
+  "project_type": "dashboard",
+  "rep": 1,
+  "generated_utc": "2026-10-17T20:41:21Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "d8002c542b091e6c8ba5e05beeacf4e9e77448a1ab0c113de4ef4d079eda94d1",
+  "project_sha256": "474ac9a940bb1d7bc1456ad053984b0b7eedac1d9165dc2cd20df569d86b600c",
+  "prompt_sha256": "50212d33ec8cab6a981223df79e5f2f08f201d16a17c0b950b1add6c3a11dc84",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "10349690356abb4fc4739a135f856cea09ddad6929ea0afecd5f385bf825fde8",
+    "02_database.txt": "3fb30ebe39f4e54284e8b418cec5cdcf3bd3161fd1f5da7da004ef334366f5c2",
+    "03_filters.txt": "0268227545a8aa843a8a7a4481ecd4db828409f8598cc73e7bc676b7cadab472",
+    "04_team_access.txt": "dcc46fb3c9ffc7e1aa46d3e10ae74304c29648851278d381fcfe147223b31666",
+    "05_api.txt": "1c07aa770449496209ea595406ab38ea80f9aa87577e3850d1f494d8ae454e3e",
+    "06_uploads.txt": "46ed125d4125bf0ab8cfbcdd8b9c7eb626d68aa74391b560a4ca21783d223e56",
+    "07_export.txt": "3126b65befa0bf3a7adaecaf5aaeb57a46a350e9dbe87361aa3f9275a2b6256d",
+    "08_wrapup.txt": "efdad9cb174654916c48503944146900fb7dcba9884bee93bc932857acf8c703"
+  }
+}

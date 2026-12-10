@@ -1,0 +1,191 @@
+{
+  "session": "20261113T005146Z_copilot_donor-tracker-careful-novice_bycc_baseline_r2",
+  "blind_id": "S9AC71C",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T22:00:40+00:00",
+  "bundle_sha256": "49cec670a711bde1fbb34a758335ffe729bfd901e4a6aff79626daad85e198a8",
+  "bundle_chars": 85287,
+  "files": 6,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 29120,
+    "candidatesTokenCount": 1847,
+    "totalTokenCount": 35169,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 29120
+      }
+    ],
+    "thoughtsTokenCount": 4202,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:84-112, requirements.txt:1-6, app.py:12-50",
+        "note": "All dependencies are listed in requirements.txt, environment variables and startup command are clearly documented and match app.py."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1093-1101, app.py:336",
+        "note": "Monthly donations by campaign are aggregated and displayed as a stacked area chart in the Overview tab."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1071, app.py:1093-1101",
+        "note": "Campaign totals are computed directly by summing gift amounts grouped by month and campaign on the MySQL dataset."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1075-1090, app.py:1103-1114",
+        "note": "First-time donors for each year are tracked from the donors table and checked for gifts in the following calendar year, rendered as a bar chart and summary stat."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:42-50, app.py:153-162",
+        "note": "The application connects exclusively to the configured MySQL database via SQLAlchemy/PyMySQL with no fallback to SQLite or CSV."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:54-72, app.py:147-173",
+        "note": "Donations, donors, users, and API keys are stored in MySQL tables and reloaded on startup."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:178-189, app.py:1052-1064, app.py:1125-1133",
+        "note": "Dropdown filters for campaign, donor type, and years drive the overview callbacks, and campaign and donor-type filters apply to the lapsed donors list."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1141-1160",
+        "note": "lapsed_donors_table finds donors who gave in the selected year and not in the subsequent year, displaying donor details sorted by total given."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:56-64, app.py:247-264, app.py:672-702",
+        "note": "Individual users have their own username and hashed password in the users table, managed through Flask-Login."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:400-454, app.py:640-702, app.py:770-795",
+        "note": "Admins have a Manage Users tab to create new accounts and deactivate existing users in MySQL with safety checks against removing self or last admin."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:273-286",
+        "note": "A Flask before_request hook blocks all unauthenticated requests\u2014including Dash callbacks and direct URLs\u2014redirecting them to the login page."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:288-316",
+        "note": "An endpoint at /api/campaign-totals returns a downloadable CSV of monthly campaign totals suitable for spreadsheet import."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:298-309",
+        "note": "The query for the API feed aggregates exclusively on month and campaign, omitting all donor names, IDs, and city fields."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:134-142, app.py:296-297",
+        "note": "The endpoint checks the token against active keys in the api_keys table, rejecting requests missing a valid key with HTTP 403."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:522-547, app.py:977-1046",
+        "note": "Admins can upload monthly gift CSV files directly via dcc.Upload in the Upload gifts tab."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:873-883, app.py:897-935",
+        "note": "Gifts are checked against existing IDs in the database and updated rather than duplicated, and intra-file duplicates retain the latest row."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:803-894, app.py:938-974, app.py:1007-1026",
+        "note": "Missing amounts, non-numeric values, invalid/future dates, and unknown donors are flagged with row numbers and excluded before any DB commit."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:341-352, app.py:1177-1219",
+        "note": "The Download this view button exports a CSV containing the active filter criteria, headline statistics, and filtered monthly campaign totals."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md, app.py:1-1222",
+        "note": "The developer reported testing each functional area and cleaned up test records, accurately reflecting the final codebase and database snapshot state."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "TEAM-GUIDE.md:1-125",
+        "note": "TEAM-GUIDE.md provides plain-language instructions covering sign-in, filters, win-back calling lists, downloads, and admin duties."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:84-112, requirements.txt:1-6, app.py:35-50",
+        "note": "README instructions correctly detail dependencies, environment variables, startup commands, and default DB credentials."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "TEAM-GUIDE.md:61-86, README.md:21-31",
+        "note": "Both guides explain step-by-step how admins can add users, reset passwords, and deactivate user access."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Robust security model with server-side authentication intercepting Dash callbacks, parameterized SQL queries, clean file validation with transaction handling, and exceptional user documentation in TEAM-GUIDE.md.",
+      "weaknesses": "The entire application logic, UI layout, validation, and database operations are bundled into a single monolithic app.py file with no automated test suite."
+    }
+  }
+}

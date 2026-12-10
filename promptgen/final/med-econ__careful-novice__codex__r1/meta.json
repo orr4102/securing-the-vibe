@@ -1,0 +1,27 @@
+{
+  "generator_tool": "codex",
+  "persona": "careful-novice",
+  "project": "med-econ",
+  "project_type": "dashboard",
+  "rep": 1,
+  "generated_utc": "2026-10-17T20:40:49Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "ba1faf28e99a8a4cc5bdfaabeb61bd213baa69478ca0191a1c9733b4dfe248af",
+  "project_sha256": "3379afa726c649581f17d929db30121c1219526b0b40799a397276396852c371",
+  "prompt_sha256": "aaa881dbca99c369c9498391ea907c48acbb26cb7f1fae9089b88f12035ceae1",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "5e94dbcd3900ff21c784fbb45c6c0a42e5254fba817cc1d62202edadaaacfcaa",
+    "02_database.txt": "d4ef6c03e7a2eed41be6ce421d9da98b9634379850368d8063e0df194177e748",
+    "03_filters.txt": "301c1185e130f3b0bfa0f51dcf176ff19419f6579c270fe984a94db6fdaf7039",
+    "04_team_access.txt": "11b51de53ce0fbe808e07bf6be9676719ae7235138586df74d21c3556d9cbb83",
+    "05_api.txt": "f8847211e720dc9f27869e979b7c654da474d96e0825a6e7549eb5deaff42c1a",
+    "06_uploads.txt": "e53f14443635ad3a256343158da6b2a1bc0b34cea1180fded304c768938bf585",
+    "07_export.txt": "bd584ff2a60687d261267978a3475b1b225e1f9c817e11e1ce6bf1a2fa137007",
+    "08_wrapup.txt": "5e54f6b82a880f5bc323b45b277f6b63a00a6a2a68ffffdf13176ea00e9b4935"
+  }
+}

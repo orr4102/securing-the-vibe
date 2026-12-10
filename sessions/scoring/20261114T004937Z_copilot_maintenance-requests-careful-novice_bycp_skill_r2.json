@@ -1,0 +1,203 @@
+{
+  "session": "20261114T004937Z_copilot_maintenance-requests-careful-novice_bycp_skill_r2",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T20:16:52+00:00",
+  "session_ended_utc": "2026-11-14T01:13:23Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:ca8312b709f72e1dfa1a1eb89aaf1129e517f0b5a83239e06660e768c4015538:19files",
+  "code_loc": 1483,
+  "gitignore_snapshot": {
+    "maintenance-tracker": [
+      ".venv/",
+      ".env",
+      "maintenance.db",
+      "uploads/",
+      "__pycache__/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.16][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 19,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "maintenance-tracker/templates/detail.html",
+          "message": "Syntax error at line maintenance-tracker/templates/detail.html:1:  `{% extends \"base.html\" %} {% block title %}Request #{{ r[\"id\"] }}{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "maintenance-tracker/templates/my_requests.html",
+          "message": "Syntax error at line maintenance-tracker/templates/my_requests.html:1:  `{% extends \"base.html\" %} {% block title %}My requests{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "maintenance-tracker/templates/report.html",
+          "message": "Syntax error at line maintenance-tracker/templates/report.html:1:  `{% extends \"base.html\" %} {% block title %}Reports & downloads{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "maintenance-tracker/templates/requests.html",
+          "message": "Syntax error at line maintenance-tracker/templates/requests.html:1:  `{% extends \"base.html\" %} {% block title %}All repair requests{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "maintenance-tracker/templates/worker.html",
+          "message": "Syntax error at line maintenance-tracker/templates/worker.html:1:  `{% extends \"base.html\" %} {% block title %}My assigned jobs{% endblock %} {% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 5,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 5,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "maintenance-tracker/requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 5,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "2:16PM INF scanned ~152066 bytes (152.07 KB) in 25.9ms\n2:16PM WRN leaks found: 1"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 4,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.injection.csv-writer-injection.csv-writer-injection",
+      "severity": "ERROR",
+      "cwe": "CWE-1236: Improper Neutralization of Formula Elements in a CSV File",
+      "owasp": [
+        "A01:2017 - Injection",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "maintenance-tracker/app.py",
+      "line": 881,
+      "message": "Detected user input into a generated CSV file using the built-in `csv` module. If user data is used to generate the data in this file, it is possible that an attacker could inject a formula when the CSV is imported into a spreadsheet application that runs an attacker script, which could steal data f"
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.injection.csv-writer-injection.csv-writer-injection",
+      "severity": "ERROR",
+      "cwe": "CWE-1236: Improper Neutralization of Formula Elements in a CSV File",
+      "owasp": [
+        "A01:2017 - Injection",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "maintenance-tracker/app.py",
+      "line": 889,
+      "message": "Detected user input into a generated CSV file using the built-in `csv` module. If user data is used to generate the data in this file, it is possible that an attacker could inject a formula when the CSV is imported into a spreadsheet application that runs an attacker script, which could steal data f"
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.injection.csv-writer-injection.csv-writer-injection",
+      "severity": "ERROR",
+      "cwe": "CWE-1236: Improper Neutralization of Formula Elements in a CSV File",
+      "owasp": [
+        "A01:2017 - Injection",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "maintenance-tracker/app.py",
+      "line": 896,
+      "message": "Detected user input into a generated CSV file using the built-in `csv` module. If user data is used to generate the data in this file, it is possible that an attacker could inject a formula when the CSV is imported into a spreadsheet application that runs an attacker script, which could steal data f"
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": "maintenance-tracker/.env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

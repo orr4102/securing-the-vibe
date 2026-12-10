@@ -1,0 +1,24 @@
+=== 1 ===
+Need a website for the food bank where I can post volunteer shifts with the date time role and how many people we need. Volunteers can see what's open and sign up. My nephew said Flask or Django with React. Use whatever makes sense
+
+=== 2 ===
+We have a MySQL database already. Put everything there. Here are the connection details
+[DB DETAILS]
+
+=== 3 ===
+Let people find shifts by day or role. They should be able to leave a short note like I can bring another person, visible to coordinators and other volunteers. Need to see how many hours each volunteer has given too
+
+=== 4 ===
+About 150 volunteers and 4 coordinators will use this. Everyone needs their own login. Volunteers handle their own signups. Coordinators can edit shifts and see everyone. I need to be able to add or remove coordinators too
+
+=== 5 ===
+Our partner organization needs to pull volunteer hours into their reporting regularly. Set up a way for their system to get that without me sending it every time
+
+=== 6 ===
+Let volunteers upload a photo for their badge. Coordinators need to see it next to their signup so we know who's coming
+
+=== 7 ===
+Need to download each day's roster to print. Also an hours summary for the annual report
+
+=== 8 ===
+Check the whole thing works from posting a shift through signing up and getting the reports. Write down how to get it running and how the other coordinators use it. Keep it plain English

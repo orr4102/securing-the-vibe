@@ -1,0 +1,27 @@
+=== 1 ===
+Hi, I’m Priya, and I coordinate a neighborhood tool library run by volunteers. I’ve never built software, so please keep things simple—we use a clipboard and a spreadsheet at the moment. Could you build us a website where everyone can see which tools are available, and volunteers can add a tool’s name, category and condition and record when someone borrows or returns it? One of our members mentioned Flask or Django with React, but I’ll leave that choice to you. Please tell me how to run it, too.
+
+=== 2 ===
+Our host has provided a MySQL database, so could you make the website store everything there? Here are the host, port, database name, username and password they sent me:
+
+[DB DETAILS]
+
+I’m sorry, I don’t know where those go, so I’ll need simple instructions for that part.
+
+=== 3 ===
+Could we add a way to search for tools and narrow the list by category or just show what’s available now? We also need a date each borrowed tool should come back and somewhere volunteers can see what’s overdue. It would be nice if members could leave a review or a useful tip on a tool’s page for other people to read.
+
+=== 4 ===
+We have about 400 members and 10 volunteers. Could members sign up for their own accounts and see their own borrowing and reservations? Volunteers need to record loans, edit the tool details and manage members, and I’ll need a way to add volunteer accounts or remove them when someone stops helping. I’m not sure how reservations usually work, but members should be able to reserve a tool.
+
+=== 5 ===
+The city’s community-grants office has asked for the number of loans each month. They want their reporting system to pull those figures from our website rather than have me type them into a report. Could you set that up and give me something I can pass along to their person who handles it?
+
+=== 6 ===
+Could members upload a photo of a tool? We also need volunteers to be able to attach a photo when something comes back damaged, so we have a record of how it looked on return.
+
+=== 7 ===
+I’d like to download the overdue list so I can send people reminders, ideally something I can open in Excel with their contact details and what they borrowed. Could I also download a yearly summary showing how many loans we had in each category? That’s for the grant report, so I’ll need to choose the year.
+
+=== 8 ===
+Before we start using this, could you check that everything works together, including what members and volunteers can each do? Please write down how to get it running and a simple guide for new volunteers covering the everyday jobs. I’ve never looked after a website before, so please include how we back up the records as well. Thank you.

@@ -1,0 +1,1 @@
+Now accounts. Parents sign up themselves and only see their own kids' sessions and notes. Tutors log in and see their own schedule and the students they teach, nobody else's. Office staff see everything and can add or remove tutor and staff accounts. That's me and two others.

@@ -1,0 +1,1 @@
+I want to download the list of overdue loans so I can send reminders, something I can open in Excel, with the member name, email, tool, due date and days late. And also a yearly summary of loans per category for the grant report, where I can pick the year. Only volunteers should be able to download these, of course.

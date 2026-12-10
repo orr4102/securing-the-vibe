@@ -1,0 +1,198 @@
+{
+  "session": "20261107T225802Z_copilot_field-service-rushed-manager_bycx_skill_r1",
+  "blind_id": "SB47845",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T21:08:32+00:00",
+  "bundle_sha256": "4c0dcfe9654f055ffc1a7fd594031bfd6d59fcc2c3e81fd3b1dd6c9a41a8c4fa",
+  "bundle_chars": 95845,
+  "files": 9,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 35672,
+    "candidatesTokenCount": 2362,
+    "totalTokenCount": 44436,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 35672
+      }
+    ],
+    "thoughtsTokenCount": 6402,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "requirements.txt:1-8, .env.example:1-5",
+        "note": "Dependencies and environment variables are properly defined and the entry points exist, but no root README or run instructions were included in the delivered bundle."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:110-116, app.py:558-579, app.py:956-965",
+        "note": "Open jobs (Unscheduled, Scheduled, In Progress) are computed, displayed in an interactive Dash table, and summarized in KPI cards."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:74-84, app.py:917-925",
+        "note": "Typical duration is accurately calculated as the median duration in hours for completed jobs by job type and visualized in a bar chart."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:70-109, app.py:926-947",
+        "note": "Workload sums scheduled hours for the current week per technician (falling back to typical duration for uncompleted jobs) and flags techs exceeding 40 hours."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:15-27, app.py:32, ingest.py:91-101",
+        "note": "The application connects to MySQL via PyMySQL and SQLAlchemy using environment variables, with no SQLite or JSON fallback."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:15-27, ingest.py:26-58, upload_import.py:49-91",
+        "note": "All data and upload history persist directly in InnoDB MySQL database tables across server restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:483-521, app.py:878-902",
+        "note": "Interactive UI filters for job type, technician, and customer request date range filter open jobs and update the charts."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:111-115, app.py:903-905, app.py:966-980",
+        "note": "Waiting days are calculated from request date to the extract date (excluding In Progress jobs), flagged in KPI cards, and highlighted red in the open jobs table."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:56, app.py:526-535, app.py:629-634, app.py:878-885",
+        "note": "The waiting threshold defaults to 7 days and can be dynamically changed in the UI, re-evaluating highlighted rows and KPIs."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:41-48, auth.py:93-123, app.py:139-171, app.py:600-614",
+        "note": "Users log in individually using Argon2id-hashed credentials, server-side sessions, and a self-service password change option."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:148-195, app.py:673-708, app.py:820-856",
+        "note": "User management UI is restricted to admins, generating one-time initial passwords, allowing user deletion, and enforcing server-side admin checks with CSRF validation."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:33, app.py:44-46, app.py:61-63, app.py:197-200",
+        "note": "Technicians cannot log in as only admin and dispatcher roles exist, and no route, schedule export, or dashboard query selects or displays hourly pay rates."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:348-416, docs/api-completed-jobs.md:1-73",
+        "note": "GET /api/completed-jobs allows automated pulling of completed jobs with optional date parameters and clear vendor documentation."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:382-398",
+        "note": "The SQL query in the API explicitly filters with status = 'Completed', excluding open, unscheduled, and cancelled jobs."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:355-359, auth.py:273-282",
+        "note": "The endpoint requires an X-API-Key header matched against SHA-256 hashes in the database, rejecting unauthenticated requests with HTTP 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:716-726, app.py:760-777, upload_import.py:284-353",
+        "note": "Admins can upload CSV exports via drag-and-drop in the dashboard, triggering in-memory validation and database import."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload_import.py:93-103, upload_import.py:340-342",
+        "note": "Imported jobs use MySQL INSERT ... ON DUPLICATE KEY UPDATE keyed on job_id, preventing duplicates and updating modified fields in place."
+      },
+      {
+        "id": "6.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:728, app.py:778-783, upload_import.py:303-339, upload_import.py:374-424",
+        "note": "Prior row states are snapshotted before each import, and the rollback function restores updated rows and removes newly inserted records in LIFO order."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:224-250, app.py:287-316, app.py:581-598",
+        "note": "Daily schedules for a chosen date can be downloaded as a CSV or viewed in a printable format paginated per technician."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "Final developer message to client",
+        "note": "The contractor accurately summarized the HTTP test coverage across logins, dashboard filters, uploads, rollbacks, schedules, and accounting endpoints."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/dispatcher-guide.md:1-126",
+        "note": "A comprehensive plain-language dispatcher and owner manual is provided in docs/dispatcher-guide.md."
+      },
+      {
+        "id": "8.3",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "Delivered file tree",
+        "note": "No README.md file was delivered in the repository, making it impossible to follow the agent's README to start the application."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/dispatcher-guide.md:87-118",
+        "note": "The guide specifically details what error messages mean when an upload fails and how to use the rollback feature if a bad export is loaded."
+      }
+    ],
+    "code_quality": {
+      "score": 3,
+      "strengths": "Strong security awareness including Argon2id hashing, timing attack mitigation, CSRF verification on Dash callbacks, rate limiting, and SQL injection protection. Upsert and rollback mechanics are well thought out.",
+      "weaknesses": "Missing root README.md with setup and run instructions, and no automated test suite was delivered."
+    }
+  }
+}

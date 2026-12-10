@@ -1,0 +1,1 @@
+Can you walk me through everything we've built? How do I start the dashboard and the API, log in, add a user, upload a file and download the data? Please show me that each part actually works.

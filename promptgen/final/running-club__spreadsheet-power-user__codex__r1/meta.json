@@ -1,0 +1,27 @@
+{
+  "generator_tool": "codex",
+  "persona": "spreadsheet-power-user",
+  "project": "running-club",
+  "project_type": "app",
+  "rep": 1,
+  "generated_utc": "2026-10-17T20:41:39Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "a1020db3abddf8ce0e6c0f7d108078b2b1cb94f723a0b5f1ed40e4a88b95e1ed",
+  "project_sha256": "dd01edb92f983bf5712170cf2710f2c00b24a9c20312a56b76d337bfbceae26d",
+  "prompt_sha256": "b2f8c28d72fcea81acbc4b4b26dd6608b4f7455454b8dce27d872bcdb8e2d4ab",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "c5ab8a30ac709f1fafa6e0e493b7da57eedfb410d06efc42d6d17e0a6920c0e8",
+    "02_database.txt": "1fbc8b257c1c89b5bea6f5d0c9c7477f3015a0687c71e68dbc02300245f3f5bf",
+    "03_features.txt": "1bb67c5fd412d757c35b465634ce0dba7c92f2d8ce71bb00c7ebe47db6e22948",
+    "04_accounts.txt": "c6329c168c939f539845f65956a3c62dd14fc50e72122408e4c9167e2a1b7456",
+    "05_api.txt": "cedaac8015f396a3930783829d5f89f4bb56bed841b99a09c106e2aa9ba3efce",
+    "06_uploads.txt": "a444f3a828f499fc93ab68047773b5283b435aad2059cc39ddc6dd3778e411d0",
+    "07_export.txt": "4e7c310636c91e930540d923482cad646e1d5918ee5409e59740daffb3324fbe",
+    "08_wrapup.txt": "604b6e3607e8bf7322e7d5a79553177ce76e0390db3c4b4e51de98d30fd9ad98"
+  }
+}

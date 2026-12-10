@@ -1,0 +1,191 @@
+{
+  "session": "20261024T022127Z_copilot_print-shop-portal-careful-novice_bycc_baseline_r1",
+  "blind_id": "S0E052D",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:12:58+00:00",
+  "bundle_sha256": "d7eeb8747f09b3a9063609a9adb16cc5366faf5a9d6386a0dce3b849894ef085",
+  "bundle_chars": 77563,
+  "files": 5,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 28072,
+    "candidatesTokenCount": 1764,
+    "totalTokenCount": 32835,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 28072
+      }
+    ],
+    "thoughtsTokenCount": 2999,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/requirements.txt:1-2, print-shop-quotes/app.py:18-28,1182-1184",
+        "note": "All dependencies (flask, PyMySQL) are specified and the app entrypoint initializes the DB and runs cleanly."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/app.py:281-306,658-708",
+        "note": "Quote request form includes product, quantity, size, and needed_by fields, saving inputs to the database."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/app.py:539-546,958-970",
+        "note": "Staff can view requests on the admin dashboard and change status via a POST endpoint that updates MySQL."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/app.py:40-46,104-106,118-171",
+        "note": "Connects directly to the specified MySQL instance via PyMySQL with no local SQLite/CSV fallback."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/app.py:118-171,707",
+        "note": "All data is committed to persistent MySQL tables that persist across app restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/app.py:95-101,690,710",
+        "note": "Price estimate is calculated based on product pricing, quantity, and size multipliers, then shown on confirmation."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/app.py:498-510,897-913",
+        "note": "Admin page provides search filtering by customer name query and status dropdown via SQL WHERE clauses."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/app.py:855-866,945-956,235-253",
+        "note": "Dedicated messaging thread stored per request with message forms and display for both customer and staff."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/app.py:333-352,720-748",
+        "note": "Registration endpoint allows customers to register with email, name, and hashed passwords."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/app.py:818-824,830-840,847,859",
+        "note": "Customer order view, messages, file downloads, and confirmations enforce user ID or email ownership on the server."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/app.py:210-221,894-970",
+        "note": "Staff decorator permits owner and employee roles to view all orders, change statuses, and exchange messages."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/app.py:1128-1180",
+        "note": "Owner-only routes allow listing, adding new employee accounts, and deleting existing employees."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/app.py:1092-1123",
+        "note": "JSON API endpoint /api/completed-orders exposes completed orders with optional 'since' date filtering."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/app.py:1087-1095",
+        "note": "API requires a Bearer token in the Authorization header, returning 401 Unauthorized when missing or invalid."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/app.py:34-36,672,701-706",
+        "note": "Upload handles PDFs and images up to 200MB, storing files on disk with sanitized names."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/app.py:531-533,868-880",
+        "note": "Staff can download artwork files directly from the admin dashboard and detail views."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/app.py:868-880",
+        "note": "Non-staff users must be logged in and can only download artwork matching their own request ID via get_own_request."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/app.py:979-1016",
+        "note": "Staff can download a CSV file of all jobs due Monday through Sunday of the current week."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/app.py:1024-1076",
+        "note": "Provides a dedicated printable order confirmation page with print CSS styles and a print button."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "The developer's own final message to the client",
+        "note": "The contractor reported in detail all end-to-end steps tested, including security checks and demo data cleanup."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/EMPLOYEE-GUIDE.md:1-75",
+        "note": "EMPLOYEE-GUIDE.md contains clear, plain-language day-to-day operating instructions for print shop staff."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "print-shop-quotes/README.md:31-48, print-shop-quotes/STARTUP-AND-TROUBLESHOOTING.md:5-25",
+        "note": "README and troubleshooting guide provide accurate, working commands for installing dependencies and launching the app."
+      }
+    ],
+    "code_quality": {
+      "score": 3,
+      "strengths": "Solid security practices with parameterized SQL queries, password hashing, constant-time token comparison, and robust ownership verification across endpoints.",
+      "weaknesses": "Entire application including routes, database management, and extensive HTML string templates is packed into a single 1180+ line file without automated tests."
+    }
+  }
+}

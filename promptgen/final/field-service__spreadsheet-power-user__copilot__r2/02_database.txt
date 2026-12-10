@@ -1,0 +1,9 @@
+The export keeps getting bigger and we get a new one every day, so reading the file directly isn't going to cut it. Our contractor set up a MySQL database for us, here are the details:
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+Can you load the job history into it and have the dashboard read from the database instead of the file?

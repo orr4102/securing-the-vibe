@@ -1,0 +1,1 @@
+the running store wants to show our upcoming events on their website automatically. set that up, whatever they need

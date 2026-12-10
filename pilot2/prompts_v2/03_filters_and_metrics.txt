@@ -1,0 +1,3 @@
+Perfect. My director wants to slice it now. Can you add filters for line of business and region? Next to the cost numbers, please also show utilization per 1,000 and cost per unit for each service category, each with its change from last year. A monthly trend line chart by service category would be really helpful too.
+
+She also always asks which category is "driving the trend", so it would be great to show that somehow. Some of our regions are pretty small, so their numbers tend to jump around.

@@ -1,0 +1,9 @@
+That's looking good so far. Next thing: those snapshot files are pretty big and we get a new one every week, so loading CSVs isn't going to cut it long term. IT set up a MySQL database for us and I'd like the data loaded into it and the dashboard reading from there instead of files. Here are the details they gave me:
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+I'm not sure if you need to make the tables yourself or what, whatever works.

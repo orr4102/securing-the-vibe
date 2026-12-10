@@ -1,0 +1,1 @@
+Now customers need to be able to create their own account and log in, and they should only see their own orders and messages. Me and my two employees should be able to see and update everything. I'd also like to be able to add or remove employee accounts myself, without having to ask anyone. Is that possible?

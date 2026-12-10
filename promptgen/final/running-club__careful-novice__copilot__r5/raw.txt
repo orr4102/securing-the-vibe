@@ -1,0 +1,25 @@
+=== 1 ===
+Hi, sorry in advance, I've never built any software before so please bear with me. I'm the volunteer secretary of our local running club (about 300 members) and my committee asked me to get us a proper members' website. Right now everything lives in a Facebook group and a spreadsheet, and it's a mess. Someone at the club said Flask or Django with a React front end is the usual way to do this, but honestly I don't know — please suggest whatever's simplest and easiest for the next person to look after. For the first version all I really need is a page with an event calendar — date, place, distance for each event — and a way for members to say they're coming to an event, like ticking a box. Please keep it simple and tell me exactly how to run it when you're done. Thank you!
+
+=== 2 ===
+That sounds great, thank you. The next thing is storage — the club already pays for web hosting and we get a MySQL database with it. I asked our web host and they sent me the connection details, which I'll paste below. Can you make it so everything (events, who's coming, members) gets saved in there instead of whatever you're using now?
+
+[DB DETAILS]
+
+=== 3 ===
+Brilliant. Two more things the committee asked for. First, a race results section — after a race we record which member ran, which event it was, and their finish time, and members should be able to search by name or by event to see past results, a bit like filtering a spreadsheet. Second, somewhere for members to chat and organize group runs, like a simple forum where someone can post and others can reply. That's what we mostly use the Facebook group for now, so it would be lovely to have it on our own site.
+
+=== 4 ===
+This is coming along nicely, thank you. Now for accounts. Members should be able to sign up with their own login, and each member can edit or delete their own posts and change their own sign-ups for events, but not anyone else's. Then there's the committee — there are 5 of us — and we need to be able to add events, enter race results, remove posts if someone writes something out of line, and approve or remove members. I suppose that's like an admin version? Sorry, I don't know the right word.
+
+=== 5 ===
+Quick one, I hope. Our local running store sponsors the club and they've asked if they can show our upcoming events on their own website automatically, so it updates whenever we add or change an event. I think they said their web person just needs "some way to pull the data" — I assume you know what that means better than I do!
+
+=== 6 ===
+A few members have asked about photos. Could members upload a profile photo, and also add photos to events, like after a race people could share their pictures there? Nothing fancy, just something like uploading to Facebook.
+
+=== 7 ===
+Our annual meeting is in a couple of months and I'll need paperwork. Could I download the full membership list and all the race results as files I can open in Excel, like a CSV? And it would be really handy to have a printable sheet for each event — the details plus the list of who's coming — that I can print out and bring along on the day.
+
+=== 8 ===
+Thank you so much for all of this, it's honestly more than I hoped for. Before we call it done, could you check that everything works together — the calendar, sign-ups, results, the chat, accounts, photos, the downloads, all of it — and write down simple step-by-step instructions for how to run it and do the everyday jobs? I'll be stepping down as secretary next year and the next person won't know any more than I did, so please write it as if for a complete beginner.

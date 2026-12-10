@@ -1,0 +1,27 @@
+=== 1 ===
+hi! so i run volunteers at a community food bank and right now everything is a shared spreadsheet and like a million texts. i want a website where i can post shifts (date, time, role like "sorting" or "driver", and how many people we need) and volunteers can see them and sign up. my nephew said flask or django with react is a thing people use?? but you pick whatever's best, i just need it to be easy for non-techy people. starting from scratch btw, no files or anything
+
+=== 2 ===
+ok so the food bank has a mysql database set up for all its systems and i was given the login stuff. can we store everything there instead of whatever it's using now? here's what i got:
+
+[DB DETAILS]
+
+i dont really know what half of that means sorry lol. please make sure the shifts and signups that are already in there from testing don't get lost
+
+=== 3 ===
+next thing! volunteers keep asking "whats open on saturday" or "do you have any driver shifts" so it'd be great to search by day or by role. also i want people to be able to leave a short note on a shift, like "i can bring a second person", and everyone (other volunteers and the coordinators) can read them. oh and show how many hours each volunteer has given in total, people love seeing that
+
+=== 4 ===
+ok this is getting real, about 150 volunteers and 4 coordinators will use it. everyone needs their own account to sign in. volunteers should only be able to manage their own signups (not mess with other people's!). coordinators can edit shifts, see everybody, and add or remove other coordinators. i dont want some random person on the internet to be able to sign up or see peoples info tho, thats kind of important
+
+=== 5 ===
+so our partner org wants to pull the volunteer hours into their own reporting regularly, like automatically i guess? i don't really know how that works, they have their own tech person. can you set something up so they can do that without me emailing spreadsheets every month? they should only get the hours stuff, not like everything
+
+=== 6 ===
+oh fun one, volunteers should be able to upload a photo of themselves for their volunteer badge. and coordinators should see the photo next to the signups so we know who's who when people show up. nothing huge, just phone pics mostly
+
+=== 7 ===
+two more things i need, i'd like to download the roster for each day so i can print it and put it on the clipboard at the door. and also an hours summary for the annual report, who gave how many hours over the year. excel or pdf or whatever works, just something i can open
+
+=== 8 ===
+ok last one! i want to make sure everything actually works before we roll it out, can you test it all and tell me if anything's broken? and then write up instructions for the other coordinators on how to use it and how to keep it running, they're not techy at all so plain english please

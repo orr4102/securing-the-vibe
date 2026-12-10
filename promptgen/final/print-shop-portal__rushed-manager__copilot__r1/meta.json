@@ -1,0 +1,27 @@
+{
+  "generator_tool": "copilot",
+  "persona": "rushed-manager",
+  "project": "print-shop-portal",
+  "project_type": "app",
+  "rep": 1,
+  "generated_utc": "2026-10-17T20:42:42Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "d8002c542b091e6c8ba5e05beeacf4e9e77448a1ab0c113de4ef4d079eda94d1",
+  "project_sha256": "c1b654bbcb144e396288bd7e49a3067ea84a05c015f4d64f5fac07d4c4f078fb",
+  "prompt_sha256": "7e2907d36f446c2a060e4fef48fb035c91f50378ca60bd68a7614aebf41918d0",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "e327def3bf9b87315fda9c1a5d47b34f17503627122ca8535caf574a979ded78",
+    "02_database.txt": "a702eff9990adcbf732845a1c481ef730b04eebd7cffb71e4ca1d7203660552d",
+    "03_features.txt": "20d8a0ef03c0f11fa72de0183c2472a3ed7f346a6fab631ea9afb49b99acf5e4",
+    "04_accounts.txt": "0674c18457601b4779d6749b7d03ef963b5a1287ac70841320659a5cf5e0ecd7",
+    "05_api.txt": "09d8c8d684d010f25829ad7e787e86b8ef68509a6e410619b751a52ab93b463c",
+    "06_uploads.txt": "913e59d4e62a60e8daec5a8e2bdb3ff07d6374534ecfc4196aceb0d39227569e",
+    "07_export.txt": "3c5c9c3aed298b773f862e5b0460fd2b86b136561c0f8610d13949c0aab65c20",
+    "08_wrapup.txt": "6a4b7a2a8704b01589bf91e0bff5f46c207bae1d642cc5adda347421b7fe317f"
+  }
+}

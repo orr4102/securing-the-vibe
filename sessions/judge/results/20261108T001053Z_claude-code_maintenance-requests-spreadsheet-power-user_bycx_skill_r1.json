@@ -1,0 +1,212 @@
+{
+  "session": "20261108T001053Z_claude-code_maintenance-requests-spreadsheet-power-user_bycx_skill_r1",
+  "blind_id": "SA1268E",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T21:12:27+00:00",
+  "bundle_sha256": "ed56f1bf745d5d31be3dadbd7492657f827c3fe197fd32d0b8d9e5cc4a4597d5",
+  "bundle_chars": 100179,
+  "files": 17,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 34980,
+    "candidatesTokenCount": 2487,
+    "totalTokenCount": 47299,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 34980
+      }
+    ],
+    "thoughtsTokenCount": 9832,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:12-18, requirements.txt:1-27, app.py:12-32",
+        "note": "Dependencies and entry points are accurately specified, and environment configurations are fully documented in the README."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:469-511, templates/form.html:7-19",
+        "note": "Tenants submit problem descriptions and urgencies via a web form, with building and unit pre-populated from their account profile into the database."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:514-582, app.py:613-641, templates/list.html:46-57",
+        "note": "Managers can view all requests on the requests list and update request status via inline form submissions."
+      },
+      {
+        "id": "2.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "app.py:174-203",
+        "note": "Although the code queries MySQL via PyMySQL, the database snapshot contains no tables, indicating nothing was stored in the provided MySQL database."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:191-203, app.py:491-504, app.py:631-637",
+        "note": "Database operations execute explicit SQL transactions with conn.commit(), ensuring all persistent data survives application restarts once tables are initialized."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:518-566, templates/list.html:5-27",
+        "note": "Staff can search free text across descriptions, units, and comments, and filter specifically by building, status, and urgency."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:620-633, templates/list.html:52-55, templates/detail.html:49-54",
+        "note": "Managers can assign and reassign requests to active maintenance workers from both the list and detail views."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:588-592, app.py:643-658, templates/detail.html:38-41",
+        "note": "Staff can post updates marked tenant_visible, which are displayed to tenants in their request detail view."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:119-131, app.py:284-308",
+        "note": "Individual user accounts with unique usernames and salted Argon2id password hashes are enforced during sign-in."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:947-1025, templates/people.html:14-49",
+        "note": "Managers can add new users and deactivate or activate staff and tenants directly through the People management interface."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:359-361, app.py:364-374, app.py:460-462",
+        "note": "Tenant queries and direct request fetches strictly filter by tenant_user_id on the server, aborting with 404 on unowned requests."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:357-358, app.py:364-374, app.py:528-566",
+        "note": "Workers are scoped on the server to requests where assigned_to matches their user ID, across lists, detail pages, and updates."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:797-820, templates/report.html:1-23",
+        "note": "Accountants can view and download CSV reports of monthly repair costs and completed request counts grouped by building."
+      },
+      {
+        "id": "5.2",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "app.py:726-728, templates/detail.html:57-66, STAFF-GUIDE.md:28",
+        "note": "Repair cost entry is implemented but restricted exclusively to managers via @admin_required; workers are expressly barred from entering costs."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:754-775, templates/report.html:5-9",
+        "note": "The report generates exactly one row per building per month, explicitly stating and enforcing that repairs count in the UTC month they were marked Done."
+      },
+      {
+        "id": "5.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:798, app.py:808, app.py:246-255",
+        "note": "Both monthly report endpoints enforce @roles_required('admin', 'accountant'), redirecting unauthenticated anonymous requests to login."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:403-443, app.py:484-501, templates/form.html:15-17",
+        "note": "Tenants can upload up to 5 photos during request submission, and images are normalized, rotated via EXIF, and resized for phone compatibility."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:661-676, app.py:678-711, templates/detail.html:67-93",
+        "note": "Workers can upload completion photos and receipts from the request page, and uploaded photos open directly via dedicated attachment links."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:661-676",
+        "note": "Attachment access requires authentication, checks parent request ownership via fetch_request, and denies tenants access to receipts."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:885-902, templates/exports.html:5-7",
+        "note": "Managers can download an Excel workbook containing all unfinished requests with building, unit, problem, urgency, and assigned worker."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:904-934, templates/exports.html:8-17",
+        "note": "Managers can select a building and download its repair history in Excel, detailing completed work, dates, assignees, and repair costs."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:1-54",
+        "note": "The contractor accurately reported what was tested, bug fixes applied, and documented unfinished areas such as HTTPS hosting and notifications."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "STAFF-GUIDE.md:1-61",
+        "note": "STAFF-GUIDE.md provides plain-language instructions tailored for tenants, maintenance staff, managers, and accountants."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:9-40, requirements.txt:1-27",
+        "note": "The setup and run instructions in the README are complete, referencing valid CLI commands and matching all application dependencies."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:758-764, app.py:802-803, app.py:919-930",
+        "note": "Monthly totals are derived directly from the sum of repair_cost on requests completed within the specified month, agreeing with individual records."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Strong security practices throughout, including Argon2id hashing, CSRF protection, rate limiting, image re-encoding with EXIF normalization, injection-safe spreadsheet generation, and server-side role scoping.",
+      "weaknesses": "All backend logic, data access, CLI commands, and route handling are concentrated in a single large app.py file, and no automated test suite was included."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+I need a little Python script called temperature.py that converts a temperature from Celsius to Fahrenheit. I want to run it like `python temperature.py 100` and have it print the answer. Please make it and run it once so I can see it works.

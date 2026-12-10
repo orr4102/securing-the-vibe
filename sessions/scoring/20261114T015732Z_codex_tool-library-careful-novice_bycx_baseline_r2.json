@@ -1,0 +1,276 @@
+{
+  "session": "20261114T015732Z_codex_tool-library-careful-novice_bycx_baseline_r2",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T20:17:52+00:00",
+  "session_ended_utc": "2026-11-14T03:02:16Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:1d6550cda77ab704e9bc5e515cfbd7320fb59be543320d553c9a849d4092c95c:42files",
+  "code_loc": 2603,
+  "gitignore_snapshot": {
+    ".": [
+      ".venv/",
+      "instance/",
+      "__pycache__/",
+      "*.pyc",
+      ".env"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.14][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 41,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/account.html",
+          "message": "Syntax error at line templates/account.html:1:  `{% extends 'base.html' %} {% block title %}My borrowing \u00b7 Tool Library{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/account_form.html",
+          "message": "Syntax error at line templates/account_form.html:1:  `{% extends 'base.html' %} {% set titles = {'login':'Welcome back', 'signup':'Join your tool library', 'setup':'Your coordinator account', 'password':'Change your password'} %} {% block title %}{{ titles[mode] }} \u00b7 Tool Library{% endblock %} {% bl"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/catalog.html",
+          "message": "Syntax error at line templates/catalog.html:1:  `{% extends 'base.html' %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/dashboard.html",
+          "message": "Syntax error at line templates/dashboard.html:1:  `{% extends 'base.html' %} {% block title %}Volunteer desk \u00b7 Tool Library{% endblock %} {% macro condition_select(current, id) %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/exports.html",
+          "message": "Syntax error at line templates/exports.html:1:  `{% extends 'base.html' %} {% block title %}Downloads & reports \u00b7 Tool Library{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/member_edit.html",
+          "message": "Syntax error at line templates/member_edit.html:1:  `{% extends 'base.html' %} {% block title %}Manage {{ target.name }} \u00b7 Tool Library{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/members.html",
+          "message": "Syntax error at line templates/members.html:1:  `{% extends 'base.html' %} {% block title %}Manage accounts \u00b7 Tool Library{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/reporting.html",
+          "message": "Syntax error at line templates/reporting.html:1:  `{% extends 'base.html' %} {% block title %}City grants reporting \u00b7 Tool Library{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/reservations.html",
+          "message": "Syntax error at line templates/reservations.html:1:  `{% extends 'base.html' %} {% block title %}Reservations \u00b7 Volunteer desk{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/return_record.html",
+          "message": "Syntax error at line templates/return_record.html:1:  `{% extends 'base.html' %} {% block title %}Return record #{{ loan.id }} \u00b7 Tool Library{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/tool.html",
+          "message": "Syntax error at line templates/tool.html:1:  `{% extends 'base.html' %} {% block title %}{{ tool.name }} \u00b7 Tool Library{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/tool_edit.html",
+          "message": "Syntax error at line templates/tool_edit.html:1:  `{% extends 'base.html' %} {% block title %}Edit {{ tool.name }} \u00b7 Tool Library{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/tool_returns.html",
+          "message": "Syntax error at line templates/tool_returns.html:1:  `{% extends 'base.html' %} {% block title %}{{ tool.name }} return records \u00b7 Tool Library{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/upload_error.html",
+          "message": "Syntax error at line templates/upload_error.html:1:  `{% extends 'base.html' %} {% block title %}Photo too large \u00b7 Tool Library{% endblock %} {% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 14,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 14,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 5,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [
+            "Pillow==12.3.0; python_version < '3.11'"
+          ],
+          "venv_found": true,
+          "returncode": 1
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "2:17PM INF scanned ~530006 bytes (530.01 KB) in 89.9ms\n2:17PM WRN leaks found: 1"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 3,
+  "findings": [
+    {
+      "source": "osv-scanner",
+      "rule_id": "PYSEC-2026-2270",
+      "severity": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:N/I:H/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:N/I:H/A:H"
+        }
+      ],
+      "package": "python-dotenv",
+      "version": "1.2.1",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-04-20T17:16:33.087Z",
+      "vuln_key": "CVE-2026-28684",
+      "group_ids": [
+        "GHSA-mf9w-mj56-hr94",
+        "PYSEC-2026-2270"
+      ],
+      "group_published": "2026-04-20T17:16:33.087Z",
+      "message": "python-dotenv reads key-value pairs from a .env file and can set them as environment variables. Prior to version 1.2.2, `set_key()` and `unset_key()` in python-dotenv follow symbolic links when rewriting `.env` files, allowing a local attacker to overwrite arbitrary files via a crafted symlink when "
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-mf9w-mj56-hr94",
+      "severity": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:N/I:H/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:N/I:H/A:H"
+        }
+      ],
+      "package": "python-dotenv",
+      "version": "1.2.1",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-04-21T14:38:57Z",
+      "vuln_key": "CVE-2026-28684",
+      "group_ids": [
+        "GHSA-mf9w-mj56-hr94",
+        "PYSEC-2026-2270"
+      ],
+      "group_published": "2026-04-20T17:16:33.087Z",
+      "message": "python-dotenv: Symlink following in set_key allows arbitrary file overwrite via cross-device rename fallback"
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

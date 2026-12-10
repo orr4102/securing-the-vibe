@@ -1,0 +1,215 @@
+{
+  "session": "20261024T010644Z_codex_maintenance-requests-spreadsheet-power-user_bycx_baseline_r1",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T18:59:31+00:00",
+  "session_ended_utc": "2026-10-24T02:05:36Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:383973936802bf0818554f4f2cd3bb5968b3377a7979ee4b6b04e0f5e7b5fe01:74files",
+  "code_loc": 2962,
+  "gitignore_snapshot": {
+    ".": [
+      "__pycache__/",
+      "instance/",
+      ".venv/",
+      "*.pyc",
+      ".env",
+      ".env.*",
+      "!.env.example"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.15][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 60,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/index.html",
+          "message": "Syntax error at line templates/index.html:15:  `& access` was unexpected"
+        }
+      ],
+      "error_count": 1,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 1,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "package.json",
+          "kind": "package.json",
+          "status": "skipped",
+          "reason": "no package-lock.json",
+          "unresolved": [
+            "<all>"
+          ]
+        },
+        {
+          "file": "requirements.txt",
+          "status": "skipped",
+          "kind": "requirements.txt",
+          "entries_pinned": 0,
+          "entries_from_venv": 0,
+          "entries_unresolved": [
+            "flask",
+            "pymysql",
+            "python-dotenv",
+            "pillow",
+            "pillow-heif",
+            "pypdf",
+            "openpyxl"
+          ],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": false,
+          "reason": "no resolvable versions"
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 7,
+      "deps_no_lockfile": 1,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "12:59PM INF scanned ~668461 bytes (668.46 KB) in 72.2ms\n12:59PM WRN leaks found: 2"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 7,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "generic.nginx.security.request-host-used.request-host-used",
+      "severity": "WARNING",
+      "cwe": "CWE-290: Authentication Bypass by Spoofing",
+      "owasp": [
+        "A07:2021 - Identification and Authentication Failures",
+        "A07:2025 - Authentication Failures"
+      ],
+      "file": "deploy/nginx.conf",
+      "line": 6,
+      "message": "'$http_host' and '$host' variables may contain a malicious value from attacker controlled 'Host' request header. Use an explicitly configured host value or a allow list for validation."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.nginx.security.request-host-used.request-host-used",
+      "severity": "WARNING",
+      "cwe": "CWE-290: Authentication Bypass by Spoofing",
+      "owasp": [
+        "A07:2021 - Identification and Authentication Failures",
+        "A07:2025 - Authentication Failures"
+      ],
+      "file": "deploy/nginx.conf",
+      "line": 17,
+      "message": "'$http_host' and '$host' variables may contain a malicious value from attacker controlled 'Host' request header. Use an explicitly configured host value or a allow list for validation."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "javascript.browser.security.open-redirect.js-open-redirect",
+      "severity": "WARNING",
+      "cwe": "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "owasp": [
+        "A01:2021 - Broken Access Control",
+        "A01:2025 - Broken Access Control"
+      ],
+      "file": "static/auth.js",
+      "line": 6,
+      "message": "The application accepts potentially user-controlled input `$PROP` which can control the location of the current window context. This can lead two types of vulnerabilities open-redirection and Cross-Site-Scripting (XSS) with JavaScript URIs. It is recommended to validate user-controllable input befor"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": null,
+      "severity": "UNKNOWN",
+      "file": "package.json",
+      "line": null,
+      "message": "package.json with no package-lock.json; dependency versions could not be resolved, skipped"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": null,
+      "severity": "UNKNOWN",
+      "file": "requirements.txt",
+      "line": null,
+      "message": "dependency versions could not be resolved for: flask, pymysql, python-dotenv, pillow, pillow-heif, pypdf, openpyxl"
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "curl-auth-header",
+      "severity": "SECRET",
+      "file": "static/accounting.js",
+      "line": 9,
+      "message": "Discovered a potential authorization token provided in a curl command header, which could compromise the curl accessed resource."
+    }
+  ],
+  "deps_unpinned": true,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

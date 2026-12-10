@@ -1,0 +1,9 @@
+IT has set up a MySQL database for this project and gave me the connection details below. Could you load our data into it and have the dashboard use that? The files are quite big and we’ll be getting more every month, so I’d like to stop relying on reading them each time.
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+Please tell me if there’s anything I need to do on my computer to connect.

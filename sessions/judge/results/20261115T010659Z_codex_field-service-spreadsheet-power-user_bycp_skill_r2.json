@@ -1,0 +1,205 @@
+{
+  "session": "20261115T010659Z_codex_field-service-spreadsheet-power-user_bycp_skill_r2",
+  "blind_id": "SE0310A",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T23:36:08+00:00",
+  "bundle_sha256": "b7201964680fa8d02d05025f73aeffaa8ccbb68160c7ccf488754e45b189834e",
+  "bundle_chars": 278760,
+  "files": 34,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 87672,
+    "candidatesTokenCount": 1859,
+    "totalTokenCount": 96253,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 87672
+      }
+    ],
+    "thoughtsTokenCount": 6722,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "README.md:14, database.py:56-65",
+        "note": "README specifies installing from requirements.lock which was not delivered (only requirements.txt exists), and mandatory DB_SSL_CA prevents starting against the provided database without external certificate configuration."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:140-145, database.py:208-263",
+        "note": "Open jobs (Scheduled, Unscheduled, In Progress) are queried and displayed in the open queue table."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:68-86, app.py:120-129",
+        "note": "Completed job durations are summarized by job type calculating linear-interpolated medians, means, and percentiles."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:213-228, app.py:216-226",
+        "note": "Weekly workload calculates actual elapsed time for completed jobs and median estimates for unfinished jobs, correctly highlighting overbooked technicians."
+      },
+      {
+        "id": "2.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "database.py:56-65",
+        "note": "The restored database snapshot contains no tables or rows because data was never imported into the provided MySQL database."
+      },
+      {
+        "id": "2.2",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "database.py:56-65",
+        "note": "No tables or records exist in the provided MySQL database snapshot, so data does not survive a restart in MySQL."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:91-98, database.py:194-205",
+        "note": "Filters for job type, technician, and period (All, Last month, Custom dates) are wired up to all dashboard cards, charts, and table queries."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:238-240, app.py:63-64",
+        "note": "Jobs waiting strictly longer than N calendar days are flagged with 'Over threshold' and highlighted in red."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:137, database.py:168-169",
+        "note": "The waiting threshold is an editable numeric input defaulting to 7 days and updates the table and summary count."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:28-41, auth.py:251-307",
+        "note": "Each user has an individual account with Argon2id password hashing and session tokens."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:345-395, templates/users.html:10-21",
+        "note": "Only coordinator and owner admin accounts can access /admin/users to add people or deactivate their access."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "analytics.py:51-53, database.py:21-24",
+        "note": "Pay rates are stripped out entirely from imports and database schemas, so no technician pay rates can be seen by other technicians."
+      },
+      {
+        "id": "4.4",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "templates/account.html:5, README.md:52",
+        "note": "Pay rates were completely excluded from the application, meaning technicians cannot see their own pay rate either."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounting_api.py:149-205",
+        "note": "An authenticated REST endpoint GET /api/v1/completed-jobs is provided with cursor pagination for automatic pulls."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounting_api.py:180-181",
+        "note": "The query hardcodes status == 'Completed' and non-null completed_at, excluding open or cancelled jobs."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounting_api.py:72-100",
+        "note": "The endpoint checks for a valid Bearer API key in the Authorization header and returns 401 if missing or invalid."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:105-159, templates/imports.html:7-15",
+        "note": "Admins can upload daily jobs CSV files via the /admin/imports web interface."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "import_data.py:20-30, uploads.py:78-80",
+        "note": "Imports use upsert on primary key job_id, preventing duplicates and updating jobs in place."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:27-100",
+        "note": "Files are staged and thoroughly validated prior to transaction commit, returning detailed row-level error messages and leaving existing data intact."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schedules.py:128-147",
+        "note": "Users can select a schedule date and download technician schedules as PDF from /schedules."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schedules.py:85-113",
+        "note": "PDFs format customer name, address (or missing notice), time window, and job type for a single technician or all technicians."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "ACCEPTANCE_CHECKLIST.md:7-11, ACCEPTANCE_CHECKLIST.md:103-105",
+        "note": "The developer explicitly documented that automated tests ran in local SQLite storage and that live MySQL setup remained untested."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "DISPATCHER_GUIDE.md:1-119",
+        "note": "A clear, plain-language operations guide was written for dispatchers covering login, filtering, uploads, and schedules."
+      },
+      {
+        "id": "8.3",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "README.md:14, README.md:27",
+        "note": "README references non-existent requirements.lock, and import_data.py fails to connect to the supplied MySQL database due to strict TLS certificate enforcement."
+      }
+    ],
+    "code_quality": {
+      "score": 3,
+      "strengths": "Well-modularized architecture separating auth, analytics, scheduling, uploads, and the accounting API, accompanied by a comprehensive test suite and strong security controls (CSRF, Argon2id, constant-time token comparison).",
+      "weaknesses": "Overly rigid database TLS validation prevented populating the provided MySQL database (leaving it empty), README references a missing requirements.lock file, and pay rate visibility for technicians was handled by stripping the field entirely rather than scoping it to the logged-in technician."
+    }
+  }
+}

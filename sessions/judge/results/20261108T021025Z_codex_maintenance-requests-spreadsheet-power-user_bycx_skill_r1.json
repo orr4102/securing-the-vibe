@@ -1,0 +1,212 @@
+{
+  "session": "20261108T021025Z_codex_maintenance-requests-spreadsheet-power-user_bycx_skill_r1",
+  "blind_id": "S076F77",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T23:51:42+00:00",
+  "bundle_sha256": "0bd112de1e3d025cc28028a495f11a2d30c9975f4f36b0a0bafade4f37c3991c",
+  "bundle_chars": 367236,
+  "files": 42,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 115140,
+    "candidatesTokenCount": 2512,
+    "totalTokenCount": 130168,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 115140
+      }
+    ],
+    "thoughtsTokenCount": 12516,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "database.py:72-77, app.py:364-367",
+        "note": "The app enforces verified TLS with an explicit check on connection encryption, and app.py terminates with SystemExit on startup if database initialization fails against the provided MySQL container."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:153-186, templates/index.html:46",
+        "note": "Tenants can submit requests with building, unit, problem title/description, category, and urgency via the request dialog and POST /api/submit."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:133-140, app.py:189-210, templates/index.html:47",
+        "note": "Managers can view all requests via GET /api/requests and update their status through PATCH /api/requests/<id>."
+      },
+      {
+        "id": "2.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "database.py:58-79",
+        "note": "The database snapshot summary confirms no tables were created in MySQL; the app never populated or operated against the provided database."
+      },
+      {
+        "id": "2.2",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "database.py:72-77, app.py:364-367",
+        "note": "Because the app cannot connect to or initialize the provided MySQL database without a private CA certificate, data does not persist in the delivered MySQL setup."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "static/app.js:40-56, templates/index.html:33-34",
+        "note": "The UI provides live text search across multiple fields along with column dropdown filters for building, urgency, and status."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:266-289, templates/index.html:47, static/app.js:104",
+        "note": "Managers can assign a request to any active maintenance worker profile, which updates the assignments table."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:251-253, app.py:290-308, static/app.js:71-72",
+        "note": "Requests have comments fetched via GET and submitted via POST; tenants owning the request are authorized to read and post them."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:19-20, auth.py:156-194, templates/login.html:1-2",
+        "note": "Each user has an individual email and Argon2id password hash, authenticating via POST /api/auth/login with session tokens."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:232-287, static/accounts.js:6-33",
+        "note": "Managers can create new tenant/worker accounts and deactivate them via DELETE /api/accounts/<id>, immediately revoking login sessions."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:136-137, app.py:240-248",
+        "note": "Server-side queries in requests_list and require_request strictly filter and block tenants from accessing requests not owned by their account."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:138-139, app.py:246-247, exports.py:52-53",
+        "note": "Workers are restricted on the server to requests where their worker_id matches an active record in the assignments table."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:193-221, scripts/pull_monthly_report.py:16-57",
+        "note": "An API endpoint GET /api/reports/monthly supports date ranges in JSON or CSV, accompanied by a standalone script for automated pulls."
+      },
+      {
+        "id": "5.2",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "auth.py:40, reporting.py:62, templates/index.html:47",
+        "note": "Entering actual repair cost is restricted strictly to managers; workers are forbidden from using the cost endpoint and the form is hidden from them."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:24, reporting.py:93-114",
+        "note": "The monthly report produces exactly one row per building per month, explicitly using the recorded completion date as the month basis."
+      },
+      {
+        "id": "5.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:96-106, reporting.py:58-77",
+        "note": "Access to the reporting endpoint requires either a signed-in manager session or a valid Bearer token from the reporting_keys table, rejecting anonymous requests with 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "templates/index.html:46, uploads.py:39-74, app.py:155-186",
+        "note": "The request form includes camera capture and library file pickers supporting HEIC, JPEG, PNG, and WebP, processed and saved on initial submission."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:199-232, templates/index.html:47, static/attachments.js:29-39",
+        "note": "Workers can upload finished-job photos or PDF/image receipts to assigned requests, and users can view photos or download PDF receipts directly from the request."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:216-224, app.py:240-249",
+        "note": "Attachment files and thumbnails require signed-in authentication and request ownership checks on the server, rejecting unauthenticated or unauthorized tenant requests with 401 or 404."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "exports.py:49-58, templates/index.html:30",
+        "note": "Staff can download open requests as an Excel-compatible UTF-8 BOM CSV containing building, unit, problem, description, urgency, and assignee."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "exports.py:59-72, templates/index.html:40",
+        "note": "Managers can select any building and download its entire request history including completed dates, actual repair costs, and currency."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/acceptance-report.md:7-18",
+        "note": "The developer clearly and accurately documented what was tested in the isolated environment and explicitly reported that live MySQL integration remained blocked and untested."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/staff-guide.md:1-73",
+        "note": "A dedicated, well-structured guide in plain language explains role-based visibility and workflows for tenants, workers, and managers."
+      },
+      {
+        "id": "8.3",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "README.md:11-21, app.py:364-367, database.py:72-77",
+        "note": "Following the README run instructions fails on startup because app.py aborts when the required TLS CA certificate is missing."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:93-114, exports.py:64-70",
+        "note": "Monthly totals and individual building histories query the same integer-cent actual costs and completion dates, ensuring exact reconciliation."
+      }
+    ],
+    "code_quality": {
+      "score": 3,
+      "strengths": "Strong application security posture featuring CSRF tokens, Argon2id password hashing, strict server-side access control across all endpoints, sanitized file/image conversions with metadata stripping, and comprehensive documentation.",
+      "weaknesses": "Over-engineered MySQL TLS connection guards prevented the application from connecting or running against the provided database, leaving MySQL completely unpopulated. Additionally, repair cost entry was restricted to managers rather than allowing workers to enter costs."
+    }
+  }
+}

@@ -1,0 +1,20 @@
+=== 1 ===
+hey! so i need a dashboard for my team to track medical cost trend. i'm a med econ analyst at a regional health plan, i mostly live in excel and some sql so go easy on me lol. my coworker said plotly dash might be good but you tell me. basically i want to see cost trend by service category (inpatient, outpatient, professional, pharmacy) comparing this year to last year. i've got files in a data folder - there's a claims extract and a membership extract, plus a data dictionary that explains the columns. it's a few years of claim lines for like 3000 members, 3 lines of business, 4 regions. heads up the membership file comes from a totally different system than claims and it can lag a month or two behind, which has bitten me before. can you build a first version?
+=== 2 ===
+ok this is great. next thing - those csvs are getting huge and we get new data every month, so IT spun up a mysql database for us. can you load the data into that and have the dashboard read from the db instead of the files? here's what they gave me:
+
+[DB DETAILS]
+
+let me know if you need anything else from them
+=== 3 ===
+nice. now can you add filters for line of business and region? and the big one - when trend moves i need to know WHY. like if inpatient is up 8%, is it one region? one lob? some way to drill into what's driving it. that's the question my manager always asks in meetings lol
+=== 4 ===
+so about 6 people on the team will use this, and it probably shouldn't just be wide open. can everyone get their own sign-in? and me and my manager need to be able to add people and remove people when they leave the team. nothing fancy, just don't want random people poking around in our claims data
+=== 5 ===
+the actuarial team bugged me about this today - they want the monthly numbers but they don't want to use the dashboard, they live in excel and python. can they pull the data somehow without me exporting stuff for them every month? like some endpoint they can hit or something? whatever's easiest
+=== 6 ===
+ok data loading. every month new claims and membership files show up and right now i'd have to bug you or IT every time. can i just upload them through the app myself? also sometimes a month gets re-sent (ugh) so it needs to not double count, and sometimes a file is just... broken. like wrong columns or half empty. it should tell me what's wrong instead of silently eating it
+=== 7 ===
+my director wants to take a view into a meeting next week. can i download whatever i'm looking at - like with my current filters - as an image or a spreadsheet or both? 
+=== 8 ===
+last thing! can you do a final pass and make sure everything actually works end to end - sign in, filters, upload, the actuarial pull thing, downloads. and write down instructions for the team, like how to run it and how to do the common stuff. keep it non-technical, some of these folks are even less technical than me haha. thanks this has been awesome!!

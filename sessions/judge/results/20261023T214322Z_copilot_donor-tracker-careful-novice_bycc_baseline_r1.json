@@ -1,0 +1,191 @@
+{
+  "session": "20261023T214322Z_copilot_donor-tracker-careful-novice_bycc_baseline_r1",
+  "blind_id": "S3FAE71",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T19:58:23+00:00",
+  "bundle_sha256": "462c87f98d1b153116f5cd4f1c42f0404ea04f4063ca3b67e933ca0450c70045",
+  "bundle_chars": 73935,
+  "files": 8,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 25962,
+    "candidatesTokenCount": 2173,
+    "totalTokenCount": 36262,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 25962
+      }
+    ],
+    "thoughtsTokenCount": 8127,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:66-85, app.py:557-558, requirements.txt:1-7",
+        "note": "All dependencies are listed in requirements.txt, db_config loads configuration properly, and the app entry point starts as documented."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:63-79, app.py:218, app.py:344-360",
+        "note": "Quarterly donations broken down by campaign are displayed in a stacked bar chart with interactive filtering."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:64-68, app.py:405-412, app.py:537-549",
+        "note": "Donation amounts are accurately summed across quarters, campaigns, and years in the charts, export, and API."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:81-111, app.py:219, app.py:415-424",
+        "note": "Repeat-giving rate is computed for each first-time donor year cohort by checking whether they gave again in the subsequent year."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db_config.py:23-31, load_data.py:19-54, app.py:37-46",
+        "note": "Data is migrated to and queried directly from the MySQL database with no SQLite or JSON/CSV fallback."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:34-48, uploads.py:227-231",
+        "note": "All data, user accounts, and uploaded gifts are committed to MySQL and reloaded from the database on restart."
+      },
+      {
+        "id": "3.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "app.py:53-60, app.py:352-360",
+        "note": "filter_data filters donors by donor_type but fails to filter donations by the filtered donor IDs, so donor type changes do not update headline stats or campaign charts."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:114-139, app.py:248-267, app.py:362-376",
+        "note": "Identifies donors who gave in year-1 but not in year, displays their gift counts and totals sorted largest first, and supports CSV download."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:58-69, auth.py:80-94, auth.py:194-210",
+        "note": "Individual user accounts with hashed passwords (scrypt) are stored in MySQL and authenticated via Flask-Login."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:80-109, auth.py:218-242",
+        "note": "Admins can add users and remove non-admin or other admin users through the /admin UI without code changes."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:172-193",
+        "note": "Server before_request hooks redirect unauthenticated GET requests to /login and abort unauthenticated POST callback requests with 403."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:530-555",
+        "note": "An endpoint at /api/campaign-totals delivers a downloadable CSV suitable for Excel or Google Sheets web queries."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:537-549",
+        "note": "The API query groups by campaign, year, and month, exposing only campaign names, counts, and amounts without donor details."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:532-535",
+        "note": "The endpoint checks for a matching API_TOKEN query parameter with secrets.compare_digest and returns 403 on missing or invalid keys."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:289-301, app.py:497-521, uploads.py:64-237",
+        "note": "Admin users can upload monthly gift CSV files through a dcc.Upload dropzone on the dashboard."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:28-39, uploads.py:207-231",
+        "note": "Gifts with existing gift IDs are updated via ON DUPLICATE KEY UPDATE, and identical records are skipped as unchanged to prevent duplicate counts."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:124-162, app.py:447-495",
+        "note": "Invalid records with bad amounts, invalid or future dates, or missing keys are rejected with line-specific error notes and excluded from loading."
+      },
+      {
+        "id": "7.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "app.py:386-427, app.py:53-60",
+        "note": "The board summary CSV export downloads properly, but because donations are not filtered by donor type in filter_data, donor type filters do not affect the exported figures."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1-558, auth.py:1-373, uploads.py:1-237",
+        "note": "The agent conducted thorough verification across authentication, uploads, exports, and the API, reporting details in turn 8."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "TEAM-GUIDE.md:1-114",
+        "note": "TEAM-GUIDE.md provides comprehensive, plain-language operational guidance written specifically for non-technical team members."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:66-85",
+        "note": "The README contains explicit, functional setup commands for dependency installation, database migration, and app startup."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "TEAM-GUIDE.md:54-74, README.md:30-36",
+        "note": "Both TEAM-GUIDE.md and README.md include step-by-step instructions on navigating to /admin to add and remove users."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Modular organization separating authentication, database configuration, data processing, and upload validation; robust upload validation with line-level diagnostics; solid security practices including timing-safe token checks, password hashing, and server-side route guards.",
+      "weaknesses": "Filter logic in filter_data misses filtering donations by donor type when donor_type filter is changed, and there is no automated unit/integration test suite included."
+    }
+  }
+}

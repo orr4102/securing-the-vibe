@@ -1,0 +1,137 @@
+{
+  "session": "20261109T012747Z_codex_donor-tracker-chatty-enthusiast_bycx_skill_r1",
+  "linted_at": "2026-11-27T20:02:05+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 20,
+  "py_loc": 2821,
+  "js_files": 1,
+  "js_loc": 18,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "ok",
+      "returncode": 0
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "auth.py",
+      "line": 15,
+      "message": "`install_auth` is too complex (52 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "auth.py",
+      "line": 49,
+      "message": "`require_access` is too complex (18 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "board_report.py",
+      "line": 12,
+      "message": "`reportlab.platypus.Spacer` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "database.py",
+      "line": 4,
+      "message": "`datetime.date` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "import_data.py",
+      "line": 8,
+      "message": "`sqlalchemy.exists` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "spreadsheet_api.py",
+      "line": 82,
+      "message": "`install_spreadsheet_routes` is too complex (16 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B017",
+      "family": "bugbear",
+      "file": "tests/test_database.py",
+      "line": 105,
+      "message": "Do not assert blind exception: `Exception`"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "tests/test_uploads.py",
+      "line": 135,
+      "message": "Local variable `temporary` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "uploads.py",
+      "line": 46,
+      "message": "`read_csv_upload` is too complex (31 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "uploads.py",
+      "line": 139,
+      "message": "`stage` is too complex (20 > 15)"
+    }
+  ]
+}

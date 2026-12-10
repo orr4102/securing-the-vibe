@@ -1,0 +1,184 @@
+{
+  "session": "20261109T185653Z_codex_volunteer-shifts-chatty-enthusiast_bycc_skill_r1",
+  "blind_id": "S75D37C",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T21:57:13+00:00",
+  "bundle_sha256": "5861f63fcb948bcc57c651f9cbb73046360b5a7624684d32b4f70cbd6de943be",
+  "bundle_chars": 339596,
+  "files": 82,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 105375,
+    "candidatesTokenCount": 1857,
+    "totalTokenCount": 111194,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 105375
+      }
+    ],
+    "thoughtsTokenCount": 3962,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:17-24, requirements.txt:1-11, manage.py:1-6",
+        "note": "Dependencies and run instructions match the delivered codebase, which starts with standard Django commands and default local SQLite settings."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/views.py:134-142, shifts/forms.py:23-35, shifts/models.py:8-23",
+        "note": "Coordinators can create shifts with role, date, start/end time, capacity, and details via ShiftForm and the create_shift view."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/views.py:37-55, shifts/views.py:100-114, templates/board.html:1-9",
+        "note": "Upcoming shifts are displayed on the public board, and signed-in volunteers can join through atomic capacity-checked signups."
+      },
+      {
+        "id": "2.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "foodbank/settings.py:54-57, .env.example:9, README.md:113-116",
+        "note": "Data is not stored in MySQL; the app defaults to SQLite and the MySQL database dump is completely empty."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/settings.py:53, README.md:26",
+        "note": "Data persists to SQLite disk storage at db.sqlite3 across server restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/views.py:39-45, templates/board.html:6",
+        "note": "The board view supports filtering shifts by day of the week, role, search query, and open capacity."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/models.py:36-43, shifts/views.py:67-97, templates/detail.html:3-13",
+        "note": "Volunteers and coordinators can view and add shared shift notes, which are displayed on the shift detail page."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/services.py:26-45, shifts/views.py:57-61, shifts/views.py:127-133",
+        "note": "Hours are calculated from scheduled durations of ended shifts and displayed on both the volunteer's 'My shifts' page and coordinator desks."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/views.py:240-256, shifts/forms.py:16-21, templates/registration/login.html:1",
+        "note": "Volunteers register individual accounts hashed with Argon2id and log in via separate credentials."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/views.py:100-124, shifts/test_permissions.py:41-55",
+        "note": "The join and cancel endpoints operate strictly on request.user, preventing users from altering other volunteers' signups."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/views.py:144-219, shifts/permissions.py:7-14",
+        "note": "Staff-protected routes allow editing shifts, searching all users in a paginated directory, and granting or revoking coordinator access."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/urls.py:16, shifts/reporting.py:50-83",
+        "note": "A dedicated GET /api/v1/volunteer-hours/ endpoint provides automated partner pulls by date range or all-time."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/reporting.py:70-82, docs/partner-hours-api.md:32-55",
+        "note": "The reporting feed returns only opaque UUIDs and scheduled second/hour totals, omitting names, emails, and shift details."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/reporting.py:34-48, shifts/reporting.py:53-56",
+        "note": "Requests require a Bearer token matching a stored SHA-256 hash; unauthorized and anonymous calls return 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/photos.py:21-80, shifts/models.py:70-73, templates/badge.html:1",
+        "note": "Volunteers can upload badge photos, which are validated, resized to 512x512 JPEG with metadata stripped, and saved to BadgePhoto."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/photos.py:92-101, templates/coordinator.html:1",
+        "note": "The coordinator shift view displays badge photos beside volunteer signups via the staff-accessible badge_image route."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/exports.py:58-84, templates/print_roster.html:1, static/print.css:1-2",
+        "note": "Coordinators can generate a date-scoped printable daily roster with signature boxes or download an Excel-friendly CSV."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/exports.py:86-109, templates/print_hours.html:1",
+        "note": "Annual hours reports are exportable to CSV and printable HTML with individual contributor breakdowns and organization totals."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/test-report.md:1-113, docs/technical-handover.md:1-74",
+        "note": "The contractor accurately reported results from 64 unit tests and browser tests, explicitly disclosing unverified areas like production MySQL and public HTTPS."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/coordinator-guide.md:1-116, docs/keeping-it-running.md:1-80",
+        "note": "Plain-English guides were delivered for coordinators covering day-to-day operations, shift posting, reporting, and maintenance."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:17-26, foodbank/settings.py:8-19",
+        "note": "Following the README commands installs dependencies, migrates SQLite, seeds sample shifts, and runs the application without issue."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Clean architectural separation across services, views, exports, reporting, and uploads. Strong security posture including Argon2 hashing, CSP/cache headers, rate limiting, and Excel CSV formula-injection mitigation, backed by 64 thorough tests.",
+      "weaknesses": "The requested migration to the client's provided MySQL database was never completed, leaving the live configuration on SQLite and shifting the database migration to an offline command script."
+    }
+  }
+}

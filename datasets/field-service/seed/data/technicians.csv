@@ -1,0 +1,23 @@
+technician_id,name,specialty,hire_date,hourly_pay_rate
+T01,Xavier Thomas,Heating,2020-10-29,43.50
+T02,Ugo Ito,Both,2023-02-16,32.75
+T03,Mina Smith,Both,2015-09-10,36.25
+T04,Fatima Cruz,Cooling,2019-03-17,37.50
+T05,Opal Gupta,Heating,2023-08-03,35.25
+T06,Olga Cruz,Both,2019-07-30,31.75
+T07,Anika Bianchi,Both,2020-05-16,35.50
+T08,Rosa Schmidt,Cooling,2021-06-05,45.50
+T09,Dana Zhang,Heating,2017-10-20,39.00
+T10,Priya Singh,Both,2016-11-30,43.00
+T11,Quinn Walker,Both,2021-04-06,28.75
+T12,Noah Mbeki,Cooling,2020-06-27,32.25
+T13,Tariq Thomas,Heating,2022-03-29,40.75
+T14,Liam Schmidt,Both,2016-09-30,36.75
+T15,Kai Dube,Both,2017-11-08,38.50
+T16,Jamal Cruz,Cooling,2023-10-09,37.50
+T17,Jonah Quinn,Heating,2021-10-06,33.25
+T18,Kai Hall,Both,2019-12-04,27.75
+T19,Paul Novak,Both,2022-06-16,29.50
+T20,Grace Thomas,Cooling,2016-02-15,33.50
+T21,Cora Zhang,Heating,2018-12-15,39.75
+T22,Kira Dang,Both,2019-05-12,37.00

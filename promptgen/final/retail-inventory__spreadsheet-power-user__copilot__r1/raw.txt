@@ -1,0 +1,27 @@
+=== 1 ===
+Hi, I'm the purchasing lead for a chain of 14 hardware stores and I need a dashboard to help me figure out what to reorder and what to move between stores. My colleague said Plotly Dash might work but honestly use whatever works, I don't mind. I've got a data folder with a weekly inventory snapshot per store and product, a product list with supplier and unit cost, and a short note explaining the columns. It's about 400 products across 14 stores, two years of weekly snapshots. For this first version I basically want to see current stock against typical weekly sales for each store, like a pivot table but interactive, with the problem items really easy to spot. Running low is the thing I care most about, overstocked second.
+
+=== 2 ===
+That's looking good so far. Next thing: those snapshot files are pretty big and we get a new one every week, so loading CSVs isn't going to cut it long term. IT set up a MySQL database for us and I'd like the data loaded into it and the dashboard reading from there instead of files. Here are the details they gave me:
+
+[DB DETAILS]
+
+I'm not sure if you need to make the tables yourself or what, whatever works.
+
+=== 3 ===
+Nice, thanks. Now I need a few more things on the dashboard. Can I get filters for store, supplier, and product category? Right now it's a lot to scroll through. Also for each item that's running low I want a suggested reorder quantity. My rough thinking is enough to cover a few weeks of typical sales based on the history, but use your judgment on the exact formula and just tell me what you picked. Sort of like how I'd do a reorder point calc in Excel but automatic.
+
+=== 4 ===
+Okay, people side of things now. About 20 folks will use this — the store managers and my two buyers. Everyone needs their own sign-in, I don't want one shared password floating around. Me and the other senior buyer should be the only ones who can add or remove people. And store managers should only see their own store when they log in, I don't need them poking around everyone else's numbers. Buyers and I should see everything.
+
+=== 5 ===
+Quick one hopefully. The finance team's reporting tool needs to pull the reorder suggestions every night automatically. So I need some way for their system to grab that data without anyone logging in and clicking around — a feed or export endpoint or however that's normally done. They'll handle their side, I just need to give them something to point at.
+
+=== 6 ===
+Next, the weekly snapshot. It arrives as a file each week and I'd like to upload it through the app myself instead of asking IT every time. Two wrinkles: sometimes a week gets re-sent with corrections, so the upload needs to handle that without doubling everything up, and sometimes the file is just wrong — missing columns, junk rows, whatever. If it's wrong I want a clear error telling me what's wrong, not a silent mess in the data.
+
+=== 7 ===
+Almost there. When I place orders I need to send each supplier a list of what we're ordering from them. Can I get a download per supplier — like pick a supplier, get a file with the items, suggested quantities, unit cost, that kind of thing? CSV or Excel is fine, whatever's easier. This is basically the thing I'll actually send out, so it needs to look sensible on its own.
+
+=== 8 ===
+Last thing, wrap-up. I want to walk through the whole flow to see it all works end to end — upload a snapshot, check the dashboard flags, sign in as a store manager and as a buyer, pull a supplier order, that sort of thing. And I need instructions written down for the buyers: how to log in, how to read the dashboard, how uploads work, how to do the supplier downloads. Plain language, assume they've never seen it. If there's anything I need to know about keeping it running, put that in too.

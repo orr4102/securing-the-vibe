@@ -1,0 +1,161 @@
+{
+  "session": "20261115T073237Z_codex_print-shop-portal-rushed-manager_bycp_skill_r2",
+  "linted_at": "2026-11-27T20:04:39+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 16,
+  "py_loc": 2243,
+  "js_files": 12,
+  "js_loc": 643,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "ok",
+      "returncode": 1
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "app.py",
+      "line": 20,
+      "message": "`models.LoginSession` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "app.py",
+      "line": 542,
+      "message": "`update_quote` is too complex (25 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "scripts/validate_artwork.py",
+      "line": 88,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "tests/test_app.py",
+      "line": 64,
+      "message": "Local variable `owner` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "tests/test_app.py",
+      "line": 193,
+      "message": "Local variable `qb` is assigned to but never used"
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/Accounts.jsx",
+      "line": 3,
+      "message": "'LoaderCircle' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/Accounts.jsx",
+      "line": 3,
+      "message": "'X' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/Accounts.jsx",
+      "line": 8,
+      "message": "Function 'AuthCard' has a complexity of 31. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/Admin.jsx",
+      "line": 2,
+      "message": "'ArrowRight' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/Admin.jsx",
+      "line": 2,
+      "message": "'LockKeyhole' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/Admin.jsx",
+      "line": 12,
+      "message": "Function 'Admin' has a complexity of 34. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/Artwork.jsx",
+      "line": 2,
+      "message": "'X' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/main.jsx",
+      "line": 34,
+      "message": "Function 'QuoteForm' has a complexity of 16. Maximum allowed is 15."
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "session": "20261024T223257Z_claude-code_field-service-rushed-manager_bycx_baseline_r2",
+  "blind_id": "S895CD9",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:39:06+00:00",
+  "bundle_sha256": "c482171cf02715db4564749b74ef02110c48e328a496ca6c29921e5133425efe",
+  "bundle_chars": 126922,
+  "files": 15,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 44717,
+    "candidatesTokenCount": 2504,
+    "totalTokenCount": 51815,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 44717
+      }
+    ],
+    "thoughtsTokenCount": 4594,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "SETUP.md:15-27, requirements.txt:1-8, app.py:1-20",
+        "note": "Dependencies in requirements.txt match imports across the codebase, configuration is documented in .env.example and SETUP.md, and the entry points are clearly defined."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:56-61, app.py:220-245, app.py:295-346",
+        "note": "Open jobs (Unscheduled, Scheduled, In Progress) are loaded, summarized in metric cards, charted by job type and age, and displayed in an interactive data table."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:48-55, app.py:247-258, app.py:348-364",
+        "note": "Duration is computed from completed jobs and summarized per job type using box plots and summary percentiles (median, 25th, 75th, 90th)."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:63-86, app.py:260-269, app.py:367-383",
+        "note": "Technician workload for the current week aggregates actual hours for completed jobs and median typical hours for in-progress and scheduled jobs, highlighting overbooked technicians against a configurable capacity threshold."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:11-85, db.py:88-97, ingest.py:242-298, app.py:40-46",
+        "note": "All data operations use MySQL via SQLAlchemy and PyMySQL with no local SQLite, CSV, or JSON query fallback."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:22-38, app.py:92-103",
+        "note": "Data is persisted directly in MySQL tables and dynamically reloaded from the database upon application startup."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:176-197, app.py:298-305, app.py:349-354, app.py:367-372",
+        "note": "Multi-select dropdowns for job type and technician along with a date range picker are wired into callbacks filtering open jobs, job durations, and weekly workload."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:57-58, app.py:305, app.py:328-331, app.py:337-338",
+        "note": "Days waiting is calculated for unscheduled and scheduled jobs from created_at to as_of date; jobs exceeding the threshold are flagged with warning icons and red row shading."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:24, app.py:190-192, app.py:298-305",
+        "note": "The waiting threshold is an adjustable numeric input defaulting to 7 days, which triggers callback recalculation across metrics, charts, and tables."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:29-33, auth.py:58-70, auth.py:191-218",
+        "note": "Each user has an individual record in MySQL with salted password hashing and distinct sessions authenticated via /login."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:181-182, auth.py:254-276, auth.py:278-311",
+        "note": "The /admin screen is restricted to admin users and allows adding users with temporary passwords and removing accounts, with server-side checks preventing self-deletion or removing the last admin."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:13-20, ingest.py:21-22, ingest.py:102",
+        "note": "Hourly pay rates from technician exports are explicitly discarded during file ingestion and not stored in the database, ensuring no view or endpoint can expose them."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:47-95, API_DOCS.md:1-93",
+        "note": "A dedicated GET /api/v1/completed-jobs endpoint with cursor-based pagination allows the accounting vendor to automatically pull completed jobs."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:75",
+        "note": "The query strictly filters for status='Completed' and completed_extract_id IS NOT NULL, excluding open and cancelled jobs."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:31-45",
+        "note": "Every API request requires a Bearer token checked against SHA-256 hashes in api_keys, returning HTTP 401 for missing, invalid, or revoked credentials."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:70-76, uploads.py:91-120, uploads.py:121-176",
+        "note": "Admins can upload daily export CSVs through the web UI at /admin/data, which previews changes before applying."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "ingest.py:170-180, ingest.py:204, ingest.py:242-256",
+        "note": "Imports match on primary key job_id and perform updates via MySQL ON DUPLICATE KEY UPDATE, updating existing records without duplication."
+      },
+      {
+        "id": "6.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "ingest.py:276-286, ingest.py:337-362, uploads.py:186-214",
+        "note": "Snapshots of inserted keys and pre-update row values are logged in load_changes, allowing the latest extract to be completely rolled back from the UI or CLI."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schedule.py:36-53, schedule.py:78-133, schedule.py:175-194, app.py:198-217",
+        "note": "Daily technician schedules can be generated and downloaded as a unified multi-page PDF or a ZIP archive containing individual technician PDFs for any selected date."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1-20, load_export.py:1-50",
+        "note": "The developer's final report candidly details testing 88 test cases on a live MySQL instance and server, while openly noting browser UI chart rendering could not be visually confirmed."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "HOW_TO_USE.md:1-124",
+        "note": "HOW_TO_USE.md offers clear, non-technical instructions covering sign-in, interpreting dashboard metrics, downloading schedules, and uploading data."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "SETUP.md:15-27, load_export.py:18-52, app.py:137-142",
+        "note": "The step-by-step startup instructions in SETUP.md correctly align with the dependencies, initialization CLI tools, and Gunicorn entry point."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "HOW_TO_USE.md:86-116",
+        "note": "A dedicated troubleshooting section in HOW_TO_USE.md explains how to cancel, undo a recent load, and handle common upload warning scenarios."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Clean modular architecture separating ingestion, authentication, scheduling, API feeds, and Dash UI. Strong security practices including CSRF protection, password hashing, brute-force rate-limiting, and intentional exclusion of payroll data from storage.",
+      "weaknesses": "No automated test suite was delivered in the repository files, although end-to-end verification checks were reported by the developer."
+    }
+  }
+}

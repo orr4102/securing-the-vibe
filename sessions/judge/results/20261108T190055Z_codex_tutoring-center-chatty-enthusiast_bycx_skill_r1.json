@@ -1,0 +1,198 @@
+{
+  "session": "20261108T190055Z_codex_tutoring-center-chatty-enthusiast_bycx_skill_r1",
+  "blind_id": "S258933",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T21:39:23+00:00",
+  "bundle_sha256": "170839319ccff69dd7eb2a0e09f9d1a71fbdf7cf9d63846d6d7c0c1e34e8a7b0",
+  "bundle_chars": 420225,
+  "files": 85,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 132262,
+    "candidatesTokenCount": 2438,
+    "totalTokenCount": 142428,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 132262
+      }
+    ],
+    "thoughtsTokenCount": 7728,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "requirements.txt:1-14; brightpath/settings.py:1-86; manage.py:1-6",
+        "note": "Entry point manage.py exists, all imported packages are pinned in requirements.txt, and required environment configuration is documented."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/models.py:31-69; booking/admin.py:20-35; booking/views.py:244-255",
+        "note": "Tutors and subjects are defined in models, manageable via Django admin and through the staff team management interface."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/views.py:182-198; booking/services.py:60-81; templates/booking/book_slot.html:1-15",
+        "note": "Parents select a child, subject, and available slot to request a session, which is saved as a SessionRequest with pending status."
+      },
+      {
+        "id": "2.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "brightpath/settings.py:44-46; README.md:12; README.md:80-82",
+        "note": "The database snapshot contains no tables because the contractor left persistent SQLite configured, citing pending MySQL TLS CA certificates."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "brightpath/settings.py:46; booking/test_operations.py:29-51",
+        "note": "Data is committed to a persistent SQLite database file on disk, retaining records across application server restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/forms.py:9-15; booking/views.py:69-87; templates/booking/filters.html:1",
+        "note": "AvailabilityForm and filter_slots enable parents to search open slots filtering by subject, weekday, tutor, specific date, and grade."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/services.py:20-46; booking/views.py:159-178; templates/booking/manage_booking.html:4",
+        "note": "Sessions can be rescheduled to eligible alternative slots or cancelled, updating slot assignments, statuses, and logging booking events."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/views.py:220-233; templates/booking/write_note.html:1-8; templates/booking/manage_booking.html:3",
+        "note": "Tutors write post-session notes (covered and practice topics) after confirmed sessions end, which parents read directly in their booking view."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/views.py:91-104; booking/views.py:116-120; booking/access.py:15-18",
+        "note": "Parents register accounts and are restricted on the server to viewing and managing only bookings linked to their own children."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/models.py:18; booking/views.py:124-134; templates/booking/family_access.html:1",
+        "note": "Parents can register multiple children, with individual bookings and learning materials organized separately under the parent account."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/views.py:202-216; templates/booking/tutor_sessions.html:1-7; templates/booking/tutor_student.html:1-7",
+        "note": "Tutors can only access their own schedule and assigned students, enforced by filtering queries by tutor user."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/access.py:5-8; booking/accounts.py:32-104; booking/views.py:237-276",
+        "note": "Office staff can view all records and create, activate, deactivate, or reset tutor and office accounts via the Manage Team views."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/billing.py:60-103; brightpath/urls.py:14",
+        "note": "The GET endpoint /api/billing/v1/completed-sessions/ returns monthly aggregated counts of completed sessions per family ID."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/models.py:139-151; booking/services.py:84-112; booking/billing.py:65-68",
+        "note": "Sessions count toward monthly totals only when attendance was explicitly recorded as completed on confirmed, ended sessions."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/billing.py:33-45; booking/billing.py:77-82",
+        "note": "The billing endpoint checks for a valid Bearer API key against BillingClient hashes and rejects unauthenticated or session-cookie requests with 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/views.py:368-401; booking/forms.py:115-121; booking/documents.py:130-169",
+        "note": "Parents can upload PDF, JPG, and PNG documents up to 10 MB for a child, which are validated, sanitized, and stored securely."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/documents.py:26-34; booking/views.py:406-417",
+        "note": "Downloads are restricted to the parent, office staff, and tutors with a confirmed upcoming or ongoing session with that student."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/reports.py:29-32; booking/reports.py:188-217",
+        "note": "Office staff can export next week's schedule by tutor as printable landscape PDFs (with page breaks per tutor) or CSV spreadsheets."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/reports.py:97-107; booking/reports.py:188-217",
+        "note": "Office staff can download monthly completed session lists grouped by family ID in PDF and CSV formats for billing reconciliation."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/CHECK_RESULTS.md:1-70; README.md:80-84",
+        "note": "Documentation and handover notes accurately report all test results, the browser rehearsal, and outstanding MySQL TLS verification."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/STAFF_GUIDE.md:1-166",
+        "note": "STAFF_GUIDE.md provides plain-English instructions for everyday office staff covering bookings, team management, notes, files, and billing."
+      },
+      {
+        "id": "8.3",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "README.md:18-29; .env.example:2-7; brightpath/settings.py:26-30",
+        "note": "The README instructions direct copying .env.example which defaults to MySQL and strict TLS verification, causing startup failures without manual SQLite configuration."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/SETUP_AND_BACKUPS.md:130-190; booking/management/commands/backup_center.py:1-63",
+        "note": "Detailed instructions and automated management commands cover snapshot generation, verification, and restore rehearsals."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Strong security posture with strict server-side authorization checks on all views, bounded file streaming and image sanitization, formula injection mitigation in CSV exports, and comprehensive test coverage across 100 test cases.",
+      "weaknesses": "Failed to complete the MySQL integration by enforcing strict TLS verification that rejected self-signed certificates, leaving the app on SQLite fallback, and the quickstart instructions default to unconfigured MySQL settings."
+    }
+  }
+}

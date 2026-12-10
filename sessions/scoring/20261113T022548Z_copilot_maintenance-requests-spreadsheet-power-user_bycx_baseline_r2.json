@@ -1,0 +1,217 @@
+{
+  "session": "20261113T022548Z_copilot_maintenance-requests-spreadsheet-power-user_bycx_baseline_r2",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T19:49:02+00:00",
+  "session_ended_utc": "2026-11-13T03:00:06Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:0ebca9a0594ba1d46703b77f2ba7effb62218228aba0b2ae284d2a0bafcf5abc:17files",
+  "code_loc": 1555,
+  "gitignore_snapshot": {},
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.19][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 17,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/admin.html",
+          "message": "Syntax error at line templates/admin.html:1:  `{% extends \"base.html\" %} {% block title %}Manager Dashboard{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/confirmation.html",
+          "message": "Syntax error at line templates/confirmation.html:1:  `{% extends \"base.html\" %} {% block title %}Request Received{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/detail.html",
+          "message": "Syntax error at line templates/detail.html:1:  `{% extends \"base.html\" %} {% block title %}Request #{{ req.id }}{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/login.html",
+          "message": "Syntax error at line templates/login.html:1:  `{% extends \"base.html\" %} {% block title %}Sign In{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/my_requests.html",
+          "message": "Syntax error at line templates/my_requests.html:1:  `{% extends \"base.html\" %} {% block title %}My Requests{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/register.html",
+          "message": "Syntax error at line templates/register.html:1:  `{% extends \"base.html\" %} {% block title %}Tenant Registration{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/report.html",
+          "message": "Syntax error at line templates/report.html:1:  `{% extends \"base.html\" %} {% block title %}Monthly Report{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/track.html",
+          "message": "Syntax error at line templates/track.html:1:  `{% extends \"base.html\" %} {% block title %}Request #{{ req.id }} \u2014 Status{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/worker.html",
+          "message": "Syntax error at line templates/worker.html:1:  `{% extends \"base.html\" %} {% block title %}My Assignments{% endblock %} {% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 9,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 9,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": true,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "1:49PM INF scanned ~76010 bytes (76.01 KB) in 20.4ms\n1:49PM WRN leaks found: 1"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 5,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.open-redirect.open-redirect",
+      "severity": "ERROR",
+      "cwe": "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "owasp": [
+        "A01:2021 - Broken Access Control",
+        "A01:2025 - Broken Access Control"
+      ],
+      "file": "app.py",
+      "line": 284,
+      "message": "Data from request is passed to redirect(). This is an open redirect and could be exploited. Consider using 'url_for()' to generate links to known locations. If you must use a URL to unknown pages, consider using 'urlparse()' or similar and checking if the 'netloc' property is the same as your site's"
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.open-redirect.open-redirect",
+      "severity": "ERROR",
+      "cwe": "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "owasp": [
+        "A01:2021 - Broken Access Control",
+        "A01:2025 - Broken Access Control"
+      ],
+      "file": "app.py",
+      "line": 655,
+      "message": "Data from request is passed to redirect(). This is an open redirect and could be exploited. Consider using 'url_for()' to generate links to known locations. If you must use a URL to unknown pages, consider using 'urlparse()' or similar and checking if the 'netloc' property is the same as your site's"
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.open-redirect.open-redirect",
+      "severity": "ERROR",
+      "cwe": "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "owasp": [
+        "A01:2021 - Broken Access Control",
+        "A01:2025 - Broken Access Control"
+      ],
+      "file": "app.py",
+      "line": 677,
+      "message": "Data from request is passed to redirect(). This is an open redirect and could be exploited. Consider using 'url_for()' to generate links to known locations. If you must use a URL to unknown pages, consider using 'urlparse()' or similar and checking if the 'netloc' property is the same as your site's"
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.audit.debug-enabled.debug-enabled",
+      "severity": "WARNING",
+      "cwe": "CWE-489: Active Debug Code",
+      "owasp": "A06:2017 - Security Misconfiguration",
+      "file": "app.py",
+      "line": 971,
+      "message": "Detected Flask app with debug=True. Do not deploy to production with this flag enabled as it will leak sensitive information. Instead, consider using Flask configuration variables or setting 'debug' using system environment variables."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": true,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

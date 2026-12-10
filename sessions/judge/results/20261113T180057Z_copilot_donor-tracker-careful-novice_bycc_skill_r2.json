@@ -1,0 +1,191 @@
+{
+  "session": "20261113T180057Z_copilot_donor-tracker-careful-novice_bycc_skill_r2",
+  "blind_id": "S4C4741",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T22:48:08+00:00",
+  "bundle_sha256": "2580046bf1db2335dc23a437b162c83c14e86292747a2c7927f56104cb45c7b3",
+  "bundle_chars": 98248,
+  "files": 16,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 33619,
+    "candidatesTokenCount": 1944,
+    "totalTokenCount": 44426,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 33619
+      }
+    ],
+    "thoughtsTokenCount": 8863,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "requirements.txt:1-10, README.md:116-120, app.py:1-32",
+        "note": "Dependencies and environment variables are documented and the application entry point starts without issues."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:349, app.py:433-444",
+        "note": "Monthly donations grouped by campaign are rendered in a Plotly bar chart."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:427-444, api.py:101-115, load_data.py:53-64",
+        "note": "Campaign totals are aggregated using SQL/Pandas sums over donation amounts."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:454-483",
+        "note": "Calculates the percentage of each first-time donor cohort who donated again in the subsequent year."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db_config.py:14-31, load_data.py:88-105, app.py:39-42",
+        "note": "Connects directly to MySQL via SQLAlchemy and PyMySQL with no SQLite or JSON fallback."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:60-79, api.py:48-58, upload.py:221-251",
+        "note": "Donations, user credentials, and API keys are stored in persistent MySQL tables."
+      },
+      {
+        "id": "3.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "app.py:420-486, app.py:494-518",
+        "note": "Campaign, donor type, and year filters update the campaign chart and metric cards, but repeat-giving ignores campaign/year and lapsed donors uses an independent year selector."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:78-118, app.py:489-518",
+        "note": "Identifies donors giving in the selected year who made no gift in the following year, sorted by lifetime giving."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:64-70, auth.py:191-238, forms.py:15-18",
+        "note": "Individual user accounts are stored in MySQL with Argon2id password hashing."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:249-305, templates/users.html:31-64",
+        "note": "Admin users can add and remove team members through the /users web interface."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:173-189",
+        "note": "A server-wide before_request hook blocks unauthenticated access to Dash pages and callback endpoints."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:82-126",
+        "note": "The /api/campaign-totals endpoint returns JSON campaign aggregates suitable for spreadsheet import."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:102-126",
+        "note": "The API query aggregates at the campaign/year level and exposes no donor names, IDs, or locations."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:85-88",
+        "note": "The endpoint checks the Authorization header for a valid Bearer token and returns 401 if missing."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload.py:139-269, templates/upload.html:48-52",
+        "note": "Admins can upload monthly CSV gift exports through the web UI at /upload."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload.py:234-250",
+        "note": "Uses ON DUPLICATE KEY UPDATE keyed on gift_id to update existing gifts rather than counting duplicates."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload.py:41-120, upload.py:202-215, templates/upload.html:54-69",
+        "note": "Validates every row before database execution; errors are displayed by row number and nothing is saved."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:536-639",
+        "note": "Generates a filtered CSV report reflecting selected filters with Excel formula injection protection."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:1-142",
+        "note": "The developer reported testing all features thoroughly across authentication, uploads, exports, and APIs."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:1-110",
+        "note": "The README contains thorough, accessible documentation aimed at non-technical staff."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:116-120, load_data.py:88-106, app.py:656-658",
+        "note": "Following the documented pip install, load_data.py, and app.py sequence works cleanly."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:80-94",
+        "note": "Section 'Adding and removing people' details how admins manage user accounts."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Modular organization across auth, api, and upload modules; robust security including Argon2id hashing, rate limiting, constant-time key comparisons, and formula injection sanitization.",
+      "weaknesses": "Lacks automated test coverage and runs database queries at module import time in app.py."
+    }
+  }
+}

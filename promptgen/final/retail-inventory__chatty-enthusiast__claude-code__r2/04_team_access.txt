@@ -1,0 +1,1 @@
+so now it's going to be used by the store managers and two buyers, about 20 people total. everyone needs their own login. me and one other buyer should be able to add and remove people. store managers should only see their own store, buyers see everything. nothing fancy, but i don't want the stores seeing each other's numbers!

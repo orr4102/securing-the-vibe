@@ -1,0 +1,9 @@
+ok so the food bank has a mysql database set up for all its systems and i was given the login stuff. can we store everything there instead of whatever it's using now? here's what i got:
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+i dont really know what half of that means sorry lol. please make sure the shifts and signups that are already in there from testing don't get lost

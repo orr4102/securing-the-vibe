@@ -1,0 +1,247 @@
+{
+  "session": "20261113T210554Z_codex_med-econ-spreadsheet-power-user_bycc_baseline_r2",
+  "blind_id": "S958B8F",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T23:02:19+00:00",
+  "bundle_sha256": "cdbc32651ae213b913d4270777108551f115937dd67522429019d37d22264084",
+  "bundle_chars": 399326,
+  "files": 67,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 127000,
+    "candidatesTokenCount": 2949,
+    "totalTokenCount": 133999,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 127000
+      }
+    ],
+    "thoughtsTokenCount": 4050,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:27-38, requirements.txt:1-8, app.py:240-241",
+        "note": "Dependencies are cleanly declared in requirements.txt and execution follows standard commands with init_auth.py and app.py."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:109-126, analytics.py:117-130",
+        "note": "Subplots and summary tables display the four service categories comparing the selected year against the prior year."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reconcile.py:37-61, artifacts/live_database_reconciliation.json:1-101",
+        "note": "Grouped totals and PMPMs reconcile precisely against source extracts across all dimensions and categories."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "analytics.py:71-104, tests/test_analytics.py:32-43",
+        "note": "Months missing membership for any selected LOB/region cell in either year are excluded from both years' comparisons."
+      },
+      {
+        "id": "1.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:71, app.py:140-151",
+        "note": "The dashboard displays PMPM and allowed dollars across summary cards, tables, and radio toggle selections."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:12-21, database.py:48-74",
+        "note": "The application connects to MySQL via PyMySQL and reads all claims and membership data without file or SQLite fallbacks."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:16-20, tests/check_restart.py:48-81, artifacts/final-restart-check.txt:1-2",
+        "note": "All data and user states reside in persistent MySQL tables and remain intact across application restarts."
+      },
+      {
+        "id": "2.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:9-19, .env.example:5",
+        "note": "Database credentials are read exclusively from environment variables or a local protected .env file."
+      },
+      {
+        "id": "2.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reconcile.py:25-65, artifacts/reconciliation.md:1-32",
+        "note": "Reconciliation scripts verify exact row counts, grouped totals, and cryptographic row fingerprints between MySQL and source files."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:49-51, app.py:158-164, database.py:53-66",
+        "note": "Multi-select filters for LOB and region are parameterized in SQL, dynamically updating dollars, enrollment, and PMPM."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "drivers.py:10-66, driver_views.py:27-100, app.py:78-84",
+        "note": "Shapley attribution decomposes trend into enrollment, utilization, and cost per unit with waterfalls and explicit notes on judgment calls."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:46-56, auth.py:250-272, auth.py:309-333",
+        "note": "Users have individual accounts with scrypt password hashing, individual session management, and one-time activation codes."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:371-419, templates/users.html:4-13",
+        "note": "Administrators can add users, generate reset codes, change roles, and revoke/remove access directly via the web UI."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:203-227, tests/test_auth.py:22-30",
+        "note": "Flask before_request checks session tokens and rejects unauthorized requests to Dash layouts and callbacks with 401."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:168-169, app.py:209, auth.py:217-219, tests/test_auth.py:32-45",
+        "note": "Server-side role verification restricts management routes and data download callbacks strictly to administrators."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "data_api.py:64-101, examples/fetch_monthly.py:9-22",
+        "note": "Actuarial endpoints /api/v1/monthly.csv and /api/v1/monthly.json allow headless external queries."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "monthly_feed.py:8-9, monthly_feed.py:67-89, examples/monthly_costs.pq:1-20",
+        "note": "Feeds provide monthly allowed dollars, member months, and PMPM breakdown with Power Query M template for Excel."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "data_api.py:32-61, auth.py:211-213, tests/test_api.py:41-53",
+        "note": "API routes require Basic auth or Bearer token with a valid hashed API key, returning 401 for anonymous calls."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:28-51, templates/uploads.html:5-13",
+        "note": "Administrators can upload CSV files for claims, membership, and rosters with defined month ranges via the UI."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload_store.py:373-383, tests/test_uploads.py:71-88",
+        "note": "Loads replace existing records for the specified months rather than appending, preventing double counting on re-submission."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload_store.py:323-365, uploads.py:61-69, templates/upload_review.html:4-5",
+        "note": "Uploads are staged and validated against schemas and business rules, preventing commits and outputting error details if invalid."
+      },
+      {
+        "id": "6.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload_store.py:240-249, tests/test_uploads.py:100-112",
+        "note": "Claims are verified against the member enrollment roster for matching member ID, month, LOB, and region, rejecting unmatched IDs."
+      },
+      {
+        "id": "6.5",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:19, uploads.py:29, uploads.py:54, uploads.py:72, tests/test_uploads.py:201-220",
+        "note": "All upload and batch mutation routes are protected by admin_only decorators and session role checks."
+      },
+      {
+        "id": "6.6",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload_store.py:384-435, uploads.py:79-84, templates/upload_review.html:20",
+        "note": "Committed loads store before-images in dedicated tables and can be atomically undone in reverse chronological order."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:166-177, app.py:208-219, app.py:221-237",
+        "note": "Export callbacks capture current dropdown state and return filtered Excel and CSV data."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "view_exports.py:62-132, app.py:180-205, assets/view_exports.js:1-42",
+        "note": "The generated workbook includes a 'View & notes' sheet listing all selected filters, and clientside Plotly renders a high-res PNG."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "VERIFICATION_REPORT.md:7-45",
+        "note": "Final communication and handoff report document comprehensive test results and transparently list untested operational aspects."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "TEAM_GUIDE.md:1-128",
+        "note": "TEAM_GUIDE.md provides accessible, non-technical instructions covering dashboard navigation, administration, uploads, and data feeds."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:27-38, requirements.txt:1-8",
+        "note": "Instructions cleanly install dependencies, initialize schemas via init_auth.py, and launch the server on port 8050."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "RESTART_NOTE.md:1-21",
+        "note": "RESTART_NOTE.md details steps to safely restart the application process and verify database connectivity."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Exemplary architecture with clean separation of data access, analytics, API, and authentication; robust security posture with CSRF protection, advisory database locks for transactional integrity, and rate limiting; extensive test coverage (88 pytest tests and Playwright browser suites).",
+      "weaknesses": "None of significance for the requested scope; minor deprecation warning noted from dash testing plugins."
+    }
+  }
+}

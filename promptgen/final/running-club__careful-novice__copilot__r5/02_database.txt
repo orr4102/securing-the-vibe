@@ -1,0 +1,7 @@
+That sounds great, thank you. The next thing is storage — the club already pays for web hosting and we get a MySQL database with it. I asked our web host and they sent me the connection details, which I'll paste below. Can you make it so everything (events, who's coming, members) gets saved in there instead of whatever you're using now?
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}

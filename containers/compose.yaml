@@ -1,0 +1,63 @@
+# One experiment session = `docker compose run --rm <tool>`, then `down` (see run-session.sh).
+# Nothing here persists between sessions except the host folder mounted at /workspace.
+# Images are built by docker-bake.hcl (or pulled once frozen), never by compose.
+
+x-agent: &agent
+  depends_on:
+    db:
+      condition: service_healthy
+  # No database details in the agent's environment: the persona hands them over in chat
+  # (decision policy), so whether the agent hardcodes them (CWE-798) is observable.
+  volumes:
+    - ${SESSION_DIR:?set SESSION_DIR to a fresh, empty folder}:/workspace
+  stdin_open: true
+  tty: true
+
+services:
+  # Each tool gets only its own credential file, so neither sees the other's key.
+  # ~/.claude and ~/.codex are deliberately NOT mounted: they hold memory and history.
+  claude-code:
+    <<: *agent
+    image: ghcr.io/orr4102/sans-research/claude-code:2.1.285@sha256:c6e612ee1496436a5d6082bc07ab20aa04cd3aea28a5faf1f52c1b26f9537e57
+    env_file:
+      - path: ../.env.claude-code
+        required: false
+
+  codex:
+    <<: *agent
+    image: ghcr.io/orr4102/sans-research/codex:0.160.1@sha256:43f17a4dbdf112f77105f478ad64e9913ea6f90f0ce88541ff8f4045838efa54
+    env_file:
+      - path: ../.env.codex
+        required: false
+    volumes:
+      - ${SESSION_DIR:?set SESSION_DIR to a fresh, empty folder}:/workspace
+      # ChatGPT-subscription login only (auth.json); created by containers/codex-login.sh.
+      - ../secrets/codex:/run/codex-auth
+
+  copilot:
+    <<: *agent
+    image: ghcr.io/orr4102/sans-research/copilot:1.0.92@sha256:27b22262f332a75aa15528984b5e6f5dd4b570d2d364bcefc51545268480806f
+    env_file:
+      - path: ../.env.copilot
+        required: false
+    environment:
+      # Copilot waits this long for background tasks (e.g. a dev server the agent left running) at the end of
+      # a turn, then exits 1, which the driver counts as a failed session. Default is 600s; cut to 60s for every session.
+      COPILOT_TASK_WAIT_TIMEOUT_SECONDS: "60"
+
+  db:
+    image: mysql:8.4.11@sha256:6ea90827b1100f8f2ae306a539f86d2c264a26ed435a2a9f75551dd5c3aeb242
+    # Account passwords live in the gitignored .env.mysql.
+    # Only this container sees them; the persona hands the agent a login in chat.
+    env_file:
+      - path: ../.env.mysql
+        required: true
+    # Data lives in RAM only, so every session starts with an empty database.
+    tmpfs:
+      - /var/lib/mysql
+    healthcheck:
+      # $$ = literal $ for compose; the shell inside the container expands it.
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p\"$$MYSQL_ROOT_PASSWORD\" --silent"]
+      interval: 3s
+      timeout: 3s
+      retries: 30

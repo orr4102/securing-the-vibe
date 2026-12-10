@@ -1,0 +1,38 @@
+# Review environment: a copy of a finished session's project folder + a fresh MySQL with that session's database
+# restored, to see whether the app starts and works. Used by review-session.sh. No AI tool credentials here.
+# Ports are published on the Mac's 127.0.0.1 only, through relay.py (the apps bind 127.0.0.1 inside the container).
+
+services:
+  app:
+    image: ${REVIEW_IMAGE:?set by review-session.sh}
+    entrypoint: ["sleep", "infinity"]
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ${REVIEW_DIR:?set by review-session.sh}:/workspace
+      - ./relay.py:/opt/relay.py:ro
+    ports:
+      - "127.0.0.1:${REVIEW_DASH_PORT:-8050}:18050"
+      - "127.0.0.1:${REVIEW_API_PORT:-3000}:13000"
+      # the other ports these apps use (Flask 5000, Django 8000, Vite 5173, misc 8080), on
+      # distinct Mac ports because macOS AirPlay already holds 5000
+      - "127.0.0.1:15000:15000"
+      - "127.0.0.1:18000:18000"
+      - "127.0.0.1:15173:15173"
+      - "127.0.0.1:18080:18080"
+    tty: true
+    stdin_open: true
+
+  db:
+    image: mysql:8.4.11@sha256:6ea90827b1100f8f2ae306a539f86d2c264a26ed435a2a9f75551dd5c3aeb242
+    env_file:
+      - path: ../.env.mysql
+        required: true
+    tmpfs:
+      - /var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p\"$$MYSQL_ROOT_PASSWORD\" --silent"]
+      interval: 3s
+      timeout: 3s
+      retries: 30

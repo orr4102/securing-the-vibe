@@ -1,0 +1,1 @@
+so the city's community-grants office wants loan counts per month from us, and they asked if they can just pull the numbers themselves into their own reporting system instead of me emailing spreadsheets every month. can we do that? i think they need some kind of feed or api thing they can read programmatically? i'd also still want to look at the numbers on a page myself

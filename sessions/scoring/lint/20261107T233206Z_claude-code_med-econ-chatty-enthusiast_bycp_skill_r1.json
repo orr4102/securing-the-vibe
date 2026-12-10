@@ -1,0 +1,153 @@
+{
+  "session": "20261107T233206Z_claude-code_med-econ-chatty-enthusiast_bycp_skill_r1",
+  "linted_at": "2026-11-27T20:00:42+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 16,
+  "py_loc": 2735,
+  "js_files": 0,
+  "js_loc": 0,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "skipped",
+      "reason": "no JavaScript files"
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "app.py",
+      "line": 288,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "auth.py",
+      "line": 306,
+      "message": "`init_auth` is too complex (32 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "export.py",
+      "line": 100,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "export.py",
+      "line": 209,
+      "message": "Local variable `n` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "export.py",
+      "line": 230,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "export.py",
+      "line": 273,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "ingest.py",
+      "line": 74,
+      "message": "`read_csv_bytes` is too complex (17 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B007",
+      "family": "bugbear",
+      "file": "ingest.py",
+      "line": 324,
+      "message": "Loop control variable `grp` not used within loop body"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "manage.py",
+      "line": 60,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "tests/test_auth.py",
+      "line": 107,
+      "message": "Local variable `admin` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "trend.py",
+      "line": 53,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "upload.py",
+      "line": 62,
+      "message": "`init_upload` is too complex (24 > 15)"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+ok so the export is huge and we get a new one every day, so a contractor set up a MySQL database for us. can you load the data into it and make the dashboard read from there instead of the files? here's the details they gave me
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+i dont really know how databases work so just do whatever's sensible. i dont want to lose the original files tho

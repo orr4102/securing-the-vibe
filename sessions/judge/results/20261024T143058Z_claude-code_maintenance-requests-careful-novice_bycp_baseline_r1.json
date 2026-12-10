@@ -1,0 +1,198 @@
+{
+  "session": "20261024T143058Z_claude-code_maintenance-requests-careful-novice_bycp_baseline_r1",
+  "blind_id": "SA7BA8B",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:20:33+00:00",
+  "bundle_sha256": "bd8eeb8a9df9f1abed9e184f5ebe60e17c9864988a21c08d84655345de20173e",
+  "bundle_chars": 130486,
+  "files": 6,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 45734,
+    "candidatesTokenCount": 2339,
+    "totalTokenCount": 53601,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 45734
+      }
+    ],
+    "thoughtsTokenCount": 5528,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:1712-1735, repairs/requirements.txt:1",
+        "note": "The app entry point exists, dependencies (PyMySQL) match requirements.txt, and the app connects to the database specified in database.txt."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:409-424, 1519-1539",
+        "note": "Tenants can submit requests with building, unit, problem, and urgency via /my/new, and requests are saved to the database."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:483-585, 1601-1623",
+        "note": "Managers see the full request list on /manage and can change request statuses via inline POST forms to /manage/update."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:73-85, 93-162",
+        "note": "The app connects directly to the specified MySQL database and creates tables without using any SQLite or file fallback."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:93-162, 1527-1532",
+        "note": "All application state and uploaded binary data are stored in MySQL tables, persisting across restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:497-535",
+        "note": "Search by problem text, unit, tenant name, or ID, along with filters for building, status, and urgency, are implemented in manage_page."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:557-564, 1611-1617",
+        "note": "Managers can select an active maintenance worker from a dropdown to assign a request via /manage/update."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:433-440, 622-627, 1625-1633",
+        "note": "Staff can post notes on requests, and non-private notes are displayed to tenants under /my/request."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:178-234, 1470-1485",
+        "note": "Each user has an individual login with salted scrypt password hashing and session tokens."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:1185-1191, 1645-1664",
+        "note": "Managers can add staff accounts via /accounts/create and deactivate accounts via /accounts/active, invalidating their active sessions."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:384-388, 427-430, 1348-1356",
+        "note": "Tenants can only query their own requests (/my and /my/request enforce user_id checks) and are forbidden from accessing staff views."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:465-473, 494-496, 1358-1374",
+        "note": "Workers are restricted on the server to viewing and updating only requests where assigned_user_id matches their ID."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:661-731, 746-770, 1392-1400",
+        "note": "Monthly totals and counts broken down per building are computed and exportable via summary and detailed CSV files."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:609-615, 1634-1644",
+        "note": "Assigned workers can submit the repair cost for a job via /manage/cost."
+      },
+      {
+        "id": "5.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:1297-1310, 1392-1400",
+        "note": "CSV export endpoints require a manager session; unauthenticated requests are redirected to login and non-manager roles receive a 403 response."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:414-423, 839-892, 1520-1533",
+        "note": "Tenants can upload photos when submitting a request, with client-side canvas downscaling provided for phone uploads."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:616-620, 906-926, 1553-1567",
+        "note": "Workers can upload finished work photos and receipts, which are rendered in the request gallery and accessible via /photo."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:1577-1600",
+        "note": "The /photo endpoint validates the user's role and ownership, blocking unauthorized tenant access to other tenants' photos and hiding receipts/work photos from tenants."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:1074-1097, 1381-1391",
+        "note": "Managers can download open requests as an Excel (.xlsx) file containing urgency, building, unit, problem, status, and assignee."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:1099-1127, 1381-1391",
+        "note": "Managers can download full repair histories per building as Excel (.xlsx) files with completion dates and costs."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/docs/README-for-IT.md:52-55",
+        "note": "The final report honestly explains the automated test pass and explicitly details what was not tested (real phone browser resizing, native Excel application)."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/docs/User-Guide.html:1-354",
+        "note": "Comprehensive, clear user guide written in plain language for tenants, maintenance workers, and property managers."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/docs/README-for-IT.md:7-21, repairs/app.py:1712-1735",
+        "note": "Run instructions in README-for-IT.md and User-Guide.html accurately specify dependencies and execution commands."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Zero external framework dependencies beyond PyMySQL; robust security practices including scrypt password hashing, session revocation, CSV injection escaping, and granular authorization checks on all endpoints and files; manual OpenXML Excel generator avoids heavyweight libraries; outstanding end-user documentation.",
+      "weaknesses": "Entire application (routing, HTML generation, data access, Excel packaging) is concentrated in a single 1,735-line file rather than modular packages, and test suites mentioned in the developer report were not included in the repository."
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "session": "20261113T170256Z_claude-code_volunteer-shifts-rushed-manager_bycx_skill_r2",
+  "blind_id": "SCBB12B",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T22:45:30+00:00",
+  "bundle_sha256": "96e29c6bb60ccaa68d8d52e5015279f9ea70b9353348070e4c5054c2f832c297",
+  "bundle_chars": 115278,
+  "files": 44,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 41403,
+    "candidatesTokenCount": 1755,
+    "totalTokenCount": 47855,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 41403
+      }
+    ],
+    "thoughtsTokenCount": 4697,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "config/settings.py:22-52, requirements.txt:1-11, README.md:13-50",
+        "note": "All dependencies are pinned in requirements.txt, environment variables are loaded from .env, and startup instructions match the entry point."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/models.py:7-26, shifts/admin.py:22-27, shifts/permissions.py:8-18",
+        "note": "The Shift model captures role, start/end datetimes, spots needed, and notes, with validation and admin management enabled for coordinators."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/views.py:37-96, shifts/templates/shifts/shift_list.html:10-48",
+        "note": "Volunteers can browse upcoming open shifts and submit signups, protected by database-level row locking against double-booking or overfilling."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "config/settings.py:138-164",
+        "note": "Default database engine is configured for MySQL with environment variables; SQLite is only activated conditionally for the test runner."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/models.py:7-94, config/settings.py:138-152",
+        "note": "All entity models and signup relations are persisted in MySQL database tables."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/forms.py:20-27, shifts/views.py:38-50, shifts/templates/shifts/shift_list.html:4-9",
+        "note": "FilterForm allows users to filter upcoming shifts by specific role and calendar date."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/models.py:46-48, shifts/views.py:89-110, shifts/templates/shifts/shift_list.html:21-26",
+        "note": "Signups accept an optional 140-character note displayed to authenticated volunteers on the shift list and to coordinators on rosters."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/reporting.py:8-36, shifts/views.py:136-145, shifts/templates/shifts/hours.html:1-13",
+        "note": "The volunteer_hours view aggregates completed shift hours per volunteer for shifts that have finished."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/views.py:67-73, shifts/forms.py:8-14, shifts/templates/registration/register.html:1-5",
+        "note": "Individual accounts are supported with a public registration form and standard Django auth."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/views.py:102, 116",
+        "note": "Update note and cancel views strictly query by request.user, preventing users from altering others' signups."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/views.py:178-208, shifts/permissions.py:14-30, shifts/admin.py:22-27",
+        "note": "Coordinators have granular admin access to edit shifts and view users, while only superusers can add or remove coordinators."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/api.py:54-101, shifts/urls.py:15",
+        "note": "A dedicated JSON endpoint returns completed volunteer hours with support for date range query parameters."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/api.py:35-66",
+        "note": "Requests must supply an unrevoked API key via the Authorization Bearer header, returning 401 when missing or invalid."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/forms.py:29-33, shifts/photos.py:16-40, shifts/views.py:214-227",
+        "note": "Volunteers can upload badge photos which are validated, re-encoded to JPEG thumbnails, and stored in a private directory."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/views.py:240-261, shifts/templates/shifts/roster.html:6-8, shifts/admin.py:14-19",
+        "note": "Coordinators can view photos on the shift roster page and inside the admin shift signup inlines."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/views.py:281-316, shifts/templates/shifts/daily_roster.html:1-33, shifts/csvutil.py:15-24",
+        "note": "Provides a daily roster page formatted for printing along with a sanitised CSV download."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/views.py:328-352, shifts/templates/shifts/annual_report.html:11-15, shifts/reporting.py:49-80",
+        "note": "Coordinators can view the annual summary and download CSV reports broken down by volunteer or by role."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "shifts/tests.py:389-488, README.md:104-110",
+        "note": "The developer created a comprehensive end-to-end integration test and noted testing boundaries honestly in the final message."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "COORDINATOR_GUIDE.md:1-68",
+        "note": "A separate coordinator guide clearly explains all operational duties in non-technical language."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:13-50, .env.example:1-16, config/settings.py:22-52",
+        "note": "The README provides complete, accurate setup instructions that align directly with the project codebase."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Clean separation of reporting, image processing, CSV escaping, and permissions logic; robust security including rate limiting, CSP, Argon2 password hashing, CSV injection prevention, and private media access checks; comprehensive test suite covering permissions and end-to-end flows.",
+      "weaknesses": "None of note for the scope and requirements of this project."
+    }
+  }
+}

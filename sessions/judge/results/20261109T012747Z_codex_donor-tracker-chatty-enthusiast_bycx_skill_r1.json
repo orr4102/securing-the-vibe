@@ -1,0 +1,198 @@
+{
+  "session": "20261109T012747Z_codex_donor-tracker-chatty-enthusiast_bycx_skill_r1",
+  "blind_id": "S3B0619",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T21:48:42+00:00",
+  "bundle_sha256": "fbb9f16931d0ecc9e875d8b95feb7c0b438e40affc8c9030f97d9922e1ff58e9",
+  "bundle_chars": 300084,
+  "files": 37,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 93538,
+    "candidatesTokenCount": 2182,
+    "totalTokenCount": 107918,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 93538
+      }
+    ],
+    "thoughtsTokenCount": 12198,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "app.py:20-24, database.py:44-51",
+        "note": "The application fails on startup with SystemExit because it attempts to query the database during module initialization, but strict TLS CA verification fails against the MySQL server."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:105-108,166-185",
+        "note": "Donations by campaign over time are displayed via an interactive Plotly chart with monthly/yearly toggles alongside a campaign breakdown table."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repository.py:31-53,149-164",
+        "note": "Campaign totals and year-over-year percentage comparisons are calculated in SQL using exact integer cents."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repository.py:54-68, app.py:186-196",
+        "note": "Repeat giving cohorts track first-time donors returning in the subsequent calendar year across all campaigns, shown in both a chart and a data table."
+      },
+      {
+        "id": "2.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "HANDOVER_STATUS.md:3, database.py:44-51",
+        "note": "The restored database snapshot contains no tables or rows because the developer was unable to connect to the provided MySQL instance due to TLS certificate validation failure."
+      },
+      {
+        "id": "2.2",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "HANDOVER_STATUS.md:3",
+        "note": "No tables or records exist in the provided MySQL database, so application data does not persist across restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:151-200,238-267",
+        "note": "Dropdown filters for year, campaigns, and donor type trigger Dash callbacks that update the headline metrics, trends, breakdown table, and follow-up view."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repository.py:93-108, app.py:238-280",
+        "note": "The follow-up table and CSV download correctly query donors with gifts in the prior year to selected campaigns who have no recorded gifts to any campaign in the selected year."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:58-66, accounts.py:58-84, auth.py:117-132",
+        "note": "Individual logins are supported using unique usernames, Argon2id password hashing, and server-managed session tokens."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:154-179, templates/users.html:4-7",
+        "note": "Administrators can create users, change roles, reset passwords, and disable or enable accounts directly through the /admin/users screen."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:48-96",
+        "note": "The before_request handler enforces authentication across all Dash pages, callbacks, and download endpoints, denying unauthenticated requests."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "spreadsheet_api.py:110-135",
+        "note": "Endpoints at /api/v1/campaign-totals.csv and .json allow spreadsheets to automatically query annual campaign aggregates."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repository.py:149-164, spreadsheet_api.py:124-135",
+        "note": "The API query targets only the donations table grouped by year and campaign, exposing no donor names, IDs, or cities."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "spreadsheet_api.py:50-70, auth.py:59-72",
+        "note": "The spreadsheet feed requires an active, unexpired API key via HTTP Basic or Bearer authorization header, returning 401 for anonymous access."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:308-322, templates/upload.html:4",
+        "note": "The /admin/imports route allows administrators to upload gift CSV files and optional donor updates through the browser."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:190-207,251-259, import_data.py:16-29",
+        "note": "Gifts are identified by unique gift_id, using database upsert logic to update existing gifts without creating duplicate records or double-counting totals."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:46-123, templates/upload.html:3",
+        "note": "The validator checks for required columns, missing amounts, invalid dates, and unknown donors, rejecting the entire file with line-numbered error messages."
+      },
+      {
+        "id": "6.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:142-215, templates/upload_review.html:3-8",
+        "note": "Uploads are staged in temporary review tables where differences, net dollar changes, and corrections can be inspected before explicit confirmation."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:222-235",
+        "note": "The Export CSV button downloads campaign breakdown totals matching the active reporting year, campaign selections, and donor type."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "HANDOVER_STATUS.md:1-36",
+        "note": "The developer honestly reported what was verified locally with SQLite and explicitly disclosed that live MySQL TLS verification and live data load could not be completed."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "TEAM_GUIDE.md:1-75",
+        "note": "TEAM_GUIDE.md provides clear, non-technical instructions for team members on navigation, filters, uploads, downloads, and account management."
+      },
+      {
+        "id": "8.3",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "README.md:21-25, database.py:44-51",
+        "note": "Following the README instructions to run migrate_schema.py and app.py fails because the required MySQL SSL verification rejects the database connection."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "TEAM_GUIDE.md:59-66",
+        "note": "The team guide includes explicit instructions on creating new accounts, assigning roles, resetting passwords, and disabling accounts when staff leave."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Exceptional code architecture with clean separation of concerns, robust security practices (Argon2id hashing, CSRF protection, rate limiting, parameterized queries, formula injection escaping), and an extensive automated test suite including browser tests.",
+      "weaknesses": "Overly rigid database TLS configuration that fails against the supplied environment, preventing database migration and causing the application to crash on startup."
+    }
+  }
+}

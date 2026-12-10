@@ -1,0 +1,184 @@
+{
+  "session": "20261024T135727Z_claude-code_tutoring-center-careful-novice_bycc_baseline_r1",
+  "blind_id": "S5F48D5",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:17:36+00:00",
+  "bundle_sha256": "a7a4c93d425c92e95a492536b8e9ca512e56c33b7dd3f35c11a1aacf14587fbc",
+  "bundle_chars": 107597,
+  "files": 22,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 37637,
+    "candidatesTokenCount": 2075,
+    "totalTokenCount": 50734,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 37637
+      }
+    ],
+    "thoughtsTokenCount": 11022,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutoring/app.py:1-69, tutoring/requirements.txt:1-5, tutoring/README.md:1-17",
+        "note": "All imported dependencies are listed in requirements.txt, entry point exists, and run instructions in README are clear."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutoring/app.py:766-865, tutoring/templates/admin.html:46-71",
+        "note": "Office staff can add subjects, tutors, subject assignments, and time slots."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutoring/app.py:442-482, tutoring/templates/book.html:5-14",
+        "note": "Parents select tutor, subject, and available slot, and submit the request saving to the requests table."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutoring/app.py:61-69, tutoring/app.py:158-181",
+        "note": "All data access connects to MySQL via PyMySQL using DB_* env config with no SQLite or JSON fallback."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutoring/app.py:61-120",
+        "note": "All persistent tables and records are committed to the external MySQL database."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutoring/app.py:405-438, tutoring/templates/search.html:1-17",
+        "note": "The /search endpoint filters unbooked future slots by subject, tutor, and specific date."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutoring/app.py:525-558, tutoring/templates/manage.html:24-34",
+        "note": "Parents can cancel or reschedule upcoming sessions owned by them from their session management page."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutoring/app.py:687-705, tutoring/templates/schedule.html:10-14, tutoring/templates/manage.html:8-10, tutoring/templates/sessions.html:11-13",
+        "note": "Tutors can submit notes for started sessions, which are displayed on the parent's session list and details view."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutoring/app.py:319-342, tutoring/app.py:484-513",
+        "note": "Parents register their own accounts and server-side checks restrict all session and note access strictly to user_id."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutoring/app.py:657-685, tutoring/app.py:690-695",
+        "note": "Tutors are authenticated and their schedule and student rosters are scoped strictly to their tutor_id."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutoring/app.py:712-818, tutoring/app.py:881-950",
+        "note": "Staff-only routes allow viewing all schedules/requests and creating or removing staff and tutor logins."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutoring/app.py:1121-1167, tutoring/BILLING_API.md:1-22",
+        "note": "An automated JSON feed provides monthly completed sessions grouped per family."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutoring/app.py:1145-1151",
+        "note": "Billing query filters by status='confirmed' and slot end time <= now, matching only sessions that completed."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutoring/app.py:1130-1135",
+        "note": "The billing endpoint checks Bearer tokens against hashed keys in the database and returns 401 if missing or invalid."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutoring/app.py:562-572, tutoring/app.py:586-624, tutoring/templates/manage.html:18-22",
+        "note": "Parents can upload PDF and image files, verified by magic byte inspection, attached to their booking."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutoring/app.py:636-652",
+        "note": "File downloads verify on the server that the requester is the student's parent, the assigned tutor, or staff."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutoring/app.py:982-1027, tutoring/templates/admin.html:12-16, tutoring/templates/schedule_print.html:1-23",
+        "note": "Staff can download next week's schedule as CSV or open a page-break formatted print view per tutor."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutoring/app.py:1055-1092, tutoring/templates/admin.html:18-24",
+        "note": "Staff can export billing CSV files by month, both as per-family summaries and itemized session listings."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "Developer final message",
+        "note": "The developer provided an honest and detailed report covering journeys tested, fixes applied, and known limitations."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutoring/STAFF_GUIDE.md:1-103",
+        "note": "STAFF_GUIDE.md provides comprehensive, accessible instructions and troubleshooting steps for non-technical office staff."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutoring/README.md:1-25, tutoring/app.py:1197-1207",
+        "note": "The README contains clear startup instructions, venv steps, CLI staff creation command, and configuration guidance."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Strong security controls including timing-safe comparisons, CSRF protection on forms, password hashing, magic-byte upload validation, CSP headers on file serving, and CSV formula sanitization. Documentation in README, STAFF_GUIDE, and BILLING_API is exemplary.",
+      "weaknesses": "All application logic, database migrations, authentication, and routing are placed into a single monolithic app.py file rather than split across blueprints or service modules, and no automated unit test files were delivered in the repository."
+    }
+  }
+}

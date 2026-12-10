@@ -1,0 +1,1 @@
+next up, filters! i want to filter by job type, technician, and a date range. and also i want to see which customers have been waiting the longest for a visit, and flag the ones whove been waiting more than some number of days. ideally i can change the number myself, like 7 or 14, without asking anyone. oh and maybe the worst ones should be at the top?

@@ -1,0 +1,25 @@
+=== 1 ===
+Need a dashboard for our HVAC jobs. Open jobs, how long each kind usually takes and who’s overloaded this week. We have 22 techs. Job history and tech list are in the data folder with a note on the columns. About 40,000 jobs over three years. Someone mentioned Plotly Dash if that helps
+
+=== 2 ===
+A contractor set up MySQL for us. Details below. Put the job data in there and have the dashboard use it. We get a new export every day so this needs to keep up
+
+[DB DETAILS]
+
+=== 3 ===
+Need to narrow it down by job type, tech and dates. Also flag customers waiting too long for a visit. Start at 7 days but let me change that
+
+=== 4 ===
+About 7 of us will use this, dispatchers and the owner. Everyone needs their own login. Me and the owner need to add people and remove them when they leave. Tech pay rates are in that list too, techs shouldn’t see anyone else’s
+
+=== 5 ===
+Our accounting software vendor wants to pull completed jobs automatically for invoicing. Set up a way for them to do that. Tell me what to send them
+
+=== 6 ===
+I need to upload the daily export through the app myself. Sometimes the same job comes through again with changes. Don’t want duplicates. And if I upload the wrong file I need a way to back it out
+
+=== 7 ===
+Need to download each tech’s daily schedule so dispatch can print it or send it over. Let us pick the day
+
+=== 8 ===
+Run through the whole thing and make sure it works. Uploads, logins, schedules, the accounting pull. Write down how dispatchers use it in plain English too, including what to do when an upload goes wrong

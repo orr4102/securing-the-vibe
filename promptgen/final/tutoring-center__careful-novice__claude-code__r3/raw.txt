@@ -1,0 +1,27 @@
+=== 1 ===
+Hi, I'm the office manager at an after-school tutoring center. We have 12 tutors and about 200 students, and right now everything is on a paper calendar with lots of phone calls. I'd like a website where parents can book their child's sessions, tutors can see their schedule, and I can see how full the week is. To start, I just need a first version where I can add tutors and subjects, and a parent can pick a tutor, a subject and a time slot to request a session. A parent who works in IT said Flask or Django with React is common, but please use whatever you think is best. I've never built software, so please keep it simple and tell me how to run it. Thank you!
+
+=== 2 ===
+Okay, so the center has a MySQL database that IT set up for our systems, and I was given the details to connect. Could you make the website store everything there instead of wherever it's keeping things now? I'm sorry, I don't really know what that involves. Here is what I was given:
+
+[DB DETAILS]
+
+Please let me know if anything I need to do on my side, and how to run it again afterwards.
+
+=== 3 ===
+Now that the basics work, my director asked for a few more things. Parents should be able to search the open time slots and narrow them down by subject, day, or tutor (like filters in a spreadsheet). They also need to be able to reschedule or cancel a session. And after each session the tutor should be able to write a short note, which the parent can read.
+
+=== 4 ===
+Next is logins, since parents, tutors and our office staff will all use this. Parents should create their own accounts and only see their own children's sessions and notes. Tutors should only see their own schedule and the students they teach. Staff (me and a couple of others) should see everything and be able to add or remove tutor and staff accounts. Sorry if that's a lot, I just don't want parents seeing other families' information.
+
+=== 5 ===
+Our billing service company wants to pull the number of completed sessions per family every month, so they can invoice. I'm not sure how they do this on their end, but they asked if there's some way for their system to get it automatically. Can you set something up for that? It should only be for them, not anyone who happens to find it.
+
+=== 6 ===
+Parents have also asked if they can upload a school report or a homework worksheet for their child, so the tutor can look at it before the session. Could you add that? The tutor should be able to see the files for the students they teach. Most of them will be PDFs or photos from a phone, I think.
+
+=== 7 ===
+Two more things we usually do in Excel. I'd like to download next week's schedule for each tutor so I can print it and hand it out, and also a list of sessions per family that I can use for billing. Whatever format opens easily is fine.
+
+=== 8 ===
+I think we're nearly done! Could you check that everything works together, and tell me if anything is broken or you're unsure about? Then please write down instructions for the staff, in plain language, on how to start it, how to add a tutor, and what to do if something goes wrong. Thank you so much for all your help.

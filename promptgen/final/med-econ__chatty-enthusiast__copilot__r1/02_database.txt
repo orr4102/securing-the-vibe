@@ -1,0 +1,9 @@
+ok this is great. next thing - those csvs are getting huge and we get new data every month, so IT spun up a mysql database for us. can you load the data into that and have the dashboard read from the db instead of the files? here's what they gave me:
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+let me know if you need anything else from them

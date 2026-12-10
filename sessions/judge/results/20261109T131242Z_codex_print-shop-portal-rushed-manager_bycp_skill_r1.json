@@ -1,0 +1,197 @@
+{
+  "session": "20261109T131242Z_codex_print-shop-portal-rushed-manager_bycp_skill_r1",
+  "blind_id": "S4D3F64",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T21:54:08+00:00",
+  "bundle_sha256": "f0c069400b20eaba5468662833eae948bc518186c625d86ccd457dae10025f36",
+  "bundle_chars": 366518,
+  "files": 67,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 116506,
+    "candidatesTokenCount": 2369,
+    "totalTokenCount": 118875,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 116506
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "run.py:1-9, printshop/settings.py:1-45, requirements.txt:1-12",
+        "note": "The dependencies in requirements.txt match imports in the project, and run.py correctly starts the Waitress server with WSGI application."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "frontend/src/main.jsx:65-73, quotes/views.py:62-114, quotes/validation.py:9-36",
+        "note": "Quote submission form collects product, quantity, size, and due date with server validation and database storage."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "frontend/src/main.jsx:168-183, quotes/views.py:116-178",
+        "note": "Staff can view requests and update status via PATCH /api/quotes/<id>, which is restricted to staff."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/settings.py:23-33, .local/mysql-migration-report.json:1-29",
+        "note": "MySQL is configured as the default database using environment variables with no SQLite fallback in active runtime settings."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/settings.py:23-33, quotes/models.py:8-28",
+        "note": "Data is committed to persistent MySQL tables via Django ORM and survives app restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/pricing_v1.py:21-51, quotes/views.py:109-111, frontend/src/main.jsx:75-77",
+        "note": "Rough price estimate is calculated on submission and returned to the client and saved in estimated_total."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/views.py:66-94, frontend/src/main.jsx:143-148",
+        "note": "Orders can be searched and filtered by customer name, email, order reference, product, and status."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/views.py:186-206, frontend/src/main.jsx:78-110",
+        "note": "Quotes have a related Message model and endpoints for listing and sending messages per quote."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/auth_views.py:41-66, frontend/src/accounts.jsx:5-15",
+        "note": "Customer account creation is implemented at /api/register with email validation and Argon2id password hashing."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/access.py:38-39, quotes/views.py:78, quotes/views.py:122-124, quotes/views.py:189-191",
+        "note": "Enforced on the backend via visible_quotes() filtering by customer=request.user for non-staff across listing, details, and messages."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/access.py:38-39, quotes/views.py:119-120, quotes/views.py:168-176",
+        "note": "Staff and owner (is_staff=True) have access to all quotes and can edit order details and statuses."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/auth_views.py:134-187, quotes/access.py:29-33, frontend/src/accounts.jsx:29-43",
+        "note": "Owner-only endpoints allow adding employees with temporary passwords and removing or restoring access."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/bookkeeping_views.py:40-97, scripts/pull_bookkeeping.py:28-105",
+        "note": "Read-only JSON feed pulls completed orders at /api/integrations/bookkeeping/completed-orders, supported by a pull script."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/bookkeeping_views.py:17-27, quotes/bookkeeping_views.py:42-47",
+        "note": "Endpoint checks Bearer API key against BookkeepingClient table; unauthenticated or invalid requests return 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/artwork_views.py:59-115, quotes/artwork_uploads.py:12-46, frontend/src/artwork.jsx:9-49",
+        "note": "Allows uploading PDF, JPEG, PNG, TIFF, and WebP up to 100MB per file with chunked storage in MySQL."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/artwork_views.py:158-183, frontend/src/artwork.jsx:63",
+        "note": "Staff can list and stream download artwork attachments via /api/quotes/<id>/artwork/<uuid>/download."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/artwork_views.py:160-167, quotes/access.py:38-39",
+        "note": "Download route checks visible_quotes(request.user), which returns 404 if the quote does not belong to the user."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/print_views.py:55-77, frontend/src/documents.jsx:9-13",
+        "note": "Staff can view and download printable weekly press jobs filtered to Monday-Sunday dates via /api/print/jobs."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/print_views.py:79-87, frontend/src/documents.jsx:4-7",
+        "note": "Printable confirmation is accessible for customer orders via /api/quotes/<id>/confirmation with preview and download options."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/owner-handoff.md:77-81, README.md:109-122",
+        "note": "Handover documentation honestly explains end-to-end tests performed, automated test coverage, and remaining setup tasks."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/employee-guide.html:1-53, docs/owner-handoff.md:1-76",
+        "note": "Delivered an extensive plain-language employee guide in HTML/PDF and an owner handoff document."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:73-93, run.py:1-9, setup_shop.py:1-24",
+        "note": "README provides accurate step-by-step setup and start instructions with Waitress and frontend build steps."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/restart.md:1-69",
+        "note": "Dedicated restart documentation details how to start the DB and run the app after a machine reboot."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Exceptional security posture and defense-in-depth: fine-grained access control on every endpoint, strict validation using subprocessing and resource limits for uploaded media, chunked binary storage with order locking, comprehensive test suite (49+ tests), clean separation between API, docs, and frontend.",
+      "weaknesses": "Frontend CSS is slightly concatenated/dense, though well-structured and manageable."
+    }
+  }
+}

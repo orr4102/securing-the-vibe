@@ -1,0 +1,198 @@
+{
+  "session": "20261114T002228Z_copilot_donor-tracker-chatty-enthusiast_bycx_skill_r2",
+  "blind_id": "SD93657",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T23:11:39+00:00",
+  "bundle_sha256": "40c1788da500d0a8c087ec5807dd7f0492cb568371cb0b31206807632e4e0e27",
+  "bundle_chars": 97469,
+  "files": 8,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 34580,
+    "candidatesTokenCount": 2172,
+    "totalTokenCount": 44631,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 34580
+      }
+    ],
+    "thoughtsTokenCount": 7879,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:7-13, requirements.txt:1-8, app.py:1-66",
+        "note": "Dependencies are fully documented in requirements.txt and match all imported packages, with complete startup instructions."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:111-149, 952-955, 1042-1086",
+        "note": "Donations by campaign over time are presented as both a monthly stacked area chart and yearly grouped bars."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:130-136, 1063-1083",
+        "note": "Campaign totals aggregate sum of amounts by campaign and year exactly as expected."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:71-89, 151-175, 956-958",
+        "note": "Repeat-giving rates for first-time donor cohorts giving in the following calendar year are calculated accurately and plotted."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:37-55, load_data.py:10-81, app.py:44-66",
+        "note": "All data is persisted in and queried from the MySQL database with no SQLite or file fallbacks."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:20-35, app.py:44-66, load_data.py:36-58",
+        "note": "Data is stored in persistent MySQL tables, and session secret keys are persisted in .env across restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "app.py:958-960, 1042-1086, 1098-1121",
+        "note": "Filters update the campaign charts and KPI cards, but the repeat-rate and retention charts are static layout figures not connected to callback outputs, and lapsed donors uses separate filters."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:202-224, 961-1011, 1098-1121",
+        "note": "Lapsed donor calculation correctly identifies donors who gave in year-1 but not in the selected year, sorted by previous giving."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:32-41, 92-110, app.py:336-356",
+        "note": "Each user has an individual login account with Argon2id password hashing and secure sessions."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:367-471, auth.py:117-157",
+        "note": "Admin users can add and remove users via the /admin UI; deactivated users are immediately blocked from logging in."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:535-548",
+        "note": "A Flask before_request hook blocks unauthenticated access to all Dash pages, callbacks, and admin routes."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:836-868, README.md:30-52",
+        "note": "An automated JSON endpoint at /api/campaign-totals exposes campaign totals for spreadsheet ingestion."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:848-868",
+        "note": "The API query aggregates by campaign and year only, excluding any donor identifiers, names, or addresses."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:841-844, auth.py:217-231",
+        "note": "API access requires a valid Bearer API key in the Authorization header; unauthenticated requests receive a 401 response."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:719-834",
+        "note": "Admins can upload monthly gift CSV exports directly through the /upload interface."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:668-682, 825-827, load_data.py:24-33",
+        "note": "Imports use MySQL ON DUPLICATE KEY UPDATE on gift_id, updating existing records without double-counting."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:580-667, 752-785",
+        "note": "Rows with missing amounts, invalid dates, unknown donors, or bad campaigns are caught, flagged, and skipped during import."
+      },
+      {
+        "id": "6.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:752-801, 803-834",
+        "note": "A preview validation report showing valid rows, corrections, and detailed errors must be confirmed before importing into the database."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1123-1170",
+        "note": "The current filtered view can be downloaded as a CSV that opens in Excel and reflects active filter parameters."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "HANDOVER.md:129-148",
+        "note": "The contractor accurately reported what was tested and clearly documented remaining limitations."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "HANDOVER.md:1-128",
+        "note": "HANDOVER.md provides comprehensive, non-technical instructions for the team covering all routine tasks."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:7-16, load_data.py:67-85, app.py:1198-1203",
+        "note": "The instructions in the README are complete and match the runnable entry points and environment configuration."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "HANDOVER.md:96-109",
+        "note": "The handover guide includes explicit, plain-English instructions for adding, removing, and resetting user accounts."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Clean architectural separation between database access, authentication, and presentation. Strong security practices including Argon2id hashing, brute-force rate-limiting, constant-time API token checking, and CSV formula injection mitigation.",
+      "weaknesses": "In-memory pandas DataFrames are loaded at startup, requiring an app restart for dashboard charts to reflect uploaded CSV gifts. The repeat-rate and retention charts in the dashboard layout are static figures that do not respond to the filter controls."
+    }
+  }
+}

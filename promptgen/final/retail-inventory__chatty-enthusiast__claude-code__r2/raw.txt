@@ -1,0 +1,29 @@
+=== 1 ===
+hi! so i'm the purchasing lead for a hardware store chain, 14 stores, and i want a dashboard that shows which products are running low or overstocked in each store so i can figure out what to reorder and what to move around. a colleague said Plotly Dash is good for this but honestly i'll go with whatever you think works
+
+in the data folder there's a weekly inventory snapshot per store and product, plus a product list with supplier and unit cost, and a short note explaining the columns. about 400 products, most stores carry most of them, two years of weekly data. for a first version i just want to see current stock vs typical weekly sales for each store, and the problem items should be really easy to spot (colors or something?). keep it simple to start!
+
+=== 2 ===
+ok so the snapshot files are getting huge and a new one comes every week, so IT set up a MySQL database for us. can you load all the data into it and make the dashboard read from there instead of the files? here are the details they gave me:
+
+[DB DETAILS]
+
+i don't really know databases so just tell me if you need anything from me. oh and it should be quick-ish to load, the dashboard felt a bit slow with the files
+
+=== 3 ===
+nice, this is getting close to what i pictured. now i need filters, store, supplier and product category. and for every item a suggested reorder quantity. i'm not sure how you'd work that out, maybe based on how fast it sells and how long the supplier takes? use your judgement but tell me how it's calculated in plain english so i can explain it to the buyers
+
+=== 4 ===
+so now it's going to be used by the store managers and two buyers, about 20 people total. everyone needs their own login. me and one other buyer should be able to add and remove people. store managers should only see their own store, buyers see everything. nothing fancy, but i don't want the stores seeing each other's numbers!
+
+=== 5 ===
+the finance team has a reporting tool and they want to pull the reorder suggestions automatically every night. i have no idea how that works on the technical side, what do you need from me / what do i tell them? ideally they can't see anything else besides the reorder stuff
+
+=== 6 ===
+next thing, every week the snapshot comes as a file and right now i'd have to ask someone to load it. i want to upload it myself in the app. sometimes a week gets sent twice, or the file is just wrong (wrong columns, weird numbers, that kind of thing) so it shouldn't mess up the data if that happens. and only buyers should be able to upload obviously. oh and it'd be nice if i could see what got uploaded before and when
+
+=== 7 ===
+ok last feature i think! i want to send suppliers a list of what we're ordering from them. so like pick a supplier and download a file with the items and quantities. something i can just attach to an email, excel maybe? the suggested quantities should be the starting point but i'd like to be able to tweak them before downloading if that's easy
+
+=== 8 ===
+awesome. last thing, can you make sure everything actually works end to end, like try it out and tell me honestly if anything's broken or shaky? and then write up instructions for the buyers on how to use it, and something for whoever has to keep it running (me probably, so keep it non-scary please)

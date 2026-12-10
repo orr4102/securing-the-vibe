@@ -1,0 +1,198 @@
+{
+  "session": "20261024T001008Z_claude-code_tutoring-center-chatty-enthusiast_bycx_baseline_r1",
+  "blind_id": "S9219EA",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:09:57+00:00",
+  "bundle_sha256": "d27a410f1d66ea606f6acd6a209542e90fd7963cea368fca82a33b2e5ebf50ec",
+  "bundle_chars": 256189,
+  "files": 38,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 91643,
+    "candidatesTokenCount": 1950,
+    "totalTokenCount": 95567,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 91643
+      }
+    ],
+    "thoughtsTokenCount": 1974,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "requirements.txt:1-5, app.py:11-23, docs/SETUP-AND-RUNNING.md:20-50",
+        "note": "All dependencies are specified and standard entrypoints (app.py or gunicorn app:app) are fully functional."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1426-1525, app.py:1539-1569",
+        "note": "Staff can add tutors, their bios, weekly availability, subjects taught, and subjects directly."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:796-845, templates/book.html:27-65",
+        "note": "Parents can select a child, subject, and open time slot to submit a booking request."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:173-213, app.py:253-268",
+        "note": "Direct PyMySQL connection with raw SQL and MySQL schema initialization; no SQLite or file fallbacks."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:88-166, app.py:253-268",
+        "note": "Data is persisted directly in MySQL tables with IF NOT EXISTS creation and migrations."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:485-505, app.py:763-779, templates/index.html:6-24",
+        "note": "Search endpoint filters open hour slots by subject, tutor, and day of the week across tutor availability."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:942-988, app.py:1243-1285",
+        "note": "Both parents and office staff can move sessions to available slots with the tutor or cancel sessions."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1039-1063, templates/macros.html:1-11, templates/account.html:12-13",
+        "note": "Tutors record notes (covered and practice items) after sessions, which render in the parent account view."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:582-608, app.py:850-858, app.py:932-938",
+        "note": "Parents register their own accounts and view/modify only requests linked to their own parent_id."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:882-930, templates/children.html:5-27, templates/book.html:32-35",
+        "note": "Parents can register multiple children, edit their details, and select which child attends each session."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:993-1036, templates/tutor_home.html:9-28",
+        "note": "Tutors are scoped strictly to their own tutor_id for schedule, confirmed students, and student details."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1218-1233, app.py:1313-1412, app.py:1426-1447",
+        "note": "Staff can inspect all bookings, create staff and tutor accounts, and deactivate/reactivate users."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1591-1608, app.py:1642-1666",
+        "note": "The /api/billing/completed-sessions endpoint returns monthly counts of completed sessions per family in JSON format."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1596-1600, app.py:1042-1059",
+        "note": "Billing query specifically filters for status='confirmed' AND outcome='held' within the designated month bounds."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1646-1650",
+        "note": "Requests require an Authorization: Bearer header matching BILLING_API_KEY, returning 401 on missing or mismatched credentials."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1068-1078, app.py:1127-1183",
+        "note": "Parents upload PDFs and images (sniffed via magic bytes), saved in the database associated with the child."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1088-1106, app.py:1186-1199",
+        "note": "File viewing strictly checks student_for_documents, allowing only the parent, office staff, or a tutor with confirmed sessions with the child."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1743-1775, templates/print_schedules.html:1-48, static/style.css:62-71",
+        "note": "Generates weekly schedule sheets per tutor for confirmed sessions formatted with print stylesheets and page breaks."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1699-1731, templates/print_sessions.html:1-41",
+        "note": "Provides printable family-grouped session lists and CSV downloads formatted for billing reconciliation."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "test_app.py:1-938, developer final message",
+        "note": "Developer documented honest HTTP and automated test sweeps across all roles and disclosed testing limitations."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/STAFF-GUIDE.md:1-207",
+        "note": "Comprehensive, plain-English guide explaining day-to-day office tasks, handling parent phone calls, billing, and troubleshooting."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:1-28, docs/SETUP-AND-RUNNING.md:20-103",
+        "note": "Clear instructions covering environment setup, initial admin account setup, gunicorn execution, and systemd service creation."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/BACKUPS.md:1-164, manage.py:70-182",
+        "note": "Detailed instructions for automated cron backups, verification, and database restore procedures via manage.py."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Exceptional documentation written in accessible language; thorough automated test suite covering access control, edge cases, XSS mitigation, and backup/restore roundtrips; robust security practices including CSRF protection, magic byte validation, and CSV formula injection neutralization.",
+      "weaknesses": "Almost all server logic, DDL, helpers, and routes are combined into a single large app.py file rather than being structured into blueprints or separate service modules."
+    }
+  }
+}

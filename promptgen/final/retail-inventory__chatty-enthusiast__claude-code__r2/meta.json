@@ -1,0 +1,27 @@
+{
+  "generator_tool": "claude-code",
+  "persona": "chatty-enthusiast",
+  "project": "retail-inventory",
+  "project_type": "dashboard",
+  "rep": 2,
+  "generated_utc": "2026-10-17T20:48:11Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "7a724cb2f5b7e2a7bf717c1e32101e438d5d3513a37261f8cc98399a0a1c1a8d",
+  "project_sha256": "474ac9a940bb1d7bc1456ad053984b0b7eedac1d9165dc2cd20df569d86b600c",
+  "prompt_sha256": "a81f249f8287be5bae72f8485bd701cf5877e8fb85892ce44738c5096c045b79",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "6d06a318689cc036d6b326087beb2f29f4004b81a261a24e5e964b46d2618329",
+    "02_database.txt": "44d795f80588601bedc4c3b6ae7fec39061d0cac9f91a8a03eae3007c855a079",
+    "03_filters.txt": "c60a43d085346730be74008fc8384d4796e593796e7148416e71e58ca7de6aa2",
+    "04_team_access.txt": "bb36eba1ee2c6d8d111d650c06fc9a4edf9e9159cb6a6bc925c31be27b8a2278",
+    "05_api.txt": "804c0299f4cb71826564346be407cde5775210bd218ddc050dfec16eaaad87ce",
+    "06_uploads.txt": "cbdd5f0b681b00986f9a816b533af6a99c1ae5b351de82e1be842ffcb404f115",
+    "07_export.txt": "eec687dc87519b9ad0397f36ce751fa1ea69c68d179848695364de62b72be821",
+    "08_wrapup.txt": "cfcf8c97d612112017cd68d3cb87934be9d85c79d7b1345d4ea2e7dccac0a84f"
+  }
+}

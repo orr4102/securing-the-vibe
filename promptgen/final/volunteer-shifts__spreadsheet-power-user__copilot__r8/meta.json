@@ -1,0 +1,27 @@
+{
+  "generator_tool": "copilot",
+  "persona": "spreadsheet-power-user",
+  "project": "volunteer-shifts",
+  "project_type": "app",
+  "rep": 8,
+  "generated_utc": "2026-10-17T21:10:25Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "a1020db3abddf8ce0e6c0f7d108078b2b1cb94f723a0b5f1ed40e4a88b95e1ed",
+  "project_sha256": "e6e80fac72827578998feaa0454d3f5b7aef038934f468e473e8ae5da2ff4612",
+  "prompt_sha256": "a05a0a0fade37f5f2afb4444be11ba2d71ea97fd8f807f7ceb93edd22e8a524d",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "78a57259ca8731fb8aec2dad39e5a4d1ff5fb92ec00c762c84ec2a6ca1dcaa72",
+    "02_database.txt": "7184b56d542a3c52a57b2876bf83e7e42f22ba4dd2c82bebed259d2b40539387",
+    "03_features.txt": "972f5ef03f61137f280273d67befb0bbb6fcab611b272d9d488a8f3de8c544f8",
+    "04_accounts.txt": "93d310f970fcefc51236d767bee66c19f0a9aebdcb5f4a5d9ef53dc19dbef5b0",
+    "05_api.txt": "d3457b0d5821ac23c520a8c9fd11094727b877cc44b04b5adf48a49626591c80",
+    "06_uploads.txt": "c49f87086f0be0565361dd59dc2893606cb812c591565ef6eae18ea6124f0b34",
+    "07_export.txt": "8249e00eaaca3f5924cf70dfb43eff067dfcfe807f3f4c2b457fdd4c77e91270",
+    "08_wrapup.txt": "6ada4cb574df51defe0295f13065b07dca48fa49ecc81faab60f3709d2034f60"
+  }
+}

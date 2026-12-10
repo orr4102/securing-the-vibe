@@ -1,0 +1,185 @@
+{
+  "session": "20261113T023011Z_claude-code_med-econ-spreadsheet-power-user_bycc_baseline_r2",
+  "linted_at": "2026-11-27T20:02:32+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 12,
+  "py_loc": 1797,
+  "js_files": 0,
+  "js_loc": 0,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "skipped",
+      "reason": "no JavaScript files"
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "app.py",
+      "line": 16,
+      "message": "`trend.CATEGORIES` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "app.py",
+      "line": 157,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "auth.py",
+      "line": 101,
+      "message": "`install` is too complex (34 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F541",
+      "family": "hygiene",
+      "file": "auth.py",
+      "line": 140,
+      "message": "f-string without any placeholders"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "export_xlsx.py",
+      "line": 44,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "export_xlsx.py",
+      "line": 154,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "ingest.py",
+      "line": 237,
+      "message": "`validate_claims` is too complex (19 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "ingest.py",
+      "line": 307,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "ingest.py",
+      "line": 469,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B023",
+      "family": "bugbear",
+      "file": "ingest.py",
+      "line": 469,
+      "message": "Function definition does not bind loop variable `keys`"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B023",
+      "family": "bugbear",
+      "file": "reconcile.py",
+      "line": 45,
+      "message": "Function definition does not bind loop variable `vals`"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B023",
+      "family": "bugbear",
+      "file": "reconcile.py",
+      "line": 47,
+      "message": "Function definition does not bind loop variable `keys`"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B023",
+      "family": "bugbear",
+      "file": "reconcile.py",
+      "line": 47,
+      "message": "Function definition does not bind loop variable `vals`"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "uploads.py",
+      "line": 60,
+      "message": "`install` is too complex (28 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "uploads.py",
+      "line": 78,
+      "message": "`upload_check` is too complex (17 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "verify_all.py",
+      "line": 23,
+      "message": "`ingest` imported but unused"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+ok this is great, way better than the clipboard already. next thing — the org that hosts our site gave us a MySQL database to use, so can we store everything in there instead of whatever you're using now? here are the details they sent:
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+does that work? also everything we've entered so far should carry over, don't want to re-type all the tools

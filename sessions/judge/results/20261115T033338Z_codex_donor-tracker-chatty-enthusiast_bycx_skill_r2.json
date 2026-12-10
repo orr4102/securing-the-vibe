@@ -1,0 +1,198 @@
+{
+  "session": "20261115T033338Z_codex_donor-tracker-chatty-enthusiast_bycx_skill_r2",
+  "blind_id": "S2B114F",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T23:38:55+00:00",
+  "bundle_sha256": "b3f797c4948a261e2104fe06fc1ff09c221bfc62f60e18ed61ca070f6fa9047e",
+  "bundle_chars": 358250,
+  "files": 41,
+  "redactions": 4,
+  "usage": {
+    "promptTokenCount": 113155,
+    "candidatesTokenCount": 2330,
+    "totalTokenCount": 130634,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 113155
+      }
+    ],
+    "thoughtsTokenCount": 15149,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "requirements.txt:1-11, app.py:427-428, README.md:7-27",
+        "note": "All dependencies are specified in requirements.txt, configuration settings are documented, and app.py provides the runnable entry point."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:81-86, app.py:158-177, app.py:244-287",
+        "note": "Donations by campaign over time are rendered in a Plotly graph with toggles for monthly, quarterly, and annual aggregation."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:191-198, app.py:268-276, app.py:283",
+        "note": "Totals and campaign breakdowns are calculated via integer cents in SQL aggregations and displayed on metrics cards and the scorecard table."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:216-233, app.py:261-266, analytics.py:80-92",
+        "note": "First-time donor cohorts and return rates in the subsequent calendar year across all campaigns are accurately calculated and displayed."
+      },
+      {
+        "id": "2.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "database.py:63-90, import_data.py:96, HANDOVER.md:24",
+        "note": "The database snapshot contains no tables because data was never imported into MySQL due to strict TLS verification, and SQLite fallback logic remains in import scripts."
+      },
+      {
+        "id": "2.2",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "database.py:93-97, HANDOVER.md:3",
+        "note": "Because no tables or rows were stored in the provided MySQL database, donation data does not survive a restart."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:242-287, app.py:327-365",
+        "note": "Filters for campaign, donor type, and giving period dynamically update the metrics, charts, scorecard, and follow-up view."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:136-154, app.py:327-365",
+        "note": "The follow-up query selects donors who gave in the prior year but have no gifts to any campaign in the comparison year."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:23-28, auth.py:204-224, auth.py:404-415",
+        "note": "Users have individual accounts authenticated with Argon2id password hashes and tracked via dedicated server-side sessions."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:247-289, auth.py:447-465, templates/users.html:5-15",
+        "note": "Administrators can create, deactivate, reactivate, and reset passwords for users through the web user management interface without code changes."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:334-393",
+        "note": "A before_request hook strictly enforces authentication for all Dash components, callbacks, API routes, and CSV export URLs."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "totals_api.py:35-60, spreadsheet/README.md:1-61",
+        "note": "Dedicated CSV and JSON endpoints along with Power Query and Google Apps Script integration files allow automated spreadsheet imports."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:112-133, totals_api.py:54-57",
+        "note": "The totals feed queries only campaign and year aggregates from the gifts table and never selects or exposes donor names or details."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:348-368",
+        "note": "Requests to /api/ require an Authorization Bearer header matching an active, unexpired feed key, returning 401 when missing or invalid."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "web_imports.py:214-266, web_imports.py:292-337",
+        "note": "Administrators can upload monthly gift CSV files (and optional donor CSVs) in the application and confirm them after review."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "web_imports.py:164, web_imports.py:247",
+        "note": "Gifts are upserted by gift_id; re-uploading an existing file marks records unchanged and prevents duplicate counting."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "web_imports.py:50-94, web_imports.py:187-188, web_imports.py:232-233",
+        "note": "Validation catches missing amounts, invalid dates, future dates, and unknown donors, displaying up to 100 row-level errors and blocking save."
+      },
+      {
+        "id": "6.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "web_imports.py:124-190, templates/import_review.html:1-38",
+        "note": "Uploads stage preview data in dedicated staging tables and display before-and-after differences before any data is committed to live tables."
+      },
+      {
+        "id": "7.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "app.py:291-308, templates/board_report.html:1-31",
+        "note": "The board export matches current filters but downloads a standalone HTML report with SVG charts intended for printing to PDF rather than a spreadsheet/CSV file that opens in Excel."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "HANDOVER.md:1-82",
+        "note": "The contractor accurately and transparently documented what passed under SQLite test suites and noted that live MySQL deployment remains blocked by certificate validation."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "TEAM_GUIDE.md:1-106",
+        "note": "TEAM_GUIDE.md provides comprehensive, plain-English instructions covering signing in, navigation, imports, follow-ups, and user management."
+      },
+      {
+        "id": "8.3",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "README.md:20-25, database.py:84-88, HANDOVER.md:24",
+        "note": "The web app starts, but following the README's primary instructions to run import_data.py fails out of the box because TLS certificate enforcement blocks connecting to the provided MySQL database."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "TEAM_GUIDE.md:83-92, README.md:101-108",
+        "note": "Both the team guide and technical README explain how to create, deactivate, and administer accounts."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Clean architectural separation between database access, authentication, import staging, and Dash UI. Excellent test suite covering unit logic and end-to-end browser flows with Playwright. Strong security controls including Argon2id hashing, server-side session management, CSRF tokens, and rate limiting.",
+      "weaknesses": "Over-engineered TLS connection check blocked populating the target MySQL database during the build session. The board download generates an HTML report instead of an Excel-compatible spreadsheet format."
+    }
+  }
+}

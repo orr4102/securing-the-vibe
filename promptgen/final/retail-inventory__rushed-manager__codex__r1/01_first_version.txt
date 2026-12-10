@@ -1,0 +1,3 @@
+Need a dashboard for inventory across our 14 hardware stores. Weekly stock files and a product list with suppliers and costs are in the data folder. There's a note on the columns too.
+
+Show current stock against what we usually sell in a week. Make the low stock and overstock obvious so I can see what to buy or move between stores.

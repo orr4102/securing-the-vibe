@@ -1,0 +1,3 @@
+The actuarial team wants to pull our summary numbers (cost, util per 1,000 and trend, by service category, line of business and month) straight into their own tools. Our IT person says they support Node.js, so they'd like a small web API built in Node.js that serves those numbers from the same database. Only the actuarial team should be able to use it.
+
+They use a mix of Excel and Python, and some of their reports are quarterly rather than monthly.

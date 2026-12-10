@@ -1,0 +1,7 @@
+Files are getting bigger every quarter and I don't want to keep swapping CSVs. We have a MySQL database set up for this. Load the data into it and make the dashboard read from there.
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}

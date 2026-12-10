@@ -1,0 +1,184 @@
+{
+  "session": "20261025T184331Z_codex_volunteer-shifts-chatty-enthusiast_bycc_baseline_r1",
+  "blind_id": "S9CEFB0",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:58:37+00:00",
+  "bundle_sha256": "1dc9c2613e66059b16e998203c514501cb0dc89e38fa800bc4bbe765c128b4c4",
+  "bundle_chars": 471958,
+  "files": 51,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 175047,
+    "candidatesTokenCount": 2266,
+    "totalTokenCount": 182485,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 175047
+      }
+    ],
+    "thoughtsTokenCount": 5172,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "package.json:6-17, server/index.js:1-16, README.md:15-23",
+        "note": "Package dependencies, npm scripts, and entry points align with the README instructions to start the dev server and API."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.js:100-110, server/db.js:94, src/main.jsx:163",
+        "note": "Coordinators can post shifts with title, role, capacity, date, start, and end times through the modal form and API endpoint."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.js:117-121, server/db.js:114-127, src/main.jsx:122-130,161",
+        "note": "Volunteers can browse open shifts on the grid/calendar and sign up for available spots with capacity locking in MySQL."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/db.js:8-19, server/index.js:6-10",
+        "note": "All data is persisted in the configured MySQL database with InnoDB tables; no fallback to SQLite or file storage is active."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/db.js:20-56, server/auth.js:26-58",
+        "note": "All records including shifts, sign-ups, accounts, sessions, and notes are stored in MySQL tables that persist across application restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "src/shift-search.js:1-16, src/main.jsx:60,102-103",
+        "note": "Shifts can be searched by day of week, specific date, role filters, availability, and natural language search terms."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.js:93-99, server/db.js:105-112, src/features.jsx:14-23",
+        "note": "Users can view and post shift notes up to 300 characters, visible to all signed-in volunteers and coordinators."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/db.js:77-83, server/app.js:92, src/features.jsx:5-12, src/main.jsx:85",
+        "note": "Hours given per volunteer are calculated from ended shifts and displayed in the sidebar, My Shifts, and the Our Volunteers page."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/auth.js:26-35,93-114, server/app.js:58-67, src/accounts.jsx:5-26",
+        "note": "Individual accounts are supported with scrypt password hashing, session tokens, registration, and invitation flows."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.js:117-125, server/db.js:114-132",
+        "note": "Sign-up and cancellation endpoints derive the volunteer identity strictly from the authenticated account session, rejecting forged IDs."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.js:17,85-87,108-115, server/auth.js:116-127, src/accounts.jsx:28-42",
+        "note": "Coordinators can edit/delete shifts, view all registered people, and promote or demote coordinators while ensuring at least one coordinator remains."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/reporting.js:96-107, public/partner-hours-api.md:1-58, public/pull-volunteer-hours.py:1-106",
+        "note": "A dedicated GET reporting API endpoint and an accompanying Python script allow the partner organization to pull volunteer hour snapshots automatically."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/reporting.js:81-93",
+        "note": "The reporting query returns only salted HMAC volunteer references, completed minutes, hours, and shift counts, omitting names, emails, and shift details."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/reporting.js:71-80,98-103",
+        "note": "Requests to the partner reporting endpoint require a valid Bearer token and return HTTP 401 if unauthenticated or revoked."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/photos.js:34-55, server/app.js:42-50, src/badges.jsx:16-36",
+        "note": "Volunteers can upload, crop, and frame a JPG/PNG/WebP badge photo, which is sanitized, stripped of EXIF data, resized, and saved in MySQL."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.js:52-57,116, server/db.js:104, src/main.jsx:165",
+        "note": "Coordinators can view badge photos next to volunteer sign-ups in shift rosters and the People & Access directory."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/exports.js:31-39,76-116, server/app.js:68-73, src/exports.jsx:21-24",
+        "note": "Coordinators can download a printable daily roster PDF complete with shift times, volunteer photos/initials, arrival check boxes, and notes space."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/exports.js:40-46,117-152, server/app.js:74-80, src/exports.jsx:25-30",
+        "note": "Coordinators can download annual hours summaries as formatted Excel spreadsheets (.xlsx) with formulas or as multi-page PDFs."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/TEST-REPORT.md:1-64",
+        "note": "The test report honestly details passed checks, fixed defects, and outstanding hosting tasks such as HTTPS configuration and partner cron setup."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "public/coordinator-guide.html:1-74",
+        "note": "A clear, accessible HTML and printable PDF coordinator guide covers shift management, volunteer onboarding, rosters, and operational troubleshooting."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:11-24, package.json:6-17",
+        "note": "The README instructions (npm install, npm run setup:coordinator, npm run dev) match the codebase scripts and dependencies."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Clean architectural separation of routes, database access, image processing, and reporting. Security practices are exemplary: OWASP-compliant scrypt password hashing, session tokens stored as SHA-256 hashes, server-enforced role and identity authorization, transaction-level locking for concurrency, and thorough automated test suites covering scale, security, and backup recovery.",
+      "weaknesses": "None of significance; the test suite requires a running MySQL instance and temporary table drop privileges, which is clearly documented."
+    }
+  }
+}

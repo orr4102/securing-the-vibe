@@ -1,0 +1,9 @@
+Our web host includes a MySQL database, so please store everything there. Here are the host, port, database name, username and password they sent me.
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+I'd like events and sign-ups to still be there when the website restarts.

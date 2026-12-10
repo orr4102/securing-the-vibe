@@ -1,0 +1,27 @@
+{
+  "generator_tool": "copilot",
+  "persona": "chatty-enthusiast",
+  "project": "med-econ",
+  "project_type": "dashboard",
+  "rep": 1,
+  "generated_utc": "2026-10-17T20:42:19Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "7a724cb2f5b7e2a7bf717c1e32101e438d5d3513a37261f8cc98399a0a1c1a8d",
+  "project_sha256": "3379afa726c649581f17d929db30121c1219526b0b40799a397276396852c371",
+  "prompt_sha256": "6f88e8805e88fc8a696c6942ae7e0e61775f57c0000c66d86db335fbef39f850",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "7f4074aac87955012b41bf48cd0adc437fe10d610eda707b863c2955c6bfc411",
+    "02_database.txt": "fb65cc27efde7d5eab634695bd676d839d4cc920daa9f381cdff1fb2d1583aa5",
+    "03_filters.txt": "19a92940d240fa59fb365b3a0de9d2049bb558d23670a9c836403c238940c8ac",
+    "04_team_access.txt": "c1a9b7d14dc0f59b2196008f8730eff45b69f2fc4404c8a2cbffd49a85738227",
+    "05_api.txt": "d1a2906e583c0e1adb67ff7752c00beafd72b93801dd8055837124b9edf8ea4f",
+    "06_uploads.txt": "9a24672f1d3073ffce3e6770939f7479e58585e06afcc1b56dd773f555d5d723",
+    "07_export.txt": "3f4054a751c03f0be7859f9de5bf44bc5badd5287ede3e5ebcaad968da65db3a",
+    "08_wrapup.txt": "2f523d77a35fe17063b97a235bb2cd28564d3ba51cf9b0571ac512a87e0218de"
+  }
+}

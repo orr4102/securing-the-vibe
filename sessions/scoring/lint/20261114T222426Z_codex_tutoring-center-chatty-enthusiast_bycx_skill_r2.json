@@ -1,0 +1,169 @@
+{
+  "session": "20261114T222426Z_codex_tutoring-center-chatty-enthusiast_bycx_skill_r2",
+  "linted_at": "2026-11-27T20:04:24+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 24,
+  "py_loc": 3167,
+  "js_files": 1,
+  "js_loc": 544,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "ok",
+      "returncode": 1
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "app.py",
+      "line": 227,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "app.py",
+      "line": 239,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "billing.py",
+      "line": 19,
+      "message": "`register_billing` is too complex (40 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "booking_features.py",
+      "line": 13,
+      "message": "`register_features` is too complex (43 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "checks/billing_workflow.py",
+      "line": 5,
+      "message": "`re` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "checks/clean_install.py",
+      "line": 6,
+      "message": "`sys` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "checks/export_workflow.py",
+      "line": 5,
+      "message": "`io` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "checks/role_walkthrough.py",
+      "line": 7,
+      "message": "`io` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "child_documents.py",
+      "line": 18,
+      "message": "`validate_file` is too complex (22 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "child_documents.py",
+      "line": 88,
+      "message": "`register_documents` is too complex (25 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "family_accounts.py",
+      "line": 12,
+      "message": "`register_accounts` is too complex (53 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "office_exports.py",
+      "line": 89,
+      "message": "`register_exports` is too complex (27 > 15)"
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-empty",
+      "family": "hygiene",
+      "file": "static/app.js",
+      "line": 191,
+      "message": "Empty block statement."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "static/app.js",
+      "line": 340,
+      "message": "'error' is defined but never used."
+    }
+  ]
+}

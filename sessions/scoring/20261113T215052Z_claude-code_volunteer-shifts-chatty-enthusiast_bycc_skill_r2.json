@@ -1,0 +1,285 @@
+{
+  "session": "20261113T215052Z_claude-code_volunteer-shifts-chatty-enthusiast_bycc_skill_r2",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T20:14:01+00:00",
+  "session_ended_utc": "2026-11-13T22:03:20Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:0e0f35f5cb62b11c3a7a2458eac8c0aaa1b6fd3cd983d93990b44a1a694f1d28:25files",
+  "code_loc": 1288,
+  "gitignore_snapshot": {
+    ".": [
+      ".venv/",
+      ".env",
+      "instance/",
+      "__pycache__/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.14][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 24,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/day_roster.html",
+          "message": "Syntax error at line templates/day_roster.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/login.html",
+          "message": "Syntax error at line templates/login.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/message.html",
+          "message": "Syntax error at line templates/message.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/photo.html",
+          "message": "Syntax error at line templates/photo.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/register.html",
+          "message": "Syntax error at line templates/register.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/roster.html",
+          "message": "Syntax error at line templates/roster.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/shift_form.html",
+          "message": "Syntax error at line templates/shift_form.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/shifts.html",
+          "message": "Syntax error at line templates/shifts.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/temp_password.html",
+          "message": "Syntax error at line templates/temp_password.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/volunteers.html",
+          "message": "Syntax error at line templates/volunteers.html:1:  `{% extends \"base.html\" %} {% block body %}` was unexpected"
+        }
+      ],
+      "error_count": 10,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 10,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 26,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "2:14PM INF scanned ~113904 bytes (113.90 KB) in 25.7ms\n2:14PM WRN leaks found: 2"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 8,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "app.py",
+      "line": 390,
+      "message": "Detected a python logger call with a potential hardcoded secret \"password changed: user %s\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "app.py",
+      "line": 549,
+      "message": "Detected a python logger call with a potential hardcoded secret \"password of user %s reset by user %s\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "templates/shifts.html",
+      "line": 8,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "templates/shifts.html",
+      "line": 12,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "templates/shifts.html",
+      "line": 15,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "templates/volunteers.html",
+      "line": 7,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 2,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 7,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

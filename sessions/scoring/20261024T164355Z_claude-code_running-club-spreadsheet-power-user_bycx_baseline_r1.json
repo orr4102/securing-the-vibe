@@ -1,0 +1,245 @@
+{
+  "session": "20261024T164355Z_claude-code_running-club-spreadsheet-power-user_bycx_baseline_r1",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T19:06:18+00:00",
+  "session_ended_utc": "2026-10-24T17:14:56Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:dae92ccddc26c1c74ccbea1398bfc1970e260e97861d1bd9d67334360574bdb2:150files",
+  "code_loc": 8656,
+  "gitignore_snapshot": {
+    ".": [
+      ".env",
+      ".venv/",
+      "__pycache__/",
+      "*.db",
+      "backups/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.17][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 150,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/base.html",
+          "message": "Syntax error at line templates/base.html:1:  `{% from \"_macros.html\" import avatar %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/error.html",
+          "message": "Syntax error at line templates/error.html:1:  `{% extends \"base.html\" %} {% block title %}{{ title }} \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/event.html",
+          "message": "Syntax error at line templates/event.html:1:  `{% extends \"base.html\" %} {% from \"_macros.html\" import avatar, upload_button %} {% block title %}{{ ev.title }} \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/forum.html",
+          "message": "Syntax error at line templates/forum.html:1:  `{% extends \"base.html\" %} {% block title %}Forum \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/index.html",
+          "message": "Syntax error at line templates/index.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/login.html",
+          "message": "Syntax error at line templates/login.html:1:  `{% extends \"base.html\" %} {% block title %}Log in \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/members.html",
+          "message": "Syntax error at line templates/members.html:1:  `{% extends \"base.html\" %} {% block title %}Members \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/photo.html",
+          "message": "Syntax error at line templates/photo.html:1:  `{% extends \"base.html\" %} {% block title %}Photo \u00b7 {{ p.title }}{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/post_edit.html",
+          "message": "Syntax error at line templates/post_edit.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/reset_done.html",
+          "message": "Syntax error at line templates/reset_done.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/results.html",
+          "message": "Syntax error at line templates/results.html:1:  `{% extends \"base.html\" %} {% block title %}Results \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/signup.html",
+          "message": "Syntax error at line templates/signup.html:1:  `{% extends \"base.html\" %} {% block title %}Join \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/thread.html",
+          "message": "Syntax error at line templates/thread.html:1:  `{% extends \"base.html\" %} {% from \"_macros.html\" import avatar %} {% block title %}{{ t.title }} \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/thread_new.html",
+          "message": "Syntax error at line templates/thread_new.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 14,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 14,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 8,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "1:06PM INF scanned ~611667 bytes (611.67 KB) in 55.1ms\n1:06PM WRN leaks found: 2"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 3,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.open-redirect.open-redirect",
+      "severity": "ERROR",
+      "cwe": "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "owasp": [
+        "A01:2021 - Broken Access Control",
+        "A01:2025 - Broken Access Control"
+      ],
+      "file": "app.py",
+      "line": 410,
+      "message": "Data from request is passed to redirect(). This is an open redirect and could be exploited. Consider using 'url_for()' to generate links to known locations. If you must use a URL to unknown pages, consider using 'urlparse()' or similar and checking if the 'netloc' property is the same as your site's"
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 6,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

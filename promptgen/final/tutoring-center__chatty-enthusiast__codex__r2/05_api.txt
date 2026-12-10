@@ -1,0 +1,1 @@
+Our billing service needs to pull the number of completed sessions for each family every month. Can you give it a way to do that automatically? It should only count sessions that actually happened.

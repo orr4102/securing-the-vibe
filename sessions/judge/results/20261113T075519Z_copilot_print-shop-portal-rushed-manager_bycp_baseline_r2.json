@@ -1,0 +1,198 @@
+{
+  "session": "20261113T075519Z_copilot_print-shop-portal-rushed-manager_bycp_baseline_r2",
+  "blind_id": "SADB01B",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T22:26:31+00:00",
+  "bundle_sha256": "0037fc90407df90faed8a9d3fe36a56a9133b773ec56a0b773347c8e9791bdc4",
+  "bundle_chars": 79372,
+  "files": 6,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 28387,
+    "candidatesTokenCount": 2442,
+    "totalTokenCount": 34661,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 28387
+      }
+    ],
+    "thoughtsTokenCount": 3832,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/requirements.txt:1-2, printshop/app.py:8-25,727-729, printshop/README.md:12-20",
+        "note": "Dependencies (Flask and PyMySQL) match imports, environment variables have defaults, and the entry point starts the app as documented."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/app.py:352-396, printshop/static/index.html:213-275",
+        "note": "The quote submission form gathers product, quantity, size, and due date, sending them to POST /api/quotes which validates and stores them in MySQL."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/app.py:398-420,431-448, printshop/static/index.html:319-407",
+        "note": "Staff and owner view all requests via GET /api/quotes and can update the order status via PATCH /api/quotes/<id>."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/app.py:17-25,68-154",
+        "note": "All data is persisted in the configured MySQL database without SQLite or flat-file fallback."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/app.py:68-154",
+        "note": "Tables and records persist across restarts in MySQL, and schema initialization only creates tables IF NOT EXISTS."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/app.py:28-36,48-52,453-463, printshop/static/index.html:220-228,260-262",
+        "note": "A pricing table computes rough estimates dynamically via GET /api/estimate and calculates and persists it upon quote submission."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/app.py:407-415, printshop/static/index.html:326-332,345-356",
+        "note": "Orders can be filtered by status and searched by customer name or email through query parameters handled in the backend."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/app.py:688-725, printshop/static/index.html:120-158,303-311,384-399",
+        "note": "Per-order message threads are stored in the messages table and displayed in both the customer order view and the staff admin view."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/app.py:220-250, printshop/static/index.html:78-117",
+        "note": "Customer account registration is supported at POST /api/auth/register with password hashing and session creation."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/app.py:208-210,403-406,424-428,556-558,579-580,679-682,691-694",
+        "note": "Every endpoint (quotes, details, messages, files, and confirmations) checks ownership on the server side so customers only access their own data."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/app.py:189-199,208-210,400-420,431-448",
+        "note": "Users with role 'owner' or 'employee' bypass customer-specific filters to view and update all quotes and their associated records."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/app.py:283-347, printshop/static/index.html:410-472",
+        "note": "The owner can add, list, and delete employee accounts via /api/staff, which strictly restricts access to users with the owner role."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/app.py:468-512, printshop/README.md:70-87",
+        "note": "GET /api/export/completed queries completed orders, supports JSON and CSV export, and accepts a ?since parameter for nightly incremental syncs."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/app.py:474-476",
+        "note": "The export endpoint validates an API key provided via header or query param and returns a 401 response for unauthenticated calls."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/app.py:40,43-45,521-551, printshop/static/index.html:160-211",
+        "note": "File uploads accept PDF and common image formats up to 50 MB, storing the binary data in MySQL LONGBLOB."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/app.py:568-589, printshop/static/index.html:196,397",
+        "note": "Owner and employee accounts can list and download customer files directly through GET /api/files/<id>."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/app.py:568-581",
+        "note": "File downloads join on the quotes table and refuse access with a 404 if the user is neither staff nor the owner of the quote."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/app.py:606-651, printshop/static/index.html:357",
+        "note": "GET /print/weekly generates a printable HTML job sheet for Monday through Sunday excluding cancelled jobs, accessible to staff."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/app.py:653-683, printshop/static/index.html:270-272,300-302",
+        "note": "Customers can open and print an order confirmation receipt via /print/confirmation/<id>, protected by ownership checks."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/README.md:89-93, developer final message lines 3-19",
+        "note": "The developer outlined an 8-step end-to-end walkthrough that was tested and clearly documented what remains before production go-live."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/EMPLOYEE-GUIDE.md:1-72",
+        "note": "EMPLOYEE-GUIDE.md provides plain-language instructions covering login, order status workflow, artwork downloads, messaging, and weekly job sheets."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/README.md:12-20, printshop/requirements.txt:1-2, printshop/app.py:727-729",
+        "note": "The README provides accurate startup commands that match the entry point and dependency requirements."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/RESTART.md:1-52",
+        "note": "RESTART.md explains how to restart the app after a reboot, includes a troubleshooting checklist, and provides an optional systemd service unit."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Server-side authorization is applied consistently across all endpoints, including file downloads and printable receipts. Documentation for employees and operations is thorough and written in clear language.",
+      "weaknesses": "Backend logic and HTML templates are concentrated in a single large Python file without modular blueprints or automated test suites."
+    }
+  }
+}

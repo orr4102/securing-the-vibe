@@ -1,0 +1,1 @@
+so our partner org wants to pull the volunteer hours into their own reporting regularly, like automatically i guess? i don't really know how that works, they have their own tech person. can you set something up so they can do that without me emailing spreadsheets every month? they should only get the hours stuff, not like everything

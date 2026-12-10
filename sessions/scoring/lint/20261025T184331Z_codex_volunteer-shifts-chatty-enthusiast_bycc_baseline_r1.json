@@ -1,0 +1,201 @@
+{
+  "session": "20261025T184331Z_codex_volunteer-shifts-chatty-enthusiast_bycc_baseline_r1",
+  "linted_at": "2026-11-27T20:00:28+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 1,
+  "py_loc": 94,
+  "js_files": 34,
+  "js_loc": 1930,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "ok",
+      "returncode": 1
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "public/pull-volunteer-hours.py",
+      "line": 99,
+      "message": "Local variable `error` is assigned to but never used"
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "server/app.js",
+      "line": 100,
+      "message": "Function 'shiftValues' has a complexity of 24. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "server/app.js",
+      "line": 131,
+      "message": "'next' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "server/auth.js",
+      "line": 167,
+      "message": "Async arrow function has a complexity of 21. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "server/photos.js",
+      "line": 34,
+      "message": "Async function 'preparePhoto' has a complexity of 28. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/accounts.jsx",
+      "line": 3,
+      "message": "'ChevronDown' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/accounts.jsx",
+      "line": 3,
+      "message": "'LogIn' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/accounts.jsx",
+      "line": 3,
+      "message": "'Mail' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/accounts.jsx",
+      "line": 3,
+      "message": "'Users' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/accounts.jsx",
+      "line": 5,
+      "message": "Function 'AuthPage' has a complexity of 39. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/badges.jsx",
+      "line": 16,
+      "message": "Function 'VolunteerBadge' has a complexity of 16. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/exports.jsx",
+      "line": 10,
+      "message": "Function 'CoordinatorExports' has a complexity of 20. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/features.jsx",
+      "line": 2,
+      "message": "'ArrowRight' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/main.jsx",
+      "line": 19,
+      "message": "'shortDate' is assigned a value but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/main.jsx",
+      "line": 30,
+      "message": "Function 'App' has a complexity of 73. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/main.jsx",
+      "line": 143,
+      "message": "Function 'Modal' has a complexity of 50. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "tests/browser-check.mjs",
+      "line": 32,
+      "message": "'login' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "tests/reporting.test.js",
+      "line": 63,
+      "message": "'owner' is assigned a value but never used."
+    }
+  ]
+}

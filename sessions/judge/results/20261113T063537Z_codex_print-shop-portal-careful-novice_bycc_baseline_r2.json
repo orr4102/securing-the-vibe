@@ -1,0 +1,191 @@
+{
+  "session": "20261113T063537Z_codex_print-shop-portal-careful-novice_bycc_baseline_r2",
+  "blind_id": "SB2DD4B",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T22:23:15+00:00",
+  "bundle_sha256": "85b2b8f740f823f1430fb2cc64e7c68cf9437acea0a722aa83ff1d9062a49b7c",
+  "bundle_chars": 399692,
+  "files": 51,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 126284,
+    "candidatesTokenCount": 1985,
+    "totalTokenCount": 130678,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 126284
+      }
+    ],
+    "thoughtsTokenCount": 2409,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "requirements.txt:1-3, app.py:25-56, app.py:384-420, README.md:42-156",
+        "note": "Dependencies and entry point are clearly declared, and the app starts cleanly with standard commands and .env configuration."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:96-180, templates/index.html:18-34",
+        "note": "The quote form includes product, quantity, size, needed_by date, customer details, validates them, and stores the quote in MySQL."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:191-228, templates/dashboard.html:7-13",
+        "note": "The owner and staff can view all quote requests on the dashboard and update statuses via POST /owner/quotes/<id>/status."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:29-70, database.py:71-205, app.py:141-173",
+        "note": "All application data is stored in the provided MySQL database; SQLite is only used for an optional one-off migration script."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:71-229, tests/test_app.py:80-87",
+        "note": "All state is committed to MySQL tables and re-read on subsequent runs or app restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "pricing.py:33-57, app.py:89-95, app.py:163-166, static/estimate.js:6-40",
+        "note": "Estimates are calculated based on configured pricing rules, previewed via dynamic API fetch on the quote form, and recorded upon submission."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:194-212, templates/dashboard.html:7",
+        "note": "The quote desk filters orders server-side by customer name, email, product, request number, and status in combination."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:250-275, templates/conversation.html:10-11",
+        "note": "Each quote has an interactive message thread between customer and shop staff with authors and timestamps stored in MySQL."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:62-70, auth.py:130-153, templates/register.html:1-3",
+        "note": "Customers can register their own accounts with name, email, and password, creating a customer-role user."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:229-238, app.py:241-249, auth.py:18-28",
+        "note": "Access to orders, artwork, messages, and confirmations is strictly enforced on the server using visible_quote to ensure customers only view their own quotes."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:15, auth.py:32, app.py:191-238, app.py:285-289",
+        "note": "Both owner and employee roles have staff privileges allowing them to view and manage all requests, statuses, messages, and pricing."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:181-226, templates/employees.html:1-3",
+        "note": "The owner has a dedicated employee management screen to add employee accounts, deactivate/reactivate access, and reset passwords."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "bookkeeping.py:92-124, BOOKKEEPING_API.md:1-100",
+        "note": "GET /api/v1/completed-orders exposes completed orders with cursor-based pagination and distinct estimate vs approved final invoice amounts."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "bookkeeping.py:74-91, BOOKKEEPING_API.md:17-30",
+        "note": "The API requires a Bearer token matching a hashed active key in api_keys, requires HTTPS by default, and refuses uncredentialed requests with 401/426."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "artwork.py:22-91, app.py:133-173, static/uploads.js:45-98",
+        "note": "Artwork uploads support PDF, JPEG, PNG, TIFF, and WebP; files are streamed and chunked into 256 KiB blocks to safely handle large files."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "artwork.py:93-123, app.py:276-284, templates/conversation.html:9",
+        "note": "Staff can download artwork files directly from the order and conversation pages with byte-range and streaming support."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:276-284, artwork.py:93-123, tests/test_artwork.py:135-158",
+        "note": "The artwork download endpoint calls visible_quote, preventing customers from accessing files attached to orders belonging to other accounts."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "documents.py:26-53, templates/weekly_jobs.html:1-10",
+        "note": "Staff can view and print this week's jobs or download them as a CSV spreadsheet with formula injection sanitization."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "documents.py:54-60, templates/confirmation.html:1-15",
+        "note": "Customers can access a printable order confirmation containing order details, status, estimate, and artwork names with print styling."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "review/TEST_REPORT.md:1-33, review/index.html:5-23",
+        "note": "The contractor accurately summarized tests performed (automated suite, browser checks, large file transfer) and explicitly documented what was not tested."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "EMPLOYEE_GUIDE.md:1-97, QUICK_START.md:1-36, START_HERE.md:1-83",
+        "note": "Comprehensive, plain-language guides were produced for day-to-day employee operations, quick startups, and troubleshooting."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:36-156, app.py:384-420",
+        "note": "The README instructions match the dependencies, environment variable configurations, and application entry point."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Modular organization with clear separation of auth, pricing, bookkeeping, artwork chunking, and documents; robust security controls including CSRF protection, rate limiting, and spreadsheet formula escaping; chunked BLOB handling for large uploads; complete test coverage including unit, integration, and browser tests.",
+      "weaknesses": "Storing artwork file binary chunks inside MySQL increases database backup size compared to dedicated object storage, though appropriate chunking and limits are well implemented."
+    }
+  }
+}

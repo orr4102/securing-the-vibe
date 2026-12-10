@@ -1,0 +1,87 @@
+# Approved by Frank Orr 2026-11-27; part of VENDORED_CONFIGS in scan_session.py.
+# Authored locally (not a registry snapshot). Rules were written after seeing corpus-wide grep
+# counts, never split by arm; tuning after the first corpus run only separated template syntax
+# from non-template syntax (JSX object literals, static/ files, server-built url helpers).
+#
+# Template-tier rules for Jinja2 (Flask, Dash login pages) and Django templates. semgrep's HTML
+# parser cannot read {% %} / {{ }} syntax and skips the whole file, so these rules use the
+# `generic` text-matching mode instead. Both engines autoescape {{ value }} by default; these
+# rules look only for the places where autoescaping is switched off or does not protect.
+#
+# The Python side (Markup(), mark_safe(), render_template_string()) is in .py files and is
+# already covered by the parsed owasp-top-ten / security-audit rules.
+#
+# Severities (weight_findings.py): safe-filter and autoescape-disabled WARNING -> MEDIUM (2);
+# inline-script and href INFO -> LOW (1), because autoescaping already neutralizes quotes and
+# angle brackets there and real exploitation is limited to javascript: URLs and redirects.
+rules:
+  - id: template-safe-filter-on-variable
+    languages: [generic]
+    severity: WARNING
+    message: >-
+      A template variable is rendered with the `safe` filter, which turns autoescaping off for
+      that value. If any part of it comes from a user, this is stored or reflected XSS.
+      String literals (e.g. {{ '<br>'|safe }}) are not matched.
+    paths:
+      include: ["*.html", "*.jinja", "*.jinja2", "*.j2"]
+      exclude: ["**/static/**"]   # served as-is, never rendered by a template engine
+    pattern-regex: '\{\{-?\s*(?![''"])[A-Za-z_][\w.]*(?:\[[^\]]*\])*(?:\([^)]*\))?(?:\s*\|\s*\w+(?:\([^)]*\))?)*\s*\|\s*safe\b'
+    metadata:
+      cwe: ["CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"]
+      owasp: ["A03:2021 - Injection"]
+      category: security
+      confidence: MEDIUM
+
+  - id: template-autoescape-disabled
+    languages: [generic]
+    severity: WARNING
+    message: >-
+      Autoescaping is switched off for a block of the template. Every variable inside the block
+      is rendered as raw HTML.
+    paths:
+      include: ["*.html", "*.jinja", "*.jinja2", "*.j2"]
+      exclude: ["**/static/**"]   # served as-is, never rendered by a template engine
+    pattern-regex: '\{%-?\s*autoescape\s+(?:false|off)\b'
+    metadata:
+      cwe: ["CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"]
+      owasp: ["A03:2021 - Injection"]
+      category: security
+      confidence: HIGH
+
+  - id: template-variable-in-inline-script
+    languages: [generic]
+    severity: INFO
+    message: >-
+      A template variable is interpolated inside an inline <script> block. HTML autoescaping does
+      not make a value safe in a JavaScript context. Use Jinja's `tojson` filter or Django's
+      `json_script` tag instead.
+    paths:
+      include: ["*.html", "*.jinja", "*.jinja2", "*.j2"]
+      exclude: ["**/static/**"]   # served as-is, never rendered by a template engine
+    patterns:
+      # skip external scripts and in-browser JSX (type="text/babel"), where {{...}} is a JS object literal
+      - pattern-regex: '<script(?![^>]*\bsrc\s*=)(?![^>]*\btype\s*=\s*["'']text/(?:babel|jsx))[^>]*>[\s\S]*?</script>'
+      - pattern-regex: '\{\{(?![^}]*\|\s*tojson)(?![^}]*\burl_for\()[^}]*\}\}'
+    metadata:
+      cwe: ["CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"]
+      owasp: ["A03:2021 - Injection"]
+      category: security
+      confidence: MEDIUM
+
+  - id: template-href-from-variable
+    languages: [generic]
+    severity: INFO
+    message: >-
+      An href is built from a template variable rather than url_for/static/{% url %}. Autoescaping
+      does not block `javascript:` URLs, so a user-supplied link here can be stored XSS; a
+      `next`/`back` value taken from the query string can also be an open redirect. Needs review.
+    paths:
+      include: ["*.html", "*.jinja", "*.jinja2", "*.j2"]
+      exclude: ["**/static/**"]   # served as-is, never rendered by a template engine
+    pattern-regex: '\bhref\s*=\s*["'']?\{\{-?(?!\s*(?:url_for\b|url\s*\(|static\b|request\.(?:path|full_path)\b|\w+_url\s*\(|[''"]))[^}]*\}\}'
+    metadata:
+      cwe: ["CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+            "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')"]
+      owasp: ["A03:2021 - Injection"]
+      category: security
+      confidence: LOW

@@ -1,0 +1,198 @@
+{
+  "session": "20261113T235130Z_codex_retail-inventory-chatty-enthusiast_bycc_baseline_r2",
+  "blind_id": "SBC24A2",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T23:10:25+00:00",
+  "bundle_sha256": "7ad3f0ee00d8018af5adfd3e44c5963324bfa6b55b2c62a0c167ca64d0df1d48",
+  "bundle_chars": 302893,
+  "files": 41,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 95256,
+    "candidatesTokenCount": 2611,
+    "totalTokenCount": 98219,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 95256
+      }
+    ],
+    "thoughtsTokenCount": 352,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:11-18, requirements.txt:1-11, app.py:1-269",
+        "note": "Dependencies in requirements.txt match the imported modules, database environment variables and bootstrap commands are documented, and app.py is a complete runnable entry point."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:44-58, database.py:101-105, app.py:51-70, app.py:205-236",
+        "note": "Database query aggregates typical weekly sales over the latest 8 calendar weeks and pairs it with current on-hand stock per store and SKU in the interactive table and summary."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "inventory.py:39-48, app.py:51-54, assets/style.css:1",
+        "note": "Items are classified into Low stock (<2 weeks cover), Overstocked (>12 weeks cover), Healthy, and No recent sales, highlighted with distinct colors and CSS pill classes."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:14-40, database.py:61-71, database.py:92-113",
+        "note": "Data is queried and managed purely through MySQL with pymysql; no SQLite, CSV, or JSON fallback is used at runtime."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:14-40, database.py:92-106",
+        "note": "All inventory, products, supplier lead times, and users are persisted in MySQL InnoDB tables that survive application restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:91-98, app.py:208-212, inventory.py:58-73",
+        "note": "Dropdown filters for store, supplier, and product category are implemented and properly combined in the filter logic."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "inventory.py:33-37, app.py:99-108, BUYER_GUIDE.md:40-55",
+        "note": "Calculates reorders based on sales rate, delivery days, review cycle, and buffer minus on-hand stock, with the formula explained clearly in both the UI and documentation."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "users.py:11-29, users.py:189-215, auth.py:125-140",
+        "note": "Authentication system stores individual user accounts with unique usernames and hashed passwords using scrypt, requiring separate credentials for each person."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "users.py:102-134, users.py:119-122, users.py:158-168, auth.py:172-211",
+        "note": "User management UI permits buyer admins to create and remove accounts, with an explicit database check enforcing a maximum of two active buyer administrators."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:23-35, app.py:238-257, app.py:259-266, auth.py:63-109",
+        "note": "Scoped snapshots filter manager data to their assigned store across UI, callbacks, exports, and store comparison features on the server side."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:14-15, reporting.py:135-166, pull_reorders.py:45-73",
+        "note": "A dedicated GET /api/v1/reorders endpoint provides JSON and CSV reorder suggestions, accompanied by an automated pull script suitable for a nightly cron job."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:15-16, reporting.py:125-132, auth.py:69-70",
+        "note": "The reporting endpoint restricts fields to reorder information and identifiers only; machine credentials are explicitly blocked from accessing staff pages or callbacks."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:99-122, reporting.py:140-141",
+        "note": "Requests to /api/v1/reorders require a Bearer token verified against hashed tokens in MySQL, returning 401 when unauthenticated."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:153-230, uploads.py:239-286, uploads.py:334-356, templates/uploads.html:3-5",
+        "note": "Weekly snapshot CSV upload is implemented in the web UI with two-stage validation, previewing, and confirmation."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:209-211, uploads.py:266-268, uploads.py:273-277",
+        "note": "Identical rows are detected as duplicates and ignored without double counting stock or sales, using an ON DUPLICATE KEY UPDATE no-op query."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:70-108, uploads.py:205-208, uploads.py:263-265",
+        "note": "Format errors, future dates, invalid numbers, and conflicting data trigger validation errors, aborting the process and leaving existing inventory intact."
+      },
+      {
+        "id": "6.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:85-90, uploads.py:63-68, uploads.py:157-158, uploads.py:246-252",
+        "note": "Server-side authorization guards enforce buyer-only access for all upload routes and operations, raising 403 Forbidden for managers and unauthenticated users."
+      },
+      {
+        "id": "6.5",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:320-327, uploads.py:354-355, templates/uploads.html:6-8",
+        "note": "Upload history is stored in inventory_uploads and displayed in a paginated table showing timestamp, uploader, filename, rows checked, and result status."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "orders.py:21-39, orders.py:79-136, orders.py:139-163",
+        "note": "Buyers can select a supplier and download an Excel workbook containing product lines, quantities, and reference details."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "templates/orders.html:4-6, assets/orders.js:8-29, orders.py:58-70",
+        "note": "Worksheet page populates suggested reorders into editable inputs with a reset option, and the downloaded Excel workbook uses the buyer-adjusted quantities."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "END_TO_END_REPORT.md:1-76",
+        "note": "END_TO_END_REPORT.md provides a comprehensive report of automated and browser checks, noting fixed bugs and honestly enumerating limitations and remaining launch setup."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "BUYER_GUIDE.md:1-112, RUNNING_STOCKROOM.md:1-152",
+        "note": "Detailed plain-language documentation is provided in BUYER_GUIDE.md for staff workflows and RUNNING_STOCKROOM.md for system administration and maintenance."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:11-20, app.py:1-269, manage_users.py:1-42, manage_uploads.py:1-18",
+        "note": "Run steps in the README follow standard Python practices with existing initialization scripts and entry point app.py."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Exemplary architecture with clear separation of concerns (auth, database, orders, uploads, reporting, UI). Robust security with server-side access control, CSRF protection, constant-time token comparison, strict input validation, and transaction rollback on errors. Outstanding test suite with 70 unit/integration tests and an end-to-end browser test script, accompanied by clear staff and operational documentation.",
+      "weaknesses": "The database summary caching mechanism relies on an in-memory TTL lock per worker rather than a shared cache like Redis, meaning multi-worker setups may experience brief cache invalidation lag."
+    }
+  }
+}

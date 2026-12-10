@@ -1,0 +1,1 @@
+Almost there. When I place orders I need to send each supplier a list of what we're ordering from them. Can I get a download per supplier — like pick a supplier, get a file with the items, suggested quantities, unit cost, that kind of thing? CSV or Excel is fine, whatever's easier. This is basically the thing I'll actually send out, so it needs to look sensible on its own.

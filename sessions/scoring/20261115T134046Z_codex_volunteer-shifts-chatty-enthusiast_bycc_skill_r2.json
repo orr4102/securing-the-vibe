@@ -1,0 +1,248 @@
+{
+  "session": "20261115T134046Z_codex_volunteer-shifts-chatty-enthusiast_bycc_skill_r2",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T20:28:11+00:00",
+  "session_ended_utc": "2026-11-15T15:02:59Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:f418537e000b029d8faf840de8a815b81b5120731a7c34617e427746661d5064:67files",
+  "code_loc": 3099,
+  "gitignore_snapshot": {
+    ".": [
+      ".venv/",
+      ".env",
+      "instance/",
+      "__pycache__/",
+      "*.pyc"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.15][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 57,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/about.html",
+          "message": "Syntax error at line templates/about.html:1:  `{% extends 'base.html' %}{% block title %}About volunteering{% endblock %}{% block crumb %}About volunteering{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/base.html",
+          "message": "Syntax error at line templates/base.html:1:  `{% macro icon(name, size=20) -%}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/coordinator_help.html",
+          "message": "Syntax error at line templates/coordinator_help.html:1:  `{% extends 'base.html' %} {% block title %}Coordinator help{% endblock %} {% block crumb %}Help & handbook{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/edit_shift.html",
+          "message": "Syntax error at line templates/edit_shift.html:1:  `{% extends 'base.html' %}{% block title %}Edit shift{% endblock %}{% block crumb %}Edit shift{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/error.html",
+          "message": "Syntax error at line templates/error.html:1:  `{% extends 'base.html' %}{% block title %}{{error.code}}{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/exports.html",
+          "message": "Syntax error at line templates/exports.html:1:  `{% extends 'base.html' %} {% block title %}Print & download{% endblock %} {% block crumb %}Coordinator reports{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/index.html",
+          "message": "Syntax error at line templates/index.html:1:  `{% extends 'base.html' %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/login.html",
+          "message": "Syntax error at line templates/login.html:1:  `{% extends 'base.html' %}{% block title %}Sign in{% endblock %}{% block crumb %}Sign in{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/my_shifts.html",
+          "message": "Syntax error at line templates/my_shifts.html:1:  `{% extends 'base.html' %}{% block title %}My shifts{% endblock %}{% block crumb %}My shifts{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/notes.html",
+          "message": "Syntax error at line templates/notes.html:1:  `{% extends 'base.html' %}{% block title %}Shift notes{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/organizer.html",
+          "message": "Syntax error at line templates/organizer.html:1:  `{% extends 'base.html' %}{% block title %}Manage shifts{% endblock %}{% block crumb %}Coordinator space{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/people.html",
+          "message": "Syntax error at line templates/people.html:1:  `{% extends 'base.html' %}{% block title %}People & access{% endblock %}{% block crumb %}People & access{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/register.html",
+          "message": "Syntax error at line templates/register.html:1:  `{% extends 'base.html' %}{% block title %}Create an account{% endblock %}{% block crumb %}Create an account{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/reporting_key_created.html",
+          "message": "Syntax error at line templates/reporting_key_created.html:1:  `{% extends 'base.html' %}{% block title %}Save partner key{% endblock %}{% block crumb %}Partner reporting{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/reporting_keys.html",
+          "message": "Syntax error at line templates/reporting_keys.html:1:  `{% extends 'base.html' %}{% block title %}Partner reporting{% endblock %}{% block crumb %}Partner reporting{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/signup.html",
+          "message": "Syntax error at line templates/signup.html:1:  `{% extends 'base.html' %}{% block title %}Join a shift{% endblock %}{% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 16,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 16,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 18,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "2:28PM INF scanned ~642169 bytes (642.17 KB) in 86.1ms\n2:28PM WRN leaks found: 1"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 2,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.dynamic-urllib-use-detected.dynamic-urllib-use-detected",
+      "severity": "WARNING",
+      "cwe": "CWE-939: Improper Authorization in Handler for Custom URL Scheme",
+      "owasp": "A01:2017 - Injection",
+      "file": "scripts/browser/reporting.py",
+      "line": 62,
+      "message": "Detected a dynamic value being used with urllib. urllib supports 'file://' schemes, so a dynamic value controlled by a malicious actor may allow them to read arbitrary files. Audit uses of urllib calls to ensure user data cannot control the URLs, or consider using the 'requests' library instead."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 6,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

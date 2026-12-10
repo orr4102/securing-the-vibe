@@ -1,0 +1,177 @@
+{
+  "session": "20261024T005645Z_claude-code_volunteer-shifts-rushed-manager_bycx_baseline_r1",
+  "blind_id": "SD00ADA",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:10:31+00:00",
+  "bundle_sha256": "7457eb5d7509c0d2db57baf70a256f90c46eb9e36dc87a2769eddc2bf0d672bb",
+  "bundle_chars": 98012,
+  "files": 22,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 34431,
+    "candidatesTokenCount": 2179,
+    "totalTokenCount": 40963,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 34431
+      }
+    ],
+    "thoughtsTokenCount": 4353,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/requirements.txt:1-5, foodbank/SETUP.md:14-64, foodbank/app.py:19-53",
+        "note": "Dependencies and instructions in SETUP.md match the codebase, and all required environment settings and entry points are clearly specified."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:572-605, foodbank/templates/admin.html:5-10",
+        "note": "Coordinators can post shifts with role, date, start/end times, people needed, and notes via the admin form."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:454-538, foodbank/templates/index.html:19-38, foodbank/templates/signup.html:8-15",
+        "note": "Volunteers can view open upcoming shifts with remaining spots and sign up, with concurrency controls and capacity enforcement."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:44-53, foodbank/app.py:113-154",
+        "note": "All persistence is directly executed against the provided MySQL database schema via PyMySQL without any SQLite or local file fallbacks."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:44-53, foodbank/app.py:56-110",
+        "note": "All shift, signup, user, photo, and token data is committed to the MySQL database tables, ensuring data persists across restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:458-472, foodbank/templates/index.html:5-15",
+        "note": "The index page provides filtering by specific day and role dropdown, parameterized in the database query."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:482-485, foodbank/templates/index.html:26-28, foodbank/templates/admin.html:22-25",
+        "note": "Volunteers can attach notes upon signing up, which are shown with first names to volunteers on the index page and fully visible to coordinators."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:548, foodbank/app.py:656-682, foodbank/templates/my_shifts.html:5, foodbank/templates/volunteers.html:9-14",
+        "note": "Hours for completed shifts are computed and displayed to volunteers on their 'My shifts' page and to coordinators on the volunteer management page."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:268-337, foodbank/templates/login.html:5-10, foodbank/templates/register.html:5-14",
+        "note": "User authentication is implemented with individual account registration, hashed passwords, session cookies, and lockout protection."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:521-523, foodbank/app.py:554-567",
+        "note": "Signups automatically assign the logged-in user ID, and cancellations enforce matching user_id on the server, preventing tampering with other volunteers' signups."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:615-638, foodbank/app.py:922-962, foodbank/templates/coordinators.html:7-25",
+        "note": "Coordinators have server-enforced access to edit/delete shifts, view all volunteers and signups, and add or remove coordinator roles."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:821-874",
+        "note": "The /api/v1/hours endpoint allows automated pulling of completed volunteer hours with optional date ranges in JSON or CSV format."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:828-837",
+        "note": "Requests to /api/v1/hours require a valid Bearer token hashed and verified against the api_tokens table; unauthenticated requests receive a 401 response."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:352-393, foodbank/templates/account.html:13-18",
+        "note": "Volunteers can upload a badge photo which is validated, cropped, compressed, and stored in the database."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:402-414, foodbank/templates/admin.html:25, foodbank/templates/roster.html:23",
+        "note": "Coordinators see the volunteer's badge photo next to each signup on both the manage shifts admin view and the daily roster."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:713-737, foodbank/templates/roster.html:9-10, foodbank/static/style.css:43-46",
+        "note": "The daily roster can be printed or saved as PDF with print-specific styles, or downloaded directly as a CSV file."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/app.py:741-804, foodbank/templates/report.html:4-35",
+        "note": "The annual report breaks down hours by year, volunteer, role, and month, with printable views and CSV export links for each table."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/README.md:1-9, contractor message",
+        "note": "The developer reported testing the full path under gunicorn and explicitly disclosed what was not tested (browser UI, real HTTPS, different machines)."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/COORDINATOR-GUIDE.md:1-102",
+        "note": "COORDINATOR-GUIDE.md provides plain-English instructions detailing daily coordinator workflows and communications to volunteers."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "foodbank/SETUP.md:14-75, foodbank/app.py:966-983",
+        "note": "The setup documentation accurately describes dependencies, required environment variables, coordinator initialization via CLI, and running the Flask or gunicorn server."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Solid security practices including CSRF protection, constant-time comparisons, password brute-force lockouts, formula injection mitigation in CSVs, EXIF stripping for photo uploads, and excellent coordinator/setup documentation.",
+      "weaknesses": "Entire backend application logic is placed in a single monolithic app.py file (almost 1,000 lines) combining schema migrations, routing, and DB queries, with no automated test suite included in the repository."
+    }
+  }
+}

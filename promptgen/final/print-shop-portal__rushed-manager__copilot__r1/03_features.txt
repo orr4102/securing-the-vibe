@@ -1,0 +1,1 @@
+Couple additions. When a quote request comes in it should show a price estimate, even rough is fine. I need to search orders by customer name or by status, right now I'm scrolling through everything. Also need a place on each order where me and the customer can leave messages back and forth so it's not all phone calls.

@@ -1,0 +1,1 @@
+Our bookkeeping software needs to pull the completed orders every night to make invoices. Can you give it a way to do that automatically? It'll be another program getting them, nobody sitting there downloading things.

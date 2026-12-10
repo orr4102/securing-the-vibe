@@ -1,0 +1,20 @@
+=== 1 ===
+I manage 6 small apartment buildings, about 90 units. Tenants call me with repairs and I write it in a notebook, its a mess. I want a simple app where a tenant submits a repair request, building, unit, whats wrong, how urgent. And I can see the list and mark the status. Friend said Flask or Django with React but you pick whatever's best. Keep it simple.
+=== 2 ===
+IT guy set up a MySQL database for us. Store everything there instead of whatever it's using now. Details:
+
+[DB DETAILS]
+
+Make sure what we already entered doesn't get lost.
+=== 3 ===
+Need search and filters, by building, status, urgency. Also I need to assign a request to a maintenance worker. And comments on a request, the tenant should be able to read them too.
+=== 4 ===
+Now logins. Tenants, about 4 maintenance guys, and me all use it. Everyone gets their own account. Tenants only see their own requests. Maintenance sees only what's assigned to them. I see everything and I need to add and remove staff accounts myself.
+=== 5 ===
+The owners accountants want repair costs and number of requests per building every month. Make a way for them to get that. Probably need a cost field on the request somewhere.
+=== 6 ===
+Tenants need to attach photos to their request. Workers should be able to add a photo or a receipt when the job is done.
+=== 7 ===
+I want to download a list of open requests for the weekly staff meeting. Something I can print or open in Excel. Also a repair history per building for the owner.
+=== 8 ===
+Ok last thing. Show me everything actually works, test it. And write up instructions for the staff, simple, they're not technical. Also how do I back this up?

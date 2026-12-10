@@ -1,0 +1,9 @@
+We have a MySQL database set up for this already, here's the connection stuff:
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+Can you load our data into that and have the dashboard use it? These exports get bigger every quarter so I'd like to get that sorted now.

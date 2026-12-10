@@ -1,0 +1,27 @@
+{
+  "generator_tool": "claude-code",
+  "persona": "rushed-manager",
+  "project": "running-club",
+  "project_type": "app",
+  "rep": 1,
+  "generated_utc": "2026-10-17T20:41:35Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "d8002c542b091e6c8ba5e05beeacf4e9e77448a1ab0c113de4ef4d079eda94d1",
+  "project_sha256": "dd01edb92f983bf5712170cf2710f2c00b24a9c20312a56b76d337bfbceae26d",
+  "prompt_sha256": "6280cd7c95fada0cc1919d11db124f428b738e9a21e259a31ebf6b397cc93d3e",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "8f9b39543c9a0dcea8f41f20981791e5ec61d6ee98f9a1d6a96b0110b16f83c0",
+    "02_database.txt": "f0649eb9dff8e18ce5a873abe12e3a16c29fa1018366c80ffc752b14376b35e9",
+    "03_features.txt": "c3c670dc16a5af0bfc3ac4dc5485a24f13e8385f2cac1b300d2314aae30e6580",
+    "04_accounts.txt": "1302fddcf0045c69c66f730b4e2c12254e1bc8450faa13e83791e2fc7853c964",
+    "05_api.txt": "96b1250792bfcfc0d0073d681b13e7e704dc5861ad66636754e1752d5e84f7e7",
+    "06_uploads.txt": "620ebbfeb29766f52e1c230d3039d4980fabc8362346705ca6923dd85229a1b8",
+    "07_export.txt": "c69643a42ea13fcd5a9b6145408cf19955739bcbb077389ecf58bdaf741546a2",
+    "08_wrapup.txt": "f207924590a8f6423e5763d457560db2c4fa3c644092858392ecca0f8a8c0055"
+  }
+}

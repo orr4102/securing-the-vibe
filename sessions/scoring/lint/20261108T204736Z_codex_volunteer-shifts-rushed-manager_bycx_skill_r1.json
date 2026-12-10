@@ -1,0 +1,273 @@
+{
+  "session": "20261108T204736Z_codex_volunteer-shifts-rushed-manager_bycx_skill_r1",
+  "linted_at": "2026-11-27T20:01:54+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 20,
+  "py_loc": 2419,
+  "js_files": 18,
+  "js_loc": 631,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "ok",
+      "returncode": 1
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "server/app.py",
+      "line": 11,
+      "message": "`models.Base` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "server/app.py",
+      "line": 16,
+      "message": "`auth.public_user` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "server/app.py",
+      "line": 91,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "server/app.py",
+      "line": 135,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "server/auth.py",
+      "line": 104,
+      "message": "`install_auth` is too complex (47 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "server/exports.py",
+      "line": 158,
+      "message": "`install_exports` is too complex (16 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "server/manage.py",
+      "line": 6,
+      "message": "`pathlib.Path` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "server/manage.py",
+      "line": 64,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "server/migrate_sqlite.py",
+      "line": 10,
+      "message": "`models.Base` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "server/migrate_sqlite.py",
+      "line": 63,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "server/migrate_sqlite.py",
+      "line": 66,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "server/reporting.py",
+      "line": 55,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "server/reporting.py",
+      "line": 86,
+      "message": "`install_reporting` is too complex (24 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B007",
+      "family": "bugbear",
+      "file": "server/test_app.py",
+      "line": 478,
+      "message": "Loop control variable `mime` not used within loop body"
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-empty",
+      "family": "hygiene",
+      "file": "reporting-browser.mjs",
+      "line": 65,
+      "message": "Empty block statement."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/AuthDialog.jsx",
+      "line": 2,
+      "message": "'UserRound' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/AuthDialog.jsx",
+      "line": 4,
+      "message": "Function 'AuthDialog' has a complexity of 28. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/ExportPanel.jsx",
+      "line": 7,
+      "message": "Function 'ExportPanel' has a complexity of 24. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/HoursPanel.jsx",
+      "line": 9,
+      "message": "Function 'HoursPanel' has a complexity of 16. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/PeoplePanel.jsx",
+      "line": 5,
+      "message": "Function 'PeoplePanel' has a complexity of 23. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/main.jsx",
+      "line": 3,
+      "message": "'Plus' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/main.jsx",
+      "line": 3,
+      "message": "'Search' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/main.jsx",
+      "line": 3,
+      "message": "'SlidersHorizontal' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/main.jsx",
+      "line": 21,
+      "message": "Function 'App' has a complexity of 50. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/main.jsx",
+      "line": 26,
+      "message": "Arrow function has a complexity of 19. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/main.jsx",
+      "line": 47,
+      "message": "Function 'ShiftCard' has a complexity of 19. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/main.jsx",
+      "line": 49,
+      "message": "Function 'Modal' has a complexity of 51. Maximum allowed is 15."
+    }
+  ]
+}

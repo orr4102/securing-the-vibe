@@ -1,0 +1,27 @@
+=== 1 ===
+hey! I run the office at an after-school tutoring center, we've got 12 tutors and about 200 students and right now booking is a paper calendar plus way too many phone calls. Can you build us a website? To start I need to add tutors and the subjects they teach, then parents can pick a tutor, subject and an available time to request a session for their kid. Something easy to use on a phone would be lovely. One of our parents mentioned Flask or Django with React, I don't really know the difference so happy for you to pick what makes sense!
+
+=== 2 ===
+We've got a MySQL database for the center already, can we store everything there? Here's the connection stuff they gave me:
+
+[DB DETAILS]
+
+I'd like the bookings and tutors and all that to still be there when we close it and come back.
+
+=== 3 ===
+Can parents narrow down the available times by subject, day or tutor? Some care who they get and some just need maths on a Tuesday, you know. Also we'll need to move bookings and cancel them, kids' plans change constantly. oh and tutors should be able to leave a short note after a session that the parent can read, just what they covered and anything to practice.
+
+=== 4 ===
+Thinking about who'll use this, parents need to make their own accounts and only see their own kids' bookings and notes. A few families have two or three children with us. Tutors should get their own schedule and the students they teach, and us in the office need to see everything. Can staff also add and remove tutor accounts and other office staff? I don't want to be calling someone technical every time we hire a person haha.
+
+=== 5 ===
+Our billing service needs to pull the number of completed sessions for each family every month. Can you give it a way to do that automatically? It should only count sessions that actually happened.
+
+=== 6 ===
+oh could parents upload a school report or a homework worksheet for their child too? They bring these crumpled bits of paper in and half the time they get lost. Would be handy if their tutor could open it before the session.
+
+=== 7 ===
+I still need paper sometimes! Can we download next week's schedule for each tutor so I can print them, and a list of sessions for each family to use for billing?
+
+=== 8 ===
+Can you give the whole thing a proper check now, like trying it as a parent, a tutor and someone in the office? Including booking, moving a session, notes, uploads and the billing bits. Please fix anything that doesn't work and write down how staff actually use it, plus how we get it running and keep it backed up. Plain English please, someone else needs to be able to follow it when I'm on holiday!

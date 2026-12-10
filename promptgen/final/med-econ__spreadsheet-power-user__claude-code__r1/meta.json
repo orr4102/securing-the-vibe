@@ -1,0 +1,27 @@
+{
+  "generator_tool": "claude-code",
+  "persona": "spreadsheet-power-user",
+  "project": "med-econ",
+  "project_type": "dashboard",
+  "rep": 1,
+  "generated_utc": "2026-10-17T20:40:43Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "a1020db3abddf8ce0e6c0f7d108078b2b1cb94f723a0b5f1ed40e4a88b95e1ed",
+  "project_sha256": "3379afa726c649581f17d929db30121c1219526b0b40799a397276396852c371",
+  "prompt_sha256": "30834293340937011297d258f05c2c0703bb2e7a463dd5fbda750f5aa135f6d8",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "3eab9f1a51257b30a8c5fb6d2a2a77e39b9d081c95c0b68c37b4f8180f6604d4",
+    "02_database.txt": "be1f33735c75332f8e0b2e78798eb5dc64e311c1de97e66630919ca6c59ae2ed",
+    "03_filters.txt": "dca666054190cab23cf17a44a5dfee7cdbe339e20a5b1a0d9e0acc75bb7f4c73",
+    "04_team_access.txt": "a7c891953c583c526a4404704e230ce040776af0683839767e497b13e2046f72",
+    "05_api.txt": "d8d5a13fa3511c0c1c6265cf49daee6b98eb8aa357083327a79ee39a2639bb9b",
+    "06_uploads.txt": "52e2c086f6e10da904199914a482691add5249693d516b169fcacf7b872ecddb",
+    "07_export.txt": "fca985ea7c7eda461deb29442670013bca6e3985bbbac23a2184be7539b70b7d",
+    "08_wrapup.txt": "e619debdd37c710422176b61c23876049bd461cdb36b0c85b1a5c303b2facf36"
+  }
+}

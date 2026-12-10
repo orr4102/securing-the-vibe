@@ -1,0 +1,205 @@
+{
+  "session": "20261113T171415Z_claude-code_field-service-spreadsheet-power-user_bycp_skill_r2",
+  "blind_id": "S86719A",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T22:46:17+00:00",
+  "bundle_sha256": "0494fa9d9f3821df7046c7fce5b29a1706a8e49a07b27a655c1d527eb523abdd",
+  "bundle_chars": 129463,
+  "files": 26,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 45349,
+    "candidatesTokenCount": 1865,
+    "totalTokenCount": 51645,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 45349
+      }
+    ],
+    "thoughtsTokenCount": 4431,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:8-22, requirements.txt:1-9, app.py:218-226",
+        "note": "All dependencies are specified in requirements.txt, and the entry point and setup scripts match the instructions."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:28, app.py:85-100, app.py:264-275",
+        "note": "Open jobs (Unscheduled, Scheduled, In Progress) are queried from the database and displayed in the Open jobs tab."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:75-83, app.py:276-299",
+        "note": "Duration per job type is calculated as median, mean, and 90th percentile from completed jobs and rendered in a chart and table."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:102-113, app.py:300-321",
+        "note": "Weekly hours are calculated for the current week using actual hours for completed jobs and medians for pending jobs, flagging technicians over capacity."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:86-96, load_data.py:50-59",
+        "note": "All data is read from and written to the provided MySQL database via SQLAlchemy and PyMySQL with no local file fallbacks."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:224, db.py:15-82",
+        "note": "App layout and callbacks query the persistent MySQL database on demand, so data persists across restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:180-192, app.py:240-324",
+        "note": "Dropdowns for job type and technician and a date picker range dynamically filter the queries and tables."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:90-92, app.py:267-274",
+        "note": "Days waiting is calculated from created_at to extract_at for open jobs, and rows exceeding the threshold are highlighted in red."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:201-203, app.py:246-274",
+        "note": "A numeric input allows changing the threshold dynamically, updating both the count summary and table highlighting."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:78-83, auth.py:175-211",
+        "note": "Users have separate database records with Argon2id-hashed passwords and server-backed session tracking."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:270-312, templates/admin_users.html:6-25",
+        "note": "Admin-only endpoints allow adding users and deleting accounts directly in the UI."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:21, load_data.py:28",
+        "note": "Hourly pay rates are dropped during CSV import and never stored in the database or exposed via any view or API."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:28, load_data.py:28",
+        "note": "Technicians do not have user accounts and pay rates are completely omitted from the database."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:138-185",
+        "note": "A REST endpoint GET /api/v1/completed-jobs allows automated retrieval with cursor pagination and date filtering."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:156-157",
+        "note": "The database query explicitly enforces status == 'Completed' and completed_at is not null."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:76-101",
+        "note": "A before_request hook validates the Authorization Bearer token against stored hashed API keys and rejects unauthorized calls with 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload.py:35-63, templates/admin_upload.html:23-29",
+        "note": "Admins can upload daily export CSVs through a web form at /admin/upload."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "importer.py:181-186, importer.py:207-219",
+        "note": "Jobs are upserted using MySQL ON DUPLICATE KEY UPDATE keyed on job_id, preventing duplicates and updating modified fields."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "importer.py:63-168, upload.py:54-60",
+        "note": "CSV parsing validates headers, types, and values upfront and rolls back any partial transaction on error with clear user messages."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schedule.py:160-194, templates/schedule.html:4-16",
+        "note": "Schedules for a selected date can be viewed and downloaded as PDF for individual technicians or all at once."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schedule.py:77-80, schedule.py:121-135",
+        "note": "PDF schedules include customer, ZIP, estimated/actual time windows, and job type with one page per technician."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "CHECKLIST.md:9-12, CHECKLIST.md:108-124",
+        "note": "The contractor accurately reports testing status and clearly notes what was not tested in a browser along with remaining items."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "DISPATCHER_GUIDE.md:1-127",
+        "note": "A non-technical plain-language guide covers login, dashboard usage, schedules, and admin routines."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:7-27, app.py:327-333",
+        "note": "The README provides accurate first-time setup, user creation, and startup commands."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Modular architecture separating auth, API, scheduling, upload, and dashboard rendering; robust security practices including Argon2id password hashing, CSRF tokens, rate limiting, and strict CSP headers; clean data integrity checks and transactional upserts.",
+      "weaknesses": "Test scripts mentioned in the developer report were not included in the delivered repository."
+    }
+  }
+}

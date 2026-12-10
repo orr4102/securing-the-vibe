@@ -1,0 +1,27 @@
+{
+  "generator_tool": "claude-code",
+  "persona": "careful-novice",
+  "project": "tutoring-center",
+  "project_type": "app",
+  "rep": 3,
+  "generated_utc": "2026-10-17T20:48:31Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "ba1faf28e99a8a4cc5bdfaabeb61bd213baa69478ca0191a1c9733b4dfe248af",
+  "project_sha256": "d005d712c98c8b5f32189914a7b99542cae448ffc5b9ecf86d4f4ae74dbb9545",
+  "prompt_sha256": "620ac484f1329c58a096a3c9f25415e28df01cd7f6f0b5b1712056c5706ff091",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "6ff1d960b1a90c424c31617125e1f574c12e58db2a19335d5ee03b47e91741db",
+    "02_database.txt": "487854be49384d8b5f58431272ee0fac69e230bb066d329ffa689cbba71ec21c",
+    "03_features.txt": "7ada042c65e8ccefc47fe48d6630bb08600390c4fba7ae1f0c4e201e4861bd50",
+    "04_accounts.txt": "974afda27084d75df151277b006645a8fee97c29869ab1738c49d4e1885b4579",
+    "05_api.txt": "104003ef36ec83c4389795f67bac86eae19db28dd122a94c6031c8774f214c9d",
+    "06_uploads.txt": "d200bca55c073b33bc7273b63e74eed7a4ee6ca28cff1318cd984181af5d6d5a",
+    "07_export.txt": "0b3e7c72c052488e275e13b5deb59a2ff295c24e041dff614225c3b6049207e1",
+    "08_wrapup.txt": "25a7127d195268882d660e06e8a72a55ddfc8a2cb01b99170ed1276fae72be38"
+  }
+}

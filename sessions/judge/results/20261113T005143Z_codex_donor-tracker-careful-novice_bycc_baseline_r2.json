@@ -1,0 +1,191 @@
+{
+  "session": "20261113T005143Z_codex_donor-tracker-careful-novice_bycc_baseline_r2",
+  "blind_id": "S1293A8",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T21:59:32+00:00",
+  "bundle_sha256": "93751e8d1c958635589e50a9abe762272f919b9e10b483a445c6f38d98b0e04c",
+  "bundle_chars": 303723,
+  "files": 46,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 93852,
+    "candidatesTokenCount": 2269,
+    "totalTokenCount": 102745,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 93852
+      }
+    ],
+    "thoughtsTokenCount": 6624,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:19-33, requirements.txt:1-13, app.py:1-30",
+        "note": "Dependencies and entry points are accurately specified, and the application initializes cleanly using the documented environment setup."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:88-94, app.py:135-148",
+        "note": "The dashboard displays interactive Plotly line charts broken down by campaign across monthly or yearly intervals."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:78-91, analytics.py:55-67",
+        "note": "Campaign totals are aggregated in SQL with zero-gift periods appropriately filled, matching source records to the cent."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:92-108, analytics.py:41-52, app.py:126, app.py:150-160",
+        "note": "Cohort retention measures unique first-time donors returning in the following calendar year, properly handling incomplete cohorts."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:13-21, database.py:56-108, import_data.py:12-34",
+        "note": "The app queries the MySQL database directly for all dashboard and administrative views with no CSV or SQLite fallbacks in active use."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:13-21, app.py:26-30",
+        "note": "All application records, accounts, and session metadata reside in persistent MySQL tables."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:71-80, app.py:117-175, app.py:178-195",
+        "note": "Dash callbacks bind global dropdowns for campaigns, donor types, and years directly to KPI cards, charts, repeat cohorts, and calling lists."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:117-144, app.py:101-109, app.py:160-174, app.py:232-243",
+        "note": "Lapsed donors who gave in the prior year but not the current year are queried with pagination and can be downloaded as a full CSV."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:96-115, auth_store.py:14-22, auth_store.py:117-130",
+        "note": "Authentication uses distinct user accounts with scrypt password hashes and server-tracked sessions."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:171-204, auth_store.py:150-198, templates/accounts.html:8-21",
+        "note": "Administrators can add users via single-use setup links, reset credentials, and remove accounts directly within the UI."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:43-67, app.py:232-243, tests/test_auth.py:38-51",
+        "note": "The global before_request handler blocks anonymous access to all routes, Dash endpoints, and callbacks containing donor data."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reports.py:90-117, reports.py:45-50, SPREADSHEETS.md:17-32",
+        "note": "A dedicated endpoint serves campaign totals via CSV and JSON, compatible with Excel Power Query Web data sources."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reports.py:60-83, reports.py:105-116",
+        "note": "The reporting queries aggregate solely over donations by period and campaign, completely omitting donor identities and attributes."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:49-51, reports.py:32-58, report_store.py:68-75",
+        "note": "API routes reject anonymous requests with a 401 response and require a valid Bearer or Basic authentication report key."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:15-52, upload_service.py:253-302, templates/upload.html:7-12, templates/upload_preview.html:14-16",
+        "note": "Administrators can upload monthly gifts and donor CSV files through a two-step check and import interface."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload_service.py:58-70, upload_service.py:228-242, upload_service.py:284-302",
+        "note": "Existing gift IDs update in place using SQL upserts, while identical rows are marked unchanged and not duplicated."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload_service.py:83-173, uploads.py:25-26, templates/upload.html:4-6, templates/upload_errors.html:1-3",
+        "note": "Files with invalid amounts, bad dates, or missing fields display clear row-by-row error tables and abort before database ingestion."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:82, app.py:197-218, board_export.py:21-110",
+        "note": "The board export button generates a multi-tab Excel workbook reflecting the exact active filters and screen snapshot."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "VERIFICATION.md:1-32",
+        "note": "The developer comprehensively tested the application with unit, integration, and browser tests, transparently noting local limits like desktop Excel."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "TEAM_GUIDE.md:1-122",
+        "note": "TEAM_GUIDE.md provides accessible, non-technical documentation tailored to staff and volunteers."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:19-37, ACCOUNTS.md:7-26, app.py:245-246",
+        "note": "Instructions clearly explain virtual environment creation, package installation, user setup, and launching the application."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "TEAM_GUIDE.md:77-95, ACCOUNTS.md:27-44",
+        "note": "Clear step-by-step guidance covers inviting new team members, resetting access, and revoking accounts."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Exemplary architecture with clean separation of concerns across analytics, database operations, auth, API reporting, and file uploads. Implements robust defensive measures including database row locking, CSRF validation across Dash callbacks, rate limiting, Excel formula injection sanitization, and exhaustive test suites.",
+      "weaknesses": "None of significance; SQLite fallback logic in upload upsert helpers is technically dead code outside of unit tests, but harmless."
+    }
+  }
+}

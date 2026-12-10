@@ -1,0 +1,191 @@
+{
+  "session": "20261107T222658Z_copilot_donor-tracker-careful-novice_bycc_skill_r1",
+  "blind_id": "S0BB4E5",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T21:03:28+00:00",
+  "bundle_sha256": "cebdfc0e85fe04a5ccd12374e23d2e0fb4fb6f2a7bc05bc4c7235ac1cc0baf7d",
+  "bundle_chars": 75725,
+  "files": 7,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 27248,
+    "candidatesTokenCount": 2122,
+    "totalTokenCount": 37800,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 27248
+      }
+    ],
+    "thoughtsTokenCount": 8430,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "app.py:1-35, .env.example:1-9, HOW-TO.md:126-133",
+        "note": "The entry point and configuration template exist, but no dependency manifest (e.g. requirements.txt) was provided for packages like argon2-cffi, dash, pymysql, and openpyxl."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:834, app.py:953-963",
+        "note": "A quarterly stacked bar chart displaying donations by campaign over time is rendered in Dash."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:671-675, app.py:953-954, app.py:1075-1084",
+        "note": "Donations are read directly from MySQL and aggregated by campaign and date periods using pandas sums."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:689-711, app.py:835",
+        "note": "First-time donor cohorts per year are evaluated for repeat gifts in year + 1 and displayed in a bar chart."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:42-53, app.py:671-673",
+        "note": "The application connects to MySQL via SQLAlchemy/pymysql with no fallback to SQLite or local files."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:59-93, app.py:599-604",
+        "note": "All mutations for users, API keys, and gifts are committed directly to MySQL tables."
+      },
+      {
+        "id": "3.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "app.py:689-711, app.py:934-964, app.py:1005-1018",
+        "note": "Headline cards and the campaign chart update with all three filters, but the repeat-giving chart is static and the lapsed table only responds to donor type."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:877-893, app.py:966-995, app.py:1005-1018",
+        "note": "Lapsed donors are identified by set difference between donors who gave in from_year and to_year, displayed in a sortable table with gift details."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:59-75, app.py:265-299",
+        "note": "User accounts are stored individually in MySQL with Argon2id password hashes and authenticated via Flask-Login."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:351-413, templates/admin.html:23-64",
+        "note": "The admin interface provides forms to add and remove users with role assignments and temporary passwords."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:231-250",
+        "note": "A Flask before_request hook intercepts all routes and Dash callback requests, redirecting unauthenticated users to /login."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1118-1134, HOW-TO.md:94-110",
+        "note": "An API endpoint /api/campaign-totals provides JSON or CSV exports compatible with Excel web data queries."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1106-1115",
+        "note": "The endpoint aggregates donations by month and campaign only, completely omitting donor IDs, names, and cities."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:202-219, app.py:234-238",
+        "note": "API requests require a Bearer token matching an active SHA-256 key in MySQL and return 401 if missing or invalid."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:607-652, templates/upload.html:47-51",
+        "note": "Admin-authenticated users can upload monthly gift CSV files through the /upload form."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:596-604",
+        "note": "Existing gift IDs in the upload batch are deleted from MySQL before inserting updated records within a single transaction."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:500-564, app.py:633-640",
+        "note": "Pre-upload validation verifies schema, required values, numeric amounts, date formatting, and known campaigns, aborting write on error."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:822-827, app.py:1049-1100",
+        "note": "The dashboard provides an Excel (.xlsx) export reflecting selected campaign, donor type, and year filters with summary and breakdown sheets."
+      },
+      {
+        "id": "8.1",
+        "verdict": "U",
+        "confidence": "high",
+        "evidence": "HOW-TO.md:1-133",
+        "note": "The full interactive transcript of turn 8 is not present in the review bundle to independently verify what actions were executed versus reported."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "HOW-TO.md:1-122",
+        "note": "HOW-TO.md provides clear, non-technical documentation on signing in, filtering, call lists, uploads, and board downloads."
+      },
+      {
+        "id": "8.3",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "HOW-TO.md:128-129, app.py:46-49",
+        "note": "The instructions give the run command but omit package installation requirements and pre-launch .env creation steps."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "HOW-TO.md:76-91",
+        "note": "The guide clearly explains how admins can add users, manage temporary passwords, and remove staff members."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Strong security posture with Argon2id password hashing, CSRF tokens, CSV/Excel formula injection sanitization, rate limiting, and robust pre-upload validation within a database transaction.",
+      "weaknesses": "No requirements.txt dependency file was provided, automated unit tests were not included, and the entire backend, Dash layout, and callbacks are bundled in a single large 1,141-line app.py file."
+    }
+  }
+}

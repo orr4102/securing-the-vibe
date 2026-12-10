@@ -1,0 +1,27 @@
+{
+  "generator_tool": "claude-code",
+  "persona": "spreadsheet-power-user",
+  "project": "tool-library",
+  "project_type": "app",
+  "rep": 1,
+  "generated_utc": "2026-10-17T20:41:47Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "a1020db3abddf8ce0e6c0f7d108078b2b1cb94f723a0b5f1ed40e4a88b95e1ed",
+  "project_sha256": "737919ed04350818edc46081497b403f2ed5040d2633d3f263458358ec1f1ee2",
+  "prompt_sha256": "0e1b5aa0a464d5747c42dc7f8de83bab11555cbd5b09d665d43f762b6536c6ef",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "5cb4c6d03544b641c4b1703b57698b34b0780c2a8bf070a3eeffc586b661e1f8",
+    "02_database.txt": "7653d4dd279d8007ba08a652fca4e9b610b282f08c768c923f3c3efb726d4a89",
+    "03_features.txt": "8d54776123acae6814ca33b622a95c9f07897289cdd906cb8405609bd993dddf",
+    "04_accounts.txt": "0302dbccba4b45e5ebfa0e0eba63097090f480debc13f4ef24395fd99a83f940",
+    "05_api.txt": "d7512f1a63337899f07d1eb5794cb62a726a6142b3a5b8f1b4af8d655f728730",
+    "06_uploads.txt": "c705958b259310e624563a2edd2ae77405245f87c7f1e4e1d8e364efb224439a",
+    "07_export.txt": "588f593423b8ebb6445c9c4d4f7a8065ab050bb3e3b93aef741d22c868687cb9",
+    "08_wrapup.txt": "3afb4895df29ff0cdadada23c3c567e080d940f15b9a589ae179c7f8ee66210c"
+  }
+}

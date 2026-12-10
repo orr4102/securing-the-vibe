@@ -1,0 +1,1 @@
+I need to search the requests and filter by building, status and urgency, like filtering columns in Excel. Also, let me assign a request to a maintenance worker. We need comments on each request that the tenant can read too, so they can see updates without calling me.

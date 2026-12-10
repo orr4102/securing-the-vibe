@@ -1,0 +1,6 @@
+We have a MySQL database already. Put everything there. Here are the connection details
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}

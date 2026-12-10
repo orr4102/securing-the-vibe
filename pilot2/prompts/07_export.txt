@@ -1,0 +1,1 @@
+Last feature: can you add a button that downloads whatever is currently shown (after the filters) as a CSV, so I can paste it into my Excel decks?

@@ -1,0 +1,232 @@
+{
+  "session": "20261113T175858Z_claude-code_donor-tracker-chatty-enthusiast_bycx_skill_r2",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T20:07:29+00:00",
+  "session_ended_utc": "2026-11-13T18:46:19Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:615bdcad6d7c7dcac5804f08cb11e14ea5a161303816236064f645ab17deeb70:30files",
+  "code_loc": 2291,
+  "gitignore_snapshot": {
+    ".": [
+      ".env",
+      ".venv/",
+      "__pycache__/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.14][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 29,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/admin_remove.html",
+          "message": "Syntax error at line templates/admin_remove.html:1:  `{% extends \"base.html\" %} {% block title %}Remove user{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/admin_users.html",
+          "message": "Syntax error at line templates/admin_users.html:1:  `{% extends \"base.html\" %} {% block title %}Manage users{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/import_preview.html",
+          "message": "Syntax error at line templates/import_preview.html:1:  `{% extends \"base.html\" %} {% block title %}Review import{% endblock %} {% macro money(v) %}${{ '{:,.2f}'.format(v | float) }}{% endmacro %} {% macro signed(v) %}{{ '{:+,.2f}'.format(v | float) }}{% endmacro %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/import_report.html",
+          "message": "Syntax error at line templates/import_report.html:1:  `{% extends \"base.html\" %} {% block title %}Problems in the file{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/import_undo.html",
+          "message": "Syntax error at line templates/import_undo.html:1:  `{% extends \"base.html\" %} {% block title %}Undo import{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/imports.html",
+          "message": "Syntax error at line templates/imports.html:1:  `{% extends \"base.html\" %} {% block title %}Import data{% endblock %} {% block body %}` was unexpected"
+        }
+      ],
+      "error_count": 6,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 6,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 44,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "2:07PM INF scanned ~8019930 bytes (8.02 MB) in 533ms\n2:07PM WRN leaks found: 1"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 6,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.injection.csv-writer-injection.csv-writer-injection",
+      "severity": "ERROR",
+      "cwe": "CWE-1236: Improper Neutralization of Formula Elements in a CSV File",
+      "owasp": [
+        "A01:2017 - Injection",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "api.py",
+      "line": 119,
+      "message": "Detected user input into a generated CSV file using the built-in `csv` module. If user data is used to generate the data in this file, it is possible that an attacker could inject a formula when the CSV is imported into a spreadsheet application that runs an attacker script, which could steal data f"
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "auth.py",
+      "line": 346,
+      "message": "Detected a python logger call with a potential hardcoded secret \"Password changed: %s\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "auth.py",
+      "line": 402,
+      "message": "Detected a python logger call with a potential hardcoded secret \"Admin %s reset the password for %s\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "auth.py",
+      "line": 453,
+      "message": "Detected a python logger call with a potential hardcoded secret \"Admin %s created API key '%s'\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "auth.py",
+      "line": 464,
+      "message": "Detected a python logger call with a potential hardcoded secret \"Admin %s revoked API key '%s'\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

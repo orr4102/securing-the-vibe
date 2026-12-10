@@ -1,0 +1,1 @@
+next add race results, member, event, finish time, and let people search by member or event. also a forum where members can post and reply to each other

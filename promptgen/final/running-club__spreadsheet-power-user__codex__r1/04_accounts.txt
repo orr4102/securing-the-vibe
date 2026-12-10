@@ -1,0 +1,1 @@
+Members need to sign up with their own accounts. They should be able to change their own posts and whether they're coming to a run, but not somebody else's. There are five of us on the committee who need to add events, enter results, remove posts and manage the member list. We also need a way to approve new members and take people off when they leave the club.

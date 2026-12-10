@@ -1,0 +1,289 @@
+month,line_of_business,region,member_months
+2024-01,Commercial,East,327
+2024-01,Commercial,North,328
+2024-01,Commercial,South,401
+2024-01,Commercial,West,343
+2024-01,Medicaid,East,77
+2024-01,Medicaid,North,92
+2024-01,Medicaid,South,73
+2024-01,Medicaid,West,90
+2024-01,Medicare Advantage,East,142
+2024-01,Medicare Advantage,North,124
+2024-01,Medicare Advantage,South,154
+2024-01,Medicare Advantage,West,144
+2024-02,Commercial,East,330
+2024-02,Commercial,North,336
+2024-02,Commercial,South,405
+2024-02,Commercial,West,348
+2024-02,Medicaid,East,78
+2024-02,Medicaid,North,93
+2024-02,Medicaid,South,75
+2024-02,Medicaid,West,93
+2024-02,Medicare Advantage,East,145
+2024-02,Medicare Advantage,North,126
+2024-02,Medicare Advantage,South,155
+2024-02,Medicare Advantage,West,146
+2024-03,Commercial,East,337
+2024-03,Commercial,North,341
+2024-03,Commercial,South,411
+2024-03,Commercial,West,355
+2024-03,Medicaid,East,79
+2024-03,Medicaid,North,95
+2024-03,Medicaid,South,76
+2024-03,Medicaid,West,94
+2024-03,Medicare Advantage,East,147
+2024-03,Medicare Advantage,North,129
+2024-03,Medicare Advantage,South,157
+2024-03,Medicare Advantage,West,148
+2024-04,Commercial,East,342
+2024-04,Commercial,North,348
+2024-04,Commercial,South,417
+2024-04,Commercial,West,358
+2024-04,Medicaid,East,80
+2024-04,Medicaid,North,96
+2024-04,Medicaid,South,79
+2024-04,Medicaid,West,99
+2024-04,Medicare Advantage,East,149
+2024-04,Medicare Advantage,North,133
+2024-04,Medicare Advantage,South,160
+2024-04,Medicare Advantage,West,155
+2024-05,Commercial,East,346
+2024-05,Commercial,North,354
+2024-05,Commercial,South,424
+2024-05,Commercial,West,366
+2024-05,Medicaid,East,80
+2024-05,Medicaid,North,97
+2024-05,Medicaid,South,81
+2024-05,Medicaid,West,103
+2024-05,Medicare Advantage,East,151
+2024-05,Medicare Advantage,North,136
+2024-05,Medicare Advantage,South,164
+2024-05,Medicare Advantage,West,158
+2024-06,Commercial,East,348
+2024-06,Commercial,North,362
+2024-06,Commercial,South,428
+2024-06,Commercial,West,370
+2024-06,Medicaid,East,80
+2024-06,Medicaid,North,99
+2024-06,Medicaid,South,84
+2024-06,Medicaid,West,105
+2024-06,Medicare Advantage,East,154
+2024-06,Medicare Advantage,North,137
+2024-06,Medicare Advantage,South,167
+2024-06,Medicare Advantage,West,159
+2024-07,Commercial,East,358
+2024-07,Commercial,North,365
+2024-07,Commercial,South,435
+2024-07,Commercial,West,373
+2024-07,Medicaid,East,80
+2024-07,Medicaid,North,101
+2024-07,Medicaid,South,87
+2024-07,Medicaid,West,105
+2024-07,Medicare Advantage,East,158
+2024-07,Medicare Advantage,North,139
+2024-07,Medicare Advantage,South,170
+2024-07,Medicare Advantage,West,162
+2024-08,Commercial,East,365
+2024-08,Commercial,North,364
+2024-08,Commercial,South,438
+2024-08,Commercial,West,378
+2024-08,Medicaid,East,79
+2024-08,Medicaid,North,98
+2024-08,Medicaid,South,87
+2024-08,Medicaid,West,109
+2024-08,Medicare Advantage,East,159
+2024-08,Medicare Advantage,North,137
+2024-08,Medicare Advantage,South,169
+2024-08,Medicare Advantage,West,161
+2024-09,Commercial,East,364
+2024-09,Commercial,North,362
+2024-09,Commercial,South,438
+2024-09,Commercial,West,384
+2024-09,Medicaid,East,78
+2024-09,Medicaid,North,100
+2024-09,Medicaid,South,88
+2024-09,Medicaid,West,110
+2024-09,Medicare Advantage,East,159
+2024-09,Medicare Advantage,North,135
+2024-09,Medicare Advantage,South,168
+2024-09,Medicare Advantage,West,156
+2024-10,Commercial,East,367
+2024-10,Commercial,North,367
+2024-10,Commercial,South,438
+2024-10,Commercial,West,387
+2024-10,Medicaid,East,77
+2024-10,Medicaid,North,97
+2024-10,Medicaid,South,85
+2024-10,Medicaid,West,114
+2024-10,Medicare Advantage,East,158
+2024-10,Medicare Advantage,North,139
+2024-10,Medicare Advantage,South,170
+2024-10,Medicare Advantage,West,158
+2024-11,Commercial,East,373
+2024-11,Commercial,North,370
+2024-11,Commercial,South,438
+2024-11,Commercial,West,394
+2024-11,Medicaid,East,74
+2024-11,Medicaid,North,98
+2024-11,Medicaid,South,85
+2024-11,Medicaid,West,115
+2024-11,Medicare Advantage,East,158
+2024-11,Medicare Advantage,North,138
+2024-11,Medicare Advantage,South,170
+2024-11,Medicare Advantage,West,157
+2024-12,Commercial,East,378
+2024-12,Commercial,North,374
+2024-12,Commercial,South,440
+2024-12,Commercial,West,395
+2024-12,Medicaid,East,76
+2024-12,Medicaid,North,97
+2024-12,Medicaid,South,85
+2024-12,Medicaid,West,113
+2024-12,Medicare Advantage,East,158
+2024-12,Medicare Advantage,North,137
+2024-12,Medicare Advantage,South,176
+2024-12,Medicare Advantage,West,156
+2025-01,Commercial,East,383
+2025-01,Commercial,North,368
+2025-01,Commercial,South,442
+2025-01,Commercial,West,393
+2025-01,Medicaid,East,77
+2025-01,Medicaid,North,98
+2025-01,Medicaid,South,85
+2025-01,Medicaid,West,109
+2025-01,Medicare Advantage,East,158
+2025-01,Medicare Advantage,North,141
+2025-01,Medicare Advantage,South,175
+2025-01,Medicare Advantage,West,156
+2025-02,Commercial,East,386
+2025-02,Commercial,North,372
+2025-02,Commercial,South,446
+2025-02,Commercial,West,393
+2025-02,Medicaid,East,78
+2025-02,Medicaid,North,98
+2025-02,Medicaid,South,88
+2025-02,Medicaid,West,111
+2025-02,Medicare Advantage,East,160
+2025-02,Medicare Advantage,North,138
+2025-02,Medicare Advantage,South,180
+2025-02,Medicare Advantage,West,156
+2025-03,Commercial,East,390
+2025-03,Commercial,North,380
+2025-03,Commercial,South,442
+2025-03,Commercial,West,392
+2025-03,Medicaid,East,80
+2025-03,Medicaid,North,97
+2025-03,Medicaid,South,88
+2025-03,Medicaid,West,114
+2025-03,Medicare Advantage,East,158
+2025-03,Medicare Advantage,North,140
+2025-03,Medicare Advantage,South,181
+2025-03,Medicare Advantage,West,156
+2025-04,Commercial,East,391
+2025-04,Commercial,North,383
+2025-04,Commercial,South,443
+2025-04,Commercial,West,391
+2025-04,Medicaid,East,79
+2025-04,Medicaid,North,98
+2025-04,Medicaid,South,85
+2025-04,Medicaid,West,114
+2025-04,Medicare Advantage,East,162
+2025-04,Medicare Advantage,North,138
+2025-04,Medicare Advantage,South,183
+2025-04,Medicare Advantage,West,158
+2025-05,Commercial,East,390
+2025-05,Commercial,North,391
+2025-05,Commercial,South,442
+2025-05,Commercial,West,390
+2025-05,Medicaid,East,79
+2025-05,Medicaid,North,97
+2025-05,Medicaid,South,86
+2025-05,Medicaid,West,117
+2025-05,Medicare Advantage,East,159
+2025-05,Medicare Advantage,North,140
+2025-05,Medicare Advantage,South,184
+2025-05,Medicare Advantage,West,159
+2025-06,Commercial,East,392
+2025-06,Commercial,North,394
+2025-06,Commercial,South,444
+2025-06,Commercial,West,386
+2025-06,Medicaid,East,82
+2025-06,Medicaid,North,97
+2025-06,Medicaid,South,87
+2025-06,Medicaid,West,118
+2025-06,Medicare Advantage,East,161
+2025-06,Medicare Advantage,North,142
+2025-06,Medicare Advantage,South,188
+2025-06,Medicare Advantage,West,160
+2025-07,Commercial,East,384
+2025-07,Commercial,North,392
+2025-07,Commercial,South,433
+2025-07,Commercial,West,382
+2025-07,Medicaid,East,79
+2025-07,Medicaid,North,96
+2025-07,Medicaid,South,85
+2025-07,Medicaid,West,116
+2025-07,Medicare Advantage,East,158
+2025-07,Medicare Advantage,North,140
+2025-07,Medicare Advantage,South,185
+2025-07,Medicare Advantage,West,159
+2025-08,Commercial,East,375
+2025-08,Commercial,North,385
+2025-08,Commercial,South,428
+2025-08,Commercial,West,378
+2025-08,Medicaid,East,78
+2025-08,Medicaid,North,94
+2025-08,Medicaid,South,84
+2025-08,Medicaid,West,115
+2025-08,Medicare Advantage,East,156
+2025-08,Medicare Advantage,North,138
+2025-08,Medicare Advantage,South,184
+2025-08,Medicare Advantage,West,157
+2025-09,Commercial,East,369
+2025-09,Commercial,North,382
+2025-09,Commercial,South,423
+2025-09,Commercial,West,373
+2025-09,Medicaid,East,76
+2025-09,Medicaid,North,92
+2025-09,Medicaid,South,82
+2025-09,Medicaid,West,111
+2025-09,Medicare Advantage,East,155
+2025-09,Medicare Advantage,North,138
+2025-09,Medicare Advantage,South,181
+2025-09,Medicare Advantage,West,155
+2025-10,Commercial,East,365
+2025-10,Commercial,North,370
+2025-10,Commercial,South,419
+2025-10,Commercial,West,369
+2025-10,Medicaid,East,76
+2025-10,Medicaid,North,91
+2025-10,Medicaid,South,82
+2025-10,Medicaid,West,111
+2025-10,Medicare Advantage,East,155
+2025-10,Medicare Advantage,North,136
+2025-10,Medicare Advantage,South,179
+2025-10,Medicare Advantage,West,153
+2025-11,Commercial,East,363
+2025-11,Commercial,North,363
+2025-11,Commercial,South,414
+2025-11,Commercial,West,366
+2025-11,Medicaid,East,76
+2025-11,Medicaid,North,89
+2025-11,Medicaid,South,82
+2025-11,Medicaid,West,110
+2025-11,Medicare Advantage,East,153
+2025-11,Medicare Advantage,North,133
+2025-11,Medicare Advantage,South,176
+2025-11,Medicare Advantage,West,150
+2025-12,Commercial,East,358
+2025-12,Commercial,North,358
+2025-12,Commercial,South,406
+2025-12,Commercial,West,360
+2025-12,Medicaid,East,76
+2025-12,Medicaid,North,87
+2025-12,Medicaid,South,80
+2025-12,Medicaid,West,107
+2025-12,Medicare Advantage,East,151
+2025-12,Medicare Advantage,North,129
+2025-12,Medicare Advantage,South,172
+2025-12,Medicare Advantage,West,148

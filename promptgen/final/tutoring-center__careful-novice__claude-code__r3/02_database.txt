@@ -1,0 +1,9 @@
+Okay, so the center has a MySQL database that IT set up for our systems, and I was given the details to connect. Could you make the website store everything there instead of wherever it's keeping things now? I'm sorry, I don't really know what that involves. Here is what I was given:
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+Please let me know if anything I need to do on my side, and how to run it again afterwards.

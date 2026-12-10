@@ -1,0 +1,1 @@
+Let people find shifts by day or role. They should be able to leave a short note like I can bring another person, visible to coordinators and other volunteers. Need to see how many hours each volunteer has given too

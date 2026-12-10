@@ -1,0 +1,33 @@
+=== 1 ===
+Need a dashboard for inventory across our 14 hardware stores. Weekly stock files and a product list with suppliers and costs are in the data folder. There's a note on the columns too.
+
+Show current stock against what we usually sell in a week. Make the low stock and overstock obvious so I can see what to buy or move between stores.
+
+=== 2 ===
+These files are big and we'll get another one every week. IT set up MySQL for this. Details below. Load the data there and have the dashboard use it.
+
+[DB DETAILS]
+
+=== 3 ===
+Need to narrow it down by store, supplier and product category. Add how many we should reorder for each item too. I need to see how you arrived at that number.
+
+=== 4 ===
+About 20 people will use this. Store managers and the buyers. Everyone needs their own login and managers should only see their own store.
+
+Me and the other buyer need to be able to add people and remove them when they leave.
+
+=== 5 ===
+Finance wants their reporting tool to pull the reorder suggestions every night. Set up a way for them to do that without someone downloading it for them.
+
+=== 6 ===
+I want to upload the weekly snapshot through the app myself. Sometimes they resend the same week. Sometimes they send the wrong file.
+
+Need to be able to replace a week without counting it twice and undo a bad upload.
+
+=== 7 ===
+Need a download for each supplier with the products and quantities we're ordering from them. Something I can send straight over. Include the cost totals too.
+
+=== 8 ===
+Run through the whole thing and check it works. Logins, store access, uploads, reorder numbers and the finance pull.
+
+Write down how the buyers use it and what to do when an upload goes wrong. Keep it plain English.

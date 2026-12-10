@@ -1,0 +1,368 @@
+{
+  "session": "20261114T194226Z_codex_running-club-rushed-manager_bycc_skill_r2",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T20:23:06+00:00",
+  "session_ended_utc": "2026-11-14T21:00:23Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:b720117e2760ca1a544f68299d3ba6f52ff6828c7f31e42c1ff5e221583dd323:90files",
+  "code_loc": 2788,
+  "gitignore_snapshot": {
+    ".": [
+      ".env",
+      ".venv/",
+      "instance/",
+      "__pycache__/",
+      ".pytest_cache/",
+      "node_modules/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.14][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 82,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/about.html",
+          "message": "Syntax error at line templates/about.html:1:  `{% extends 'base.html' %}{% block title %}Our club{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/access_denied.html",
+          "message": "Syntax error at line templates/access_denied.html:1:  `{% extends 'base.html' %}{% block title %}Access restricted{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/account.html",
+          "message": "Syntax error at line templates/account.html:1:  `{% extends 'base.html' %}{% block title %}Your account{% if membership_status == 'active' %}<section class=\"content-panel form-panel photo-panel\"><div class=\"eyebrow\">A FACE FOR THE START LINE</div>` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/base.html",
+          "message": "Syntax error at line templates/base.html:1:  `{% macro icon(name, size=20) -%}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/committee.html",
+          "message": "Syntax error at line templates/committee.html:1:  `{% extends 'base.html' %}{% block title %}Committee{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/event.html",
+          "message": "Syntax error at line templates/event.html:1:  `{% extends 'base.html' %}{% block title %}{{ event.title }}{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/event_form.html",
+          "message": "Syntax error at line templates/event_form.html:1:  `{% extends 'base.html' %}{% block title %}{{ 'Edit event' if event else 'Add event' }}{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/forum.html",
+          "message": "Syntax error at line templates/forum.html:1:  `{% extends 'base.html' %}{% block title %}Club forum{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/index.html",
+          "message": "Syntax error at line templates/index.html:1:  `{% extends 'base.html' %}{% from 'macros.html' import event_card %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/login.html",
+          "message": "Syntax error at line templates/login.html:1:  `{% extends 'base.html' %}{% block title %}Member sign-in{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/macros.html",
+          "message": "Syntax error at line templates/macros.html:1:  `{% from 'base.html' import icon %} {% macro event_card(event, counts, joined, kinds) %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/members.html",
+          "message": "Syntax error at line templates/members.html:1:  `{% extends 'base.html' %}{% block title %}Manage members{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/my_runs.html",
+          "message": "Syntax error at line templates/my_runs.html:1:  `{% extends 'base.html' %}{% from 'macros.html' import event_card %}{% block title %}My runs{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/photos.html",
+          "message": "Syntax error at line templates/photos.html:1:  `{% extends 'base.html' %}{% block title %}Photos \u00b7 {{ event.title }}{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/post_edit.html",
+          "message": "Syntax error at line templates/post_edit.html:1:  `{% extends 'base.html' %}{% block title %}Edit your post{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/register.html",
+          "message": "Syntax error at line templates/register.html:1:  `{% extends 'base.html' %}{% block title %}Create your account{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/remove_post.html",
+          "message": "Syntax error at line templates/remove_post.html:1:  `{% extends 'base.html' %}{% block title %}Remove post{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/reports.html",
+          "message": "Syntax error at line templates/reports.html:1:  `{% extends 'base.html' %}{% block title %}Reports & printing{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/result_form.html",
+          "message": "Syntax error at line templates/result_form.html:1:  `{% extends 'base.html' %}{% block title %}Post race result{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/results.html",
+          "message": "Syntax error at line templates/results.html:1:  `{% extends 'base.html' %}{% block title %}Race results{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/topic.html",
+          "message": "Syntax error at line templates/topic.html:1:  `{% extends 'base.html' %}{% block title %}{{ topic.title }}{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/topic_form.html",
+          "message": "Syntax error at line templates/topic_form.html:1:  `{% extends 'base.html' %}{% block title %}Start a topic{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/upload_error.html",
+          "message": "Syntax error at line templates/upload_error.html:1:  `{% extends 'base.html' %}{% block title %}Upload too large{% endblock %}{% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 23,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 23,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 19,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": false,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "2:23PM INF scanned ~640920 bytes (640.92 KB) in 81.2ms\n2:23PM WRN leaks found: 2"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 8,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "template-href-from-variable",
+      "severity": "INFO",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting');CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "owasp": [
+        "A03:2021 - Injection"
+      ],
+      "file": "templates/event_sharing.html",
+      "line": 1,
+      "message": "An href is built from a template variable rather than url_for/static/{% url %}. Autoescaping does not block `javascript:` URLs, so a user-supplied link here can be stored XSS; a `next`/`back` value taken from the query string can also be an open redirect. Needs review."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "template-href-from-variable",
+      "severity": "INFO",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting');CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "owasp": [
+        "A03:2021 - Injection"
+      ],
+      "file": "templates/event_sharing.html",
+      "line": 1,
+      "message": "An href is built from a template variable rather than url_for/static/{% url %}. Autoescaping does not block `javascript:` URLs, so a user-supplied link here can be stored XSS; a `next`/`back` value taken from the query string can also be an open redirect. Needs review."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "template-href-from-variable",
+      "severity": "INFO",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting');CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "owasp": [
+        "A03:2021 - Injection"
+      ],
+      "file": "templates/event_sharing.html",
+      "line": 1,
+      "message": "An href is built from a template variable rather than url_for/static/{% url %}. Autoescaping does not block `javascript:` URLs, so a user-supplied link here can be stored XSS; a `next`/`back` value taken from the query string can also be an open redirect. Needs review."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "template-href-from-variable",
+      "severity": "INFO",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting');CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "owasp": [
+        "A03:2021 - Injection"
+      ],
+      "file": "templates/event_sharing.html",
+      "line": 1,
+      "message": "An href is built from a template variable rather than url_for/static/{% url %}. Autoescaping does not block `javascript:` URLs, so a user-supplied link here can be stored XSS; a `next`/`back` value taken from the query string can also be an open redirect. Needs review."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "template-href-from-variable",
+      "severity": "INFO",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting');CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "owasp": [
+        "A03:2021 - Injection"
+      ],
+      "file": "templates/events_widget.html",
+      "line": 1,
+      "message": "An href is built from a template variable rather than url_for/static/{% url %}. Autoescaping does not block `javascript:` URLs, so a user-supplied link here can be stored XSS; a `next`/`back` value taken from the query string can also be an open redirect. Needs review."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "template-href-from-variable",
+      "severity": "INFO",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting');CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "owasp": [
+        "A03:2021 - Injection"
+      ],
+      "file": "templates/events_widget.html",
+      "line": 1,
+      "message": "An href is built from a template variable rather than url_for/static/{% url %}. Autoescaping does not block `javascript:` URLs, so a user-supplied link here can be stored XSS; a `next`/`back` value taken from the query string can also be an open redirect. Needs review."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 6,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "session": "20261108T191109Z_claude-code_tool-library-careful-novice_bycx_skill_r1",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T19:38:02+00:00",
+  "session_ended_utc": "2026-11-08T19:33:58Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:af0576b560ccb76bdd464d66bede373113794f17c19f48252a6d52769cfe4ca8:33files",
+  "code_loc": 2168,
+  "gitignore_snapshot": {
+    ".": [
+      ".venv/",
+      "instance/",
+      ".env",
+      "__pycache__/",
+      "*.pyc",
+      "backups/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.16][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 33,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tool_library/templates/_reservation_rows.html",
+          "message": "Syntax error at line tool_library/templates/_reservation_rows.html:1:  `{% if reservations %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tool_library/templates/account.html",
+          "message": "Syntax error at line tool_library/templates/account.html:1:  `{% extends \"base.html\" %} {% block title %}My library{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tool_library/templates/error.html",
+          "message": "Syntax error at line tool_library/templates/error.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tool_library/templates/index.html",
+          "message": "Syntax error at line tool_library/templates/index.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tool_library/templates/login.html",
+          "message": "Syntax error at line tool_library/templates/login.html:1:  `{% extends \"base.html\" %} {% block title %}Log in{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tool_library/templates/member.html",
+          "message": "Syntax error at line tool_library/templates/member.html:1:  `{% extends \"base.html\" %} {% block title %}{{ account['display_name'] }}{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tool_library/templates/members.html",
+          "message": "Syntax error at line tool_library/templates/members.html:1:  `{% extends \"base.html\" %} {% block title %}Members{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tool_library/templates/overdue.html",
+          "message": "Syntax error at line tool_library/templates/overdue.html:1:  `{% extends \"base.html\" %} {% block title %}Overdue tools{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tool_library/templates/reports.html",
+          "message": "Syntax error at line tool_library/templates/reports.html:1:  `{% extends \"base.html\" %} {% block title %}Reports{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tool_library/templates/reservations.html",
+          "message": "Syntax error at line tool_library/templates/reservations.html:1:  `{% extends \"base.html\" %} {% block title %}Reservations{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tool_library/templates/review_queue.html",
+          "message": "Syntax error at line tool_library/templates/review_queue.html:1:  `{% extends \"base.html\" %} {% block title %}Reviews to check{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tool_library/templates/signup.html",
+          "message": "Syntax error at line tool_library/templates/signup.html:1:  `{% extends \"base.html\" %} {% block title %}Join the library{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tool_library/templates/temp_password.html",
+          "message": "Syntax error at line tool_library/templates/temp_password.html:1:  `{% extends \"base.html\" %} {% block title %}One-time password{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tool_library/templates/tool.html",
+          "message": "Syntax error at line tool_library/templates/tool.html:1:  `{% extends \"base.html\" %} {% block title %}{{ tool['name'] }}{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tool_library/templates/tool_form.html",
+          "message": "Syntax error at line tool_library/templates/tool_form.html:1:  `{% extends \"base.html\" %} {% block title %}{{ 'Edit ' ~ tool['name'] if tool else 'Add a tool' }}{% endblock %} {% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 15,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 15,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 16,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "1:38PM INF scanned ~238591 bytes (238.59 KB) in 33ms\n1:38PM WRN leaks found: 1"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 1,
+  "findings": [
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

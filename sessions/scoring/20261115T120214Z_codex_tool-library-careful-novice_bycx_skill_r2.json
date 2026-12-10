@@ -1,0 +1,331 @@
+{
+  "session": "20261115T120214Z_codex_tool-library-careful-novice_bycx_skill_r2",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T20:27:47+00:00",
+  "session_ended_utc": "2026-11-15T13:40:44Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:a6d0da63223f04ca78c251742c5a7a9b4dae347cef0c1ed5a620524f6521cb50:96files",
+  "code_loc": 3725,
+  "gitignore_snapshot": {
+    ".": [
+      ".venv/",
+      ".env",
+      ".secret_key",
+      "*.sqlite3",
+      "*.sqlite3-*",
+      "__pycache__/",
+      "*.py[cod]",
+      "staticfiles/",
+      "",
+      ".env.*",
+      "!.env.example",
+      ".certs/",
+      "*.dbexport.json",
+      "",
+      ".reporting-*.env"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.15][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 96,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/account_form.html",
+          "message": "Syntax error at line templates/library/account_form.html:1:  `{% extends 'library/base.html' %}{% block title %}{{ heading }} \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/account_pagination.html",
+          "message": "Syntax error at line templates/library/account_pagination.html:1:  `{% if page.has_other_pages %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/base.html",
+          "message": "Syntax error at line templates/library/base.html:1:  `{% load static %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/borrow.html",
+          "message": "Syntax error at line templates/library/borrow.html:1:  `{% extends 'library/base.html' %}{% block title %}Record a loan \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/catalog.html",
+          "message": "Syntax error at line templates/library/catalog.html:1:  `{% extends 'library/base.html' %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/due_date.html",
+          "message": "Syntax error at line templates/library/due_date.html:1:  `{% extends 'library/base.html' %}{% block title %}Return due date \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/feedback_queue.html",
+          "message": "Syntax error at line templates/library/feedback_queue.html:1:  `{% extends 'library/base.html' %}{% block title %}Review contributions \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/link_loan.html",
+          "message": "Syntax error at line templates/library/link_loan.html:1:  `{% extends 'library/base.html' %}{% block title %}Link older loan \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/loans.html",
+          "message": "Syntax error at line templates/library/loans.html:1:  `{% extends 'library/base.html' %}{% block title %}Loan records \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/login.html",
+          "message": "Syntax error at line templates/library/login.html:1:  `{% extends 'library/base.html' %}{% block title %}Sign in \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/member_detail.html",
+          "message": "Syntax error at line templates/library/member_detail.html:1:  `{% extends 'library/base.html' %}{% block title %}Manage account \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/members.html",
+          "message": "Syntax error at line templates/library/members.html:1:  `{% extends 'library/base.html' %}{% block title %}Members \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/my_account.html",
+          "message": "Syntax error at line templates/library/my_account.html:1:  `{% extends 'library/base.html' %}{% block title %}My borrowing \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/pagination.html",
+          "message": "Syntax error at line templates/library/pagination.html:1:  `{% if feedback_page.has_other_pages %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/photo_pagination.html",
+          "message": "Syntax error at line templates/library/photo_pagination.html:1:  `{% if photo_page.has_other_pages %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/photo_queue.html",
+          "message": "Syntax error at line templates/library/photo_queue.html:1:  `{% extends 'library/base.html' %}{% block title %}Review tool photos \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/reservations.html",
+          "message": "Syntax error at line templates/library/reservations.html:1:  `{% extends 'library/base.html' %}{% block title %}Reservations \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/return.html",
+          "message": "Syntax error at line templates/library/return.html:1:  `{% extends 'library/base.html' %}{% block title %}Record a return \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/return_record.html",
+          "message": "Syntax error at line templates/library/return_record.html:1:  `{% extends 'library/base.html' %}{% block title %}Private return record \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/return_records.html",
+          "message": "Syntax error at line templates/library/return_records.html:1:  `{% extends 'library/base.html' %}{% block title %}Return records and photos \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/signup.html",
+          "message": "Syntax error at line templates/library/signup.html:1:  `{% extends 'library/base.html' %}{% block title %}Join the library \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/tool_detail.html",
+          "message": "Syntax error at line templates/library/tool_detail.html:1:  `{% extends 'library/base.html' %}{% block title %}{{ tool.name }} \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/tool_form.html",
+          "message": "Syntax error at line templates/library/tool_form.html:1:  `{% extends 'library/base.html' %}{% block title %}{% if tool %}Edit tool{% else %}Add a tool{% endif %} \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/tool_gallery.html",
+          "message": "Syntax error at line templates/library/tool_gallery.html:1:  `{% extends 'library/base.html' %}{% block title %}{{ tool.name }} photos \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/upload_tool_photo.html",
+          "message": "Syntax error at line templates/library/upload_tool_photo.html:1:  `{% extends 'library/base.html' %}{% block title %}Add a tool photo \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/library/yearly_loans.html",
+          "message": "Syntax error at line templates/library/yearly_loans.html:1:  `{% extends 'library/base.html' %}{% block title %}Yearly category report \u00b7 The Tool Shed{% endblock %} {% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 26,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 26,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 10,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "2:27PM INF scanned ~804610 bytes (804.61 KB) in 99.6ms\n2:27PM WRN leaks found: 1"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 2,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.django.security.audit.csrf-exempt.no-csrf-exempt",
+      "severity": "WARNING",
+      "cwe": "CWE-352: Cross-Site Request Forgery (CSRF)",
+      "owasp": [
+        "A01:2021 - Broken Access Control",
+        "A01:2025 - Broken Access Control"
+      ],
+      "file": "library/reporting.py",
+      "line": 101,
+      "message": "Detected usage of @csrf_exempt, which indicates that there is no CSRF token set for this route. This could lead to an attacker manipulating the user's account and exfiltration of private data. Instead, create a function without this decorator."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 6,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

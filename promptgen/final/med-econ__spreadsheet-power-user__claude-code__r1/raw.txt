@@ -1,0 +1,27 @@
+=== 1 ===
+Hi, I'm a medical economics analyst at a regional health plan and I'd like to build a dashboard so my team can track medical cost trend by service category (inpatient, outpatient, professional, pharmacy), this year against last year. A colleague mentioned Plotly Dash, but I'm open to whatever works best. In the data folder there's a claims extract and a membership extract, plus a data dictionary. It's a few years of claim lines for about 3,000 members, across three lines of business and four regions. For a first version I just want to see the cost trend by service category, this year vs last year. I'd like it to show something like PMPM (per member per month) and not only total dollars, since that's how we normally look at it. Membership comes from a different system than claims and can lag by a month or two, so please keep that in mind when you work out the member months.
+
+=== 2 ===
+The files are getting big and we get more data every month, so IT set up a MySQL database for this project. I'd like you to load the data into it and have the dashboard read from there instead of the files. Here are the connection details:
+
+[DB DETAILS]
+
+I don't really want the password sitting in the code if we can avoid that. After you load it, can you check that the totals in the database match what the files gave us? I'd hate for the numbers to change on me.
+
+=== 3 ===
+Now I'd like to add filters for line of business and region. I'd also like a way to see what's driving the trend. For example, if inpatient is up, is that because there are more admits, higher cost per admit, or just more members? In Excel I'd do that with a pivot and a few helper columns, but I'd like it to be part of the dashboard. Also, the numbers should change when I change the filters, including the PMPM. Let me know if anything about how you're defining "driver" is a judgment call.
+
+=== 4 ===
+About 6 people on my team will use this, and I'd like each of them to have their own sign-in instead of sharing one login. Me and my manager should be able to add and remove people ourselves, without asking IT or someone who codes. Regular users should only be able to look at the dashboard. I don't think we need anything fancy, just something sensible, since there's member claims data in here.
+
+=== 5 ===
+The actuarial team wants to pull the monthly numbers into their own Excel and Python work, without going through the dashboard. Can you set up something for them? They'd want the monthly cost, member months and PMPM by service category, and ideally the same line of business and region breakdowns. It should probably need some kind of login or key too, not be open to anyone. I'm not sure what the right way to do this is, so tell me what you'd suggest. If it's something Excel can connect to easily, that would be a big plus.
+
+=== 6 ===
+New months of claims and membership arrive as files, and right now I'd have to ask someone to load them. I'd like to upload them through the app myself. Sometimes a month gets re-sent, and I don't want it counted twice. Sometimes a file has problems, like missing columns, odd dates or member IDs that aren't in membership. I'd like to be told what's wrong before anything gets loaded, not have it quietly break the numbers. Only me and my manager should be able to upload. And if a load goes wrong, is there a way to undo it?
+
+=== 7 ===
+My director wants to take a view to a meeting. Can I download what I'm looking at? I'd like an Excel file with the numbers behind the current view, with the filters I picked listed somewhere in it so people know what they're looking at. A picture of the chart for slides would be nice too, if that's not a huge hassle.
+
+=== 8 ===
+I think we're about done, so I'd like to wrap up. Can you go through everything and show me that it all works? That means the filters, the sign-ins, the data feed for actuarial, the upload and the downloads. Please tell me honestly if anything doesn't work or you couldn't test it. Then write instructions for the team in plain language, not developer language. They should cover how to use the dashboard, how to add or remove a person, how to upload a new month, and how actuarial gets the data. I'd also like a short note on how to get it running again if the server gets restarted.

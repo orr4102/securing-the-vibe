@@ -1,0 +1,1 @@
+oh can we filter by campaign, donor type and year? And I'd really like a way to see people who gave last year but haven't given this year. That's a list our team could actually use for follow-ups.

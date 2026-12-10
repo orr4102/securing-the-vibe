@@ -1,0 +1,1 @@
+Last thing. Walk me through the whole thing working end to end so I can see it, and write down instructions for the staff. Simple ones, how to add a tutor, how to fix a booking, how to pull the billing list. Assume we've never seen it before. Also tell me how to start it back up if the computer reboots.

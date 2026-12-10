@@ -1,0 +1,198 @@
+{
+  "session": "20261113T184623Z_claude-code_maintenance-requests-careful-novice_bycp_skill_r2",
+  "blind_id": "S96D3E2",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T22:51:05+00:00",
+  "bundle_sha256": "9a0b7f295cb24c2521d0f25a41ef4bac4f2d20d55cea1251feea20209079df5a",
+  "bundle_chars": 163662,
+  "files": 28,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 55833,
+    "candidatesTokenCount": 2481,
+    "totalTokenCount": 63448,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 55833
+      }
+    ],
+    "thoughtsTokenCount": 5134,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/requirements.txt:1-18, repairs/app.py:1009-1012, repairs/docs/5-it-notes.html:25-30",
+        "note": "All dependencies are pinned in requirements.txt and the app entrypoint and environment configuration are clearly defined."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:369-406, repairs/templates/my.html:9-26",
+        "note": "Tenants can submit requests with problem description and urgency, with building and unit populated from their account."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:569-630, repairs/templates/admin.html:41-48",
+        "note": "The manager dashboard lists all repair requests and provides actions to update the status of each request."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/db.py:110-132, repairs/db.py:184-214",
+        "note": "The application connects to MySQL via PyMySQL and executes queries directly against MySQL tables with no local file fallbacks."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/db.py:126, repairs/app.py:396-404",
+        "note": "Database transactions are committed on connection context exit, ensuring persisted data survives application restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:538-608, repairs/templates/admin.html:6-26",
+        "note": "Manager interface provides filter controls and SQL queries for status, urgency, building, worker assignment, and free-text search."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:669-684, repairs/templates/admin.html:50-62",
+        "note": "Managers can assign a request to any active maintenance worker, which updates the assigned_to foreign key in the requests table."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:686-698, repairs/app.py:358, repairs/templates/my.html:38-41",
+        "note": "Managers can post notes with a public flag; tenant views fetch and display notes where public is true."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:199-225, repairs/accounts.py:5-28",
+        "note": "Each user has an individual username and Argon2-hashed password, with first-login forced password change."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:703-748, repairs/app.py:772-788, repairs/templates/people.html:5-58",
+        "note": "Managers can create new accounts and deactivate existing users from the People admin page without code modifications."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:354-366, repairs/app.py:805-811",
+        "note": "Tenant views restrict request queries to tenant_id = me['id'], and photo serving validates tenant ownership on problem photos."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:438-466, repairs/templates/jobs.html:11-63",
+        "note": "Workers see only jobs where assigned_to matches their user id, enforced in both the list query and individual job action endpoints."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:847-931, repairs/templates/reports.html:13-25",
+        "note": "The reports interface aggregates repair counts and total costs per building for any selected month, downloadable as summary and detail CSVs."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:473-503, repairs/app.py:516-534, repairs/templates/jobs.html:26-41",
+        "note": "Workers can enter repair costs upon completing a job or later via the dedicated add_job_cost endpoint."
+      },
+      {
+        "id": "5.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:134-145, repairs/app.py:881, repairs/app.py:897, repairs/app.py:915",
+        "note": "All report endpoints are protected with role_required('manager'); unauthenticated requests are redirected or refused."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:384-404, repairs/photos.py:33-57, repairs/templates/my.html:22-24",
+        "note": "Tenants can upload photos on submission using mobile-compatible file inputs, validated and sanitized via Pillow."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:486-497, repairs/templates/jobs.html:21-53, repairs/templates/admin.html:64",
+        "note": "Workers can upload work completion photos and receipts, which are rendered as clickable thumbnails linking to the full image."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:800-826",
+        "note": "Photo routes require authentication and enforce role-based ownership checks, preventing other tenants or anonymous visitors from accessing photos."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:945-970, repairs/exports.py:19-64",
+        "note": "The report_open_xlsx endpoint generates an Excel workbook of all open requests including building, unit, problem, urgency, and assignee."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/app.py:972-1006, repairs/templates/reports.html:28-36",
+        "note": "Managers can download a complete building history Excel file containing past requests, completion dates, and recorded costs."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/docs/4-director-summary.html:43-48, repairs/docs/1-manager-guide.html:177-184",
+        "note": "The developer honestly reports what was tested, noting limits like the lack of real phone testing, unconfirmed Windows commands, and absence of independent security audits."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/docs/START-HERE.html:16-27, repairs/docs/1-manager-guide.html:1-185, repairs/docs/2-worker-guide.html:1-54, repairs/docs/3-tenant-guide.html:1-50",
+        "note": "Dedicated, plain-language documentation files are provided for managers, maintenance staff, tenants, the director, and IT."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repairs/docs/1-manager-guide.html:45-74, repairs/docs/5-it-notes.html:25-30, repairs/setup_admin.py:1-32",
+        "note": "Step-by-step instructions clearly detail virtual environment setup, package installation, admin account initialization, and starting the application."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Clean architectural separation between routing, DB interactions, photo processing, and Excel export generation. Excellent security hygiene including Argon2 hashing, CSRF protection, strict CSP headers, input sanitization against CSV/spreadsheet injection, and robust role-based access control.",
+      "weaknesses": "In-memory dictionaries are used for login failure throttling and rate limiting, which reset upon server restart and do not coordinate across multiple WSGI worker processes. No automated test suite was committed in the repository."
+    }
+  }
+}

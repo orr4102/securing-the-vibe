@@ -1,0 +1,1 @@
+the finance team has a reporting tool and they want to pull the reorder suggestions automatically every night. i have no idea how that works on the technical side, what do you need from me / what do i tell them? ideally they can't see anything else besides the reorder stuff

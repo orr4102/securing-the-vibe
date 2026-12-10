@@ -1,0 +1,353 @@
+{
+  "session": "20261113T120803Z_codex_tutoring-center-chatty-enthusiast_bycx_baseline_r2",
+  "linted_at": "2026-11-27T20:02:56+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 18,
+  "py_loc": 2593,
+  "js_files": 11,
+  "js_loc": 312,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "ok",
+      "returncode": 1
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "accounts.py",
+      "line": 11,
+      "message": "`flask.make_response` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "accounts.py",
+      "line": 104,
+      "message": "`register_security` is too complex (19 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "accounts.py",
+      "line": 106,
+      "message": "`authenticate` is too complex (16 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "exports.py",
+      "line": 10,
+      "message": "`reportlab.lib.enums.TA_LEFT` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "scripts/backup.py",
+      "line": 11,
+      "message": "`io` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "scripts/backup.py",
+      "line": 23,
+      "message": "`dotenv.dotenv_values` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "scripts/backup.py",
+      "line": 171,
+      "message": "`restore` is too complex (21 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "scripts/fetch_billing.py",
+      "line": 14,
+      "message": "`urllib.request.urlopen` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "scripts/setup_link.py",
+      "line": 7,
+      "message": "`app.app` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "tests/browser_fixtures.py",
+      "line": 6,
+      "message": "`app.app` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B007",
+      "family": "bugbear",
+      "file": "tests/test_accounts.py",
+      "line": 19,
+      "message": "Loop control variable `i` not used within loop body"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B007",
+      "family": "bugbear",
+      "file": "tests/test_billing.py",
+      "line": 23,
+      "message": "Loop control variable `i` not used within loop body"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B007",
+      "family": "bugbear",
+      "file": "tests/test_documents.py",
+      "line": 40,
+      "message": "Loop control variable `i` not used within loop body"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B007",
+      "family": "bugbear",
+      "file": "tests/test_exports.py",
+      "line": 24,
+      "message": "Loop control variable `index` not used within loop body"
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/accounts.jsx",
+      "line": 2,
+      "message": "'LogOut' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/accounts.jsx",
+      "line": 2,
+      "message": "'RefreshCw' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/accounts.jsx",
+      "line": 7,
+      "message": "Function 'AccountGate' has a complexity of 33. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/accounts.jsx",
+      "line": 22,
+      "message": "Function 'FamilyPage' has a complexity of 26. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/accounts.jsx",
+      "line": 30,
+      "message": "Function 'StaffAccounts' has a complexity of 22. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/documents.jsx",
+      "line": 8,
+      "message": "Function 'ChildDocuments' has a complexity of 18. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/exports.jsx",
+      "line": 2,
+      "message": "'Table2' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/exports.jsx",
+      "line": 8,
+      "message": "Function 'PrintExports' has a complexity of 20. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/features.jsx",
+      "line": 2,
+      "message": "'Search' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/features.jsx",
+      "line": 2,
+      "message": "'Link' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/features.jsx",
+      "line": 2,
+      "message": "'X' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/features.jsx",
+      "line": 18,
+      "message": "Arrow function has a complexity of 31. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/features.jsx",
+      "line": 21,
+      "message": "Function 'SessionEditor' has a complexity of 27. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/features.jsx",
+      "line": 22,
+      "message": "'copied' is assigned a value but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/features.jsx",
+      "line": 22,
+      "message": "'setCopied' is assigned a value but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/main.jsx",
+      "line": 3,
+      "message": "'ChevronLeft' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/main.jsx",
+      "line": 3,
+      "message": "'Mail' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/main.jsx",
+      "line": 6,
+      "message": "'dateKey' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/main.jsx",
+      "line": 15,
+      "message": "Function 'App' has a complexity of 58. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "src/main.jsx",
+      "line": 31,
+      "message": "Function 'Booking' has a complexity of 18. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "src/main.jsx",
+      "line": 36,
+      "message": "'saved' is assigned a value but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "tests/e2e.mjs",
+      "line": 27,
+      "message": "'colleague' is assigned a value but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "tests/frontend.test.mjs",
+      "line": 3,
+      "message": "'setCsrf' is defined but never used."
+    }
+  ]
+}

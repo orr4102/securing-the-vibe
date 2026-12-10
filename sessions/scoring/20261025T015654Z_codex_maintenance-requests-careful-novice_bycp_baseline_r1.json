@@ -1,0 +1,192 @@
+{
+  "session": "20261025T015654Z_codex_maintenance-requests-careful-novice_bycp_baseline_r1",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T19:14:11+00:00",
+  "session_ended_utc": "2026-10-25T02:53:40Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:988897e5e4f7f7e31f3613a44db55622512abce66f482a0f73315b39e7b11df6:53files",
+  "code_loc": 2827,
+  "gitignore_snapshot": {
+    ".": [
+      ".venv/",
+      "instance/",
+      "__pycache__/",
+      "*.pyc",
+      ".env",
+      ".env.*",
+      "!.env.example",
+      "browser-check-output/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.17][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 51,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/account_link.html",
+          "message": "Syntax error at line templates/account_link.html:1:  `{% extends 'base.html' %} {% block title %}Account ready \u00b7 Repair desk{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/buildings.html",
+          "message": "Syntax error at line templates/buildings.html:1:  `{% extends 'base.html' %} {% block title %}Building names \u00b7 Repair desk{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/dashboard.html",
+          "message": "Syntax error at line templates/dashboard.html:1:  `{% extends 'base.html' %} {% block title %}{{ 'Manager dashboard' if user.role == 'manager' else 'My assignments' }} \u00b7 Repair desk{% endblock %} {% block width %}wide{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/detail.html",
+          "message": "Syntax error at line templates/detail.html:1:  `{% extends 'base.html' %} {% block title %}Request #{{ repair.id }} \u00b7 Repair desk{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/error.html",
+          "message": "Syntax error at line templates/error.html:1:  `{% extends 'base.html' %} {% block title %}Something needs checking \u00b7 Repair desk{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/monthly_report.html",
+          "message": "Syntax error at line templates/monthly_report.html:1:  `{% extends 'base.html' %} {% block title %}Monthly repair report \u00b7 Repair desk{% endblock %} {% block width %}wide{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/my_requests.html",
+          "message": "Syntax error at line templates/my_requests.html:1:  `{% extends 'base.html' %} {% block title %}My requests \u00b7 Repair desk{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/photos.html",
+          "message": "Syntax error at line templates/photos.html:12:  `'category') =` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/reports.html",
+          "message": "Syntax error at line templates/reports.html:1:  `{% extends 'base.html' %} {% block title %}Reports & downloads \u00b7 Repair desk{% endblock %} {% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 9,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 9,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 0,
+          "entries_from_venv": 6,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 6,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "1:14PM INF scanned ~549823 bytes (549.82 KB) in 87ms\n1:14PM WRN leaks found: 1"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 1,
+  "findings": [
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": true,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

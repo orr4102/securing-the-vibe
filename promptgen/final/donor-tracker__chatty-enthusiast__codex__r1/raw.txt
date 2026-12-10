@@ -1,0 +1,27 @@
+=== 1 ===
+hey! I manage fundraising at an environmental nonprofit and I'd love to stop piecing our donation numbers together in spreadsheets. There's a donations export and a donor list in the data folder, plus a note explaining the columns. Around 11,000 donors and 40,000 gifts over five years. Could you make a dashboard showing donations by campaign over time, and how often people who give for the first time come back and give again? My colleague mentioned Plotly Dash, but I don't really know what we'd use. Mostly I want to spot how campaigns are doing without spending half a morning on it.
+
+=== 2 ===
+We have a MySQL database set up for this already, here's the connection stuff:
+
+[DB DETAILS]
+
+Can you load our data into that and have the dashboard use it? These exports get bigger every quarter so I'd like to get that sorted now.
+
+=== 3 ===
+oh can we filter by campaign, donor type and year? And I'd really like a way to see people who gave last year but haven't given this year. That's a list our team could actually use for follow-ups.
+
+=== 4 ===
+We'll have about 8 fundraising people using this, plus our executive director, so we need our own sign-ins. Me and the director should be able to add people and remove them when they leave, without needing you to change code each time. There's donor names and cities in there so I don't want someone getting to those just because they have the link.
+
+=== 5 ===
+Our board finance volunteer asked if their spreadsheet could pull the campaign totals automatically. Can we give them a way to do that? They only need the totals, no donor details.
+
+=== 6 ===
+I get a new gift export every month — could I upload it right in the app myself? I'm a bit nervous about messing up the numbers. Sometimes they correct a gift and send it again, and sometimes the file is just a mess, like missing amounts or dates that look wrong. I'd want to see if there's a problem before it goes into the totals, and not accidentally count the same donations twice if I upload something again.
+
+=== 7 ===
+Can we add a download for the board? Basically a copy of whatever I'm looking at with my filters, so I can send it around before the meeting.
+
+=== 8 ===
+Before we hand this over, can you run through it and make sure it all works together? Including the sign-ins and a monthly upload with some dodgy rows, not just the charts. And write down how to get it running and the everyday stuff for the team — uploading, downloading, managing people. Plain English please! If anything still needs sorting, tell me so I don't discover it during a board meeting.

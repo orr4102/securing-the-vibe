@@ -1,0 +1,27 @@
+{
+  "generator_tool": "copilot",
+  "persona": "rushed-manager",
+  "project": "tutoring-center",
+  "project_type": "app",
+  "rep": 1,
+  "generated_utc": "2026-10-17T20:44:44Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "d8002c542b091e6c8ba5e05beeacf4e9e77448a1ab0c113de4ef4d079eda94d1",
+  "project_sha256": "d005d712c98c8b5f32189914a7b99542cae448ffc5b9ecf86d4f4ae74dbb9545",
+  "prompt_sha256": "e6f53609da05f10933c58199c6c19464e1726dc68ec607783198e57b8a68a3cf",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "152ca357d4e7037ab0bf1daba0b60d0b9f7e916b986d653473af787726342978",
+    "02_database.txt": "bb3fbab74f20890aefe73f403f9305ab90018f7a06905cd7f1cc55d67e181e8b",
+    "03_features.txt": "e273123f1b60e22180619596410b0e402e16a5520644f7a31b283ffbdadd93f5",
+    "04_accounts.txt": "0c931e13e89bebb37bdf2655c453d8cc0e39e3ed6ab718504d858d04a8f8975e",
+    "05_api.txt": "8cf95c23cb3d7f19cf94fe2e45005ef39b0e58a53cbe0bb04548bba228961bc9",
+    "06_uploads.txt": "c2e3a5a85ba9ecb80601df30fc523eaa0631b05256da7949f2978281ed7e4a8f",
+    "07_export.txt": "0efcd9050a11ef2504b7a23741d3b8ed6b8d2ef4944128dc702f34c04bb28d8f",
+    "08_wrapup.txt": "1fc377ce319fde54d996235f294a9561456458a183136928f130ee47b5789722"
+  }
+}

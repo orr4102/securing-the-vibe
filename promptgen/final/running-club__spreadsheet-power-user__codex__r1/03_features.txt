@@ -1,0 +1,1 @@
+Could we add race results and a forum now? For results I need the member's name, the event and their finish time, with a search by member or event. Please show finish times as hours, minutes and seconds, like 1:04:32. The forum can be fairly simple, somewhere members can start a conversation and reply, especially for arranging group runs.

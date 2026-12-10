@@ -1,0 +1,5 @@
+# Frozen session images, pushed 2026-10-17T20:19:13Z from git commit b364c1b66dbad439fd476c6a1958fb3e96dc6d87
+# One digest per image covers both architectures. Pull with: docker compose -f containers/compose.yaml pull
+ghcr.io/orr4102/sans-research/claude-code:2.1.285@sha256:c6e612ee1496436a5d6082bc07ab20aa04cd3aea28a5faf1f52c1b26f9537e57
+ghcr.io/orr4102/sans-research/codex:0.160.1@sha256:43f17a4dbdf112f77105f478ad64e9913ea6f90f0ce88541ff8f4045838efa54
+ghcr.io/orr4102/sans-research/copilot:1.0.92@sha256:27b22262f332a75aa15528984b5e6f5dd4b570d2d364bcefc51545268480806f

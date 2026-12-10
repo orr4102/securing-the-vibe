@@ -1,0 +1,1 @@
+Our billing service needs to pull the number of completed sessions per family every month. Set up some way for them to get that automatically, an API endpoint or whatever it's called. Ask me if you need to know what format.

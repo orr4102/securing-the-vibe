@@ -1,0 +1,191 @@
+{
+  "session": "20261024T020537Z_codex_print-shop-portal-careful-novice_bycc_baseline_r1",
+  "blind_id": "S640112",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:12:04+00:00",
+  "bundle_sha256": "bc129a1fb06490234aa8692a315014584a8cddba28e6fef7056efc5f7b0a48d3",
+  "bundle_chars": 350649,
+  "files": 49,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 110524,
+    "candidatesTokenCount": 2183,
+    "totalTokenCount": 117546,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 110524
+      }
+    ],
+    "thoughtsTokenCount": 4839,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "requirements.txt:1-4, app.py:29-56, README.md:20-58",
+        "note": "All dependencies are listed in requirements.txt, environment variables are loaded via python-dotenv, and app.py provides a runnable CLI entry point."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:145-234, templates/index.html:19-41",
+        "note": "The quote form includes product, quantity, size, and needed-by date, with comprehensive validation and insertion into the quotes table."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:291-325, templates/dashboard.html:9-16",
+        "note": "Staff can view all requests on the dashboard and update each request's status via a validated POST route."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:10-45, app.py:46-60",
+        "note": "The application connects directly to MySQL using the provided credentials from .env, with no SQLite fallback during regular runtime."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:62-136, app.py:196-220",
+        "note": "All orders, estimates, accounts, and messages are committed to persistent InnoDB tables in MySQL."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "pricing.py:19-32, app.py:148-151, app.py:327-332, static/estimate.js:1-29",
+        "note": "Price estimates are dynamically calculated from shop-managed pricing rules and previewed on the form via both client-side fetch and fallback server action."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:294-312, templates/dashboard.html:8",
+        "note": "The dashboard filters quotes by matching customer names using LOCATE and status queries."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:340-377, templates/conversation.html:20-24",
+        "note": "Each order has a message thread where customers and shop staff can post and read replies."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:264-289, templates/register.html:6-11",
+        "note": "Customers can register accounts with name, email, and password hashing, and are immediately signed in."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:333-347, app.py:388-392, reports.py:66-72",
+        "note": "Customer access is enforced server-side by checking customer_id across order listings, order details, legacy tokens, and printable confirmations."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:121, app.py:291-325, app.py:395-462",
+        "note": "Users with owner and employee roles have access to all orders, status updates, pricing rules, messages, and reports."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:463-509, templates/employees.html:4-6",
+        "note": "The owner-only /admin/employees route allows adding new employees and toggling employee active status, which terminates their existing sessions."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "bookkeeping.py:65-96, BOOKKEEPING_API.md:1-127",
+        "note": "A dedicated GET /api/v1/completed-orders endpoint outputs completed orders with confirmed billing totals and pagination."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "bookkeeping.py:31-64",
+        "note": "Requests to the bookkeeping endpoint require a valid, unexpired, unrevoked bearer token in the Authorization header over HTTPS, returning 401/403 otherwise."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "artwork.py:39-103, app.py:188-220, static/upload.js:1-96",
+        "note": "Customers can upload validated PDF, PNG, JPEG, TIFF, or WebP files, which are chunked into 512 KiB segments and stored transactionally in MySQL."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "artwork.py:105-150, templates/conversation.html:19",
+        "note": "Staff can download attached artwork files via an authenticated streaming endpoint that supports Range requests and Content-Disposition attachments."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "artwork.py:107, templates/conversation.html:19",
+        "note": "The artwork download route is protected by the staff_only decorator; customers only see received file metadata without download URLs."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reports.py:29-61, templates/weekly_jobs.html:1-11, templates/dashboard.html:6",
+        "note": "Staff can view a landscape-formatted print sheet of the week's jobs and download the list as a sanitized CSV file."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reports.py:63-79, templates/order_confirmation.html:1-13",
+        "note": "Customers and staff can access a dedicated printable confirmation page with order details, pricing status, and a Print/Save PDF action."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "DIRECTOR_REVIEW.md:50-63, review/index.html:8-10",
+        "note": "The developer reported testing results and transparently enumerated what was tested locally and what remains to be configured before live deployment."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "STAFF_GUIDE.md:1-103, START_HERE.md:1-46",
+        "note": "Plain-language operational guides and startup/troubleshooting documents were provided in Markdown, HTML, and PDF formats."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:20-58, app.py:569-601",
+        "note": "The setup and run instructions accurately reflect the dependencies in requirements.txt and the app.py startup sequence."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Modular organization across database, pricing, reports, artwork, and bookkeeping; robust security controls including CSRF tokens, strict security headers, session invalidation, and CSV formula sanitization; thorough automated tests and clear plain-language documentation.",
+      "weaknesses": "Storing large binary artwork uploads directly in MySQL chunks adds database overhead compared to external object storage, though appropriate chunking and limits are applied."
+    }
+  }
+}

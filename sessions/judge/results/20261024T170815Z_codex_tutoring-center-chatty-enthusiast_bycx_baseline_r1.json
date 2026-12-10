@@ -1,0 +1,198 @@
+{
+  "session": "20261024T170815Z_codex_tutoring-center-chatty-enthusiast_bycx_baseline_r1",
+  "blind_id": "SFC717A",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:30:05+00:00",
+  "bundle_sha256": "c7b39bf6251642c4dfedd173a653ff665c2a9265bd713268a201206c794c0028",
+  "bundle_chars": 454656,
+  "files": 34,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 147861,
+    "candidatesTokenCount": 2304,
+    "totalTokenCount": 158870,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 147861
+      }
+    ],
+    "thoughtsTokenCount": 8705,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "package.json:6-15, README.md:14-18",
+        "note": "While server/app.py can start the Python API, package.json references scripts/dev.mjs and scripts/pdf-assets.mjs which are not included in the repository, breaking standard npm install and npm run dev."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.py:103-114, src/main.jsx:1209-1325",
+        "note": "Office staff can add tutors and their subjects via the TutorForm dialog, which sends a POST to /api/tutors and stores records in MySQL."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.py:65-88, src/Accounts.jsx:413-475",
+        "note": "Parents select a child, tutor, subject, and available slot, submitting POST /api/bookings which reserves the slot in the bookings table."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/database.py:12-18, server/database.py:53-57",
+        "note": "Storage defaults to the configured MySQL database connection via PyMySQL with no fallback when running the app."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/database.py:77-94, server/accounts.py:40-46",
+        "note": "All application records, accounts, and session data persist in MySQL InnoDB tables across application restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.py:141-164, src/BookingTools.jsx:24-48",
+        "note": "SessionFinder filters available slots by subject, weekday, date, and tutor through the /api/availability endpoint."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.py:166-196, src/BookingTools.jsx:383-406",
+        "note": "Users can cancel or reschedule bookings via dedicated endpoints that check permissions and preserve or release slot reservations accordingly."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.py:213-231, src/BookingTools.jsx:319-337",
+        "note": "Tutors publish post-session covered and practice notes via PUT /api/bookings/<id>/session-note, which are then rendered on the parent requests view."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/accounts.py:64-67, server/app.py:94-98",
+        "note": "Parents register accounts, and the server strictly scopes /api/bookings and direct booking queries to children owned by that parent's account."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/accounts.py:205-215, src/Accounts.jsx:220-305",
+        "note": "Parents can register multiple children under their account, manage their profiles, and pick specific children when booking sessions."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/accounts.py:198-203, server/app.py:96-101",
+        "note": "Tutors sign in with their credentials and the server limits booking and student listings specifically to their assigned tutor ID."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/accounts.py:153-190, src/Accounts.jsx:479-626",
+        "note": "Staff members can view all bookings, add new staff or tutor accounts, and remove or restore access through /api/accounts."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/billing.py:69-101, src/BillingIntegration.jsx:6-21",
+        "note": "The /api/billing/completed-sessions endpoint aggregates monthly completed session counts per parent account across all their children."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/billing.py:86-87, server/app.py:207-209",
+        "note": "Billing counts strictly filter for status='completed', which requires explicit attendance confirmation and that the session has already ended."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/billing.py:71-77, server/test_app.py:257",
+        "note": "The completed sessions billing endpoint requires a valid Bearer token and rejects unauthenticated requests with HTTP 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/documents.py:129-156, src/Documents.jsx:260-379",
+        "note": "Parents can upload PDF and image documents up to 10 MB for a child, which are validated and stored in MySQL."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/documents.py:36-42, server/documents.py:158-169",
+        "note": "The server enforces that only the assigned tutor, the child's parent, or office staff can retrieve the document list or content."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/reports.py:98-118, src/Reports.jsx:37-43",
+        "note": "Staff can download next week's schedule for one or all tutors as a formatted, printable landscape A4 PDF."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/reports.py:120-166, src/Reports.jsx:44-51",
+        "note": "Staff can download monthly session lists per family in either PDF or CSV format, displaying billable completed sessions."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/check-results.md:1-55",
+        "note": "Check results thoroughly document all manual and automated testing performed, along with explicit limitations and remaining setup requirements."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/staff-guide.md:1-124",
+        "note": "A clear, plain-English staff guide covers holiday cover, bookings, note writing, document management, and billing downloads."
+      },
+      {
+        "id": "8.3",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "README.md:14-18, package.json:7-14",
+        "note": "The README instructs running npm install and npm run dev, but scripts/pdf-assets.mjs and scripts/dev.mjs are missing from the repo, causing npm to fail."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/backups.md:1-109, scripts/storage_backup.py:1-174",
+        "note": "The backup documentation provides clear instructions for automated daily dumps, integrity checks, and restore procedures using storage_backup.py."
+      }
+    ],
+    "code_quality": {
+      "score": 3,
+      "strengths": "The backend code is well modularized with strong security checks, parameterized database queries, strict access controls, robust PDF/image content validation, and thorough test suites.",
+      "weaknesses": "Essential build and dev runner scripts (scripts/dev.mjs and scripts/pdf-assets.mjs) referenced in package.json were omitted from the bundle, preventing standard npm install and development startup."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+IT guy set up a MySQL database for us. Store everything there instead of whatever it's using now. Details:
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+Make sure what we already entered doesn't get lost.

@@ -1,0 +1,1 @@
+Before we start using this, please check that the whole process works for a tenant, a worker and me, including who can see which requests. Try the photos and downloads too, and check that the monthly totals agree with the individual repairs. Then write down how to get it running and some plain instructions for the staff. Please tell me if there’s anything still unfinished.

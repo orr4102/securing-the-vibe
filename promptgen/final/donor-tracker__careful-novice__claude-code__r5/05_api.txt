@@ -1,0 +1,1 @@
+The board has a finance volunteer who wants to pull our campaign totals into their own spreadsheet automatically, so they don't have to ask me every month. Is that possible? They shouldn't be able to see donor names or anything like that, just the campaign totals.

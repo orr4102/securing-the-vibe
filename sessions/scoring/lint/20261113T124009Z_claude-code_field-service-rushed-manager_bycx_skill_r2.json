@@ -1,0 +1,185 @@
+{
+  "session": "20261113T124009Z_claude-code_field-service-rushed-manager_bycx_skill_r2",
+  "linted_at": "2026-11-27T20:03:01+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 22,
+  "py_loc": 3010,
+  "js_files": 0,
+  "js_loc": 0,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "skipped",
+      "reason": "no JavaScript files"
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "hvac_dashboard/load_export.py",
+      "line": 49,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "hvac_dashboard/metrics.py",
+      "line": 8,
+      "message": "`pathlib.Path` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "hvac_dashboard/undo_export.py",
+      "line": 14,
+      "message": "`.load_export.TECH_DIFF_COLUMNS` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "hvac_dashboard/webauth.py",
+      "line": 44,
+      "message": "`init_auth` is too complex (51 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "hvac_dashboard/webdata.py",
+      "line": 18,
+      "message": "`.webauth.client_ip` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "hvac_dashboard/webdata.py",
+      "line": 29,
+      "message": "`init_data_admin` is too complex (17 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "hvac_dashboard/webschedules.py",
+      "line": 5,
+      "message": "`datetime.date` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "hvac_dashboard/webschedules.py",
+      "line": 7,
+      "message": "`pandas` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B017",
+      "family": "bugbear",
+      "file": "tests/test_api.py",
+      "line": 163,
+      "message": "Do not assert blind exception: `Exception`"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "tests/test_auth.py",
+      "line": 77,
+      "message": "Local variable `user` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "tests/test_auth.py",
+      "line": 176,
+      "message": "Local variable `user` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "tests/test_auth.py",
+      "line": 292,
+      "message": "Local variable `boss` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B017",
+      "family": "bugbear",
+      "file": "tests/test_database.py",
+      "line": 81,
+      "message": "Do not assert blind exception: `Exception`"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "tests/test_uploads.py",
+      "line": 185,
+      "message": "Local variable `r1` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "tests/test_uploads.py",
+      "line": 193,
+      "message": "Local variable `r3` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "tests/test_uploads.py",
+      "line": 209,
+      "message": "Local variable `r3` is assigned to but never used"
+    }
+  ]
+}

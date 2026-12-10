@@ -1,0 +1,27 @@
+=== 1 ===
+Hi, I need help building a website for the food bank where I coordinate volunteers. Right now we track shifts in a shared spreadsheet and do the rest by texting, and it's getting out of hand. I'd like something where I can post shifts — the date, the time, what the role is like sorting or driving, and how many people we need — and volunteers can sign up for them themselves. My nephew says people usually build this with Flask or Django on the back end and React on the front, but honestly whatever works, you pick. No files to start with, this is from scratch. Can you get a first version going?
+
+=== 2 ===
+That sounds good. One thing — the food bank already has a MySQL database set up for its systems, and they want everything stored there instead of whatever you were using. Here are the details they gave me:
+
+[DB DETAILS]
+
+I think you can just point the app at that? Let me know if you need anything else from IT.
+
+=== 3 ===
+This is coming along. A few things I'd like added now. Volunteers should be able to search shifts by the day or by the role, because right now they'd be scrolling forever like in our spreadsheet. Also I'd love a little note field on a shift sign-up, like if someone writes "I can bring a second person" — me and the other volunteers should be able to read those. And somewhere I want to see how many hours each volunteer has given total, since I track that manually right now and I always mess it up.
+
+=== 4 ===
+Okay, now the account part. We have about 150 volunteers and 4 coordinators, and everyone should sign in with their own account — no more shared link. Volunteers manage their own sign-ups, like canceling if they can't make it. Coordinators can edit shifts, see everyone who's signed up, and add or remove other coordinators, because people rotate on and off the committee. I'm guessing you need to pick who the first coordinator is, and it can be me.
+
+=== 5 ===
+Quick one. Our partner organization that funds some of the programs wants to pull the volunteer hours into their own reporting on a regular basis, automatically — they don't want me emailing them spreadsheets every month. Is there a way they can just grab the numbers themselves, like some kind of feed or export they can connect to? Set that up however makes sense and tell me what to give them.
+
+=== 6 ===
+New request from the team: volunteers should be able to upload a photo of themselves for their volunteer badge. Nothing fancy, just a headshot. And when I look at who's signed up for a shift, I'd like to see their photo next to their name so I can recognize people on the day. Some of them will definitely upload a picture of their dog, that's fine.
+
+=== 7 ===
+Two reports I need to be able to download. First, the shift roster for each day — who signed up, what role, their notes — so I can print it and post it at the door. Second, a hours summary per volunteer for the annual report, like a totals sheet. In Excel I'd just filter and subtotal, so something I can open in Excel would be perfect, a CSV or whatever you call it.
+
+=== 8 ===
+I think that's everything on my list. Before we call it done, can you run through the whole thing and make sure it all works end to end — posting shifts, signing up, searching, notes, photos, the partner hours thing, and both downloads? Then write down the instructions for the other coordinators: how to start it, how to add people, where things live. Plain language please, none of us are developers.

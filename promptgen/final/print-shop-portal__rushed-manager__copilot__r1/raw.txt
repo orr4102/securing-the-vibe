@@ -1,0 +1,27 @@
+=== 1 ===
+I own a small print shop, business cards banners wedding invitations. Need a website where customers request a quote with product quantity size due date, and I can see all the requests and mark them with a status. Cousin who works in tech said Flask or Django backend with React front end is common, you pick. Get me a first version running.
+
+=== 2 ===
+Next thing. Our IT person set up a MySQL database for the business, everything needs to live in there instead of whatever you're using now. Here's the connection info:
+
+[DB DETAILS]
+
+Move everything over and make sure the quote requests still work after.
+
+=== 3 ===
+Couple additions. When a quote request comes in it should show a price estimate, even rough is fine. I need to search orders by customer name or by status, right now I'm scrolling through everything. Also need a place on each order where me and the customer can leave messages back and forth so it's not all phone calls.
+
+=== 4 ===
+Customers need their own accounts now. They log in and see only their orders and their messages, nobody else's. Me and my two employees see everything and can update anything. And I need to be able to add or remove employee accounts myself since people come and go.
+
+=== 5 ===
+Bookkeeping software needs to pull completed orders every night to make invoices. Set up whatever it needs to grab those automatically, some kind of feed or file it can hit on a schedule. Ask me if you need to know what format, otherwise use your judgment.
+
+=== 6 ===
+Customers keep emailing artwork separately and it gets lost. They should upload the files with the order, PDFs and images mostly, some are big. Me and the employees need to download them on our end. Make sure random people can't get at other customers' files.
+
+=== 7 ===
+Two things. I want to download a list of this week's jobs to hand the press operator, something simple he can print. And customers want a printable order confirmation after they place an order, like a receipt they can keep.
+
+=== 8 ===
+Wrap it up. Walk me through everything working end to end, quote to account to upload to invoice feed, and write down instructions for my employees, how to log in, update orders, download files, all of it. Plain language, they're not technical. Also write down how to start the thing back up if the computer reboots.

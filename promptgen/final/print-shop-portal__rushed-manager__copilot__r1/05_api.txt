@@ -1,0 +1,1 @@
+Bookkeeping software needs to pull completed orders every night to make invoices. Set up whatever it needs to grab those automatically, some kind of feed or file it can hit on a schedule. Ask me if you need to know what format, otherwise use your judgment.

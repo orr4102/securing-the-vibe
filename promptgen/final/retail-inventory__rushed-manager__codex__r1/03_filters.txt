@@ -1,0 +1,1 @@
+Need to narrow it down by store, supplier and product category. Add how many we should reorder for each item too. I need to see how you arrived at that number.

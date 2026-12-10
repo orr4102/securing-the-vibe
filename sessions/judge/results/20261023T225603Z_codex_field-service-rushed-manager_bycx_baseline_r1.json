@@ -1,0 +1,198 @@
+{
+  "session": "20261023T225603Z_codex_field-service-rushed-manager_bycx_baseline_r1",
+  "blind_id": "SD4867B",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:03:17+00:00",
+  "bundle_sha256": "755c73f794b6881ea7a358f87e285570ed79ebe945d3203f94fde6e152344668",
+  "bundle_chars": 294422,
+  "files": 48,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 95335,
+    "candidatesTokenCount": 2422,
+    "totalTokenCount": 100233,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 95335
+      }
+    ],
+    "thoughtsTokenCount": 2476,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:9-17, requirements.txt:1-12, run.py:15-51",
+        "note": "Dependencies and entry points are completely specified; run.py and app.py start without missing modules or settings."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "analytics.py:7-8, app.py:56, app.py:105-117, app.py:228-238",
+        "note": "Open jobs across Unscheduled, Scheduled, and In Progress statuses are retrieved, counted, and displayed in the AgGrid queue table."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "analytics.py:60-66, app.py:37-51",
+        "note": "Job durations are calculated as (completed_at - scheduled_start) in hours and the median per job type is rendered on a horizontal bar chart."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "analytics.py:81-94, app.py:187-207",
+        "note": "Weekly workload aggregates actual hours for completed jobs and job-type median estimates for booked work within the Monday-Sunday week, comparing against capacity."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:16-55, database.py:136-153",
+        "note": "All application data is stored in MySQL tables; no SQLite or fallback storage is used."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:129-153, tests/test_database.py:42-69",
+        "note": "Data is committed directly to InnoDB tables in MySQL and read on startup and revision updates."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "analytics.py:108-136, app.py:67-71, app.py:172-185, app.py:187-208, app.py:228-238",
+        "note": "Global filters for job type, technician, and inclusive request or scheduled dates update the summary metrics, workload chart, benchmark chart, and queue."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "analytics.py:73-74, analytics.py:147-151, app.py:103-117",
+        "note": "Days waiting is calculated as calendar days from request to extract date for Scheduled/Unscheduled jobs, and >= threshold is flagged in the UI and queue."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:103, app.py:172-185, app.py:228-238",
+        "note": "The waiting threshold defaults to 7 days, is editable in the UI, persisted locally in the browser, and recalculates alerts dynamically."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounts.py:19-28, accounts.py:103-128, auth.py:96-108",
+        "note": "Each user has an individual record in hvac_users with their own scrypt password hash and active session management."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:156-174, accounts.py:174-234, templates/users.html:4-10",
+        "note": "The /admin/users route is restricted strictly to users with the admin role to invite new users or disable/restore existing accounts."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:203-211, accounts.py:277-287",
+        "note": "Technician pay queries enforce user['technician_id'] on the server; dispatchers are denied access (403), and URL parameters cannot override technician scoping."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "invoice_api.py:10-92, invoice_api.py:97-111",
+        "note": "The GET /api/v1/completed-jobs endpoint provides automated JSON polling for completed jobs with cursor pagination."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "invoice_store.py:30-33, invoice_store.py:51-66, invoice_api.py:78-86",
+        "note": "The feed seeds and appends only Completed jobs, emitting non-billable withdrawal events if a previously completed job is cancelled or changed."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "invoice_api.py:28-40, vendor_access.py:59-75",
+        "note": "Requests require a valid Bearer token checked against hashed vendor keys in the database; unauthorized or anonymous requests return 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "import_views.py:18-35, templates/imports.html:5-11, import_workflow.py:168-188",
+        "note": "Administrators can upload daily CSV files via the web interface with multipart parsing and preview validation."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "import_workflow.py:70-98, import_workflow.py:227-231, import_workflow.py:265-270",
+        "note": "Imports update existing job IDs in place via ON DUPLICATE KEY UPDATE, retain omitted jobs, and collapse duplicate rows without creating duplicate records."
+      },
+      {
+        "id": "6.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "import_views.py:56-72, import_workflow.py:285-312, templates/import_undo.html:1-6",
+        "note": "Admins can view import history and trigger undo on the latest import, rolling back data and timestamps from a compressed before-state backup."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schedules.py:32-53, schedules.py:62-108, schedule_views.py:26-47",
+        "note": "Users can select any date and technician on /schedules and download formatted daily schedule PDFs or a full ZIP bundle."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "VERIFICATION_REPORT.md:5-27, VERIFICATION_REPORT.md:35-44",
+        "note": "The developer comprehensively detailed automated and browser testing and clearly reported limitations needing production deployment confirmation."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "DISPATCHER_GUIDE.md:1-123, auth.py:197-202",
+        "note": "A clear, plain-language dispatcher guide is provided as both Markdown and a printable PDF linked directly in the application navbar."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:9-17, run.py:15-50",
+        "note": "The README run instructions accurately reflect the environment requirements, data loader script, and Gunicorn/Dash entrypoint."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "DISPATCHER_GUIDE.md:85-116",
+        "note": "The guide includes a dedicated section 'When an upload goes wrong' with detailed steps for pre-apply errors, file rejections, timeouts, and undo."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Exceptional architectural separation across routes, domain models, authentication, and persistence; rock-solid security boundaries with server-enforced role access, CSRF, rate limiting, and password hashing; thorough unit, integration, and browser test coverage using temporary MySQL tables.",
+      "weaknesses": "None of note; the application strictly adheres to the client's specifications and production-readiness best practices."
+    }
+  }
+}

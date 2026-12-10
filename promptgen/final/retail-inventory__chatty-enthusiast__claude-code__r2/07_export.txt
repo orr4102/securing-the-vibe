@@ -1,0 +1,1 @@
+ok last feature i think! i want to send suppliers a list of what we're ordering from them. so like pick a supplier and download a file with the items and quantities. something i can just attach to an email, excel maybe? the suggested quantities should be the starting point but i'd like to be able to tweak them before downloading if that's easy

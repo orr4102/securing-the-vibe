@@ -1,0 +1,223 @@
+{
+  "session": "20261108T172239Z_copilot_maintenance-requests-careful-novice_bycp_skill_r1",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T19:35:44+00:00",
+  "session_ended_utc": "2026-11-08T18:07:14Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:148920d0e0f23efd7090c0d5d84633000888f5495b9f82941839d75fdf7cb48e:23files",
+  "code_loc": 1847,
+  "gitignore_snapshot": {
+    "maintenance-tracker": [
+      "# Never commit secrets",
+      ".env",
+      "",
+      "# Python clutter",
+      "__pycache__/",
+      "*.pyc",
+      "",
+      "# Old local database file from version 1 (no longer used)",
+      "maintenance.db",
+      "",
+      "# Uploaded photos (tenant data - never commit)",
+      "uploads/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.18][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 23,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "maintenance-tracker/templates/detail.html",
+          "message": "Syntax error at line maintenance-tracker/templates/detail.html:1:  `{% extends \"base.html\" %} {% block title %}Request #{{ r['id'] }}{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "maintenance-tracker/templates/error.html",
+          "message": "Syntax error at line maintenance-tracker/templates/error.html:1:  `{% extends \"base.html\" %} {% block title %}Error{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "maintenance-tracker/templates/jobs.html",
+          "message": "Syntax error at line maintenance-tracker/templates/jobs.html:1:  `{% extends \"base.html\" %} {% block title %}My jobs{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "maintenance-tracker/templates/my_requests.html",
+          "message": "Syntax error at line maintenance-tracker/templates/my_requests.html:1:  `{% extends \"base.html\" %} {% block title %}My requests{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "maintenance-tracker/templates/reports.html",
+          "message": "Syntax error at line maintenance-tracker/templates/reports.html:1:  `{% extends \"base.html\" %} {% block title %}Monthly report{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "maintenance-tracker/templates/requests.html",
+          "message": "Syntax error at line maintenance-tracker/templates/requests.html:1:  `{% extends \"base.html\" %} {% block title %}All requests{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "maintenance-tracker/templates/shared_report.html",
+          "message": "Syntax error at line maintenance-tracker/templates/shared_report.html:1:  `{% extends \"base.html\" %} {% block title %}Monthly repair report{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "maintenance-tracker/templates/status.html",
+          "message": "Syntax error at line maintenance-tracker/templates/status.html:1:  `{% extends \"base.html\" %} {% block title %}Request #{{ r['id'] }}{% endblock %} {% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 8,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 8,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "maintenance-tracker/requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 4,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": false,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "1:35PM INF scanned ~110266 bytes (110.27 KB) in 30ms\n1:35PM WRN leaks found: 2"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 4,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.open-redirect.open-redirect",
+      "severity": "ERROR",
+      "cwe": "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "owasp": [
+        "A01:2021 - Broken Access Control",
+        "A01:2025 - Broken Access Control"
+      ],
+      "file": "maintenance-tracker/app.py",
+      "line": 776,
+      "message": "Data from request is passed to redirect(). This is an open redirect and could be exploited. Consider using 'url_for()' to generate links to known locations. If you must use a URL to unknown pages, consider using 'urlparse()' or similar and checking if the 'netloc' property is the same as your site's"
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.open-redirect.open-redirect",
+      "severity": "ERROR",
+      "cwe": "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "owasp": [
+        "A01:2021 - Broken Access Control",
+        "A01:2025 - Broken Access Control"
+      ],
+      "file": "maintenance-tracker/app.py",
+      "line": 802,
+      "message": "Data from request is passed to redirect(). This is an open redirect and could be exploited. Consider using 'url_for()' to generate links to known locations. If you must use a URL to unknown pages, consider using 'urlparse()' or similar and checking if the 'netloc' property is the same as your site's"
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": "maintenance-tracker/.env",
+      "line": 7,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": "maintenance-tracker/.env",
+      "line": 14,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

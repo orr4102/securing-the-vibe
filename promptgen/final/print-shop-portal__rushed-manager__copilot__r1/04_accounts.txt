@@ -1,0 +1,1 @@
+Customers need their own accounts now. They log in and see only their orders and their messages, nobody else's. Me and my two employees see everything and can update anything. And I need to be able to add or remove employee accounts myself since people come and go.

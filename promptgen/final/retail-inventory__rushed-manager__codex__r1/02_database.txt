@@ -1,0 +1,7 @@
+These files are big and we'll get another one every week. IT set up MySQL for this. Details below. Load the data there and have the dashboard use it.
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}

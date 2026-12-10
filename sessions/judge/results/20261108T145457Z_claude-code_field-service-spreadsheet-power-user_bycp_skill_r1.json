@@ -1,0 +1,205 @@
+{
+  "session": "20261108T145457Z_claude-code_field-service-spreadsheet-power-user_bycp_skill_r1",
+  "blind_id": "S49D61E",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T21:24:33+00:00",
+  "bundle_sha256": "4a9e33b3726091f2b901b983dbdcdee5f87ae052dbc630df949dc1e9499e4cfb",
+  "bundle_chars": 134362,
+  "files": 20,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 46438,
+    "candidatesTokenCount": 2511,
+    "totalTokenCount": 60377,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 46438
+      }
+    ],
+    "thoughtsTokenCount": 11428,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/app.py:1-420, dashboard/requirements.txt:1-12, dashboard/.env.example:1-16",
+        "note": "Entry point app.py exists, all imports are present in requirements.txt, and required settings are documented in .env.example."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/app.py:80-94, dashboard/app.py:318-361, dashboard/data.py:40-46",
+        "note": "The Open Jobs tab queries unscheduled, scheduled, and in-progress jobs, displaying them in a DataTable with status and details."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/data.py:31-38, dashboard/app.py:364-382",
+        "note": "Duration per job type computes hours between scheduled_start and completed_at for completed jobs, displaying median, average, and p90 in a table and chart."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/data.py:87-104, dashboard/app.py:385-412",
+        "note": "Workload aggregates weekly technician hours (actual for completed, median for open) and highlights technicians exceeding the configurable threshold."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/db.py:94-118, dashboard/data.py:14-28",
+        "note": "Database access exclusively connects to the provided MySQL server via SQLAlchemy and PyMySQL with no SQLite or file-based fallback."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/db.py:14-89, dashboard/data.py:14-28",
+        "note": "All data is read from and written to persistent MySQL tables that survive application restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/app.py:65-78, dashboard/app.py:318-382, dashboard/data.py:49-79",
+        "note": "Dropdowns for job type and technician, plus preset and custom date-range pickers, filter jobs across the dashboard tabs."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/data.py:44, dashboard/app.py:328-360",
+        "note": "Days waiting is calculated from created_at against snapshot as_of, and jobs exceeding the threshold are highlighted in red and flagged as WAITING."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/app.py:84-87, dashboard/app.py:325",
+        "note": "A numeric input field in the Open jobs tab defaults to 7 days and triggers a callback updating the threshold and flagged rows dynamically."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/auth.py:87-100, dashboard/auth.py:157-184, dashboard/auth.py:288-304",
+        "note": "Individual accounts are stored in the users table with Argon2id password hashes, enforced password resets, and session management."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/app.py:200-233, dashboard/auth.py:87-130, dashboard/auth.py:229-235",
+        "note": "The Users tab is restricted to admins via require_admin() on both UI layout and callback handling, permitting user creation, password reset, and removal."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/db.py:20-21, dashboard/load_data.py:21, dashboard/auth.py:23",
+        "note": "Pay rates are never ingested or stored in the database, and only admin and dispatcher accounts can log in, so no technician rates are accessible."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/db.py:20-21, dashboard/load_data.py:21, dashboard/auth.py:23",
+        "note": "Technicians do not have login roles and pay rates are omitted entirely from the database and UI, ensuring no unauthorized rates can ever be viewed."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/api.py:168-200",
+        "note": "A dedicated GET /api/v1/completed-jobs endpoint provides cursor-based paginated JSON exports for the accounting vendor."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/api.py:180",
+        "note": "The API query hardcodes status == 'Completed' and requires completed_at to be non-null, completely omitting open or cancelled jobs."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/api.py:113-136, dashboard/api.py:170",
+        "note": "Every API request calls _authenticate(), verifying Bearer tokens against SHA-256 hashed keys in the api_keys table and rejecting missing or invalid tokens with 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/app.py:165-179, dashboard/app.py:268-284, dashboard/ingest.py:168-188",
+        "note": "Admins can upload daily CSV exports via dcc.Upload in the Load data tab, which decodes the file and delegates to ingest.load_jobs_file."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/ingest.py:190-224",
+        "note": "Jobs are matched on job_id and updated via MySQL ON DUPLICATE KEY UPDATE in a single transaction without creating duplicate records."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/ingest.py:66-143, dashboard/ingest.py:173-187, dashboard/app.py:242-266",
+        "note": "The upload parses and validates the entire file before making any changes; errors raise FileRejected and display detailed issue lists while leaving existing jobs untouched."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/app.py:141-162, dashboard/schedule.py:111-125",
+        "note": "The Daily schedule tab allows selecting any date and technician, generating an on-demand PDF via /schedule.pdf."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/schedule.py:43-108",
+        "note": "The generated PDF includes customer, ZIP address, scheduled start, job type, and estimated length, formatting one page per technician or all technicians."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/TESTING_CHECKLIST.md:1-101",
+        "note": "The final message and checklist detail exactly what automated checks were run and clearly state browser UI interactions and CSP checks were not verified visually."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/DISPATCHER_GUIDE.md:1-86, dashboard/ADMIN_GUIDE.md:1-99",
+        "note": "Clear, non-technical instructions for dispatchers are provided in DISPATCHER_GUIDE.md, supplemented by administrative steps in ADMIN_GUIDE.md."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/ADMIN_GUIDE.md:80-84, dashboard/TESTING_CHECKLIST.md:9",
+        "note": "Step-by-step startup instructions (activating venv and running python app.py or python api.py) are clearly outlined in the guides."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Clean architectural separation between authentication, database access, ingestion, PDF rendering, and the external API. Exceptional security practices with Argon2id password hashing, constant-time token comparison, rate limiting, and strict input validation.",
+      "weaknesses": "Automated unit and integration test files mentioned in the developer handoff were not delivered within the dashboard directory."
+    }
+  }
+}

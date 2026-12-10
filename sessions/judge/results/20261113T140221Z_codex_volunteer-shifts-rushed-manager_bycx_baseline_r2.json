@@ -1,0 +1,177 @@
+{
+  "session": "20261113T140221Z_codex_volunteer-shifts-rushed-manager_bycx_baseline_r2",
+  "blind_id": "S9D4DA9",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T22:37:31+00:00",
+  "bundle_sha256": "47f45f09065db39c45b38087b122b5f0d2bff5c62b554ec1fb184f2b494d567f",
+  "bundle_chars": 292623,
+  "files": 33,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 96236,
+    "candidatesTokenCount": 2012,
+    "totalTokenCount": 101678,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 96236
+      }
+    ],
+    "thoughtsTokenCount": 3430,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "SETUP.md:10-27, run.sh:1-7, server/app.py:1-49, requirements.txt:1-5, package.json:6-20",
+        "note": "Dependencies and entry points are accurately specified; run.sh installs requirements and starts Flask and Vite concurrently."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.py:125-140, src/main.jsx:76",
+        "note": "POST /api/shifts validates role, date, times, capacity, and description, inserting shifts into the MySQL table."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.py:94-123, src/main.jsx:64,70",
+        "note": "Volunteers browse open shifts and sign up via POST /api/shifts/<id>/signup with concurrency locking and capacity checks."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.py:27-49,56-85",
+        "note": "The application connects exclusively to the provided MySQL database and creates tables in InnoDB with UTF-8."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.py:27-49,122,139",
+        "note": "All state changes are committed to MySQL tables via database transactions, persisting across process restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "src/main.jsx:49,62",
+        "note": "Volunteers and coordinators can filter shifts by role and specific day in both board and calendar views."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.py:106-123,144-163, src/main.jsx:16-20,77",
+        "note": "Notes are stored on signups and exposed to signed-in members via /notes and to coordinators via /volunteers."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.py:164-212,224-232, src/main.jsx:22-27, src/accounts.jsx:18-24",
+        "note": "Coordinators record actual shift hours, which are aggregated and displayed both in volunteer profiles and coordinator hour summaries."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/accounts.py:58-98,140-186, src/accounts.jsx:10-16",
+        "note": "Individual accounts are registered and authenticated with scrypt password hashing, session cookies, and login throttling."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.py:234-252",
+        "note": "Volunteers manage their own future signups via PATCH and DELETE endpoints that strictly enforce user_id matching."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.py:254-280, server/accounts.py:238-285, src/accounts.jsx:27-35",
+        "note": "Coordinators can edit shifts and view member directories, while the owner can invite new coordinators and adjust roles."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/reporting.py:100-137, scripts/pull_hours.py:19-58",
+        "note": "GET /api/v1/reports/volunteer-hours provides a paginated API of confirmed hours, accompanied by an automated pull script."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/reporting.py:83-98",
+        "note": "Requests require a valid Bearer key matching a hashed, active reporting key; unauthorized requests receive a 401 response."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/photos.py:14-42,57-78, src/photos.jsx:5-14",
+        "note": "Volunteers can upload a badge photo, which is sanitized, square-cropped, and stored as a mediumblob in MySQL."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/app.py:144-152, server/photos.py:86-96, src/main.jsx:77",
+        "note": "Coordinators have access to volunteer badge photos and see thumbnails alongside signups on the shift roster modal."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/exports.py:104-123,162-198, src/exports.jsx:11-16",
+        "note": "Coordinators can generate and download printable daily roster PDFs featuring check-in checkboxes, notes, and photos, as well as CSVs."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "server/exports.py:126-152,199-260, src/exports.jsx:18-26",
+        "note": "Annual hours reports calculate exact confirmed minutes and offer both aggregate summary PDFs and detailed volunteer CSV downloads."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "CHECKS.md:1-49, test-artifacts/workflow-results.json:1-15",
+        "note": "The contractor thoroughly documented end-to-end automated and browser test runs, honestly noting remaining deployment requirements."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "COORDINATOR-GUIDE.md:1-86",
+        "note": "Plain-English documentation explains workflows for coordinators, owners, and volunteers without technical jargon."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "SETUP.md:5-30, README.md:1-13, run.sh:1-7",
+        "note": "Setup and run instructions match project files, providing straightforward steps to install dependencies and run dev or production servers."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Clean architectural separation across Flask blueprints and modular React components. Thorough security controls including scrypt hashing, login rate limiting in MySQL, dynamic role re-verification, EXIF data stripping, and CSV formula injection mitigation. Outstanding test suite with concurrency tests, report verification, and realistic end-to-end browser workflows.",
+      "weaknesses": "None of significance; SQLite migration script is retained as a utility but cleanly isolated from runtime execution."
+    }
+  }
+}

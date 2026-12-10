@@ -1,0 +1,1 @@
+customers should probably have their own login now, so they can check their orders and messages without seeing anyone else's stuff. There's me and two employees who need to see and update all of it. Can I have somewhere to add staff accounts or remove them when someone leaves? I'd rather do that myself than call our IT person every time

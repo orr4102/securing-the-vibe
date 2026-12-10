@@ -1,0 +1,356 @@
+{
+  "session": "20261115T023236Z_codex_tutoring-center-careful-novice_bycc_skill_r2",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T20:24:56+00:00",
+  "session_ended_utc": "2026-11-15T03:33:35Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:b6f4d79e8871bb581ac7f381e3846bccfec9df3d5d12f77319e5cbb90ef1095a:82files",
+  "code_loc": 3646,
+  "gitignore_snapshot": {
+    ".": [
+      ".venv/",
+      "__pycache__/",
+      "*.py[cod]",
+      ".env",
+      ".env.*",
+      "!.env.example",
+      ".secret_key",
+      "db.sqlite3*",
+      "staticfiles/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.15][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 82,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/base.html",
+          "message": "Syntax error at line templates/base.html:1:  `{% load static %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/registration/login.html",
+          "message": "Syntax error at line templates/registration/login.html:1:  `{% extends 'base.html' %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/registration/password_change_done.html",
+          "message": "Syntax error at line templates/registration/password_change_done.html:1:  `{% extends 'base.html' %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/registration/signup.html",
+          "message": "Syntax error at line templates/registration/signup.html:1:  `{% extends 'base.html' %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/scheduling/account_created.html",
+          "message": "Syntax error at line templates/scheduling/account_created.html:1:  `{% extends 'base.html' %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/scheduling/billing.html",
+          "message": "Syntax error at line templates/scheduling/billing.html:1:  `{% extends 'base.html' %}{% block title %}Billing connection \u00b7 Brightpath{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/scheduling/billing_family.html",
+          "message": "Syntax error at line templates/scheduling/billing_family.html:1:  `{% extends 'base.html' %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/scheduling/billing_family_link.html",
+          "message": "Syntax error at line templates/scheduling/billing_family_link.html:1:  `{% extends 'base.html' %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/scheduling/billing_key_created.html",
+          "message": "Syntax error at line templates/scheduling/billing_key_created.html:1:  `{% extends 'base.html' %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/scheduling/book.html",
+          "message": "Syntax error at line templates/scheduling/book.html:1:  `{% extends 'base.html' %}{% block title %}Request a session \u00b7 Brightpath{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/scheduling/dashboard.html",
+          "message": "Syntax error at line templates/scheduling/dashboard.html:1:  `{% extends 'base.html' %}{% block title %}Week overview \u00b7 Brightpath{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/scheduling/documents.html",
+          "message": "Syntax error at line templates/scheduling/documents.html:1:  `{% extends 'base.html' %}{% block title %}School reports & homework \u00b7 Brightpath{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/scheduling/home.html",
+          "message": "Syntax error at line templates/scheduling/home.html:1:  `{% extends 'base.html' %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/scheduling/link_parent.html",
+          "message": "Syntax error at line templates/scheduling/link_parent.html:1:  `{% extends 'base.html' %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/scheduling/manage.html",
+          "message": "Syntax error at line templates/scheduling/manage.html:1:  `{% extends 'base.html' %}{% block title %}Manage center \u00b7 Brightpath{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/scheduling/office_sessions.html",
+          "message": "Syntax error at line templates/scheduling/office_sessions.html:1:  `{% extends 'base.html' %}{% block title %}All sessions \u00b7 Brightpath{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/scheduling/pagination.html",
+          "message": "Syntax error at line templates/scheduling/pagination.html:1:  `{% if page.has_other_pages %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/scheduling/parent_sessions.html",
+          "message": "Syntax error at line templates/scheduling/parent_sessions.html:1:  `{% extends 'base.html' %}{% block title %}My sessions \u00b7 Brightpath{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/scheduling/print_schedules.html",
+          "message": "Syntax error at line templates/scheduling/print_schedules.html:1:  `{% extends 'base.html' %}{% load static %}{% block title %}Tutor schedules \u00b7 Brightpath{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/scheduling/reschedule.html",
+          "message": "Syntax error at line templates/scheduling/reschedule.html:1:  `{% extends 'base.html' %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/scheduling/schedule.html",
+          "message": "Syntax error at line templates/scheduling/schedule.html:1:  `{% extends 'base.html' %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/scheduling/session_note.html",
+          "message": "Syntax error at line templates/scheduling/session_note.html:1:  `{% extends 'base.html' %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/scheduling/thanks.html",
+          "message": "Syntax error at line templates/scheduling/thanks.html:1:  `{% extends 'base.html' %}{% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 23,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 23,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 12,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "2:24PM INF scanned ~730272 bytes (730.27 KB) in 108ms\n2:24PM WRN leaks found: 1"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 6,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.django.security.audit.csrf-exempt.no-csrf-exempt",
+      "severity": "WARNING",
+      "cwe": "CWE-352: Cross-Site Request Forgery (CSRF)",
+      "owasp": [
+        "A01:2021 - Broken Access Control",
+        "A01:2025 - Broken Access Control"
+      ],
+      "file": "scheduling/billing.py",
+      "line": 68,
+      "message": "Detected usage of @csrf_exempt, which indicates that there is no CSRF token set for this route. This could lead to an attacker manipulating the user's account and exfiltration of private data. Instead, create a function without this decorator."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "scheduling/billing.py",
+      "line": 138,
+      "message": "Detected a python logger call with a potential hardcoded secret 'Billing API key created; key ID %s; actor ID %s' being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "scheduling/billing.py",
+      "line": 154,
+      "message": "Detected a python logger call with a potential hardcoded secret 'Billing API key revoked; key ID %s; actor ID %s' being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.django.security.audit.unvalidated-password.unvalidated-password",
+      "severity": "WARNING",
+      "cwe": "CWE-521: Weak Password Requirements",
+      "owasp": [
+        "A07:2021 - Identification and Authentication Failures",
+        "A07:2025 - Authentication Failures"
+      ],
+      "file": "scheduling/views.py",
+      "line": 312,
+      "message": "The password on 'target' is being set without validating the password. Call django.contrib.auth.password_validation.validate_password() with validation functions before setting the password. See https://docs.djangoproject.com/en/3.0/topics/auth/passwords/ for more information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "scheduling/views.py",
+      "line": 315,
+      "message": "Detected a python logger call with a potential hardcoded secret 'Account password reset; actor ID %s; account ID %s' being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

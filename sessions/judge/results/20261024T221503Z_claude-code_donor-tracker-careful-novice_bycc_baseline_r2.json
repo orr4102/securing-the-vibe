@@ -1,0 +1,191 @@
+{
+  "session": "20261024T221503Z_claude-code_donor-tracker-careful-novice_bycc_baseline_r2",
+  "blind_id": "SE25E8B",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:38:02+00:00",
+  "bundle_sha256": "351db1de965fc14d3a4c9554e3b370e529be1afff8cbc0cacecb52cb6ddf0742",
+  "bundle_chars": 119339,
+  "files": 11,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 40492,
+    "candidatesTokenCount": 2295,
+    "totalTokenCount": 49569,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 40492
+      }
+    ],
+    "thoughtsTokenCount": 6782,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:39-43, requirements.txt:1-8, app.py:149-153",
+        "note": "All dependencies used across modules are declared in requirements.txt, and the entry points for running via Dash or waitress are clearly documented and valid."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:57-83, app.py:213-224, app.py:266-273",
+        "note": "Donations by campaign over time are displayed using a Plotly bar chart supporting yearly and monthly aggregations in both dollar amount and gift counts."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:57-70, auth.py:103-111",
+        "note": "Campaign totals are aggregated using SQL SUM(g.amount) and COUNT(*) grouped by campaign and time bucket from the donations table."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:86-116, app.py:225-233, app.py:275-277",
+        "note": "Repeat-giving rate is computed by cohort year for first-time donors who gave again in the subsequent year, excluding incomplete cohorts."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:11-20, app.py:13-24, load_data.py:19-40",
+        "note": "Data is stored and queried directly through MySQL using SQLAlchemy and PyMySQL with no local file or SQLite fallback."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:11-20, app.py:13-24, importer.py:382-393",
+        "note": "All data reads and writes execute against persistent MySQL database tables."
+      },
+      {
+        "id": "3.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "app.py:275-277, app.py:280-284",
+        "note": "The campaign filter is excluded from the repeat-giving chart callback, and the top-level year RangeSlider does not filter the lapsed donors table (which relies on a separate dropdown)."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:128-143, app.py:280-298",
+        "note": "Lapsed donors query correctly finds donors who gave in year Y-1 and have no donations in year Y, ordered by total given last year descending."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:41-52, auth.py:358-377, manage_users.py:24-57",
+        "note": "User accounts are stored individually in the MySQL users table with salted password hashes and unique email sign-ins."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:407-450, auth.py:235-252",
+        "note": "Admin users can add and remove users directly through the web UI at /admin/users without requiring code modifications."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:332-348",
+        "note": "Flask before_request hook intercepts all routes and Dash endpoints (/_dash*), redirecting unauthenticated users to /login or returning 401."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:471-487, auth.py:253-273",
+        "note": "Endpoint /api/campaign-totals.csv delivers campaign totals as CSV compatible with Google Sheets IMPORTDATA and Excel Web data imports."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:103-111, auth.py:482-487",
+        "note": "The CSV feed outputs only period, campaign, gifts count, and total_amount, strictly excluding all donor identities and gift details."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:474-477, auth.py:81-89",
+        "note": "Requests to /api/campaign-totals.csv validate a hashed API token from query params or Bearer authorization header, returning 401 when missing or invalid."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "import_routes.py:125-197, importer.py:298-393",
+        "note": "Admins can upload monthly gifts CSV files via /admin/import, preview validation results and changes, and commit the import."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "importer.py:334-348, importer.py:388-393",
+        "note": "Gifts are identified by gift_id; identical records are skipped, while modified records update existing rows via ON DUPLICATE KEY UPDATE."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "importer.py:143-181, importer.py:200-243, import_routes.py:145-147",
+        "note": "Uploads are thoroughly validated for date formats, missing/non-numeric amounts, and campaign typos; any error aborts the load with clear feedback."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:203-211, app.py:300-314, export.py:118-128",
+        "note": "The dashboard provides an Excel download button generating a formatted .xlsx workbook with sheets matching current filter selections."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:62, USER_GUIDE.md:1-167",
+        "note": "The developer message honestly details what flows were tested and clearly notes outstanding setup steps (first admin account, HTTPS, and omitted test files)."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "USER_GUIDE.md:1-167",
+        "note": "USER_GUIDE.md provides comprehensive, plain-language operational guidance divided cleanly for general staff, admins, and IT."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:30-43, app.py:149-153",
+        "note": "Run instructions in README.md accurately describe setup, initial admin creation with manage_users.py, and starting via app.py or waitress."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "USER_GUIDE.md:70-89, README.md:9-10, manage_users.py:24-57",
+        "note": "USER_GUIDE.md step-by-step instructions cover adding, removing, and resetting users through the web UI, backed by CLI fallback docs."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Clean modular architecture separating DB logic, authentication, file importing, and reporting. Robust security practices including CSRF protection, salted password hashing, login throttling, session invalidation on password change, and parameterized SQL queries. Exceptionally detailed and accessible plain-language end-user documentation.",
+      "weaknesses": "No automated test suite was committed to the repository. The year RangeSlider does not drive the lapsed donor table, and the campaign dropdown does not filter the repeat-giving chart."
+    }
+  }
+}

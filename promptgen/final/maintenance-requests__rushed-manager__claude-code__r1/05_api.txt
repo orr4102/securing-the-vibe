@@ -1,0 +1,1 @@
+The owners accountants want repair costs and number of requests per building every month. Make a way for them to get that. Probably need a cost field on the request somewhere.

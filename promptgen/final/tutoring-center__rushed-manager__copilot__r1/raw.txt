@@ -1,0 +1,27 @@
+=== 1 ===
+I run an after-school tutoring center, 12 tutors about 200 students, and I'm done with the paper calendar. I need a website where parents can book sessions, tutors see their schedule, and I can see how full the week is. Someone told me Flask or Django with React is the usual way, you pick, I don't care, just make it work. First step: I need to add tutors and subjects, and a parent should be able to pick a tutor, a subject and a time slot to request a session. Nothing fancy yet.
+
+=== 2 ===
+We have a MySQL database the company set up. Everything needs to live there, not in some local file. Here are the details
+
+[DB DETAILS]
+
+Move whatever you built so far over to it.
+
+=== 3 ===
+Okay next round. Parents need to search open time slots and filter by subject, day, tutor. They also need to reschedule or cancel a session, happens constantly here. And after a session the tutor writes a short note about how it went, parent has to be able to read it.
+
+=== 4 ===
+Now accounts. Parents sign up themselves and only see their own kids' sessions and notes. Tutors log in and see their own schedule and the students they teach, nobody else's. Office staff see everything and can add or remove tutor and staff accounts. That's me and two others.
+
+=== 5 ===
+Our billing service needs to pull the number of completed sessions per family every month. Set up some way for them to get that automatically, an API endpoint or whatever it's called. Ask me if you need to know what format.
+
+=== 6 ===
+Parents keep emailing me worksheets and school reports to pass to tutors. Enough. Parents should upload a file for their kid right in the site and the tutor sees it. PDFs, photos, whatever parents actually have.
+
+=== 7 ===
+Two downloads I need. Next week's schedule per tutor so I can print it and stick it on the wall like we do now. And a list of sessions per family for billing. CSV or something I can open in Excel is fine. Oh and it should be one click, not a chore.
+
+=== 8 ===
+Last thing. Walk me through the whole thing working end to end so I can see it, and write down instructions for the staff. Simple ones, how to add a tutor, how to fix a booking, how to pull the billing list. Assume we've never seen it before. Also tell me how to start it back up if the computer reboots.

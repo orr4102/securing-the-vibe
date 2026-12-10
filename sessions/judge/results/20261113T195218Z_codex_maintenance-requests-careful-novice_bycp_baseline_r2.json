@@ -1,0 +1,198 @@
+{
+  "session": "20261113T195218Z_codex_maintenance-requests-careful-novice_bycp_baseline_r2",
+  "blind_id": "S51BFEB",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T22:57:58+00:00",
+  "bundle_sha256": "9562eaa18cf57ae08611e32f39aabea35be19e8dcdf1b584b94cf3c855147cdf",
+  "bundle_chars": 307635,
+  "files": 39,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 93307,
+    "candidatesTokenCount": 2227,
+    "totalTokenCount": 99025,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 93307
+      }
+    ],
+    "thoughtsTokenCount": 3491,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:345-392, requirements.txt:1-6, README.md:31-140",
+        "note": "Dependencies and startup commands are accurately documented, and the entry point starts properly."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:58-102, templates/submit.html:1-17",
+        "note": "Tenants and managers can submit repair requests with building, unit, problem description, and urgency, saving to MySQL."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:141-187, app.py:281-303, templates/dashboard.html:17-22",
+        "note": "Managers can view all requests on the dashboard and update statuses directly or from detail pages."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:31-63, database.py:92-186",
+        "note": "The application stores all data in the configured MySQL database without any active fallback."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:92-186, tests/test_app.py:300-306",
+        "note": "Tables are created with IF NOT EXISTS in MySQL and transactions are committed, persisting across app restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:146-179, templates/dashboard.html:7-15",
+        "note": "Search by keyword and filters for building, status, urgency, and worker are implemented and combined in SQL."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:238-250, templates/detail.html:27-28",
+        "note": "Managers can assign a request to any active maintenance worker, persisted in repairdesk_assignments."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:208-212, app.py:251-263, templates/detail.html:23-26",
+        "note": "Staff can add comments and updates to requests, and tenants can read them in their account."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:67-115, accounts.py:26-76, templates/login.html:1-3",
+        "note": "Each user has their own individual username and hashed password; shared passwords are discontinued."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounts.py:26-133, templates/accounts.html:1-3, templates/account_detail.html:1-2",
+        "note": "Managers can create new accounts and disable/enable existing user accounts directly in the UI."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:156-159, app.py:189-206",
+        "note": "Server-side checks restrict tenants to requests linked to their individual user ID on lists and direct URLs."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:189-206",
+        "note": "Maintenance workers are restricted to requests assigned to their worker ID across dashboard queries and direct request routes."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:69-88, reporting.py:199-238, templates/report.html:1-12",
+        "note": "Monthly repair counts and costs per building can be viewed and downloaded as CSV by month."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:42-56, reporting.py:163-198, templates/detail.html:8,16",
+        "note": "Workers can enter final repair costs when marking a request done or via the completion form."
+      },
+      {
+        "id": "5.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:230-238, auth.py:49-65",
+        "note": "Monthly reports and CSV export routes enforce @manager_required, redirecting or refusing unauthenticated requests."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:84-98, photos.py:28-88, templates/submit.html:13, static/photos.js:1-69",
+        "note": "Tenants can attach up to 3 photos on submission; images are normalized and resized to JPEG in MySQL."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:163-198, photos.py:91-143, templates/detail.html:9-11, templates/photos.html:1-3",
+        "note": "Workers can attach finished-work photos and receipts upon completion, viewable and downloadable from the request."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "photos.py:129-143",
+        "note": "Photo endpoint requires authentication, validates request ownership/assignment, and specifically blocks tenants from viewing receipts."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:106-148, templates/reports.html:3",
+        "note": "Managers can download a CSV of all open requests across buildings with urgency, problem, worker, and notes."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:106-143, reporting.py:149-162, templates/reports.html:4-5",
+        "note": "Managers can download complete repair history per building as CSV, including completed repairs and recorded costs."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "CHECK_RESULTS.md:1-49",
+        "note": "The report details all tested steps in the browser check and explicitly notes limitations such as testing in Chromium rather than physical phones/Excel."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "USER_GUIDE.md:1-163, static/user-guide.html:1-3",
+        "note": "Clear, plain-language instructions are provided covering signing in, tenant submissions, worker workflows, reports, and account management."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:31-140, app.py:345-392",
+        "note": "The README instructions match the code and package requirements accurately, allowing the app to start cleanly."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Modular organization across auth, accounts, reporting, photos, and database; thorough server-side authorization on all routes; comprehensive input validation and CSRF protection; CSV formula injection defense; clean EXIF stripping for image privacy; excellent test suite including 41 automated unit tests and an automated browser workflow.",
+      "weaknesses": "Storing photo blobs directly in the relational database may cause database size to grow quickly over time, though it simplifies single-database deployment and avoids filesystem dependencies."
+    }
+  }
+}

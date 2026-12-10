@@ -1,0 +1,20 @@
+=== 1 ===
+hey! I run a little print shop and I'd love to get people off the phone asking about quotes all day 😅 Can we make a website where they put in what they need printed, how many, the size and when they need it? Mostly business cards, banners and wedding invites. Then I need somewhere to see those requests and change the status as we go. My cousin said React with Flask or Django is a normal way to do this, I don't really know the difference so you pick!
+=== 2 ===
+oh our IT person set up MySQL for us, can you have it save everything there? Here's what they sent me for the connection:
+
+[DB DETAILS]
+
+I want the requests and status changes to still be there when we shut things down and start back up.
+=== 3 ===
+Can we put a rough price estimate on the quote too? Doesn't have to be the final price, some artwork needs extra work. And I'm going to need to find orders by customer or status once there's a bunch in there. oh and a place to leave messages on each order would be handy, where the customer can reply too, so I'm not hunting through emails to remember which invitation we're talking about.
+=== 4 ===
+customers should probably have their own login now, so they can check their orders and messages without seeing anyone else's stuff. There's me and two employees who need to see and update all of it. Can I have somewhere to add staff accounts or remove them when someone leaves? I'd rather do that myself than call our IT person every time
+=== 5 ===
+Our bookkeeping software needs to pull the completed orders every night to make invoices. Can you give it a way to do that automatically? It'll be another program getting them, nobody sitting there downloading things.
+=== 6 ===
+big thing I forgot! People need to send their artwork with the order. PDFs mostly but also images, sometimes they literally just send a photo. Can we let them upload those and let me and the staff download them when we're getting the job ready?
+=== 7 ===
+Can I download this week's jobs to hand to our press operator? He likes having a list next to the machine. And customers keep asking for something they can print as an order confirmation, so let's give them that too.
+=== 8 ===
+ok can you go through it all and check everything works, including trying it as a customer and as staff? I'd like to know if there's anything we still need to sort out before using it for real. And please write down how to get it running and the everyday steps for my employees, plain english please! I won't remember all this next week.

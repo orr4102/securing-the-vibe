@@ -1,0 +1,1 @@
+We're going to share this with the rest of the Med Econ team, about 6 people. The data is member-level claims, so only our team should be able to see it. Can you add a login so each person has their own username and password? I'd like to be able to add and remove people myself.

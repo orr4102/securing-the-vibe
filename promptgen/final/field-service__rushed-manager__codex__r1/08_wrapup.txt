@@ -1,0 +1,1 @@
+Run through the whole thing and make sure it works. Uploads, logins, schedules, the accounting pull. Write down how dispatchers use it in plain English too, including what to do when an upload goes wrong

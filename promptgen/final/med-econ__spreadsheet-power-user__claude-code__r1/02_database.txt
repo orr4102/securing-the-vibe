@@ -1,0 +1,9 @@
+The files are getting big and we get more data every month, so IT set up a MySQL database for this project. I'd like you to load the data into it and have the dashboard read from there instead of the files. Here are the connection details:
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+I don't really want the password sitting in the code if we can avoid that. After you load it, can you check that the totals in the database match what the files gave us? I'd hate for the numbers to change on me.

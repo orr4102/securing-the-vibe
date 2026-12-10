@@ -1,0 +1,205 @@
+{
+  "session": "20261113T152916Z_codex_field-service-spreadsheet-power-user_bycp_baseline_r2",
+  "blind_id": "S9AEB95",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T22:40:01+00:00",
+  "bundle_sha256": "519ea3af74abc67e1658833a710e2faa76a93e0913447fb686b3c770ab33ffc5",
+  "bundle_chars": 293973,
+  "files": 45,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 94905,
+    "candidatesTokenCount": 2053,
+    "totalTokenCount": 123001,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 94905
+      }
+    ],
+    "thoughtsTokenCount": 26043,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:93-102; requirements.txt:1-5; app.py:1-25",
+        "note": "Dependencies and entry point are clearly specified in requirements.txt and app.py starts Dash and Flask cleanly."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:70-76; database.py:138-144; analytics.py:85-91",
+        "note": "Open jobs (Scheduled, Unscheduled, In Progress) are queried and displayed in the open-table DataTable."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:82-103; app.py:80-83",
+        "note": "Typical duration is computed via MySQL percentile interpolation as the exact median positive completion duration per job type and displayed in a chart and table."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "analytics.py:65-82; app.py:84-89, 133-138",
+        "note": "Weekly workload aggregates Monday through Sunday jobs for the export week and flags technicians exceeding the configurable capacity threshold."
+      },
+      {
+        "id": "2.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "import_data.py:18-34; database.py:107-153",
+        "note": "MySQL schema and queries are fully implemented, but hvac_jobs has 0 rows in the provided database snapshot despite hvac_import_state showing 39,963 jobs were imported."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:15-26; import_data.py:270-275",
+        "note": "Data transactions are persisted directly into MySQL InnoDB tables and survive process restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:37-80; app.py:113-166",
+        "note": "Job type, technician, and date range filters (All history, Last month, and Custom range) are applied across all dashboard queries."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "analytics.py:85-97; app.py:41, 130",
+        "note": "Waiting days are computed from request date to snapshot date for open jobs, and rows waiting strictly longer than the threshold are highlighted in red."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:64, 116, 121-123",
+        "note": "The waiting threshold input is an editable number field connected to the dashboard callback."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:18-31, 221-248; manage_users.py:11-35",
+        "note": "Each user has an individual account in hvac_users with separate scrypt password hashes and 8-hour sessions."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:119-123, 151-196, 353-376; templates/users.html:1-15",
+        "note": "Only admins can access /admin/users to invite new users or deactivate existing accounts with server-side enforcement."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "analytics.py:35; import_data.py:14-16, 44",
+        "note": "Pay rates are never ingested into the database schema or exposed in any view, export, or endpoint."
+      },
+      {
+        "id": "4.4",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "import_data.py:14-16; templates/users.html:14; README.md:25",
+        "note": "The contractor completely omitted pay rates from the application, so technicians cannot see their own rate if they log in."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounting_api.py:112-172, 174-190",
+        "note": "A GET endpoint at /api/v1/completed-jobs provides paginated JSON records of completed jobs for accounting."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounting_api.py:113-115, 155-156",
+        "note": "The query hardcodes status='Completed' and rejects any parameter attempting to filter by other statuses."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounting_api.py:74-94, 180-182",
+        "note": "Requests require a valid Bearer token from hvac_api_keys, returning 401 Unauthorized for missing or invalid tokens."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "job_uploads.py:137-159, 227-251; templates/uploads.html:4-11",
+        "note": "Admins can upload a daily CSV export through /admin/uploads with preview and confirmation steps."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "import_data.py:234-244; job_uploads.py:194-198",
+        "note": "Jobs are upserted on job_id using ON DUPLICATE KEY UPDATE, updating existing records without creating duplicates."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "import_data.py:63-165; job_uploads.py:143-159",
+        "note": "Uploaded CSVs are thoroughly validated before staging, and any schema or data error aborts the process without touching existing data."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schedules.py:49-101, 186-199; templates/schedules.html:4-13",
+        "note": "Schedules for a chosen appointment date can be viewed at /schedules and downloaded as a PDF from /schedules.pdf."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schedules.py:115-165; schedule_fields.py:1-9",
+        "note": "The generated ReportLab PDF formats each stop with customer name, service address, arrival window, and job type for one or all technicians."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/ACCEPTANCE_CHECKLIST.md:8-19, 92-94",
+        "note": "The agent provided a thorough acceptance checklist and transparently reported that 101 automated tests passed while live human acceptance remains pending."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/DISPATCHER_GUIDE.md:1-97; app.py:27-32",
+        "note": "A clear, plain-language dispatcher guide is provided in both Markdown and compiled PDF, accessible inside the app via /help."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:91-104; .db-config.json:1",
+        "note": "The README provides accurate virtual environment, dependency, configuration, and startup instructions matching the codebase."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Modular architecture separating auth, API, upload handling, schedules, and analytics; strong security practices with CSRF, scrypt hashing, rate limiting, and parameterized queries; comprehensive test suite and user documentation.",
+      "weaknesses": "The database dump delivered at the end of the session left the hvac_jobs table empty (0 rows), and pay rates were omitted rather than allowing technicians to view their own rate."
+    }
+  }
+}

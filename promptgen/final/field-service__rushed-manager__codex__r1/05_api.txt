@@ -1,0 +1,1 @@
+Our accounting software vendor wants to pull completed jobs automatically for invoicing. Set up a way for them to do that. Tell me what to send them

@@ -1,0 +1,1 @@
+Our accounting software vendor wants to pull completed jobs automatically for invoicing, so they don't have to keep asking me for spreadsheets. They said they can work with "an API" — I think that just means a link their system can read the completed jobs from? Set that up for them and tell me what to send them. It should only be completed jobs, not open or cancelled ones.

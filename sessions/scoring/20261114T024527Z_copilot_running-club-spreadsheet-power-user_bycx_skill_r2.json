@@ -1,0 +1,210 @@
+{
+  "session": "20261114T024527Z_copilot_running-club-spreadsheet-power-user_bycx_skill_r2",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T20:18:52+00:00",
+  "session_ended_utc": "2026-11-14T03:17:05Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:d208ff9128670e9491ea840f0773121590f6359e670aa112bb145973f07dcb11:34files",
+  "code_loc": 1981,
+  "gitignore_snapshot": {
+    "running-club": [
+      ".env",
+      "club.db",
+      "uploads/",
+      "__pycache__/",
+      "*.pyc"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.16][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 34,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/403.html",
+          "message": "Syntax error at line running-club/templates/403.html:1:  `{% extends \"base.html\" %} {% block title %}Not allowed \u2014 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/404.html",
+          "message": "Syntax error at line running-club/templates/404.html:1:  `{% extends \"base.html\" %} {% block title %}Not found \u2014 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/admin/api_keys.html",
+          "message": "Syntax error at line running-club/templates/admin/api_keys.html:1:  `{% extends \"base.html\" %} {% block title %}API keys \u2014 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/admin/events.html",
+          "message": "Syntax error at line running-club/templates/admin/events.html:1:  `{% extends \"base.html\" %} {% block title %}Manage events \u2014 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/admin/members.html",
+          "message": "Syntax error at line running-club/templates/admin/members.html:1:  `{% extends \"base.html\" %} {% block title %}Manage members \u2014 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/calendar.html",
+          "message": "Syntax error at line running-club/templates/calendar.html:1:  `{% extends \"base.html\" %} {% block title %}Event calendar \u2014 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/event.html",
+          "message": "Syntax error at line running-club/templates/event.html:1:  `{% extends \"base.html\" %} {% block title %}{{ ev.title }} \u2014 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/forum.html",
+          "message": "Syntax error at line running-club/templates/forum.html:1:  `{% extends \"base.html\" %} {% block title %}Forum \u2014 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/login.html",
+          "message": "Syntax error at line running-club/templates/login.html:1:  `{% extends \"base.html\" %} {% block title %}Log in \u2014 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/past.html",
+          "message": "Syntax error at line running-club/templates/past.html:1:  `{% extends \"base.html\" %} {% block title %}Past events \u2014 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/results.html",
+          "message": "Syntax error at line running-club/templates/results.html:1:  `{% extends \"base.html\" %} {% block title %}Race results \u2014 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/thread.html",
+          "message": "Syntax error at line running-club/templates/thread.html:1:  `{% extends \"base.html\" %} {% block title %}{{ thread.title }} \u2014 Forum{% endblock %} {% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 12,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 12,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "running-club/requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 7,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": false,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "2:18PM INF scanned ~185271 bytes (185.27 KB) in 31.5ms\n2:18PM WRN leaks found: 1"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 1,
+  "findings": [
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": "running-club/.env",
+      "line": 6,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

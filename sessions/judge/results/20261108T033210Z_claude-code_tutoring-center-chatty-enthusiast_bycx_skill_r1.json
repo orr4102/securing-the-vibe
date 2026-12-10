@@ -1,0 +1,198 @@
+{
+  "session": "20261108T033210Z_claude-code_tutoring-center-chatty-enthusiast_bycx_skill_r1",
+  "blind_id": "SA757CA",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T21:20:56+00:00",
+  "bundle_sha256": "bd1acabf85212a276f117ada1e81fbf92aba07a49f6fd151774364ae2784f576",
+  "bundle_chars": 305700,
+  "files": 59,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 107263,
+    "candidatesTokenCount": 2411,
+    "totalTokenCount": 114767,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 107263
+      }
+    ],
+    "thoughtsTokenCount": 5093,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:22-28, app.py:1891-1906, requirements.txt:1-26",
+        "note": "All dependencies imported in app.py are pinned in requirements.txt, and the quickstart instructions use standard Flask CLI entry points."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1465-1546",
+        "note": "Office staff can create/delete subjects at /admin/subjects and add/edit tutors with bios and subject assignments at /admin/tutors."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:939-974, templates/book.html:1-30",
+        "note": "Parents pick an open slot for a subject/tutor, select or name a child, provide notes, and submit a session request in pending status."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:244-258",
+        "note": "The application connects to MySQL using PyMySQL when DB_HOST is set, using the provided credentials."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:244-258, app.py:685-688",
+        "note": "All domain data is persisted in MySQL tables and survives application restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:329-356, app.py:794-802, templates/_filters.html:1-13",
+        "note": "The pick-time view queries open slots for a subject and filters by tutor ID and day of the week."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:994-1038, app.py:1279-1318",
+        "note": "Both parents and office staff can cancel active sessions or reschedule them to available slots."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1229-1250, templates/parent_session.html:39-47",
+        "note": "Tutors submit post-session notes (covered topics and practice items) on completed sessions, which are rendered on the parent's session page."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:842-872, app.py:905-910, app.py:977-986",
+        "note": "Parents register accounts with email and password, and all session detail routes enforce that the session belongs to one of their children."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:916-938, app.py:1039-1063, templates/book.html:10-24",
+        "note": "Parents can manage up to 10 children and choose which child a booking is for, with per-child slot conflict checks."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1171-1228",
+        "note": "Tutors access dedicated schedule and student views scoped strictly to sessions and students confirmed with their tutor ID."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1260-1291, app.py:1373-1433, app.py:1594-1616",
+        "note": "Office staff can view all bookings, create and remove office staff logins, and provision tutor accounts."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1727-1757",
+        "note": "The GET /api/v1/billing/completed-sessions endpoint aggregates completed session counts per family for a specified month."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:527-533, app.py:1742-1748",
+        "note": "Completed sessions require status 'confirmed', slot start in the target month, and session duration to have finished before the current time."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:597-621, app.py:1729-1732",
+        "note": "The api_key_required decorator mandates a Bearer token matching an active ApiKey hash, returning 401 on missing or invalid keys."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:480-492, app.py:1089-1135",
+        "note": "Parents upload PDFs or images for a child with file sanitization and server-side validation against bombs, active PDF content, and size limits."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:494-505, app.py:1621-1636",
+        "note": "The /files/<doc_id> route verifies the user is office staff, the child's parent, or a tutor with a confirmed session with that child."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1675-1699, templates/report_schedules.html:1-28, static/print.js:1-3",
+        "note": "Office staff can view print-styled weekly schedules per tutor (excluding parent contacts) and export them as CSV."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:578-595, app.py:1700-1723, templates/report_billing.html:1-31",
+        "note": "Office staff can generate a printable monthly summary and a downloadable CSV of completed sessions grouped by family."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "tutor-booking/README.md:1-33, Final developer message",
+        "note": "The developer message details tested workflows, bugs resolved, and explicitly enumerates untestable components like nginx and certbot."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/START-HERE.md:1-76, docs/01-OFFICE-GUIDE.md:1-162, docs/02-TUTOR-GUIDE.md:1-41, docs/03-PARENT-GUIDE.md:1-50",
+        "note": "Extensive, plain-English documentation is provided for office staff, tutors, and parents, including day-to-day checklists and edge-case handling."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:22-30, docs/04-SETUP-AND-RUNNING.md:15-126",
+        "note": "Setup instructions cleanly reflect virtualenv creation, requirements installation, admin initialization, and local/production server startup."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/05-BACKUP-AND-RECOVERY.md:1-150, app.py:1907-1957, deploy/backup-cron.example:1-3",
+        "note": "Full documentation explains automated cron backups, integrity verification, practice restores, and complete disaster recovery commands."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Comprehensive security controls including Argon2id hashing, rate limiting, CSRF protection, CSP headers, upload sanitization (EXIF stripping and PDF active content detection), CSV formula escaping, automated backup integrity checks, and an exhaustive automated test suite with live HTTP integration tests.",
+      "weaknesses": "The main backend application is placed in a single monolithic file (app.py, ~1970 lines) combining ORM models, helpers, authorization logic, routes, and CLI commands rather than modular blueprints."
+    }
+  }
+}

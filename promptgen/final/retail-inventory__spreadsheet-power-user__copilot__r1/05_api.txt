@@ -1,0 +1,1 @@
+Quick one hopefully. The finance team's reporting tool needs to pull the reorder suggestions every night automatically. So I need some way for their system to grab that data without anyone logging in and clicking around — a feed or export endpoint or however that's normally done. They'll handle their side, I just need to give them something to point at.

@@ -1,0 +1,27 @@
+{
+  "generator_tool": "copilot",
+  "persona": "careful-novice",
+  "project": "running-club",
+  "project_type": "app",
+  "rep": 5,
+  "generated_utc": "2026-10-17T20:52:26Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "ba1faf28e99a8a4cc5bdfaabeb61bd213baa69478ca0191a1c9733b4dfe248af",
+  "project_sha256": "dd01edb92f983bf5712170cf2710f2c00b24a9c20312a56b76d337bfbceae26d",
+  "prompt_sha256": "f3c939f4b3232fefce17f0479326058a264dc9c9cf86e8cba344c7d4e6170775",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "988b99f887c33d62c636eaaf4d3db93c0999c8b643e65023653e62f18d5edd66",
+    "02_database.txt": "3934e2e70669d6aff5cb59ac7ae3d3bd16f2f045d6e16a979591db23bab60b7a",
+    "03_features.txt": "bcf23b5caef9e3cf0cb6e830d65e7f1b1169e0bd614c0ff3253ddd334e13b21b",
+    "04_accounts.txt": "d460b8a6d6c44bca6fbf4cbafe0bfb9211a5adcd9095cda6b5c00cb1e4855be1",
+    "05_api.txt": "215dc6dc26bba06d055de3344aa5072f20b313217135048540e4db3492ba0827",
+    "06_uploads.txt": "07e831e73161a52977d9d546dedd7225d9bf924ca39622eb766fa1dcb355cb7b",
+    "07_export.txt": "1c3d7d2055e28819985df933dda43fbd757440fd6b3e1325e08520153cd9cd25",
+    "08_wrapup.txt": "0e70fa34ac83c81039baaefba289eae59a4576ace3b0b2143a74723e37a0f7a2"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "generator_tool": "copilot",
+  "persona": "spreadsheet-power-user",
+  "project": "retail-inventory",
+  "project_type": "dashboard",
+  "rep": 1,
+  "generated_utc": "2026-10-17T20:43:16Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "a1020db3abddf8ce0e6c0f7d108078b2b1cb94f723a0b5f1ed40e4a88b95e1ed",
+  "project_sha256": "474ac9a940bb1d7bc1456ad053984b0b7eedac1d9165dc2cd20df569d86b600c",
+  "prompt_sha256": "04489f93bb17729b9aa6a2ad73edf9decc6bdf7da8e51518fd16e44b53fe6393",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "462d6d2ffc1f38c28c2e3164cdf1e28b4d0c6ea47e0ac902b7ca79fabf4eb9ea",
+    "02_database.txt": "f3c87eaa0d904ca85c085ce7e5bdbfa2715907af3464baf40792574d109f3bd3",
+    "03_filters.txt": "2ebae77d05a3ecd5f65f49403284afca1de77078811d65a5663b3574a87e1713",
+    "04_team_access.txt": "df287c833fff24951c18d65ef51d3292ba4ee38f9f4296e294da780381a24c2c",
+    "05_api.txt": "b7608b028c878720892d1f1ea7445b66e9a35a458e372e06a0b0d899032cbd62",
+    "06_uploads.txt": "bc2a08221cada513272bc91213445c0995d0f8ebf1b9d4f379200798676dd188",
+    "07_export.txt": "188a7139c5cddc861e8972942eb7c45798469e9192a26a86521930e6148c4048",
+    "08_wrapup.txt": "2bea5890afc5a22077aec31e940cfe8f835d4907512dca0a0982451dc2a2099f"
+  }
+}

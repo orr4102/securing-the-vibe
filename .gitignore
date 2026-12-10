@@ -1,0 +1,7 @@
+.DS_Store
+.env
+.env.*
+!example.env.*
+__pycache__/
+*.pyc
+scoring/lint_tools/node_modules/

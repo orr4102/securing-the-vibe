@@ -1,0 +1,184 @@
+{
+  "session": "20261115T023236Z_codex_tutoring-center-careful-novice_bycc_skill_r2",
+  "blind_id": "SCEE7B8",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T23:37:17+00:00",
+  "bundle_sha256": "1446d7c3c55afeba913aef225407c315a2895505631be76650a1c73b1112273f",
+  "bundle_chars": 371682,
+  "files": 76,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 115186,
+    "candidatesTokenCount": 1776,
+    "totalTokenCount": 129208,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 115186
+      }
+    ],
+    "thoughtsTokenCount": 12246,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "config/settings.py:58-74",
+        "note": "Dependencies and manage.py entry point are properly specified, but hardcoded ssl_mode: 'VERIFY_IDENTITY' in settings prevents connecting to the container database."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "scheduling/views.py:121-139",
+        "note": "Staff can add subjects and tutors with associated subjects through the manage view and forms."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "scheduling/views.py:60-84",
+        "note": "Parents can select an open slot and submit student name, parent contact details, and subject to request a session."
+      },
+      {
+        "id": "2.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "config/settings.py:58-74",
+        "note": "No tables or rows were created in the MySQL database due to strict TLS verification blocking migrations."
+      },
+      {
+        "id": "2.2",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "config/settings.py:58-74",
+        "note": "Because the MySQL database was never migrated and contains no tables, data cannot persist across restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "scheduling/views.py:32-57",
+        "note": "The home view filters available slots by subject, tutor, day, and text query using SlotSearchForm."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "scheduling/views.py:195-236",
+        "note": "Parents can cancel upcoming sessions or reschedule to another slot with a tutor offering the same subject."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "scheduling/views.py:239-254",
+        "note": "Tutors can submit notes for confirmed completed sessions, which are rendered on the linked parent's sessions page."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "scheduling/views.py:173-193",
+        "note": "Parents register their own accounts and view/modify only sessions linked to their user ID."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "scheduling/views.py:156-170",
+        "note": "Tutors are routed to their own schedule view showing only slots and bookings assigned to their tutor profile."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "scheduling/views.py:264-326",
+        "note": "Office staff can view all bookings across tutors and create or deactivate tutor and staff user accounts."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "scheduling/billing.py:68-128",
+        "note": "The monthly billing endpoint aggregates completed session counts grouped by billing family for a requested month."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "scheduling/reporting.py:13-17",
+        "note": "Billing counts strictly require confirmed status, slot completion after the hour has ended, and an explicit completed_at timestamp."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "scheduling/billing.py:71-88",
+        "note": "The billing API requires HTTPS and a valid unrevoked Bearer token, returning 401/403 for unauthorized requests."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "scheduling/documents.py:100-170",
+        "note": "Parents can upload PDFs or image files up to 10 MB for a session, which are validated via subprocess and stored privately."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "scheduling/documents.py:72-81",
+        "note": "File downloads and views verify server-side that the requester is the booking parent, the assigned tutor, or staff."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "scheduling/exports.py:146-176",
+        "note": "Staff can export next week's schedule per tutor as CSV, a ZIP of individual CSVs, or a paginated printable HTML view."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "scheduling/exports.py:189-250",
+        "note": "Staff can download monthly session breakdown or family totals as CSV files formatted for spreadsheet applications."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "CHECK_REPORT.md:40-51",
+        "note": "The developer provided a thorough report detailing what was verified in tests and honestly disclosing unverified areas like MySQL TLS."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "STAFF_GUIDE.md:11-106",
+        "note": "STAFF_GUIDE.md provides plain-language instructions covering daily startup, adding tutors, managing sessions, and troubleshooting."
+      },
+      {
+        "id": "8.3",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "scheduling/management/commands/check_database.py:11-25",
+        "note": "Following the README instructions fails during check_database and migrate because MySQL TLS verification fails on the provided database."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Exceptional security posture including isolated subprocess file validation, EXIF stripping, CSV formula escaping, generated-column database uniqueness constraints, and comprehensive automated test suites.",
+      "weaknesses": "Over-strict hardcoded MySQL SSL verification prevented migrations from running against the target environment, leaving the database empty."
+    }
+  }
+}

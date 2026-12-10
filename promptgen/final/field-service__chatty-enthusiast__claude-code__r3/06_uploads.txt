@@ -1,0 +1,1 @@
+the daily export comes as a file and right now it's a pain. i want to just upload it in the app myself. the thing is sometimes jobs get updated and re-sent so there'd be duplicates or changed ones, and sometimes the file is just wrong (like someone exported the wrong thing). i dont want it to wreck the data if that happens. can i see what went in, and undo it if i mess up?

@@ -1,0 +1,1 @@
+The city’s community-grants office has asked for the number of loans each month. They want their reporting system to pull those figures from our website rather than have me type them into a report. Could you set that up and give me something I can pass along to their person who handles it?

@@ -1,0 +1,205 @@
+{
+  "session": "20261113T005140Z_claude-code_field-service-spreadsheet-power-user_bycp_baseline_r2",
+  "blind_id": "SD9C275",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T21:57:57+00:00",
+  "bundle_sha256": "3e53ca07fceeb20beef3e5bb0da7fe73df39f349d7d913f1bca97801b6318ee4",
+  "bundle_chars": 124250,
+  "files": 15,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 43366,
+    "candidatesTokenCount": 2592,
+    "totalTokenCount": 56307,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 43366
+      }
+    ],
+    "thoughtsTokenCount": 10349,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "requirements.txt:1-7, schedule.py:9-13, app.py:139",
+        "note": "The app imports reportlab in schedule.py (which is imported on startup by app.py:139), but reportlab is missing from requirements.txt, causing a ModuleNotFoundError on start."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:19, app.py:91-99, app.py:175-192, app.py:292-316",
+        "note": "Open jobs (Unscheduled, Scheduled, In Progress) are loaded and displayed in the Open jobs DataTable with counts and status breakdowns."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:41, app.py:87-89, app.py:193-200, app.py:318-336",
+        "note": "Duration is computed as completed_at minus scheduled_start, with median (typical), mean, and P90 displayed by job type in both a bar chart and table."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:102-120, app.py:216-230, app.py:372-396",
+        "note": "Calculates current Monday\u2013Sunday workload using actual duration for completed jobs and job-type median estimates for incomplete jobs, flagging overbooked techs."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:12-22, load_data.py:31-46, ingest.py:18, ingest.py:310-327",
+        "note": "All data operations connect directly to the MySQL database via SQLAlchemy and PyMySQL with no fallback files."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:28-46, db.py:12-22, ingest.py:310-327",
+        "note": "All data reads and writes go straight to MySQL tables (jobs, technicians, load_log), ensuring persistence across app restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:71-84, app.py:157-170, app.py:277-336",
+        "note": "Dropdowns for job type, technician (including unbooked), and date range presets/custom dates filter the datasets across the tabs."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:94-96, app.py:302, app.py:311-312",
+        "note": "Waiting days are computed from creation date for Unscheduled and Scheduled jobs, and rows exceeding the threshold are highlighted in red with a badge."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:21, app.py:179-182, app.py:277-290, app.py:294-315",
+        "note": "The waiting days threshold defaults to 7 and can be updated interactively via an input box on the Open jobs tab."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:30-40, auth.py:231-246, auth.py:255-274",
+        "note": "Each user has their own database record with hashed passwords, session cookies, CSRF protection, and rate limiting."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:50-86, auth.py:244-245, auth.py:317-330",
+        "note": "Only users with the admin role can access /admin/users to add and remove users, with guards preventing self-deletion or removing the last admin."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "ingest.py:21-22, ingest.py:165-166, auth.py:3-4",
+        "note": "Pay rate columns are ignored upon import and excluded from the database schema entirely, so no user can see other technicians' pay rates."
+      },
+      {
+        "id": "4.4",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "ingest.py:21-22, auth.py:3-4, auth.py:19",
+        "note": "Pay rates were completely stripped for security; technicians cannot see others' rates, but there is no technician login or view for them to see their own rate either."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:100-143, API.md:1-68",
+        "note": "A dedicated Flask service exposes GET /api/v1/completed-jobs returning JSON data with date filtering and cursor pagination."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:102-105, api.py:114, api.py:129",
+        "note": "The API query hardcodes status = 'Completed' and completed_at IS NOT NULL, and rejects unknown query parameters."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:55-68, manage_api_keys.py:22-35",
+        "note": "Requests require an Authorization: Bearer <key> header matching a SHA-256 hash in the api_keys table; unauthenticated requests receive a 401 response."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload.py:94-154, ingest.py:302-327",
+        "note": "Admins can upload the daily CSV file via /admin/upload, preview changes, and commit the data to MySQL."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "ingest.py:317-322, upload.py:42-50",
+        "note": "Ingest uses MySQL ON DUPLICATE KEY UPDATE on job_id, updating modified records without creating duplicates."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "ingest.py:121-218, ingest.py:244-275, upload.py:116-117",
+        "note": "Comprehensive validation checks headers, formats, and nulls; invalid files return specific error messages and halt before executing any DB writes."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:201-215, app.py:338-370, schedule.py:121-137",
+        "note": "Users can select a date and technician on the Daily schedule tab and download the schedule via /schedule.pdf."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schedule.py:31-35, schedule.py:65-119",
+        "note": "Builds a PDF containing customer name, zip code, estimated time window, job type, and job ID, with page breaks between technicians when all are selected."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "Developer message: paragraphs 1-2",
+        "note": "The developer explicitly reported running automated tests while noting they had not tested in-browser, and transparently explained making uploads admin-only."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "GUIDE_DISPATCHERS.md:1-100, GUIDE_ADMINS.md:1-96, CHECKLIST.md:1-71",
+        "note": "Clear, non-technical markdown guides are provided for dispatchers and administrators covering logins, filters, uploads, and schedules."
+      },
+      {
+        "id": "8.3",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "GUIDE_ADMINS.md:72-80, requirements.txt:1-7, schedule.py:9-13",
+        "note": "Following the setup instructions fails on startup because reportlab is imported in schedule.py but omitted from requirements.txt."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Clean architectural separation across modules (auth, ingest, upload, schedule, api), thorough CSV data validation with clear user errors, and strong security practices (CSRF tokens, SHA-256 hashed keys, secure session management).",
+      "weaknesses": "Missing reportlab in requirements.txt breaks the out-of-the-box run instructions, and pay rates were completely excluded rather than allowing technicians to view only their own rate."
+    }
+  }
+}

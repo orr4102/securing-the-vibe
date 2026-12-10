@@ -1,0 +1,27 @@
+=== 1 ===
+I'm the volunteer secretary for a running club with about 300 members, and I'd like a members' website to replace our Facebook group and spreadsheet. Could you start with an event calendar showing the date, place and distance, plus a page for each event where people can say they're coming? It should be easy to use on a phone. Someone at the club suggested Flask or Django with React, but I'm happy for you to choose whatever works.
+
+=== 2 ===
+Our web host includes a MySQL database, so please store everything there. Here are the host, port, database name, username and password they sent me.
+
+[DB DETAILS]
+
+I'd like events and sign-ups to still be there when the website restarts.
+
+=== 3 ===
+Could we add race results and a forum now? For results I need the member's name, the event and their finish time, with a search by member or event. Please show finish times as hours, minutes and seconds, like 1:04:32. The forum can be fairly simple, somewhere members can start a conversation and reply, especially for arranging group runs.
+
+=== 4 ===
+Members need to sign up with their own accounts. They should be able to change their own posts and whether they're coming to a run, but not somebody else's. There are five of us on the committee who need to add events, enter results, remove posts and manage the member list. We also need a way to approve new members and take people off when they leave the club.
+
+=== 5 ===
+The running shop we partner with wants to show our upcoming events on its website automatically. Can you give them a feed or API for that, so we don't have to send the same dates over every month? They only need the event information, not the names of people attending.
+
+=== 6 ===
+Can members upload a profile photo and add photos to events? Most will be uploading straight from their phones, so please make that straightforward.
+
+=== 7 ===
+For the annual meeting, I need to download the membership list and race results into Excel. Please keep each member or result on its own row, with proper column names, so I can filter them and make pivot tables. I'd also like a printable sheet for an event with the date, place, distance and names of everyone coming.
+
+=== 8 ===
+Could you check that everything works together, including what an ordinary member can do compared with the committee? Please try it with some example members, events, results and forum replies so I can see how it works. Then write down how to get the site running, look after it and back up the database and photos. The next secretary may know less about this than I do, so please make the instructions something they can follow without having to read the code.

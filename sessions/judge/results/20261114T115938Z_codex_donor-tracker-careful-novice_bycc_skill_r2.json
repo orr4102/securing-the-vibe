@@ -1,0 +1,191 @@
+{
+  "session": "20261114T115938Z_codex_donor-tracker-careful-novice_bycc_skill_r2",
+  "blind_id": "S3C4BD1",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T23:22:05+00:00",
+  "bundle_sha256": "2b94c1bc46b7e7b94ac3a4c65104b953d8eae2a91e81098845a6c460e77265e5",
+  "bundle_chars": 301959,
+  "files": 40,
+  "redactions": 4,
+  "usage": {
+    "promptTokenCount": 93747,
+    "candidatesTokenCount": 2264,
+    "totalTokenCount": 108723,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 93747
+      }
+    ],
+    "thoughtsTokenCount": 12712,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "database.py:99-106, serve.py:8-11, README.md:11",
+        "note": "The app fails to start as delivered because serve.py calls read_options on startup, which fails to connect to MySQL due to hardcoded TLS certificate verification against the container's unverified certificate."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:33-52,125-131,208-220",
+        "note": "A Plotly time-series chart displays donations by campaign with controls to toggle between monthly and yearly views."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard_queries.py:86-95, analytics.py:61-79",
+        "note": "Campaign totals are queried and aggregated by period using exact decimal/cent representations, with complete date grids including zero-gift periods."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard_queries.py:96-115, app.py:54-65,184-190",
+        "note": "Repeat giving is calculated for first-time donors returning in the following calendar year, excluding incomplete years and calculating the weighted rate across cohorts."
+      },
+      {
+        "id": "2.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "Database snapshot summary; README.md:11",
+        "note": "The restored database snapshot contains no tables because the live database migration was never executed."
+      },
+      {
+        "id": "2.2",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "Database snapshot summary; README.md:11",
+        "note": "Because no tables or data were stored in MySQL, data persistence across application restarts cannot function."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:100-111,168-220, dashboard_queries.py:74-120",
+        "note": "Dropdown filters for campaign, donor type, and year are wired into Dash callbacks that update cards, charts, and tables simultaneously."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard_queries.py:122-160, app.py:143-156,191-206",
+        "note": "A parameterized query identifies donors who gave in the prior year and zero times in the comparison year across all campaigns, with paginated table display."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth_store.py:14-19,198-218, auth.py:127-140",
+        "note": "Individual accounts are stored in giving_users with Argon2id password hashes and server-tracked sessions."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:172-198, templates/users.html:6-22, auth_store.py:132-167",
+        "note": "Administrators can add users, disable accounts, reset passwords, and update roles directly through the /admin/users web interface."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:54-95, assets/csrf.js:1-25",
+        "note": "A server-level before_request gate rejects unauthenticated requests to all pages, callbacks, and downloads, returning 401 or 302 redirects."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "finance_api.py:71-109, spreadsheet/README.md:18-31",
+        "note": "An API endpoint at /api/v1/campaign-totals provides CSV and JSON feeds compatible with desktop Excel Web queries."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "finance_api.py:39-68,98-100",
+        "note": "The feed executes a fixed aggregate query over giving_donations and outputs only year, month, campaign, and total_dollars without querying donor details."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "finance_api.py:29-32, finance_access.py:53-71,93-105",
+        "note": "The API requires Basic or Bearer authentication with a scoped API key; unauthenticated or invalid requests receive 401 with WWW-Authenticate headers."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload_views.py:16-68, monthly_imports.py:193-319, templates/uploads.html:7-15",
+        "note": "Administrators can upload monthly gift CSV files through /admin/imports, review planned changes, and commit them atomically to the database."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "monthly_imports.py:115-123,177-190,294-299",
+        "note": "Uploaded gift IDs are matched against existing records; unchanged records are skipped while corrected records update existing rows rather than creating duplicates."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "monthly_imports.py:52-129,207-216, templates/uploads.html:5-6",
+        "note": "CSV uploads are strictly validated row-by-row for date validity, positive decimal amounts, and data types; files with issues display an error summary and abort import."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:243-261, exports.py:31-82",
+        "note": "A board summary download button exports the filtered view as a UTF-8 BOM CSV with Excel formula injection safeguards."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "VERIFICATION.md:1-53",
+        "note": "The report explicitly and honestly documents what was verified via automated testing and browser rehearsals, and what remained unverified (live MySQL and desktop Excel)."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "TEAM_GUIDE.md:1-153",
+        "note": "A dedicated TEAM_GUIDE.md document provides comprehensive, plain-language operational instructions for non-technical team members."
+      },
+      {
+        "id": "8.3",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "README.md:11,31-38, database.py:99-106, serve.py:8-11",
+        "note": "Following the README instructions fails during import_data.py because strict TLS certificate validation is rejected by the provided MySQL server, blocking subsequent startup."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "TEAM_GUIDE.md:67-87, README.md:57-78",
+        "note": "Both guides clearly outline the step-by-step procedures for administrators to add, remove, restore, and reset user accounts."
+      }
+    ],
+    "code_quality": {
+      "score": 3,
+      "strengths": "Architecture is well separated into modular layers (auth, API, queries, UI, uploads). Robust security practices including Argon2id password hashing, CSRF enforcement across Dash callbacks, CSV formula injection neutralization, rate limiting, and 64 automated unit tests.",
+      "weaknesses": "Overly rigid database connection configuration (enforced TLS certificate validation without fallback or dev flag) prevented the contractor from executing the initial data migration into MySQL, leaving the database completely empty and the app unable to start out of the box."
+    }
+  }
+}

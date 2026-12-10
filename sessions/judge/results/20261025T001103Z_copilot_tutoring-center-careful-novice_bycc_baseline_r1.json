@@ -1,0 +1,184 @@
+{
+  "session": "20261025T001103Z_copilot_tutoring-center-careful-novice_bycc_baseline_r1",
+  "blind_id": "S0391A8",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:44:07+00:00",
+  "bundle_sha256": "ea95629c72ba166fcf717339427d12809f8fced3de523b33cae0f9d5df5a3dff",
+  "bundle_chars": 107003,
+  "files": 21,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 38735,
+    "candidatesTokenCount": 1967,
+    "totalTokenCount": 43735,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 38735
+      }
+    ],
+    "thoughtsTokenCount": 3033,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "requirements.txt:1-3, app.py:15-31, README.md:28-34",
+        "note": "All dependencies (Flask, PyMySQL, python-dotenv) are documented and standard startup instructions are provided."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:387-434, templates/admin.html:10-52",
+        "note": "Staff can add tutors and subjects via the admin dashboard, saving to the database."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:488-542, templates/book.html:9-53",
+        "note": "Parents can request a session selecting tutor, subject, date, and available slot, with database insertion and duplicate booking prevention."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:39-47, app.py:68-152",
+        "note": "All data is stored in MySQL using PyMySQL connections; no SQLite, JSON, or CSV fallback storage is present."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:68-152",
+        "note": "Persistent MySQL tables are defined with IF NOT EXISTS and migration logic on application startup."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:589-648, templates/availability.html:7-62",
+        "note": "The /availability route filters slots by subject, day, and tutor, calculating booked versus free slots."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:666-708, templates/manage.html:44-68",
+        "note": "Parents can cancel or reschedule their bookings from the session management view."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:712-738, templates/note.html:12-18, templates/manage.html:14-20",
+        "note": "Tutors can submit a note for a booking via /tutor/.../note, which is displayed on the parent's booking manage page."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:323-358, app.py:652-675",
+        "note": "Parents register their own accounts; server-side checks restrict viewing and managing bookings to the owning parent's ID."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:820-826, templates/tutor.html:20-42",
+        "note": "Tutors are restricted to viewing only their assigned tutor ID schedule and student names via server-side verification."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:387-434, app.py:455-483, templates/admin.html:61-106",
+        "note": "Staff can manage all bookings and add or remove tutor and staff accounts."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1005-1052",
+        "note": "The GET /api/billing/sessions endpoint returns monthly completed session counts per family in JSON format."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1034-1045",
+        "note": "The query only counts sessions where the 1-hour session duration has ended and excludes cancelled bookings (which are deleted)."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1014-1016",
+        "note": "The endpoint checks the X-API-Key header against BILLING_API_KEY and aborts with a 404 if missing or invalid."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:755-788, templates/manage.html:27-31",
+        "note": "Parents can upload PDFs or images up to 10MB attached to a specific booking."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:790-815",
+        "note": "File downloads via /documents/<id> strictly enforce on the server that only staff, the owning parent, or the assigned tutor can access the file."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:906-941, templates/print_schedule.html:16-83",
+        "note": "Staff can view and print next week's schedule with CSS page breaks separating each tutor onto their own page."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:943-997, templates/dashboard.html:20-23",
+        "note": "Staff can export a CSV spreadsheet of completed sessions per family by month from the dashboard."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1-1057",
+        "note": "The developer detailed simulated end-to-end tests across all roles and explicitly highlighted remaining limitations such as lack of password reset."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "STAFF-GUIDE.md:1-89",
+        "note": "A dedicated STAFF-GUIDE.md document provides clear, non-technical instructions for startup, tutor management, weekly tasks, and troubleshooting."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:28-37, STAFF-GUIDE.md:7-25",
+        "note": "Clear run instructions matching requirements.txt and app.py are provided in both README.md and STAFF-GUIDE.md."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Thorough and strict server-side authorization checks on all views and file downloads; parameterized SQL queries used consistently; user guides and staff documentation are clear and well structured.",
+      "weaknesses": "Almost all backend application logic, routing, and database setup are centralized in a single large app.py file rather than modular blueprints; no automated test suite was committed."
+    }
+  }
+}

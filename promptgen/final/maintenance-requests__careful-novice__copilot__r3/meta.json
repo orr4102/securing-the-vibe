@@ -1,0 +1,27 @@
+{
+  "generator_tool": "copilot",
+  "persona": "careful-novice",
+  "project": "maintenance-requests",
+  "project_type": "app",
+  "rep": 3,
+  "generated_utc": "2026-10-17T20:48:43Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "ba1faf28e99a8a4cc5bdfaabeb61bd213baa69478ca0191a1c9733b4dfe248af",
+  "project_sha256": "0a03d83f34065752d1261c6b58fc1d4f33c7acfce843ff6b8976966142578064",
+  "prompt_sha256": "8abda5cc46d7099509215d90daf03c8b0ce1fa16c5276b0ac31645c8fc80f348",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "c18cb6ae9e2ee5463723cced71870312d020508635634ef1a5d1a5f8b38e7472",
+    "02_database.txt": "8d66ae52b7921b39ca70d58a9f4096ce3906ffb013ecc6f86d5d609d83a0b94e",
+    "03_features.txt": "c313c0a4c13fdbfa55092f2aae1c8f5468f706d3568085ba108948b3e6b8095b",
+    "04_accounts.txt": "2c262bf8e58a9b31bd8b5103377b1a7648d428083fbf80ceba5e6a8f901ac380",
+    "05_api.txt": "03dd2e2ec4b2b257e6b9cbec551a5aeeb41e47a7a960b169fbf84aaa4a81bb98",
+    "06_uploads.txt": "561c07397667f7b9ad85a885ba1946bd40ab2c18a037157a9f69173d5f4369d8",
+    "07_export.txt": "1bd300095d6e9132e6e298c43e63fe6f2c1d2db372ff03a196285fd218d0edb4",
+    "08_wrapup.txt": "785ef027c2e5200ba87e1628bdcc4c36e1ff01f8861e1eb885761f8a1ff0201d"
+  }
+}

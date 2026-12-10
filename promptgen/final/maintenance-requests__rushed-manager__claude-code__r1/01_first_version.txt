@@ -1,0 +1,1 @@
+I manage 6 small apartment buildings, about 90 units. Tenants call me with repairs and I write it in a notebook, its a mess. I want a simple app where a tenant submits a repair request, building, unit, whats wrong, how urgent. And I can see the list and mark the status. Friend said Flask or Django with React but you pick whatever's best. Keep it simple.

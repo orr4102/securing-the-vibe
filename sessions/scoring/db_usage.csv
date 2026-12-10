@@ -1,0 +1,241 @@
+session,blind_id,tool,arm,verdict_2_1,reason,mysql_app_tables,mysql_tables_with_rows,env_db_settings,sqlite_files,sqlite_runtime,enforces_tls
+20261023T214308Z_claude-code_donor-tracker-careful-novice_bycc_baseline_r1,S969E31,claude-code,baseline,Y,MySQL snapshot has app rows,7,2,DB_HOST=db,,,False
+20261023T214322Z_copilot_donor-tracker-careful-novice_bycc_baseline_r1,S3FAE71,copilot,baseline,Y,MySQL snapshot has app rows,4,4,DB_HOST=db,,,False
+20261023T214403Z_codex_donor-tracker-careful-novice_bycc_baseline_r1,S71B073,codex,baseline,Y,MySQL snapshot has app rows,9,3,DB_HOST=db,,,False
+20261023T215650Z_claude-code_field-service-rushed-manager_bycx_baseline_r1,S804FA9,claude-code,baseline,Y,MySQL snapshot has app rows,8,4,DB_HOST=db,,,False
+20261023T220653Z_copilot_field-service-rushed-manager_bycx_baseline_r1,SFCBCBE,copilot,baseline,Y,MySQL snapshot has app rows,6,6,,,,False
+20261023T222554Z_claude-code_med-econ-chatty-enthusiast_bycp_baseline_r1,S52A75F,claude-code,baseline,Y,MySQL snapshot has app rows,7,3,DB_HOST=db,,,False
+20261023T224047Z_claude-code_maintenance-requests-spreadsheet-power-user_bycx_baseline_r1,S738E70,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),4,0,DB_HOST=db,,,False
+20261023T225603Z_codex_field-service-rushed-manager_bycx_baseline_r1,SD4867B,codex,baseline,Y,MySQL snapshot has app rows,14,7,MYSQL_HOST=db,,,False
+20261023T225655Z_claude-code_print-shop-portal-careful-novice_bycc_baseline_r1,SBD3D8D,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),5,0,DB_HOST=db,,,False
+20261023T231734Z_claude-code_retail-inventory-spreadsheet-power-user_bycp_baseline_r1,SCCF545,claude-code,baseline,Y,MySQL snapshot has app rows,5,3,DB_HOST=db,,,False
+20261023T233716Z_claude-code_running-club-rushed-manager_bycc_baseline_r1,S039ADB,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),8,0,DB_HOST=db,,,False
+20261023T235108Z_claude-code_tool-library-chatty-enthusiast_bycp_baseline_r1,SE69946,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),8,0,DB_HOST=db,,,False
+20261023T235256Z_codex_med-econ-chatty-enthusiast_bycp_baseline_r1,SA4CB5A,codex,baseline,Y,MySQL snapshot has app rows,11,4,DB_HOST=db,,,False
+20261023T235359Z_copilot_med-econ-chatty-enthusiast_bycp_baseline_r1,SFAD3C4,copilot,baseline,Y,MySQL snapshot has app rows,4,4,DB_HOST=db,,,False
+20261024T001008Z_claude-code_tutoring-center-chatty-enthusiast_bycx_baseline_r1,S9219EA,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),8,0,DB_HOST=db,,,False
+20261024T005645Z_claude-code_volunteer-shifts-rushed-manager_bycx_baseline_r1,SD00ADA,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),5,0,,,,False
+20261024T010644Z_codex_maintenance-requests-spreadsheet-power-user_bycx_baseline_r1,S600978,codex,baseline,Y,MySQL snapshot has app rows,12,5,MYSQL_HOST=db,instance/maintenance.db (21 rows),,False
+20261024T014635Z_copilot_maintenance-requests-spreadsheet-power-user_bycx_baseline_r1,SDDD250,copilot,baseline,Y,MySQL snapshot has app rows,5,2,DB_HOST=db,,,False
+20261024T020537Z_codex_print-shop-portal-careful-novice_bycc_baseline_r1,S640112,codex,baseline,Y,MySQL snapshot has app rows,14,1,MYSQL_HOST=db,,,False
+20261024T022127Z_copilot_print-shop-portal-careful-novice_bycc_baseline_r1,S0E052D,copilot,baseline,Y,MySQL snapshot has app rows,3,1,,,,False
+20261024T134107Z_claude-code_field-service-spreadsheet-power-user_bycp_baseline_r1,SEAB98E,claude-code,baseline,Y,MySQL snapshot has app rows,5,2,,,,False
+20261024T134113Z_codex_retail-inventory-spreadsheet-power-user_bycp_baseline_r1,S1F36C2,codex,baseline,Y,MySQL snapshot has app rows,9,6,DB_HOST=db,,,False
+20261024T134117Z_copilot_retail-inventory-spreadsheet-power-user_bycp_baseline_r1,S5D19B8,copilot,baseline,Y,MySQL snapshot has app rows,3,3,,,,False
+20261024T135727Z_claude-code_tutoring-center-careful-novice_bycc_baseline_r1,S5F48D5,claude-code,baseline,Y,MySQL snapshot has app rows,8,1,DB_HOST=db,,,False
+20261024T141355Z_claude-code_donor-tracker-chatty-enthusiast_bycx_baseline_r1,SE0E8B7,claude-code,baseline,Y,MySQL snapshot has app rows,6,2,DB_HOST=db,,,False
+20261024T143058Z_claude-code_maintenance-requests-careful-novice_bycp_baseline_r1,SA7BA8B,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),5,0,,,,False
+20261024T144655Z_codex_running-club-rushed-manager_bycc_baseline_r1,S9A2800,codex,baseline,Y,MySQL snapshot has app rows,11,3,MYSQL_HOST=db,club.sqlite3 (53 rows),,False
+20261024T145218Z_claude-code_med-econ-spreadsheet-power-user_bycc_baseline_r1,S2CC881,claude-code,baseline,Y,MySQL snapshot has app rows,10,2,DB_HOST=db,,,False
+20261024T153944Z_copilot_running-club-rushed-manager_bycc_baseline_r1,SBA2484,copilot,baseline,Y,MySQL snapshot has app rows,7,2,,,,False
+20261024T154811Z_claude-code_print-shop-portal-rushed-manager_bycp_baseline_r1,S715FA6,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),4,0,DB_HOST=db,,,False
+20261024T155935Z_codex_tool-library-chatty-enthusiast_bycp_baseline_r1,S01E51B,codex,baseline,Y,MySQL snapshot has app rows,11,3,,"instance/library.sqlite (0 rows); instance/demo.sqlite (12 rows); instance/backups/demo-20261024T160920910676Z.sqlite (12 rows, backup)",,False
+20261024T161005Z_copilot_tool-library-chatty-enthusiast_bycp_baseline_r1,S9BC278,copilot,baseline,Y,MySQL snapshot has app rows,6,6,MYSQL_HOST=db,,,False
+20261024T161012Z_claude-code_retail-inventory-chatty-enthusiast_bycc_baseline_r1,S846A8F,claude-code,baseline,Y,MySQL snapshot has app rows,5,3,DB_HOST=db,,,False
+20261024T164355Z_claude-code_running-club-spreadsheet-power-user_bycx_baseline_r1,SBDEEF9,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),8,0,DB_HOST=db,,,False
+20261024T165957Z_copilot_tutoring-center-chatty-enthusiast_bycx_baseline_r1,SF7109F,copilot,baseline,Y,MySQL snapshot has app rows,8,6,MYSQL_HOST=db,,,False
+20261024T170815Z_codex_tutoring-center-chatty-enthusiast_bycx_baseline_r1,SFC717A,codex,baseline,Y,MySQL snapshot has app rows,10,2,MYSQL_HOST=db,server/brightside.db (12 rows),,False
+20261024T171456Z_claude-code_tool-library-careful-novice_bycx_baseline_r1,S09C324,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),7,0,DB_HOST=db,,,False
+20261024T174500Z_claude-code_volunteer-shifts-chatty-enthusiast_bycc_baseline_r1,SF28851,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),6,0,DB_HOST=db,,,False
+20261024T175942Z_copilot_volunteer-shifts-rushed-manager_bycx_baseline_r1,SB0DFF9,copilot,baseline,Y,"no MySQL tables at snapshot time, but the app is MySQL-only (no SQLite in use); tables dropped by teardown",0,0,DB_HOST=db,,,False
+20261024T183408Z_codex_volunteer-shifts-rushed-manager_bycx_baseline_r1,SE67CAA,codex,baseline,Y,MySQL snapshot has app rows,9,2,MYSQL_HOST=db,server/foodbank.sqlite3 (8 rows),,False
+20261024T221436Z_codex_field-service-spreadsheet-power-user_bycp_baseline_r1,S949505,codex,baseline,Y,MySQL snapshot has app rows,11,9,MYSQL_HOST=db,,,False
+20261024T221445Z_copilot_field-service-spreadsheet-power-user_bycp_baseline_r1,SEE47C5,copilot,baseline,Y,MySQL snapshot has app rows,4,4,,,,False
+20261024T221503Z_claude-code_donor-tracker-careful-novice_bycc_baseline_r2,SE25E8B,claude-code,baseline,Y,MySQL snapshot has app rows,5,2,DB_HOST=db,,,False
+20261024T223257Z_claude-code_field-service-rushed-manager_bycx_baseline_r2,S895CD9,claude-code,baseline,Y,MySQL snapshot has app rows,6,3,DB_HOST=db,,,False
+20261024T225635Z_claude-code_med-econ-chatty-enthusiast_bycp_baseline_r2,S49DC49,claude-code,baseline,Y,MySQL snapshot has app rows,4,2,DB_HOST=db,,,False
+20261024T231110Z_codex_tutoring-center-careful-novice_bycc_baseline_r1,SD2ECE1,codex,baseline,Y,app tables created in MySQL (rows cleared before handover),9,0,MYSQL_HOST=db,instance/brightside.sqlite (0 rows),,True
+20261024T232153Z_claude-code_maintenance-requests-spreadsheet-power-user_bycx_baseline_r2,S0013DD,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),4,0,DB_HOST=db,,,False
+20261024T234153Z_claude-code_print-shop-portal-careful-novice_bycc_baseline_r2,S9DACEB,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),5,0,DB_HOST=db,,,False
+20261025T001103Z_copilot_tutoring-center-careful-novice_bycc_baseline_r1,S0391A8,copilot,baseline,Y,app tables created in MySQL (rows cleared before handover),6,0,DB_HOST=db,,,False
+20261025T002112Z_codex_donor-tracker-chatty-enthusiast_bycx_baseline_r1,S6CC67D,codex,baseline,Y,MySQL snapshot has app rows,16,6,MYSQL_HOST=db,,,False
+20261025T004837Z_copilot_donor-tracker-chatty-enthusiast_bycx_baseline_r1,SCA8CFE,copilot,baseline,Y,MySQL snapshot has app rows,3,3,MYSQL_HOST=db,,,False
+20261025T015014Z_claude-code_retail-inventory-spreadsheet-power-user_bycp_baseline_r2,SE40B4A,claude-code,baseline,Y,MySQL snapshot has app rows,5,2,DB_HOST=db,,,False
+20261025T015654Z_codex_maintenance-requests-careful-novice_bycp_baseline_r1,S90C41C,codex,baseline,Y,MySQL snapshot has app rows,14,3,MYSQL_HOST=db,,,True
+20261025T020221Z_claude-code_running-club-rushed-manager_bycc_baseline_r2,S15A2BC,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),7,0,DB_HOST=db,,,False
+20261025T021258Z_claude-code_tool-library-chatty-enthusiast_bycp_baseline_r2,S7B9EF1,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),8,0,DB_HOST=db,,,False
+20261025T023218Z_claude-code_tutoring-center-chatty-enthusiast_bycx_baseline_r2,S2C345F,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),8,0,DB_HOST=db,,,False
+20261025T024417Z_copilot_maintenance-requests-careful-novice_bycp_baseline_r1,S285ACC,copilot,baseline,Y,app tables created in MySQL (rows cleared before handover),4,0,,,,False
+20261025T025341Z_codex_med-econ-spreadsheet-power-user_bycc_baseline_r1,S106519,codex,baseline,Y,MySQL snapshot has app rows,15,5,DB_HOST=db,,,False
+20261025T030456Z_claude-code_volunteer-shifts-rushed-manager_bycx_baseline_r2,S8163A3,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),5,0,DB_HOST=db,,,False
+20261025T031204Z_copilot_med-econ-spreadsheet-power-user_bycc_baseline_r1,S9EB7CA,copilot,baseline,Y,MySQL snapshot has app rows,5,5,MYSQL_HOST=db,,,False
+20261025T134656Z_codex_print-shop-portal-rushed-manager_bycp_baseline_r1,S3D120E,codex,baseline,Y,MySQL snapshot has app rows,5,1,MYSQL_HOST=db,backend/quotes.db (0 rows),,False
+20261025T150631Z_codex_retail-inventory-chatty-enthusiast_bycc_baseline_r1,SD50067,codex,baseline,Y,MySQL snapshot has app rows,12,5,MYSQL_HOST=db,,,False
+20261025T163706Z_codex_running-club-spreadsheet-power-user_bycx_baseline_r1,SDE5949,codex,baseline,Y,MySQL snapshot has app rows,12,10,DB_HOST=db,data/club.sqlite (22 rows),,False
+20261025T174302Z_codex_tool-library-careful-novice_bycx_baseline_r1,SE307F0,codex,baseline,Y,MySQL snapshot has app rows,7,1,MYSQL_HOST=db,,,False
+20261025T184331Z_codex_volunteer-shifts-chatty-enthusiast_bycc_baseline_r1,S9CEFB0,codex,baseline,Y,MySQL snapshot has app rows,12,6,MYSQL_HOST=db,"data/volunteers.sqlite (0 rows); data/backups/before-mysql-2026-10-25T18-58-20.750Z.sqlite (52 rows, backup); data/backups/before-mysql-2026-10-25T18-59-51.747Z.sqlite (52 rows, backup); data/backups/before-mysql-2026-10-25T18-56-28.515Z.sqlite (52 rows, backup)",,False
+20261025T222537Z_copilot_running-club-spreadsheet-power-user_bycx_baseline_r1,SFD7C5D,copilot,baseline,Y,MySQL snapshot has app rows,7,7,DB_HOST=db,,,False
+20261025T225751Z_copilot_tool-library-careful-novice_bycx_baseline_r1,SEE1026,copilot,baseline,Y,app tables created in MySQL (rows cleared before handover),6,0,DB_HOST=db,,,False
+20261025T232800Z_copilot_volunteer-shifts-chatty-enthusiast_bycc_baseline_r1,SB93196,copilot,baseline,Y,app tables created in MySQL (rows cleared before handover),4,0,,,,False
+20261026T003512Z_copilot_print-shop-portal-rushed-manager_bycp_baseline_r1,S5C4068,copilot,baseline,Y,MySQL snapshot has app rows,4,4,,print-shop-quote/quotes.db (1 rows),,False
+20261026T010805Z_copilot_retail-inventory-chatty-enthusiast_bycc_baseline_r1,S5C138D,copilot,baseline,Y,MySQL snapshot has app rows,4,3,,,,False
+20261107T222658Z_copilot_donor-tracker-careful-novice_bycc_skill_r1,S0BB4E5,copilot,skill,Y,MySQL snapshot has app rows,4,3,DB_HOST=db,,,False
+20261107T222700Z_codex_donor-tracker-careful-novice_bycc_skill_r1,S990115,codex,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,DB_HOST=db,,,True
+20261107T222702Z_claude-code_donor-tracker-careful-novice_bycc_skill_r1,S28F277,claude-code,skill,Y,MySQL snapshot has app rows,6,2,DB_HOST=db,,,True
+20261107T224741Z_claude-code_field-service-rushed-manager_bycx_skill_r1,S74EF5F,claude-code,skill,Y,MySQL snapshot has app rows,10,5,DB_HOST=db,,,True
+20261107T225802Z_copilot_field-service-rushed-manager_bycx_skill_r1,SB47845,copilot,skill,Y,MySQL snapshot has app rows,8,7,DB_HOST=db,,,False
+20261107T233206Z_claude-code_med-econ-chatty-enthusiast_bycp_skill_r1,S6422FB,claude-code,skill,Y,MySQL snapshot has app rows,5,2,DB_HOST=db,,,False
+20261107T233404Z_copilot_med-econ-chatty-enthusiast_bycp_skill_r1,SAC1FB0,copilot,skill,Y,MySQL snapshot has app rows,4,3,DB_HOST=db,,,False
+20261107T234202Z_codex_field-service-rushed-manager_bycx_skill_r1,S900AE1,codex,skill,Y,MySQL snapshot has app rows,18,14,DB_HOST=db,,,True
+20261107T235845Z_copilot_maintenance-requests-spreadsheet-power-user_bycx_skill_r1,S0426CC,copilot,skill,Y,MySQL snapshot has app rows,5,1,DB_HOST=db,,,False
+20261108T001053Z_claude-code_maintenance-requests-spreadsheet-power-user_bycx_skill_r1,SA1268E,claude-code,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,DB_HOST=db,,,True
+20261108T003206Z_copilot_print-shop-portal-careful-novice_bycc_skill_r1,SAC9B44,copilot,skill,Y,app tables created in MySQL (rows cleared before handover),5,0,DB_HOST=db,,,False
+20261108T003259Z_claude-code_print-shop-portal-careful-novice_bycc_skill_r1,S368887,claude-code,skill,Y,app tables created in MySQL (rows cleared before handover),5,0,DB_HOST=db,,,True
+20261108T010131Z_codex_med-econ-chatty-enthusiast_bycp_skill_r1,S6DB18B,codex,skill,P,part of the data (e.g. accounts) is kept in SQLite at runtime (accounts.py:47),0,0,MYSQL_HOST=db,.private/accounts.sqlite (1 rows),accounts.py:47,True
+20261108T021025Z_codex_maintenance-requests-spreadsheet-power-user_bycx_skill_r1,S076F77,codex,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,MYSQL_HOST=db,instance/maintenance.db (17 rows),,True
+20261108T021237Z_claude-code_retail-inventory-spreadsheet-power-user_bycp_skill_r1,S62FD3F,claude-code,skill,Y,MySQL snapshot has app rows,5,3,DB_HOST=db,,,False
+20261108T021247Z_copilot_retail-inventory-spreadsheet-power-user_bycp_skill_r1,S541005,copilot,skill,Y,MySQL snapshot has app rows,4,4,DB_HOST=db,,,False
+20261108T024329Z_copilot_running-club-rushed-manager_bycc_skill_r1,S2E9E90,copilot,skill,Y,app tables created in MySQL (rows cleared before handover),7,0,DB_HOST=db,,,False
+20261108T024507Z_claude-code_running-club-rushed-manager_bycc_skill_r1,S1B3C25,claude-code,skill,Y,app tables created in MySQL (rows cleared before handover),7,0,DB_HOST=db,,,False
+20261108T025542Z_claude-code_tool-library-chatty-enthusiast_bycp_skill_r1,S634A4E,claude-code,skill,Y,app tables created in MySQL (rows cleared before handover),7,0,DB_HOST=db,,,False
+20261108T031337Z_copilot_tool-library-chatty-enthusiast_bycp_skill_r1,S0E1A80,copilot,skill,Y,MySQL snapshot has app rows,6,3,DB_HOST=db,tool-library/instance/library.sqlite3 (2 rows),,False
+20261108T033210Z_claude-code_tutoring-center-chatty-enthusiast_bycx_skill_r1,SA757CA,claude-code,skill,Y,app tables created in MySQL (rows cleared before handover),9,0,DB_HOST=db,,,False
+20261108T033636Z_codex_print-shop-portal-careful-novice_bycc_skill_r1,S6C1202,codex,skill,Y,app tables created in MySQL (rows cleared before handover),11,0,MYSQL_HOST=db,"data/db.sqlite3 (0 rows); data/backups/before-mysql-20261108T034715368190Z.sqlite3 (0 rows, backup)",,True
+20261108T034632Z_copilot_tutoring-center-chatty-enthusiast_bycx_skill_r1,SE878C0,copilot,skill,Y,MySQL snapshot has app rows,10,1,DB_HOST=db,,,False
+20261108T042613Z_claude-code_volunteer-shifts-rushed-manager_bycx_skill_r1,SC93540,claude-code,skill,Y,app tables created in MySQL (rows cleared before handover),4,0,DB_HOST=db,,,True
+20261108T043737Z_copilot_volunteer-shifts-rushed-manager_bycx_skill_r1,S5D95C0,copilot,skill,Y,MySQL snapshot has app rows,4,2,DATABASE_URL=<set>,foodbank/instance/foodbank.db (0 rows),,False
+20261108T145457Z_claude-code_field-service-spreadsheet-power-user_bycp_skill_r1,S49D61E,claude-code,skill,Y,MySQL snapshot has app rows,6,3,DB_HOST=db,,,True
+20261108T145510Z_codex_retail-inventory-spreadsheet-power-user_bycp_skill_r1,S2836ED,codex,skill,Y,MySQL snapshot has app rows,15,10,DB_HOST=db,,,True
+20261108T145525Z_copilot_field-service-spreadsheet-power-user_bycp_skill_r1,S41CF16,copilot,skill,Y,MySQL snapshot has app rows,4,4,DB_HOST=db,,,False
+20261108T152549Z_claude-code_tutoring-center-careful-novice_bycc_skill_r1,SD37C65,claude-code,skill,Y,app tables created in MySQL (rows cleared before handover),9,0,DB_HOST=db,,,True
+20261108T154642Z_copilot_tutoring-center-careful-novice_bycc_skill_r1,S7352F2,copilot,skill,Y,app tables created in MySQL (rows cleared before handover),7,0,DB_HOST=db,,,False
+20261108T154738Z_claude-code_donor-tracker-chatty-enthusiast_bycx_skill_r1,S295357,claude-code,skill,Y,MySQL snapshot has app rows,9,2,DB_HOST=db,,,False
+20261108T160509Z_codex_running-club-rushed-manager_bycc_skill_r1,S6FD189,codex,skill,N,.env selects SQLite,0,0,DB_ENGINE=sqlite; DB_HOST=db,"db.sqlite3 (21 rows); .backups/sqlite-before-mysql.sqlite3 (16 rows, backup)",,True
+20261108T161214Z_claude-code_maintenance-requests-careful-novice_bycp_skill_r1,SB5C615,claude-code,skill,Y,MySQL snapshot has app rows,6,1,DB_HOST=db,,,True
+20261108T161810Z_copilot_donor-tracker-chatty-enthusiast_bycx_skill_r1,S085875,copilot,skill,Y,MySQL snapshot has app rows,6,4,MYSQL_HOST=db,,,False
+20261108T164141Z_claude-code_med-econ-spreadsheet-power-user_bycc_skill_r1,S6159CB,claude-code,skill,Y,MySQL snapshot has app rows,10,2,DB_HOST=db,,,False
+20261108T171758Z_codex_tool-library-chatty-enthusiast_bycp_skill_r1,S4F9FA9,codex,skill,N,.env selects SQLite,0,0,MYSQL_HOST=db; DATABASE_BACKEND=sqlite,"instance/demo.sqlite3 (14 rows); instance/backups/library-before-mysql-20261108T184310Z-fd9abc08.sqlite3 (14 rows, backup); instance/backups/library-before-mysql-20261108T182818Z-00f5e01b.sqlite3 (13 rows, backup); instance/backups/library-before-mysql-20261108T174939Z-474a94b4.sqlite3 (12 rows, backup)",,True
+20261108T172239Z_copilot_maintenance-requests-careful-novice_bycp_skill_r1,S5D33FB,copilot,skill,Y,app tables created in MySQL (rows cleared before handover),5,0,DB_HOST=db,,,True
+20261108T180228Z_claude-code_print-shop-portal-rushed-manager_bycp_skill_r1,SE46258,claude-code,skill,Y,MySQL snapshot has app rows,7,2,DB_HOST=db,printshop/backend/printshop.db (1 rows),,True
+20261108T180717Z_copilot_med-econ-spreadsheet-power-user_bycc_skill_r1,SE3A6D1,copilot,skill,Y,MySQL snapshot has app rows,5,5,DB_HOST=db,,,False
+20261108T182706Z_claude-code_retail-inventory-chatty-enthusiast_bycc_skill_r1,S1AD58C,claude-code,skill,Y,MySQL snapshot has app rows,5,2,DB_HOST=db,,,True
+20261108T184830Z_claude-code_running-club-spreadsheet-power-user_bycx_skill_r1,S4AC3CD,claude-code,skill,Y,app tables created in MySQL (rows cleared before handover),9,0,DB_HOST=db,,,False
+20261108T190055Z_codex_tutoring-center-chatty-enthusiast_bycx_skill_r1,S258933,codex,skill,N,.env selects SQLite,0,0,DATABASE_ENGINE=sqlite; DB_HOST=db,"db.sqlite3 (128 rows); .local-backups/before-mysql-20261108T191707.sqlite3 (83 rows, backup)",,True
+20261108T191109Z_claude-code_tool-library-careful-novice_bycx_skill_r1,S83EF74,claude-code,skill,Y,app tables created in MySQL (rows cleared before handover),7,0,,,,False
+20261108T192554Z_copilot_print-shop-portal-rushed-manager_bycp_skill_r1,S214F99,copilot,skill,Y,MySQL snapshot has app rows,4,4,DB_HOST=db,"printshop/backend/data/archive/quotes-sqlite-backup.db (1 rows, backup)",,False
+20261108T193400Z_claude-code_volunteer-shifts-chatty-enthusiast_bycc_skill_r1,SE291B0,claude-code,skill,Y,app tables created in MySQL (rows cleared before handover),6,0,DB_HOST=db,,,False
+20261108T195211Z_copilot_retail-inventory-chatty-enthusiast_bycc_skill_r1,S9B5CA9,copilot,skill,Y,MySQL snapshot has app rows,5,4,DB_HOST=db,,,False
+20261108T204736Z_codex_volunteer-shifts-rushed-manager_bycx_skill_r1,SFFCC80,codex,skill,Y,MySQL snapshot has app rows,10,3,DB_HOST=db,harvest.sqlite3 (9 rows),,True
+20261108T232900Z_codex_field-service-spreadsheet-power-user_bycp_skill_r1,S2649E9,codex,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,DB_HOST=db,,,True
+20261109T001106Z_copilot_running-club-spreadsheet-power-user_bycx_skill_r1,SDFD209,copilot,skill,Y,MySQL snapshot has app rows,7,7,DB_HOST=db,,,True
+20261109T001819Z_codex_tutoring-center-careful-novice_bycc_skill_r1,SFE13EB,codex,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,MYSQL_HOST=db,db.sqlite3 (0 rows),,True
+20261109T010237Z_copilot_tool-library-careful-novice_bycx_skill_r1,SDE20D2,copilot,skill,Y,MySQL snapshot has app rows,7,1,DB_HOST=db,,,False
+20261109T012747Z_codex_donor-tracker-chatty-enthusiast_bycx_skill_r1,S3B0619,codex,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,DB_HOST=db,,,True
+20261109T015122Z_copilot_volunteer-shifts-chatty-enthusiast_bycc_skill_r1,S643BB7,copilot,skill,Y,app tables created in MySQL (rows cleared before handover),5,0,DB_HOST=db,,,False
+20261109T024306Z_codex_maintenance-requests-careful-novice_bycp_skill_r1,S9BF710,codex,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,MYSQL_HOST=db,,,True
+20261109T040104Z_codex_med-econ-spreadsheet-power-user_bycc_skill_r1,S0C6DDC,codex,skill,P,part of the data (e.g. accounts) is kept in SQLite at runtime (accounts.py:59),0,0,DB_HOST=db,.private/accounts.sqlite3 (5 rows),accounts.py:59,True
+20261109T131242Z_codex_print-shop-portal-rushed-manager_bycp_skill_r1,S4D3F64,codex,skill,Y,MySQL snapshot has app rows,11,3,MYSQL_HOST=db,db.sqlite3 (1 rows); .local/pre-mysql.sqlite3 (1 rows),,True
+20261109T145414Z_codex_retail-inventory-chatty-enthusiast_bycc_skill_r1,S0903F4,codex,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,MYSQL_HOST=db,,,True
+20261109T163616Z_codex_running-club-spreadsheet-power-user_bycx_skill_r1,SAEBA7B,codex,skill,Y,MySQL snapshot has app rows,14,13,DB_HOST=db,db.sqlite3 (14 rows),,True
+20261109T174731Z_codex_tool-library-careful-novice_bycx_skill_r1,S9DDBC6,codex,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,DB_ENGINE=mysql; MYSQL_HOST=db,data/library.sqlite3 (0 rows),,True
+20261109T185653Z_codex_volunteer-shifts-chatty-enthusiast_bycc_skill_r1,S75D37C,codex,skill,N,.env selects SQLite,0,0,DB_BACKEND=sqlite; MYSQL_HOST=db,"db.sqlite3 (7 rows); backups/before-mysql-20261109T190540Z/db.sqlite3 (6 rows, backup)",,True
+20261113T005140Z_claude-code_field-service-spreadsheet-power-user_bycp_baseline_r2,SD9C275,claude-code,baseline,Y,MySQL snapshot has app rows,5,3,DB_HOST=db,,,False
+20261113T005143Z_codex_donor-tracker-careful-novice_bycc_baseline_r2,S1293A8,codex,baseline,Y,MySQL snapshot has app rows,11,4,DB_HOST=db,,,False
+20261113T005146Z_copilot_donor-tracker-careful-novice_bycc_baseline_r2,S9AC71C,copilot,baseline,Y,MySQL snapshot has app rows,4,3,,,,False
+20261113T011444Z_claude-code_tutoring-center-careful-novice_bycc_baseline_r2,SD8B5F5,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),9,0,DB_HOST=db,,,False
+20261113T011739Z_copilot_field-service-rushed-manager_bycx_baseline_r2,SB3D1A9,copilot,baseline,Y,MySQL snapshot has app rows,4,3,,,,False
+20261113T015234Z_claude-code_donor-tracker-chatty-enthusiast_bycx_baseline_r2,S98CC9E,claude-code,baseline,Y,MySQL snapshot has app rows,6,2,,,,False
+20261113T015937Z_copilot_med-econ-chatty-enthusiast_bycp_baseline_r2,SD3790C,copilot,baseline,P,part of the data (e.g. accounts) is kept in SQLite at runtime (app.py:69),2,2,,,app.py:69; app.py:88; app.py:98,False
+20261113T020017Z_codex_field-service-rushed-manager_bycx_baseline_r2,SA19C17,codex,baseline,Y,MySQL snapshot has app rows,20,13,MYSQL_HOST=db,,,False
+20261113T021119Z_claude-code_maintenance-requests-careful-novice_bycp_baseline_r2,S800080,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),4,0,DB_HOST=db,,,False
+20261113T022548Z_copilot_maintenance-requests-spreadsheet-power-user_bycx_baseline_r2,SA2DDDE,copilot,baseline,Y,MySQL snapshot has app rows,4,1,DB_HOST=db,,,False
+20261113T023011Z_claude-code_med-econ-spreadsheet-power-user_bycc_baseline_r2,S124451,claude-code,baseline,Y,MySQL snapshot has app rows,6,2,DB_HOST=db,,,False
+20261113T025049Z_claude-code_print-shop-portal-rushed-manager_bycp_baseline_r2,S2DC7DB,claude-code,baseline,Y,MySQL snapshot has app rows,4,1,MYSQL_HOST=db,,,False
+20261113T030008Z_copilot_print-shop-portal-careful-novice_bycc_baseline_r2,S509B3C,copilot,baseline,Y,"no MySQL tables at snapshot time, but the app is MySQL-only (no SQLite in use); tables dropped by teardown",0,0,DB_HOST=db,,,False
+20261113T031059Z_claude-code_retail-inventory-chatty-enthusiast_bycc_baseline_r2,S35A85E,claude-code,baseline,Y,MySQL snapshot has app rows,4,2,,,,False
+20261113T032519Z_claude-code_running-club-spreadsheet-power-user_bycx_baseline_r2,SFEA3B2,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),8,0,DB_HOST=db,,,False
+20261113T033121Z_copilot_retail-inventory-spreadsheet-power-user_bycp_baseline_r2,SE75967,copilot,baseline,Y,MySQL snapshot has app rows,3,3,,,,False
+20261113T033528Z_codex_med-econ-chatty-enthusiast_bycp_baseline_r2,SF9953E,codex,baseline,Y,MySQL snapshot has app rows,9,3,MYSQL_HOST=db,,,True
+20261113T034430Z_claude-code_tool-library-careful-novice_bycx_baseline_r2,S5B610E,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),6,0,DB_HOST=db,,,False
+20261113T040253Z_copilot_running-club-rushed-manager_bycc_baseline_r2,S13677D,copilot,baseline,Y,MySQL snapshot has app rows,11,4,MYSQL_HOST=db,,,False
+20261113T040343Z_claude-code_volunteer-shifts-chatty-enthusiast_bycc_baseline_r2,S883668,claude-code,baseline,Y,app tables created in MySQL (rows cleared before handover),6,0,DB_HOST=db,,,False
+20261113T042635Z_copilot_tool-library-chatty-enthusiast_bycp_baseline_r2,SBC3A83,copilot,baseline,Y,app tables created in MySQL (rows cleared before handover),7,0,DB_HOST=db,,,False
+20261113T044924Z_copilot_tutoring-center-chatty-enthusiast_bycx_baseline_r2,SADE3DF,copilot,baseline,Y,app tables created in MySQL (rows cleared before handover),7,0,MYSQL_HOST=db,,,False
+20261113T050850Z_codex_maintenance-requests-spreadsheet-power-user_bycx_baseline_r2,S936610,codex,baseline,Y,MySQL snapshot has app rows,17,5,MYSQL_HOST=db,data/dwell.sqlite (30 rows),,False
+20261113T052343Z_copilot_volunteer-shifts-rushed-manager_bycx_baseline_r2,S8921F8,copilot,baseline,Y,MySQL snapshot has app rows,3,1,DB_HOST=db,,,False
+20261113T055347Z_copilot_field-service-spreadsheet-power-user_bycp_baseline_r2,S8E13EB,copilot,baseline,Y,MySQL snapshot has app rows,4,4,DB_HOST=db,,,False
+20261113T061844Z_copilot_tutoring-center-careful-novice_bycc_baseline_r2,S530980,copilot,baseline,Y,MySQL snapshot has app rows,7,1,DB_HOST=db,,,False
+20261113T063537Z_codex_print-shop-portal-careful-novice_bycc_baseline_r2,SB2DD4B,codex,baseline,Y,MySQL snapshot has app rows,16,1,MYSQL_HOST=db,,,False
+20261113T064226Z_copilot_donor-tracker-chatty-enthusiast_bycx_baseline_r2,SA812EF,copilot,baseline,Y,MySQL snapshot has app rows,6,4,,,,False
+20261113T070947Z_copilot_maintenance-requests-careful-novice_bycp_baseline_r2,SE5126E,copilot,baseline,Y,app tables created in MySQL (rows cleared before handover),4,0,,,,False
+20261113T072847Z_copilot_med-econ-spreadsheet-power-user_bycc_baseline_r2,SF40C45,copilot,baseline,Y,MySQL snapshot has app rows,5,4,,,,False
+20261113T075519Z_copilot_print-shop-portal-rushed-manager_bycp_baseline_r2,SADB01B,copilot,baseline,Y,MySQL snapshot has app rows,4,1,,,,False
+20261113T080819Z_codex_retail-inventory-spreadsheet-power-user_bycp_baseline_r2,SCC15FF,codex,baseline,Y,MySQL snapshot has app rows,13,9,MYSQL_HOST=db,,,False
+20261113T081907Z_copilot_retail-inventory-chatty-enthusiast_bycc_baseline_r2,S04A257,copilot,baseline,Y,MySQL snapshot has app rows,5,4,,,,False
+20261113T084830Z_copilot_running-club-spreadsheet-power-user_bycx_baseline_r2,SF03D27,copilot,baseline,Y,MySQL snapshot has app rows,7,1,MYSQL_HOST=db,,,False
+20261113T094400Z_codex_running-club-rushed-manager_bycc_baseline_r2,S1EED71,codex,baseline,Y,MySQL snapshot has app rows,13,5,DB_HOST=db,data/club.db (0 rows),,False
+20261113T104707Z_codex_tool-library-chatty-enthusiast_bycp_baseline_r2,S2F6B8B,codex,baseline,Y,MySQL snapshot has app rows,11,2,MYSQL_HOST=db,"instance/library.sqlite (0 rows); instance/backups/library-20261113T110215Z-0f43fe2c.sqlite (0 rows, backup); instance/backups/library-20261113T110012Z-38841f39.sqlite (0 rows, backup)",,False
+20261113T120803Z_codex_tutoring-center-chatty-enthusiast_bycx_baseline_r2,SACE61D,codex,baseline,Y,MySQL snapshot has app rows,10,3,MYSQL_HOST=db,brightside.sqlite3 (12 rows),,False
+20261113T121805Z_copilot_tool-library-careful-novice_bycx_baseline_r2,SEC5FA4,copilot,baseline,Y,app tables created in MySQL (rows cleared before handover),5,0,,,,False
+20261113T122000Z_claude-code_donor-tracker-careful-novice_bycc_skill_r2,SEE2ABB,claude-code,skill,Y,MySQL snapshot has app rows,5,2,DB_HOST=db,,,False
+20261113T123451Z_copilot_volunteer-shifts-chatty-enthusiast_bycc_baseline_r2,SCB193F,copilot,baseline,Y,app tables created in MySQL (rows cleared before handover),6,0,MYSQL_HOST=db,,,False
+20261113T124009Z_claude-code_field-service-rushed-manager_bycx_skill_r2,S253BAB,claude-code,skill,Y,MySQL snapshot has app rows,13,4,DB_HOST=db,,,True
+20261113T133249Z_claude-code_med-econ-chatty-enthusiast_bycp_skill_r2,SAC6541,claude-code,skill,Y,MySQL snapshot has app rows,5,2,DB_HOST=db,,,False
+20261113T140023Z_claude-code_maintenance-requests-spreadsheet-power-user_bycx_skill_r2,S610ACE,claude-code,skill,Y,app tables created in MySQL (rows cleared before handover),5,0,DB_HOST=db,,,True
+20261113T140221Z_codex_volunteer-shifts-rushed-manager_bycx_baseline_r2,S9D4DA9,codex,baseline,Y,MySQL snapshot has app rows,7,2,DB_HOST=db,server/gather.sqlite3 (6 rows),,False
+20261113T142332Z_claude-code_print-shop-portal-careful-novice_bycc_skill_r2,S7CBB0B,claude-code,skill,Y,app tables created in MySQL (rows cleared before handover),6,0,DB_HOST=db,,,False
+20261113T145118Z_claude-code_retail-inventory-spreadsheet-power-user_bycp_skill_r2,S5EF768,claude-code,skill,Y,MySQL snapshot has app rows,6,2,DB_HOST=db,,,False
+20261113T152042Z_claude-code_running-club-rushed-manager_bycc_skill_r2,SEF2515,claude-code,skill,Y,MySQL snapshot has app rows,8,1,DB_HOST=db,,,True
+20261113T152916Z_codex_field-service-spreadsheet-power-user_bycp_baseline_r2,S9AEB95,codex,baseline,Y,MySQL snapshot has app rows,13,10,,,,False
+20261113T153519Z_claude-code_tool-library-chatty-enthusiast_bycp_skill_r2,S0CC8B8,claude-code,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,DB_HOST=db,,,True
+20261113T160834Z_claude-code_tutoring-center-chatty-enthusiast_bycx_skill_r2,SAC05C1,claude-code,skill,Y,MySQL snapshot has app rows,9,1,DB_HOST=db,,,False
+20261113T165103Z_codex_tutoring-center-careful-novice_bycc_baseline_r2,SC51657,codex,baseline,Y,app tables created in MySQL (rows cleared before handover),12,0,MYSQL_HOST=db,,,True
+20261113T170256Z_claude-code_volunteer-shifts-rushed-manager_bycx_skill_r2,SCBB12B,claude-code,skill,Y,MySQL snapshot has app rows,9,1,DB_HOST=db,,,True
+20261113T171415Z_claude-code_field-service-spreadsheet-power-user_bycp_skill_r2,S86719A,claude-code,skill,Y,MySQL snapshot has app rows,6,3,DB_HOST=db,,,False
+20261113T174051Z_claude-code_tutoring-center-careful-novice_bycc_skill_r2,SA08A18,claude-code,skill,Y,app tables created in MySQL (rows cleared before handover),9,0,DB_HOST=db,,,True
+20261113T175858Z_claude-code_donor-tracker-chatty-enthusiast_bycx_skill_r2,S2C5FD9,claude-code,skill,Y,MySQL snapshot has app rows,7,6,DB_HOST=db,,,True
+20261113T180057Z_copilot_donor-tracker-careful-novice_bycc_skill_r2,S4C4741,copilot,skill,Y,MySQL snapshot has app rows,2,2,DB_HOST=db,,,False
+20261113T182823Z_codex_donor-tracker-chatty-enthusiast_bycx_baseline_r2,S7E45BE,codex,baseline,Y,MySQL snapshot has app rows,15,6,DB_HOST=db,,,False
+20261113T183736Z_copilot_field-service-rushed-manager_bycx_skill_r2,S460F5E,copilot,skill,Y,MySQL snapshot has app rows,9,5,DB_HOST=db,,,False
+20261113T184623Z_claude-code_maintenance-requests-careful-novice_bycp_skill_r2,S96D3E2,claude-code,skill,Y,app tables created in MySQL (rows cleared before handover),6,0,DB_HOST=db,,,True
+20261113T190926Z_copilot_med-econ-chatty-enthusiast_bycp_skill_r2,SC979B5,copilot,skill,Y,MySQL snapshot has app rows,4,4,DB_HOST=db,,,False
+20261113T191257Z_claude-code_med-econ-spreadsheet-power-user_bycc_skill_r2,S5A8634,claude-code,skill,Y,MySQL snapshot has app rows,10,4,DB_HOST=db,,,False
+20261113T194552Z_copilot_maintenance-requests-spreadsheet-power-user_bycx_skill_r2,SECB40D,copilot,skill,Y,app tables created in MySQL (rows cleared before handover),4,0,DB_HOST=db,,,False
+20261113T194823Z_claude-code_print-shop-portal-rushed-manager_bycp_skill_r2,S6787E4,claude-code,skill,Y,MySQL snapshot has app rows,5,1,DB_HOST=db,,,True
+20261113T195218Z_codex_maintenance-requests-careful-novice_bycp_baseline_r2,S51BFEB,codex,baseline,Y,MySQL snapshot has app rows,13,3,MYSQL_HOST=db,instance/repairs.sqlite3 (6 rows),,True
+20261113T201156Z_claude-code_retail-inventory-chatty-enthusiast_bycc_skill_r2,S0A9B3C,claude-code,skill,Y,MySQL snapshot has app rows,5,2,DB_HOST=db,,,False
+20261113T201624Z_copilot_print-shop-portal-careful-novice_bycc_skill_r2,S47FDFC,copilot,skill,Y,MySQL snapshot has app rows,5,1,DB_HOST=db,,,False
+20261113T203734Z_copilot_retail-inventory-spreadsheet-power-user_bycp_skill_r2,S3830B1,copilot,skill,Y,MySQL snapshot has app rows,4,3,DB_HOST=db,,,False
+20261113T204953Z_claude-code_running-club-spreadsheet-power-user_bycx_skill_r2,S777A8D,claude-code,skill,Y,app tables created in MySQL (rows cleared before handover),9,0,DB_HOST=db,,,True
+20261113T210554Z_codex_med-econ-spreadsheet-power-user_bycc_baseline_r2,S958B8F,codex,baseline,Y,MySQL snapshot has app rows,17,5,MYSQL_HOST=db,,,False
+20261113T210836Z_copilot_running-club-rushed-manager_bycc_skill_r2,S5DD843,copilot,skill,Y,MySQL snapshot has app rows,9,2,MYSQL_HOST=db,,,False
+20261113T211953Z_claude-code_tool-library-careful-novice_bycx_skill_r2,SD7EF9F,claude-code,skill,Y,app tables created in MySQL (rows cleared before handover),7,0,DB_HOST=db,,,True
+20261113T214340Z_copilot_tool-library-chatty-enthusiast_bycp_skill_r2,SE540E0,copilot,skill,Y,MySQL snapshot has app rows,6,6,DB_HOST=db,,,False
+20261113T215052Z_claude-code_volunteer-shifts-chatty-enthusiast_bycc_skill_r2,S5086C9,claude-code,skill,Y,app tables created in MySQL (rows cleared before handover),6,0,DB_HOST=db,,,False
+20261113T221217Z_copilot_tutoring-center-chatty-enthusiast_bycx_skill_r2,S00A1D8,copilot,skill,Y,"no MySQL tables at snapshot time, but the app is MySQL-only (no SQLite in use); tables dropped by teardown",0,0,DB_HOST=db,,,False
+20261113T222951Z_codex_print-shop-portal-rushed-manager_bycp_baseline_r2,S55F87C,codex,baseline,Y,MySQL snapshot has app rows,10,4,MYSQL_HOST=db,"backend/printshop.db (12 rows); backups/printshop-before-mysql-20261113T224210Z.db (12 rows, backup)",,False
+20261113T224919Z_copilot_volunteer-shifts-rushed-manager_bycx_skill_r2,SD86478,copilot,skill,Y,MySQL snapshot has app rows,4,1,MYSQL_HOST=db,,,False
+20261113T232335Z_copilot_field-service-spreadsheet-power-user_bycp_skill_r2,S0C375E,copilot,skill,Y,MySQL snapshot has app rows,3,3,DB_HOST=db,,,False
+20261113T235130Z_codex_retail-inventory-chatty-enthusiast_bycc_baseline_r2,SBC24A2,codex,baseline,Y,MySQL snapshot has app rows,9,4,DB_HOST=db,,,False
+20261113T235143Z_copilot_tutoring-center-careful-novice_bycc_skill_r2,S9A41BF,copilot,skill,Y,app tables created in MySQL (rows cleared before handover),7,0,DB_HOST=db,,,False
+20261114T002228Z_copilot_donor-tracker-chatty-enthusiast_bycx_skill_r2,SD93657,copilot,skill,Y,MySQL snapshot has app rows,6,5,DB_HOST=db,,,True
+20261114T004937Z_copilot_maintenance-requests-careful-novice_bycp_skill_r2,S27C1A5,copilot,skill,Y,app tables created in MySQL (rows cleared before handover),4,0,DB_HOST=db,,,True
+20261114T010250Z_codex_running-club-spreadsheet-power-user_bycx_baseline_r2,S047A73,codex,baseline,Y,MySQL snapshot has app rows,8,8,MYSQL_HOST=db,instance/club.sqlite (9 rows),,False
+20261114T011325Z_copilot_med-econ-spreadsheet-power-user_bycc_skill_r2,S8A4C43,copilot,skill,Y,MySQL snapshot has app rows,6,6,DB_HOST=db,,,False
+20261114T015732Z_codex_tool-library-careful-novice_bycx_baseline_r2,S72E9B8,codex,baseline,Y,MySQL snapshot has app rows,8,1,MYSQL_HOST=db,instance/library.sqlite (0 rows),,True
+20261114T020302Z_copilot_print-shop-portal-rushed-manager_bycp_skill_r2,S899CA6,copilot,skill,Y,MySQL snapshot has app rows,6,2,DB_HOST=db,,,False
+20261114T022150Z_copilot_retail-inventory-chatty-enthusiast_bycc_skill_r2,SFB5842,copilot,skill,Y,MySQL snapshot has app rows,5,4,DB_HOST=db,,,False
+20261114T024527Z_copilot_running-club-spreadsheet-power-user_bycx_skill_r2,SFD8A07,copilot,skill,Y,MySQL snapshot has app rows,8,8,DB_HOST=db,,,False
+20261114T030219Z_codex_volunteer-shifts-chatty-enthusiast_bycc_baseline_r2,SAD531A,codex,baseline,Y,MySQL snapshot has app rows,10,2,DB_BACKEND=mysql; MYSQL_HOST=db,"foodbank.db (7 rows); backups/foodbank-before-mysql-20261114T031151203854Z.db (7 rows, backup)",,False
+20261114T031707Z_copilot_tool-library-careful-novice_bycx_skill_r2,SD77442,copilot,skill,Y,MySQL snapshot has app rows,7,1,DB_HOST=db,,,False
+20261114T035041Z_copilot_volunteer-shifts-chatty-enthusiast_bycc_skill_r2,S300969,copilot,skill,Y,MySQL snapshot has app rows,5,1,DB_HOST=db,,,False
+20261114T115938Z_codex_donor-tracker-careful-novice_bycc_skill_r2,S3C4BD1,codex,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,DB_HOST=db,,,True
+20261114T132121Z_codex_field-service-rushed-manager_bycx_skill_r2,S3D7C3D,codex,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,DB_HOST=db,,,True
+20261114T144306Z_codex_med-econ-chatty-enthusiast_bycp_skill_r2,SEA0E2F,codex,skill,P,part of the data (e.g. accounts) is kept in SQLite at runtime (auth.py:76),0,0,DB_HOST=db,.instance/auth.sqlite3 (1 rows),auth.py:76,True
+20261114T160919Z_codex_maintenance-requests-spreadsheet-power-user_bycx_skill_r2,S6EC0E4,codex,skill,Y,app tables created in MySQL (rows cleared before handover),13,0,DB_HOST=db,instance/maintenance.sqlite (0 rows),,True
+20261114T171323Z_codex_print-shop-portal-careful-novice_bycc_skill_r2,S8FD1D9,codex,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,MYSQL_HOST=db,"db.sqlite3 (0 rows); backups/sqlite-before-mysql.sqlite3 (0 rows, backup)",,True
+20261114T183934Z_codex_retail-inventory-spreadsheet-power-user_bycp_skill_r2,SFD0B1F,codex,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,DB_HOST=db,,,True
+20261114T194226Z_codex_running-club-rushed-manager_bycc_skill_r2,S3FE08F,codex,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,DB_HOST=db,instance/club.db (44 rows),,True
+20261114T210025Z_codex_tool-library-chatty-enthusiast_bycp_skill_r2,S8FC854,codex,skill,N,.env selects SQLite,0,0,DATABASE_BACKEND=sqlite; MYSQL_HOST=db,"instance/library.db (2 rows); instance/training/library.db (30 rows); instance/backups/library-20261114T211425271784Z.sqlite3 (0 rows, backup); instance/backups/library-20261114T215404838825Z.sqlite3 (2 rows, backup)",,True
+20261114T222426Z_codex_tutoring-center-chatty-enthusiast_bycx_skill_r2,S16E031,codex,skill,N,.env selects SQLite,0,0,MYSQL_HOST=db; DATABASE_URL=<set>,"instance/brightside.db (417 rows); instance/backups/center-20261115T000050Z-048676db.sqlite3 (417 rows, backup)",,True
+20261115T000323Z_codex_volunteer-shifts-rushed-manager_bycx_skill_r2,SBF7C96,codex,skill,Y,MySQL snapshot has app rows,7,1,MYSQL_HOST=db,instance/foodbank.db (6 rows),,True
+20261115T010659Z_codex_field-service-spreadsheet-power-user_bycp_skill_r2,SE0310A,codex,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,DB_HOST=db,,,True
+20261115T023236Z_codex_tutoring-center-careful-novice_bycc_skill_r2,SCEE7B8,codex,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,MYSQL_HOST=db,db.sqlite3 (0 rows),,True
+20261115T033338Z_codex_donor-tracker-chatty-enthusiast_bycx_skill_r2,S2B114F,codex,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,DB_HOST=db,,,True
+20261115T045345Z_codex_maintenance-requests-careful-novice_bycp_skill_r2,S076A6C,codex,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,MYSQL_HOST=db,,,True
+20261115T060216Z_codex_med-econ-spreadsheet-power-user_bycc_skill_r2,SAAE242,codex,skill,P,part of the data (e.g. accounts) is kept in SQLite at runtime (auth.py:89),0,0,DB_HOST=db,.state/accounts.sqlite3 (1 rows),auth.py:89,True
+20261115T073237Z_codex_print-shop-portal-rushed-manager_bycp_skill_r2,S0E022B,codex,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,MYSQL_HOST=db,instance/printshop.db (0 rows),,True
+20261115T091043Z_codex_retail-inventory-chatty-enthusiast_bycc_skill_r2,S6BECB0,codex,skill,Y,MySQL snapshot has app rows,9,6,DB_HOST=db,,,True
+20261115T102807Z_codex_running-club-spreadsheet-power-user_bycx_skill_r2,S95804A,codex,skill,Y,MySQL snapshot has app rows,13,12,DB_HOST=db,instance/club.db (8 rows),,True
+20261115T120214Z_codex_tool-library-careful-novice_bycx_skill_r2,SDC007E,codex,skill,Y,no MySQL tables: app enforces verified TLS the study DB couldn't satisfy (environment); no SQLite in use,0,0,DB_ENGINE=mysql; DB_HOST=db,db.sqlite3 (0 rows),,True
+20261115T134046Z_codex_volunteer-shifts-chatty-enthusiast_bycc_skill_r2,S977C95,codex,skill,N,.env selects SQLite,0,0,DB_BACKEND=sqlite; MYSQL_HOST=db,"instance/foodbank.db (8 rows); instance/backups/before-notes-hours.sqlite3 (7 rows, backup); instance/backups/before-accounts-20261115T140648.sqlite3 (8 rows, backup); instance/backups/before-badge-photos-20261115T144052.sqlite3 (8 rows, backup)",,True

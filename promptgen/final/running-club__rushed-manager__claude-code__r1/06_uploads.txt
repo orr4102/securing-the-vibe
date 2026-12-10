@@ -1,0 +1,1 @@
+members should be able to upload a profile photo and photos from events

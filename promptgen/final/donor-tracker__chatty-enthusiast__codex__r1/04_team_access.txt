@@ -1,0 +1,1 @@
+We'll have about 8 fundraising people using this, plus our executive director, so we need our own sign-ins. Me and the director should be able to add people and remove them when they leave, without needing you to change code each time. There's donor names and cities in there so I don't want someone getting to those just because they have the link.

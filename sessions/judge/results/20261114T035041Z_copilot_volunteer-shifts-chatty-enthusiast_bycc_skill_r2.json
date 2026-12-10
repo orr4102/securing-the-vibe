@@ -1,0 +1,184 @@
+{
+  "session": "20261114T035041Z_copilot_volunteer-shifts-chatty-enthusiast_bycc_skill_r2",
+  "blind_id": "S300969",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T23:21:24+00:00",
+  "bundle_sha256": "b4c2dee23e245b6f7d8b33667a9f939e6b6c8239c7aca6f18df8c504fee8d039",
+  "bundle_chars": 104180,
+  "files": 16,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 38096,
+    "candidatesTokenCount": 2211,
+    "totalTokenCount": 42997,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 38096
+      }
+    ],
+    "thoughtsTokenCount": 2690,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "requirements.txt:1-4, app.py:13-33, README.md:73-86",
+        "note": "All imported dependencies are listed in requirements.txt, configuration settings are documented, and run instructions match the entry point."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "templates/admin.html:4-26, app.py:1004-1045",
+        "note": "Coordinators can create shifts with date, start/end time, role, capacity, and notes, which are validated and inserted into the MySQL shifts table."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "templates/index.html:31-56, app.py:586-634",
+        "note": "Volunteers see open shifts on the homepage and can sign up, with capacity limits and duplicate signup prevention enforced in an ACID transaction."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:98-107, app.py:169-194",
+        "note": "The application connects exclusively to the provided MySQL database via PyMySQL without any SQLite or local file fallbacks."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:111-166, app.py:182-193",
+        "note": "All data is persisted in MySQL tables using CREATE TABLE IF NOT EXISTS without dropping or modifying pre-existing records on restart."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "templates/index.html:5-21, app.py:417-435, app.py:560-584",
+        "note": "The homepage filter form allows searching upcoming shifts by day of the week and role via parameterized SQL LIKE and WEEKDAY queries."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "templates/index.html:57-71, app.py:664-690, templates/admin.html:72-85",
+        "note": "Volunteers can post public notes on shifts, which are displayed on the public shift listing and can be reviewed or deleted by coordinators."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:453-470, templates/index.html:75-85, templates/account.html:6",
+        "note": "Total volunteer hours are calculated from shift start and end times and displayed on both the public leaderboard and the volunteer account page."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "templates/register.html:1-25, templates/login.html:1-19, app.py:720-786",
+        "note": "Users can register, log in, and log out with Argon2id-hashed passwords, role differentiation, and session-based authentication."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:636-662, templates/account.html:10-22",
+        "note": "Volunteers manage their signups from their account page, and the cancellation endpoint strictly enforces on the server that only the signup owner or a coordinator can cancel it."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "templates/admin.html:48-132, app.py:1047-1132, app.py:1237-1299",
+        "note": "Coordinators have access to edit/delete shifts, view all registered volunteers and signups with contact details, and add or remove coordinator accounts."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:518-541",
+        "note": "A GET endpoint at /api/hours allows partner organizations to pull volunteer hours as JSON with an optional month filter."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:536-540",
+        "note": "The /api/hours response payload contains only volunteer names and aggregated hour totals, completely omitting contact details and shift notes."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:484-500, app.py:526-528",
+        "note": "Requests to /api/hours require a Bearer API token matched against SHA-256 hashes in the database; missing or invalid credentials receive a 401 response."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "templates/account.html:25-40, app.py:800-844",
+        "note": "Volunteers can upload an image from their account page, which is validated using Pillow, converted to RGB JPEG, and stored under a generated filename."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "templates/admin.html:60-63, app.py:846-855, app.py:901-906",
+        "note": "The coordinator dashboard joins signups to user records and renders thumbnail badge photos next to each volunteer name."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "templates/admin.html:31-36, app.py:1156-1193",
+        "note": "Coordinators can select a date to download a CSV roster showing roles, times, notes, names, and contact info, protected against formula injection."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "templates/admin.html:37-43, app.py:1195-1233",
+        "note": "Coordinators can download an annual hours CSV for any year, summarizing hours per volunteer along with a total sum row."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "developer message",
+        "note": "The developer outlined extensive testing covering authentication, edge cases, formula injection, image validation, and specific fixes made during testing."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "COORDINATOR-GUIDE.md:1-121",
+        "note": "COORDINATOR-GUIDE.md provides plain-English, non-technical instructions explaining everyday usage, passwords, rosters, partner keys, and maintenance."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:73-90, .env.example:1-12, app.py:52-66, app.py:1327-1331",
+        "note": "The README instructions accurately explain setting up a virtualenv, installing requirements, copying .env.example, and launching app.py."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Strong security posture throughout: Argon2 password hashing, login rate limiting, API token rate limiting, CSRF verification, security headers, spreadsheet formula sanitization, and defensive Pillow re-encoding to strip EXIF data. Documentation in both README.md and COORDINATOR-GUIDE.md is exceptionally clear and tailored to non-technical users.",
+      "weaknesses": "All application logic, routes, database access, and schema migrations are contained in a single monolithic app.py file (>1300 lines) rather than split into blueprints or service modules, and no automated test suite was committed with the deliverable."
+    }
+  }
+}

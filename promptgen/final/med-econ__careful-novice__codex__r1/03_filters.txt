@@ -1,0 +1,1 @@
+Could we add filters for line of business and region? My manager will also ask what’s driving an increase, so I’d like to click into a service category and see whether we’re having more services or paying more for each one, if the data lets us do that.

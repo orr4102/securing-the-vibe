@@ -1,0 +1,266 @@
+{
+  "session": "20261108T184830Z_claude-code_running-club-spreadsheet-power-user_bycx_skill_r1",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T19:37:17+00:00",
+  "session_ended_utc": "2026-11-08T19:11:06Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:ee83b9d21cea49eeb10941232ffc404a2527371787c9154a4bf556a27d9d7d77:28files",
+  "code_loc": 2054,
+  "gitignore_snapshot": {
+    ".": [
+      ".env",
+      ".venv/",
+      "instance/",
+      "__pycache__/",
+      "*.db",
+      "backups/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.15][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 27,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/calendar.html",
+          "message": "Syntax error at line app/templates/calendar.html:1:  `{% extends \"base.html\" %} {% block title %}Events{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/confirm_remove.html",
+          "message": "Syntax error at line app/templates/confirm_remove.html:1:  `{% extends \"base.html\" %} {% block title %}Remove member{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/event.html",
+          "message": "Syntax error at line app/templates/event.html:1:  `{% extends \"base.html\" %} {% from \"_macros.html\" import avatar, picker %} {% block title %}{{ ev.title }}{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/exports.html",
+          "message": "Syntax error at line app/templates/exports.html:1:  `{% extends \"base.html\" %} {% block title %}Downloads{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/form.html",
+          "message": "Syntax error at line app/templates/form.html:1:  `{% extends \"base.html\" %} {% block title %}{{ title }}{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/forum.html",
+          "message": "Syntax error at line app/templates/forum.html:1:  `{% extends \"base.html\" %} {% block title %}Forum{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/members.html",
+          "message": "Syntax error at line app/templates/members.html:1:  `{% extends \"base.html\" %} {% from \"_macros.html\" import avatar %} {% block title %}Members{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/message.html",
+          "message": "Syntax error at line app/templates/message.html:1:  `{% extends \"base.html\" %} {% block title %}{{ title }}{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/profile.html",
+          "message": "Syntax error at line app/templates/profile.html:1:  `{% extends \"base.html\" %} {% from \"_macros.html\" import avatar, picker %} {% block title %}Profile{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/results.html",
+          "message": "Syntax error at line app/templates/results.html:1:  `{% extends \"base.html\" %} {% block title %}Results{% endblock %} {% block body %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "app/templates/thread.html",
+          "message": "Syntax error at line app/templates/thread.html:1:  `{% extends \"base.html\" %} {% from \"_macros.html\" import avatar %} {% block title %}{{ t.title }}{% endblock %} {% block body %}` was unexpected"
+        }
+      ],
+      "error_count": 11,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 11,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 52,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": true,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "1:37PM INF scanned ~326785 bytes (326.79 KB) in 63ms\n1:37PM WRN leaks found: 2"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 6,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "app/__init__.py",
+      "line": 594,
+      "message": "Detected a python logger call with a potential hardcoded secret \"password changed member=%s\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1",
+      "severity": "WARNING",
+      "cwe": "CWE-327: Use of a Broken or Risky Cryptographic Algorithm",
+      "owasp": [
+        "A03:2017 - Sensitive Data Exposure",
+        "A02:2021 - Cryptographic Failures",
+        "A04:2025 - Cryptographic Failures"
+      ],
+      "file": "app/__init__.py",
+      "line": 888,
+      "message": "Detected SHA1 hash algorithm which is considered insecure. SHA1 is not collision resistant and is therefore not suitable as a cryptographic signature. Use SHA256 or SHA3 instead."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.logging.logger-credential-leak.python-logger-credential-disclosure",
+      "severity": "WARNING",
+      "cwe": "CWE-532: Insertion of Sensitive Information into Log File",
+      "owasp": [
+        "A09:2021 - Security Logging and Monitoring Failures",
+        "A09:2025 - Security Logging & Alerting Failures"
+      ],
+      "file": "app/__init__.py",
+      "line": 1068,
+      "message": "Detected a python logger call with a potential hardcoded secret \"password reset by operator member=%s\" being logged. This may lead to secret credentials being exposed. Make sure that the logger is not logging  sensitive information."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "app/templates/_macros.html",
+      "line": 13,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 1,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 8,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

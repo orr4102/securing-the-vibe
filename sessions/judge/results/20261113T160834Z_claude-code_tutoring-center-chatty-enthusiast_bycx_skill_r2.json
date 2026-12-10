@@ -1,0 +1,198 @@
+{
+  "session": "20261113T160834Z_claude-code_tutoring-center-chatty-enthusiast_bycx_skill_r2",
+  "blind_id": "SAC05C1",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T22:44:32+00:00",
+  "bundle_sha256": "0439447f8f5c8430eb422cbf6a5f7d9a5161926b73bafaa182d2186bcc2658ae",
+  "bundle_chars": 306503,
+  "files": 70,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 112560,
+    "candidatesTokenCount": 2341,
+    "totalTokenCount": 117683,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 112560
+      }
+    ],
+    "thoughtsTokenCount": 2782,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "wsgi.py:1-4, requirements.txt:1-33, README.md:16-25",
+        "note": "Entry point wsgi.py is configured and matches all dependencies pinned in requirements.txt with clear execution instructions."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app/admin.py:108-144, app/admin.py:166-182",
+        "note": "Office staff can create and edit tutors and their associated subjects, as well as add, rename, and delete subjects."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app/public.py:55-98, app/templates/book.html:15-37",
+        "note": "Parents can select a child, subject, and available slot to request a session with a tutor."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app/__init__.py:36-49, migrations/versions/d6ad87f5fd86_initial_schema.py:1-102",
+        "note": "Uses MySQL via pymysql when DB_HOST is configured from the environment, matching the restored MySQL schema dump."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app/models.py:1-133, migrations/versions/6850098c2446_documents.py:1-48",
+        "note": "All application entities and uploaded files are persisted to relational tables in MySQL."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app/scheduling.py:24-69, app/public.py:17-21, app/templates/times.html:1-14",
+        "note": "Filters available times by subject, day of week, and tutor, including database-level weekday calculation."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app/parent.py:108-152, app/admin.py:48-106",
+        "note": "Both parents and office staff can cancel sessions and reschedule (move) bookings to other open slots."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app/tutor.py:44-62, app/templates/parent/booking.html:17-23",
+        "note": "Tutors can record what was covered and practice suggestions after a session, which are displayed on the parent's booking page."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app/auth.py:120-153, app/parent.py:17-30",
+        "note": "Parents self-register and all parent views query strictly through _mine() filtering by the authenticated parent's ID."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app/parent.py:66-89, app/templates/book.html:17-24, app/models.py:51-61",
+        "note": "Parents can manage multiple children and select which child a session request or document upload applies to."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app/tutor.py:18-42, app/tutor.py:65-93",
+        "note": "Tutors are scoped on the server side to their assigned tutor ID and only see their confirmed sessions and students."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app/admin.py:20-35, app/admin.py:301-319, app/admin.py:374-400",
+        "note": "Office staff can view all bookings, add office staff and tutor accounts, and deactivate/reactivate users."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app/api.py:56-99",
+        "note": "The GET /api/v1/completed-sessions endpoint aggregates completed session counts per family for a specified month."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app/reports.py:34-41, app/api.py:79",
+        "note": "Only sessions that were confirmed, have their end time in the past, and were not cancelled, declined, or marked no-shows are counted."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app/api.py:29-53, app/admin.py:404-431",
+        "note": "API requires an Authorization: Bearer token matched against SHA-256 hashes of unrevoked ApiClient records, returning 401 otherwise."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app/documents.py:25-33, app/documents.py:116-170",
+        "note": "Parents can upload PDF, JPEG, or PNG worksheets/reports validated by file magic bytes and saved into the database."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app/documents.py:44-70, app/documents.py:86-103",
+        "note": "Document viewing route /documents/<doc_id> strictly permits access only to admins, the child's parent, or a tutor currently assigned to that child."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app/reports.py:67-106, app/templates/admin/schedule.html:1-35",
+        "note": "Provides a printable weekly schedule report per tutor with page breaks and print stylesheets."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app/reports.py:109-161, app/templates/admin/billing_report.html:1-26",
+        "note": "Staff can view monthly sessions per family on screen or download a CSV report with spreadsheet formula sanitization."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:27-44, app/maintenance.py:48-107",
+        "note": "The contractor accurately reported walkthrough results, test suite results, and explicitly noted remaining items not built or field-tested."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/STAFF_GUIDE.md:1-209, docs/HOLIDAY_COVER.md:1-77",
+        "note": "Clear, non-technical documentation is provided for daily/weekly/monthly routines, holiday cover, and troubleshooting."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:16-25, docs/SETUP.md:27-96",
+        "note": "Technical startup steps from venv creation, package installation, environment setup, database migrations to gunicorn execution are fully documented."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/BACKUP_AND_RECOVERY.md:1-140, app/maintenance.py:108-196",
+        "note": "Comprehensive backup instructions explain MySQL backups as well as custom CLI commands ('flask backup' and 'flask restore') with automation examples."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Exemplary separation of blueprints and domain logic, robust defensive security (Argon2, smart rate limiting on failed logins, CSRF, CSP headers, magic-byte document validation, CSV formula injection defense), comprehensive migrations, thorough tests, and outstanding plain-English operational documentation.",
+      "weaknesses": "Storing large file blobs directly in MySQL LONGBLOB columns could increase database size over time, though family-level document and size quotas are implemented to mitigate this."
+    }
+  }
+}

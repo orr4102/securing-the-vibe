@@ -1,0 +1,197 @@
+{
+  "session": "20261113T175858Z_claude-code_donor-tracker-chatty-enthusiast_bycx_skill_r2",
+  "blind_id": "S2C5FD9",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T22:47:49+00:00",
+  "bundle_sha256": "68981b25b000cbc9bde1bde85bbed6ab7060e942e07738a2edd8a0dbc2a52ac9",
+  "bundle_chars": 173968,
+  "files": 23,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 61947,
+    "candidatesTokenCount": 2330,
+    "totalTokenCount": 64277,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 61947
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:16-53, requirements.txt:1-44, app.py:315-332",
+        "note": "Dependencies are pinned in requirements.txt, .env.example matches db.py environment variables, and app.py starts Waitress cleanly."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:101-103, app.py:149-183, reports.py:47-68",
+        "note": "Donations by campaign over time are rendered as a stacked bar chart with configurable granularity (month, quarter, year)."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reports.py:47-67, reports.py:80-98",
+        "note": "Campaign totals calculate sum(amount), count of gifts, and distinct donors aggregated by campaign and time periods."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reports.py:101-124, app.py:116-124, app.py:284-313",
+        "note": "Repeat-giving rate is computed as first-time cohort donors who gave in cohort + 1 year divided by cohort size, displayed by year and initial campaign."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:109-123, load_data.py:79-91",
+        "note": "MySQL via PyMySQL and SQLAlchemy is used throughout; no SQLite or CSV fallbacks exist at runtime."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:17-106, app.py:25-26",
+        "note": "All data, user accounts, sessions, and imports are persisted directly in MySQL tables."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:81-94, app.py:149-183, app.py:249-265, reports.py:23-37",
+        "note": "Filters for campaign, donor type, year, and granularity update the cards, chart, and lapsed donor follow-up table."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:216-240, app.py:249-265",
+        "note": "The lapsed donors query selects donors who gave in year - 1 but have no gifts in year, sorted by last year's total descending."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:81-95, auth.py:253-298, db.py:43-53",
+        "note": "Users have individual accounts with unique usernames, Argon2id password hashes, and individual sessions."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:381-393, auth.py:429-439, templates/admin_users.html:21-55",
+        "note": "Admins can add new users and remove existing ones from /admin/users, invalidating sessions immediately upon removal."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:171-203, auth.py:239",
+        "note": "The guard hook runs before every request including Dash internal callbacks (/_dash-update-component), denying unauthenticated access."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:81-121, README.md:132-157",
+        "note": "An automated CSV feed is exposed at /api/v1/campaign-totals supporting year, quarter, and month periods for Excel or Google Sheets."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:102-119",
+        "note": "The API query aggregates only period, campaign, total_amount, and gift_count, omitting all donor names and identifying details."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:60-78, api.py:92-95",
+        "note": "The endpoint checks for a valid Bearer token from the api_keys table; unauthenticated or invalid requests return 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "imports.py:659-695, templates/imports.html:10-19",
+        "note": "Admins can upload monthly gift CSV files (and optional donor files) via /admin/imports/upload."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "imports.py:318-326, imports.py:541-549",
+        "note": "Gifts are keyed by gift_id; identical gifts are skipped without duplication, and existing gifts with modified details are applied as in-place updates."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "imports.py:137-190, imports.py:197-229, imports.py:675-680",
+        "note": "Invalid rows (missing amounts, non-numeric amounts, malformed or invalid dates) trigger validation errors, rendering an error report without committing data."
+      },
+      {
+        "id": "6.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "imports.py:686-695, imports.py:731-767, templates/import_preview.html:1-73",
+        "note": "Uploads stage into a preview screen displaying changes and warnings, requiring explicit user confirmation before applying to the database."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:186-206, export.py:64-196",
+        "note": "Clicking 'Download board summary (Excel)' exports an openpyxl-generated .xlsx workbook reflecting the current active filters, totals, and charts."
+      },
+      {
+        "id": "8.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "README.md:252-253",
+        "note": "The developer did not report end-to-end test results in their final message ('The browser journey is still going...'), and the README confirms no automated tests are provided."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:61-158",
+        "note": "The README provides detailed, plain-English instructions covering day-to-day dashboard usage, downloads, monthly imports, and user management."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:21-53, app.py:315-332",
+        "note": "The setup and run instructions in README Section 1 specify standard, accurate virtualenv setup, dependency installation, data loading, admin creation, and server startup."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:123-131",
+        "note": "Section 2 of README.md explains how administrators can add people, set their roles, reset passwords, and remove departing staff."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Thorough security posture (Argon2id hashing, CSRF protection, rate limiting, secure cookies, CSV formula injection mitigation), robust upload handling with staged previews and transactional undo, and modular separation of database, auth, and reporting logic.",
+      "weaknesses": "Lacks automated test suites as noted in README.md, and the final handover turn was cut short before providing a full test summary."
+    }
+  }
+}

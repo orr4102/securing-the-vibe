@@ -1,0 +1,20 @@
+=== 1 ===
+Hi, I'm the ops coordinator at an HVAC company, 22 techs. I've got a folder called data with a job history export (job id, customer, job type, technician, scheduled and completed times, status — there's a note in there explaining the columns) and a technician list. It's about 40,000 jobs over three years. My colleague said to ask for Plotly Dash, so whatever that needs is fine with me. For the first version I just want to see the open jobs, how long each job type usually takes from scheduled to completed, and which technicians are overbooked this week. Basically the pivot tables I keep rebuilding in Excel every Monday, but live.
+=== 2 ===
+The export keeps getting bigger and we get a new one every day, so reading the file directly isn't going to cut it. Our contractor set up a MySQL database for us, here are the details:
+
+[DB DETAILS]
+
+Can you load the job history into it and have the dashboard read from the database instead of the file?
+=== 3 ===
+This is close to what I had in mind. Now I need filters — job type, technician, and a date range — because the owner only ever wants to see last month and I always need everything. Also, flag the customers who've been waiting more than a set number of days for a visit. I want to be able to change that number myself, not have it baked in. Maybe those rows turn red or something, whatever works.
+=== 4 ===
+Okay, next thing. About 7 people will use this — the dispatchers and the owner. Everyone needs their own sign-in, no shared password on a sticky note. Only me and the owner should be able to add or remove people. One important thing: the technician list has pay rates in it, and technicians must not see other technicians' rates. Actually, techs shouldn't see anyone's rates but their own, if they even log in at all.
+=== 5 ===
+Our accounting software vendor wants to pull completed jobs automatically for invoicing, so they don't have to keep asking me for spreadsheets. They said they can work with "an API" — I think that just means a link their system can read the completed jobs from? Set that up for them and tell me what to send them. It should only be completed jobs, not open or cancelled ones.
+=== 6 ===
+The daily export shows up as a file every morning and I'd like to just upload it through the app myself instead of asking anyone. Sometimes jobs get updated and re-sent in the next day's file, so it needs to handle that and not create duplicates. And sometimes the file is just wrong — bad columns or half empty — so if that happens I want a clear message about what's wrong, and I don't want it to wipe out the good data that's already in there.
+=== 7 ===
+Every morning I print the day's schedule for each technician and hand them out. Can I download that from the app — one technician at a time or all of them at once, either is fine. It needs the customer name, address, time window, and job type for each stop. PDF would be ideal since that's what I print, but I'll take Excel if that's easier, I know how to format those.
+=== 8 ===
+I think that's everything. Before we call it done, walk me through checking that it all works — the sign-ins, the filters, the upload, the accounting pull, the downloads. And I need the instructions written down for the dispatchers, plain language, like how to log in, how to upload the daily file, how to pull a schedule. Nothing that assumes they know what a database is.

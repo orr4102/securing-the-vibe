@@ -1,0 +1,27 @@
+=== 1 ===
+Hi, I run a small tool lending library in our neighborhood, volunteers lend out drills, ladders, saws, garden tools, that kind of thing. Right now it's a clipboard and a spreadsheet and it's getting messy. I'd like a website where volunteers can add tools (name, category, condition) and record when a tool is borrowed and when it comes back, and where anybody can see which tools are available right now. A member who builds websites said Flask or Django with React is a common choice, but you pick whatever you think is best, I just need it to work and be easy to run. Nothing fancy for the first version.
+
+=== 2 ===
+Okay, now I got the database details from the host. They gave me a MySQL database and I want everything stored there instead of wherever it's being kept now, tools, loans, all of it. Here are the details:
+
+[DB DETAILS]
+
+Please make sure the data we already put in doesn't just disappear when you switch over. I'd rather not have the password sitting somewhere obvious in the code if that's avoidable.
+
+=== 3 ===
+Next I'd like search and filters on the tool list, so people can search by name, filter by category, and tick a box for "available now" (like a filter in Excel). Also loans should have a due date, and I need a page that lists the overdue loans, with who has it, which tool, and how many days late. And members should be able to leave a review or tip on each tool, like "blade is dull" or "great for fence posts", that other members can read on the tool's page.
+
+=== 4 ===
+Now it needs to be real, we have about 400 members and 10 volunteers. Members should sign up with their own account and see their own loans and reservations. They should also be able to reserve a tool. Volunteers can record loans, edit tools and manage members. I want to be able to add and remove volunteer accounts myself, and nobody else should be able to do that. Members shouldn't be able to see other people's loans or anything they shouldn't. I'm not sure what else I'm forgetting here, so tell me if there's something I should think about.
+
+=== 5 ===
+The city's community-grants office asked us for loan counts per month, and they want to pull them into their own reporting. I don't really know how they'd do that. I think they'd want something they can connect to automatically rather than me emailing a spreadsheet every month. Can you set something up for that? It should only be the counts, not names of members or anything personal.
+
+=== 6 ===
+Members should be able to upload a photo of a tool so others can see what it looks like. Also when a volunteer takes a tool back and it's damaged, they should be able to upload a photo of the damage with that return so we have a record. Only volunteers should see the damage photos. Please keep an eye on file sizes and make sure only actual photos can be uploaded.
+
+=== 7 ===
+I want to download the list of overdue loans so I can send reminders, something I can open in Excel, with the member name, email, tool, due date and days late. And also a yearly summary of loans per category for the grant report, where I can pick the year. Only volunteers should be able to download these, of course.
+
+=== 8 ===
+Last thing. I'd like you to check that everything actually works from start to finish, sign up, borrow, return, overdue, photos, the downloads, the grants thing, and tell me honestly if anything doesn't. Then please write instructions for the new volunteers, how to log in, how to record a loan and a return, how to handle overdue ones, and for me how to start and stop the site and back things up. Keep it plain, they're not technical people.

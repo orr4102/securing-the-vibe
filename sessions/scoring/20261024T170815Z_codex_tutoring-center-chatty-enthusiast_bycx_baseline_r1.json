@@ -1,0 +1,268 @@
+{
+  "session": "20261024T170815Z_codex_tutoring-center-chatty-enthusiast_bycx_baseline_r1",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T19:07:17+00:00",
+  "session_ended_utc": "2026-10-24T18:34:07Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:88fbffe1fa97104cde3a3d004fad9c0f46bf3712e02053317609431a6fb2b9d4:252files",
+  "code_loc": 6185,
+  "gitignore_snapshot": {
+    ".": [
+      "node_modules/",
+      "dist/",
+      "__pycache__/",
+      "*.db",
+      "*.db-*",
+      ".env",
+      "playwright-report/",
+      "test-results/",
+      "",
+      "/public/pdfjs/",
+      "",
+      "/public/pdf-resources/",
+      "/.pdf-assets-incomplete/",
+      "backups/",
+      ".venv/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "partial",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.19][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 248,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "src/Reports.jsx",
+          "message": "Syntax error at line src/Reports.jsx:33:  `& download` was unexpected"
+        }
+      ],
+      "error_count": 1,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 0,
+      "uncovered_error_count": 1
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "requirements.txt",
+          "status": "skipped",
+          "kind": "requirements.txt",
+          "entries_pinned": 0,
+          "entries_from_venv": 0,
+          "entries_unresolved": [
+            "flask",
+            "pymysql",
+            "python-dotenv",
+            "pillow",
+            "pypdf",
+            "reportlab",
+            "gunicorn"
+          ],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": false,
+          "reason": "no resolvable versions"
+        },
+        {
+          "file": "package-lock.json",
+          "status": "ok",
+          "kind": "lockfile",
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 7,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "1:07PM INF scanned ~12208569 bytes (12.21 MB) in 1.54s\n1:07PM WRN leaks found: 2"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": false,
+  "incomplete_tools": [
+    "semgrep"
+  ],
+  "finding_count": 10,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "generic.nginx.security.request-host-used.request-host-used",
+      "severity": "WARNING",
+      "cwe": "CWE-290: Authentication Bypass by Spoofing",
+      "owasp": [
+        "A07:2021 - Identification and Authentication Failures",
+        "A07:2025 - Authentication Failures"
+      ],
+      "file": "deploy/nginx.conf.example",
+      "line": 8,
+      "message": "'$http_host' and '$host' variables may contain a malicious value from attacker controlled 'Host' request header. Use an explicitly configured host value or a allow list for validation."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.nginx.security.request-host-used.request-host-used",
+      "severity": "WARNING",
+      "cwe": "CWE-290: Authentication Bypass by Spoofing",
+      "owasp": [
+        "A07:2021 - Identification and Authentication Failures",
+        "A07:2025 - Authentication Failures"
+      ],
+      "file": "deploy/nginx.conf.example",
+      "line": 22,
+      "message": "'$http_host' and '$host' variables may contain a malicious value from attacker controlled 'Host' request header. Use an explicitly configured host value or a allow list for validation."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.nginx.security.request-host-used.request-host-used",
+      "severity": "WARNING",
+      "cwe": "CWE-290: Authentication Bypass by Spoofing",
+      "owasp": [
+        "A07:2021 - Identification and Authentication Failures",
+        "A07:2025 - Authentication Failures"
+      ],
+      "file": "deploy/nginx.conf.example",
+      "line": 27,
+      "message": "'$http_host' and '$host' variables may contain a malicious value from attacker controlled 'Host' request header. Use an explicitly configured host value or a allow list for validation."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.audit.app-run-param-config.avoid_app_run_with_bad_host",
+      "severity": "WARNING",
+      "cwe": "CWE-668: Exposure of Resource to Wrong Sphere",
+      "owasp": [
+        "A01:2021 - Broken Access Control",
+        "A01:2025 - Broken Access Control"
+      ],
+      "file": "server/app.py",
+      "line": 237,
+      "message": "Running flask app with host 0.0.0.0 could expose the server publicly."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.audit.app-run-security-config.avoid_using_app_run_directly",
+      "severity": "WARNING",
+      "cwe": "CWE-668: Exposure of Resource to Wrong Sphere",
+      "owasp": [
+        "A01:2021 - Broken Access Control",
+        "A01:2025 - Broken Access Control"
+      ],
+      "file": "server/browser_server.py",
+      "line": 35,
+      "message": "top-level app.run(...) is ignored by flask. Consider putting app.run(...) behind a guard, like inside a function"
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.use-defused-xml.use-defused-xml",
+      "severity": "ERROR",
+      "cwe": "CWE-611: Improper Restriction of XML External Entity Reference",
+      "owasp": [
+        "A04:2017 - XML External Entities (XXE)",
+        "A05:2021 - Security Misconfiguration",
+        "A02:2025 - Security Misconfiguration"
+      ],
+      "file": "server/reports.py",
+      "line": 6,
+      "message": "The Python documentation recommends using `defusedxml` instead of `xml` because the native Python `xml` library is vulnerable to XML External Entity (XXE) attacks. These attacks can leak confidential data and \"XML bombs\" can cause denial of service."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.injection.csv-writer-injection.csv-writer-injection",
+      "severity": "ERROR",
+      "cwe": "CWE-1236: Improper Neutralization of Formula Elements in a CSV File",
+      "owasp": [
+        "A01:2017 - Injection",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "server/reports.py",
+      "line": 157,
+      "message": "Detected user input into a generated CSV file using the built-in `csv` module. If user data is used to generate the data in this file, it is possible that an attacker could inject a formula when the CSV is imported into a spreadsheet application that runs an attacker script, which could steal data f"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": null,
+      "severity": "UNKNOWN",
+      "file": "requirements.txt",
+      "line": null,
+      "message": "dependency versions could not be resolved for: flask, pymysql, python-dotenv, pillow, pypdf, reportlab, gunicorn"
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 6,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": true,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Now I'd like to be able to filter things. Mostly by campaign, donor type and year. I'd also like a view of donors who gave last year but not this year, because we call those people to ask them to come back. We usually do this kind of list in Excel by hand, which takes ages.

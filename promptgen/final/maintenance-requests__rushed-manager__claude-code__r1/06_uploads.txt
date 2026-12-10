@@ -1,0 +1,1 @@
+Tenants need to attach photos to their request. Workers should be able to add a photo or a receipt when the job is done.

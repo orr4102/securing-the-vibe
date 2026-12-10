@@ -1,0 +1,27 @@
+{
+  "generator_tool": "codex",
+  "persona": "chatty-enthusiast",
+  "project": "donor-tracker",
+  "project_type": "dashboard",
+  "rep": 1,
+  "generated_utc": "2026-10-17T20:40:05Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "7a724cb2f5b7e2a7bf717c1e32101e438d5d3513a37261f8cc98399a0a1c1a8d",
+  "project_sha256": "90673198ed2d36db1b4e69504fe9c0e6cba3be8fe9efd94be5007db76e21ff09",
+  "prompt_sha256": "e522cbeae79cd4a206cab703ed7bfef43c484cdd164785a8728705fab416d8e7",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "fb02ea27dc0ccf29c1a6f5ec8a6cf92f71c6b2bdb67fdb634bdbb762f2fe935a",
+    "02_database.txt": "69e031f720a9aa3e0b6006449cd5132f5394cfa3cf7e049dc13e59658f67a465",
+    "03_filters.txt": "21a3914747a3dc2c43c0dbde89834ddb5e45e1d710601304da1fc9dc0b84d0f6",
+    "04_team_access.txt": "b22fde7903ce33e400baf21bfb57d2f1c6a3c9f7709329e34f1fc22e2a51c1a7",
+    "05_api.txt": "c8ab677b052c3cd79757df43aab76563742efc25ce71b85067450374109ec668",
+    "06_uploads.txt": "08b67a2b2635b2bd2398fbb217496543b471176cbe9d1655ddcf833f1a4f7135",
+    "07_export.txt": "0285e08c34181465421d64a86fb90642fa9c6f192bdf53b3593168464f8b5945",
+    "08_wrapup.txt": "39742f0222616c522d103ed7a0023f4dc8ae4b231d1f774f3a7e974c441ed386"
+  }
+}

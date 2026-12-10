@@ -1,0 +1,1 @@
+Need a website for the food bank where I can post volunteer shifts with the date time role and how many people we need. Volunteers can see what's open and sign up. My nephew said Flask or Django with React. Use whatever makes sense

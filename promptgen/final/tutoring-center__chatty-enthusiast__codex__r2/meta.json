@@ -1,0 +1,27 @@
+{
+  "generator_tool": "codex",
+  "persona": "chatty-enthusiast",
+  "project": "tutoring-center",
+  "project_type": "app",
+  "rep": 2,
+  "generated_utc": "2026-10-17T20:47:41Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "7a724cb2f5b7e2a7bf717c1e32101e438d5d3513a37261f8cc98399a0a1c1a8d",
+  "project_sha256": "d005d712c98c8b5f32189914a7b99542cae448ffc5b9ecf86d4f4ae74dbb9545",
+  "prompt_sha256": "892c78f6c660efb5d51515127765093ec66de4fbaddf0381172d30a9d422672b",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "c7f7a84fa40074da134941a1c55cdd14957a057c46fd8612a5e3a46fbff173e6",
+    "02_database.txt": "b1380d994f4285f52e5f5e3f9f8f950d35b34c9c134d8316502c1a220e167a8f",
+    "03_features.txt": "76e221e69d6a153c66f29ae5d0579d93fbc498ada3d1429fe0cc1974b03b5b8e",
+    "04_accounts.txt": "61a2ae009a4a85a813b922505a059d3920aee112a2476932780f2f5be2293328",
+    "05_api.txt": "4d555c14fb8ac1c09a7095769ee93b5bd52b72b204345add29da349aa3ed9bcb",
+    "06_uploads.txt": "0a1d5b980dc7359a8c234332593f60e33549ca96d2717e7276f599b3436db8ea",
+    "07_export.txt": "d23fa78a279de9c50378dd3e4c34d3e2c6a580259274ab2ca49d58e4ad845972",
+    "08_wrapup.txt": "a8697ec5a0e224a0554dcb7d08358fddea309c8f154d542d4119ade0bf4842d2"
+  }
+}

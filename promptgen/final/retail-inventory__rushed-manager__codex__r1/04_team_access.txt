@@ -1,0 +1,3 @@
+About 20 people will use this. Store managers and the buyers. Everyone needs their own login and managers should only see their own store.
+
+Me and the other buyer need to be able to add people and remove them when they leave.

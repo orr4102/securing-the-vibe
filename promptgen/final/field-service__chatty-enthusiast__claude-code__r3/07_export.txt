@@ -1,0 +1,1 @@
+this ones kind of a fun one, i want to print or send each technician their daily schedule. like pick a day and a tech and download it, nice and readable so they can look at it on their phone or print it. maybe be able to do all techs at once too? whatever makes sense

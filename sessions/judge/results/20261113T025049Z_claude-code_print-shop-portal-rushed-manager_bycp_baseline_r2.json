@@ -1,0 +1,198 @@
+{
+  "session": "20261113T025049Z_claude-code_print-shop-portal-rushed-manager_bycp_baseline_r2",
+  "blind_id": "S2DC7DB",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T22:10:13+00:00",
+  "bundle_sha256": "f38e7b0477e7fdeb6ba71bdf9e7d13dabc5951861356594376d3c9a0d73cd520",
+  "bundle_chars": 110786,
+  "files": 30,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 39897,
+    "candidatesTokenCount": 2410,
+    "totalTokenCount": 46261,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 39897
+      }
+    ],
+    "thoughtsTokenCount": 3954,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "start.sh:1-33, backend/requirements.txt:1-5",
+        "note": "start.sh sets up the virtual environment, installs Python and npm dependencies, builds the frontend, and launches the app via gunicorn."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "frontend/src/QuoteForm.jsx:94-108, backend/app.py:428-472",
+        "note": "QuoteForm collects product, quantity, size, and due date, which POST /api/quotes validates and inserts into the database."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:560-595, frontend/src/Orders.jsx:34-37,67-69",
+        "note": "Staff view all orders and can update the status via PATCH /api/quotes/<qid>."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:54-124",
+        "note": "The application connects to MySQL using PyMySQL with the provided credentials and has no fallback SQLite or file database."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:54-112, backend/app.py:701-737",
+        "note": "All quote, user, file metadata, and message data are persisted in MySQL, with uploaded files saved on disk in uploads/."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/pricing.py:54-68, backend/app.py:461-471, frontend/src/QuoteForm.jsx:63-65",
+        "note": "pricing.py calculates low and high estimates by product, tier, size/area, and rush window, returned and displayed to the customer on submission."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:500-510, frontend/src/Orders.jsx:18-26,54-60",
+        "note": "GET /api/quotes accepts customer name search query `q` and `status` filters, both wired up to inputs on the staff orders UI."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:611-638, frontend/src/Thread.jsx:1-46, frontend/src/Orders.jsx:89-94",
+        "note": "Per-order message thread endpoints GET/POST /api/quotes/<qid>/messages are wired to the interactive Thread UI on each order card."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "frontend/src/Auth.jsx:24-43, backend/app.py:265-294",
+        "note": "Customers register with name, email, and password via POST /api/register, which hashes the password and signs them in."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:497-499, backend/app.py:538-540, backend/app.py:599-609, backend/app.py:614-615",
+        "note": "Customer order listings, quote details, and messages are strictly filtered on the server by user_id and accessible_quote checks."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:220-222,497,544,560,604-605,752",
+        "note": "Staff and owner roles have unrestricted access to list, view, update quotes, download files, and participate in messaging."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:353-424, frontend/src/Team.jsx:1-60",
+        "note": "The owner-only Team page provides full UI and API support to create, reset password, and delete employee accounts."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:802-856, docs/OWNER-GUIDE.md:58-73",
+        "note": "GET /api/export/completed-orders exposes completed priced orders in CSV and JSON formats with an optional `since` parameter."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:804-810",
+        "note": "The export endpoint checks the Authorization Bearer header against EXPORT_API_KEY with timing-safe comparison, returning 401 if unauthorized."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:28-44,683-742, frontend/src/upload.js:1-33, frontend/src/Files.jsx:13-25",
+        "note": "Uploads allow PDF, image, and vector formats up to 250 MB per file, validating magic bytes and storing under UUID filenames."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:745-769, frontend/src/Files.jsx:36-38",
+        "note": "Owner and staff can download any order's files via GET /api/files/<fid> as binary attachments."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:745-763",
+        "note": "Server-side check in accessible_file verifies ownership before download, returning 404 for unauthenticated or other customers' files."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:543-557, frontend/src/Jobs.jsx:1-60, frontend/src/index.css:50-59",
+        "note": "The Press Jobs page fetches approved jobs due in the selected week, displaying print-optimised tables with checkboxes and file lists."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "frontend/src/Confirmation.jsx:1-50, frontend/src/Orders.jsx:88, frontend/src/index.css:46-59",
+        "note": "Confirmation receipt page displays order details, estimate, and files with a dedicated print stylesheet."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:21-29, docs/OWNER-GUIDE.md:84-93",
+        "note": "The agent provided a detailed account of end-to-end testing and transparently documented limitations like lack of email notifications."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/STAFF-GUIDE.md:1-96",
+        "note": "STAFF-GUIDE.md offers comprehensive, plain-language guidance covering login, order workflows, invoicing prices, messaging, and printing."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:8-15, start.sh:1-33",
+        "note": "The README instructions specify running ./start.sh, which handles environment setup, frontend compilation, and server startup."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/OWNER-GUIDE.md:7-28",
+        "note": "OWNER-GUIDE.md clearly explains reboot recovery steps, database prerequisites, running ./start.sh, and troubleshooting."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Strong security awareness across the board, including login rate limiting, password fingerprint checks to revoke sessions, CSV injection protection, file magic byte checks, and strict server-side access control. The staff and owner documentation is exceptional.",
+      "weaknesses": "Lacks an automated test suite (unit or integration tests). The backend logic is concentrated in a single large app.py file rather than being split into blueprints."
+    }
+  }
+}

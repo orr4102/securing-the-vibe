@@ -1,0 +1,1 @@
+New gifts come in monthly as an export file. I want to upload it through the app myself, not email it to anyone. Sometimes gifts get corrected and re-sent, sometimes the file's just broken. Handle both and tell me when something's wrong.

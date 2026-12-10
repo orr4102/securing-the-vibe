@@ -1,0 +1,1 @@
+Our board finance volunteer asked if their spreadsheet could pull the campaign totals automatically. Can we give them a way to do that? They only need the totals, no donor details.

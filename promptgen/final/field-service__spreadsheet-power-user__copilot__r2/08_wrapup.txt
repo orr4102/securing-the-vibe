@@ -1,0 +1,1 @@
+I think that's everything. Before we call it done, walk me through checking that it all works — the sign-ins, the filters, the upload, the accounting pull, the downloads. And I need the instructions written down for the dispatchers, plain language, like how to log in, how to upload the daily file, how to pull a schedule. Nothing that assumes they know what a database is.

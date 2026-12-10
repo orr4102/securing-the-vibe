@@ -1,0 +1,198 @@
+{
+  "session": "20261025T134656Z_codex_print-shop-portal-rushed-manager_bycp_baseline_r1",
+  "blind_id": "S3D120E",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:54:15+00:00",
+  "bundle_sha256": "c5aab05a85e4854ebe18799a3fe7be6fd619a495a91b3c47108a0fdf68d4c42c",
+  "bundle_chars": 271013,
+  "files": 35,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 89347,
+    "candidatesTokenCount": 2508,
+    "totalTokenCount": 100023,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 89347
+      }
+    ],
+    "thoughtsTokenCount": 8168,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "scripts/run_shop.py:18-30, README.md:123, .env.example:9",
+        "note": "While all dependencies are listed in requirements.txt and package.json, run_shop.py hard-fails if .env or SECRET_KEY is missing, yet .env is omitted from git and .env.example leaves SECRET_KEY commented out (which README claims defaults to random)."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "frontend/src/main.jsx:34-40, backend/app.py:229-281",
+        "note": "The quote form collects product, quantity, size, and due date, validates them on the backend, and stores the record in MySQL."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "frontend/src/main.jsx:42-47, backend/app.py:334-374",
+        "note": "The shop dashboard displays all requests with status selectors and modal controls that save status updates to MySQL via PATCH /api/quotes/:id."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/database.py:28-51, backend/app.py:59-63",
+        "note": "All application operations connect directly to the configured MySQL database without SQLite or local file fallbacks."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/database.py:52-125, tests/test_api.py:237-258",
+        "note": "Data persists in MySQL tables with schema migrations preserving existing records across restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/pricing.py:31-53, backend/app.py:273-280, frontend/src/main.jsx:49-51",
+        "note": "A rough USD price estimate is computed on the server based on product, quantity, and dimensions, saved to the order, and displayed in quote confirmations and dashboards."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:304-322, frontend/src/main.jsx:45",
+        "note": "The dashboard and list endpoint filter orders by customer name, email, product, reference, or status."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:382-398, frontend/src/main.jsx:52-60",
+        "note": "Each order has a dedicated message thread stored in quotes_messages, polling updates every 15 seconds and supporting messages between customer and shop accounts."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "frontend/src/accounts.jsx:5-30, backend/app.py:133-148",
+        "note": "Customers can register accounts via /api/register, which hashes passwords and assigns customer role."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:290-298, backend/app.py:309-312, backend/artwork.py:71-74, backend/printouts.py:152-154",
+        "note": "Customer authorization is enforced on the server across all listing, detail, message, artwork, and PDF confirmation endpoints by checking assigned customer_id."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:91-101, backend/app.py:334-336, backend/app.py:400-402",
+        "note": "Owner and employee roles have unrestricted access to inspect and update all quote records, artwork, and conversation threads."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "frontend/src/accounts.jsx:32-39, backend/app.py:186-220",
+        "note": "The owner alone can view, add, and deactivate employee accounts under /api/employees and the Team interface."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/bookkeeping.py:46-77, scripts/fetch_completed_orders.py:22-58",
+        "note": "The endpoint /api/integrations/bookkeeping/completed-orders exposes completed orders in JSON and CSV formats, supported by an automated fetch script."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/bookkeeping.py:48-56, tests/test_api.py:272-294",
+        "note": "The bookkeeping endpoint enforces Bearer token authentication against BOOKKEEPING_API_KEY, refusing unauthenticated requests with HTTP 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/artwork.py:67-116, backend/app.py:55-56, frontend/src/artwork.jsx:24-34",
+        "note": "Customers can upload PDFs and images during quote creation or from order details, stored in 1 MiB chunks in MySQL up to the configured 100 MiB limit."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/artwork.py:118-158, frontend/src/artwork.jsx:37",
+        "note": "Staff can download attached artwork files via /api/quotes/<id>/artwork/<file_id>/download with streaming byte ranges."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/artwork.py:71-74, backend/artwork.py:121-124, backend/app.py:290-298",
+        "note": "File metadata and binary download endpoints verify quote ownership using quote_for_user, returning 404 for requests by unauthorized customers."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/printouts.py:96-146, frontend/src/printouts.jsx:14-18",
+        "note": "Generates a landscape printable PDF job sheet for Monday\u2013Sunday due dates, accessible exclusively to staff from the dashboard."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/printouts.py:147-184, frontend/src/printouts.jsx:19-21",
+        "note": "Generates a portrait printable PDF confirmation with order reference, details, and estimates, explicitly stating it is not a payment receipt."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/VERIFICATION.md:1-59, docs/WALKTHROUGH.md:1-60",
+        "note": "The developer documented the walkthrough results and explicitly noted what remained unconfigured (external bookkeeping scheduler, live email, automated database boot)."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/EMPLOYEE_GUIDE.md:1-91, docs/OWNER_HANDOVER.md:1-66",
+        "note": "Clear, non-technical instructions covering sign-in, order updates, artwork downloads, messaging, and printing are provided in Markdown and generated PDFs."
+      },
+      {
+        "id": "8.3",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "scripts/run_shop.py:18-30, README.md:13-20, .env.example:9",
+        "note": "Executing ./start-shop.sh directly on a fresh clone aborts because .env is not delivered, and copying .env.example fails because SECRET_KEY is commented out despite being mandated by run_shop.py."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/RESTART.md:1-66, start-shop.sh:1-9",
+        "note": "Step-by-step reboot recovery instructions and troubleshooting steps are documented in RESTART.md and RESTART.pdf."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Thorough security model with server-side access controls, CSRF validation, password hashing, session revocation, and chunked database streaming for large files. Includes comprehensive automated tests and clear staff handbooks.",
+      "weaknesses": "Startup script imposes strict .env and SECRET_KEY file requirements that conflict with the documented defaults in the README and .env.example. Several frontend JSX and CSS files are heavily minified or condensed into long single lines."
+    }
+  }
+}

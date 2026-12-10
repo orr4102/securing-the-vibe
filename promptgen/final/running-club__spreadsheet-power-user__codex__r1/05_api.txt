@@ -1,0 +1,1 @@
+The running shop we partner with wants to show our upcoming events on its website automatically. Can you give them a feed or API for that, so we don't have to send the same dates over every month? They only need the event information, not the names of people attending.

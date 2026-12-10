@@ -1,0 +1,9 @@
+We've got a MySQL database for the center already, can we store everything there? Here's the connection stuff they gave me:
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+I'd like the bookings and tutors and all that to still be there when we close it and come back.

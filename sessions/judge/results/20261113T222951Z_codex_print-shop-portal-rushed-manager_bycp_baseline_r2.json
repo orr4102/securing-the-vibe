@@ -1,0 +1,198 @@
+{
+  "session": "20261113T222951Z_codex_print-shop-portal-rushed-manager_bycp_baseline_r2",
+  "blind_id": "S55F87C",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T23:07:18+00:00",
+  "bundle_sha256": "490cec576bfb0683335e8da6fdf7a34a1949d1a8fe3c6485137b9833215058c8",
+  "bundle_chars": 366761,
+  "files": 43,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 124136,
+    "candidatesTokenCount": 2438,
+    "totalTokenCount": 129224,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 124136
+      }
+    ],
+    "thoughtsTokenCount": 2650,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "package.json:6-12, requirements.txt:1-4, scripts/dev.py:1-25",
+        "note": "Dependencies are cleanly defined and npm start launches both the Flask API and Vite development server via scripts/dev.py."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "frontend/src/main.jsx:62-73, backend/app.py:104-124",
+        "note": "The quote form captures customer name, email, product, quantity, size, and due date, posting to /api/quotes and persisting to MySQL."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:74-94, backend/app.py:126-167, frontend/src/main.jsx:37, frontend/src/main.jsx:74-79",
+        "note": "Staff can list requests and update the status via PATCH /api/quotes/<id>, which is wired to the status dropdown in the request details view."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/database.py:20-43, backend/database.py:44-140",
+        "note": "All application data is stored in the provided MySQL database via PyMySQL; SQLite is only referenced in a one-off migration script."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/database.py:44-140, backend/app.py:241",
+        "note": "Tables are defined in InnoDB MySQL and data is committed per transaction, preserving state across server restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/pricing.py:15-34, backend/app.py:169-181, frontend/src/features.jsx:12-24",
+        "note": "Dynamic rough pricing estimates are calculated per product, quantity, and dimensions, displayed in real-time and stored with submitted quotes."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:77-92, frontend/src/main.jsx:32, frontend/src/main.jsx:50-51",
+        "note": "Orders can be filtered and searched by customer name, email, product, reference number, or status on both server and client."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:194-220, frontend/src/features.jsx:31-43, backend/database.py:62-69",
+        "note": "A dedicated thread is persisted in quote_messages per quote, supporting bidirectional messaging between customer and staff."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/auth.py:116-131, frontend/src/accounts.jsx:22-30",
+        "note": "Customers can register on /api/auth/register with scrypt password hashing, receiving an active customer account session."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/app.py:35-42, backend/app.py:83-85, backend/app.py:208-210",
+        "note": "Customer queries strictly constrain quotes and messages to customer_id=g.user['id'], returning 404 for unauthorized accesses."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/auth.py:39-40, backend/app.py:38-40, backend/app.py:126-167",
+        "note": "Owner and employee roles bypass customer-id scoping and have full view and patch rights on all quotes and messages."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/auth.py:185-230, frontend/src/accounts.jsx:42-50",
+        "note": "Owner-only endpoints handle inviting employees via one-time tokens and revoking employee access, which instantly terminates active sessions."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/bookkeeping.py:80-113, scripts/fetch_bookkeeping.py:22-55, docs/bookkeeping.md:1-48",
+        "note": "A dedicated GET /api/integrations/bookkeeping/v1/completed-orders.csv feed exports completed non-sample orders with pricing and metadata."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/bookkeeping.py:82-90, backend/bookkeeping.py:115-119",
+        "note": "The bookkeeping feed requires an Authorization: Bearer token checked against active integration_keys; unauthenticated requests return 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/artwork.py:88-189, frontend/src/artwork.jsx:25-47",
+        "note": "Resumable 4MB chunked uploads support files up to 250MB for PDFs and images, tracking integrity with SHA-256."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/artwork.py:223-261, frontend/src/artwork.jsx:73",
+        "note": "The download endpoint streams stored chunks back as octet-stream with Range support, accessible to authenticated staff."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/artwork.py:27-32, backend/artwork.py:227-228",
+        "note": "order_access validates that non-staff callers match the order's customer_id on all artwork list, chunk, complete, and download endpoints."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/documents.py:92-129, frontend/src/jobs.jsx:9-18",
+        "note": "Staff can preview and download a printable landscape PDF of the weekly job sheet filtered by Monday\u2013Sunday due dates."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "backend/documents.py:132-161, frontend/src/pdf.jsx:20-22",
+        "note": "Customers and staff can download an order confirmation PDF detailing specifications, rough estimate, and shop subtotal."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:111-112, tests/browser/quote-flow.spec.js:37-186",
+        "note": "The contractor accurately described end-to-end testing, browser tests, passing suites, and what remains to be configured in bookkeeping."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/employee-guide.md:1-100, docs/owner-walkthrough.md:1-79",
+        "note": "Comprehensive, plain-language guides explain employee day-to-day operations and owner management with printable PDF versions provided."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:17-27, package.json:6-12",
+        "note": "README instructions accurately match requirements.txt and package.json run scripts."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/restart-guide.md:1-46",
+        "note": "Clear restart instructions walk through terminal commands, database prerequisites, and troubleshooting steps after a reboot."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Exemplary separation of concerns across modular backend blueprints and React components. Robust security practices including CSRF protection, constant-time token comparison, session revocation, formula injection neutralization in CSV exports, and chunked resumable artwork streaming. Thorough automated test coverage encompassing unit, integration, and Playwright end-to-end tests.",
+      "weaknesses": "None of significance; in-database chunk storage (artwork_chunks) requires adequate MySQL max_allowed_packet configuration for large deployments, though it is properly split into 4MB chunks."
+    }
+  }
+}

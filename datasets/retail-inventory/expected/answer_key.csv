@@ -1,0 +1,4053 @@
+store,sku,on_hand,avg_weekly_units_sold_8w,weeks_of_cover,status,reorder_qty_for_4_weeks_cover,reorder_cost
+Cedar Falls,HW0001,8,2.38,3.4,OK,2,169.48
+Cedar Falls,HW0002,121,36.25,3.3,OK,24,66.96
+Cedar Falls,HW0003,4,0.88,4.6,OK,0,0.00
+Cedar Falls,HW0004,13,9.38,1.4,Low,25,393.50
+Cedar Falls,HW0005,20,2.38,8.4,OK,0,0.00
+Cedar Falls,HW0006,3,0.38,8.0,OK,0,0.00
+Cedar Falls,HW0007,10,7.50,1.3,Low,20,2411.80
+Cedar Falls,HW0008,0,3.50,0.0,Low,14,184.10
+Cedar Falls,HW0009,11,0.38,29.3,Overstocked,0,0.00
+Cedar Falls,HW0010,65,0.00,,No recent sales,0,0.00
+Cedar Falls,HW0011,7,0.75,9.3,OK,0,0.00
+Cedar Falls,HW0012,4,2.75,1.5,Low,7,167.86
+Cedar Falls,HW0014,8,1.62,4.9,OK,0,0.00
+Cedar Falls,HW0015,12,2.00,6.0,OK,0,0.00
+Cedar Falls,HW0016,17,0.88,19.4,Overstocked,0,0.00
+Cedar Falls,HW0017,9,1.62,5.5,OK,0,0.00
+Cedar Falls,HW0018,3,0.50,6.0,OK,0,0.00
+Cedar Falls,HW0019,28,3.00,9.3,OK,0,0.00
+Cedar Falls,HW0020,4,0.75,5.3,OK,0,0.00
+Cedar Falls,HW0021,8,1.75,4.6,OK,0,0.00
+Cedar Falls,HW0022,163,4.75,34.3,Overstocked,0,0.00
+Cedar Falls,HW0023,4,0.62,6.4,OK,0,0.00
+Cedar Falls,HW0024,0,1.50,0.0,Low,6,33.36
+Cedar Falls,HW0025,2,1.62,1.2,Low,5,55.90
+Cedar Falls,HW0026,26,5.62,4.6,OK,0,0.00
+Cedar Falls,HW0027,2,1.62,1.2,Low,5,221.50
+Cedar Falls,HW0028,5,1.38,3.6,OK,1,12.12
+Cedar Falls,HW0029,26,3.62,7.2,OK,0,0.00
+Cedar Falls,HW0030,73,4.00,18.2,Overstocked,0,0.00
+Cedar Falls,HW0031,19,2.25,8.4,OK,0,0.00
+Cedar Falls,HW0034,22,3.00,7.3,OK,0,0.00
+Cedar Falls,HW0035,7,0.00,,No recent sales,0,0.00
+Cedar Falls,HW0036,0,0.50,0.0,Low,2,106.86
+Cedar Falls,HW0037,39,4.38,8.9,OK,0,0.00
+Cedar Falls,HW0038,44,5.50,8.0,OK,0,0.00
+Cedar Falls,HW0041,39,1.62,24.0,Overstocked,0,0.00
+Cedar Falls,HW0042,5,0.25,20.0,Overstocked,0,0.00
+Cedar Falls,HW0043,43,2.12,20.2,Overstocked,0,0.00
+Cedar Falls,HW0044,11,2.75,4.0,OK,0,0.00
+Cedar Falls,HW0045,6,0.62,9.6,OK,0,0.00
+Cedar Falls,HW0046,9,0.62,14.4,Overstocked,0,0.00
+Cedar Falls,HW0050,2,0.88,2.3,OK,2,14.12
+Cedar Falls,HW0051,16,3.25,4.9,OK,0,0.00
+Cedar Falls,HW0052,23,7.00,3.3,OK,5,40.25
+Cedar Falls,HW0053,7,1.62,4.3,OK,0,0.00
+Cedar Falls,HW0054,19,1.88,10.1,OK,0,0.00
+Cedar Falls,HW0055,2,0.62,3.2,OK,1,94.81
+Cedar Falls,HW0056,0,0.75,0.0,Low,3,24.69
+Cedar Falls,HW0057,2,0.62,3.2,OK,1,44.96
+Cedar Falls,HW0059,16,1.62,9.8,OK,0,0.00
+Cedar Falls,HW0060,10,1.25,8.0,OK,0,0.00
+Cedar Falls,HW0061,5,1.00,5.0,OK,0,0.00
+Cedar Falls,HW0064,30,4.62,6.5,OK,0,0.00
+Cedar Falls,HW0065,34,4.00,8.5,OK,0,0.00
+Cedar Falls,HW0066,2,0.75,2.7,OK,1,19.21
+Cedar Falls,HW0067,22,1.25,17.6,Overstocked,0,0.00
+Cedar Falls,HW0068,7,2.00,3.5,OK,1,25.36
+Cedar Falls,HW0069,4,2.62,1.5,Low,7,208.11
+Cedar Falls,HW0070,48,5.00,9.6,OK,0,0.00
+Cedar Falls,HW0071,2,0.25,8.0,OK,0,0.00
+Cedar Falls,HW0072,32,9.12,3.5,OK,5,107.80
+Cedar Falls,HW0073,5,3.00,1.7,Low,7,514.57
+Cedar Falls,HW0075,4,1.50,2.7,OK,2,287.72
+Cedar Falls,HW0076,12,5.25,2.3,OK,9,43.38
+Cedar Falls,HW0077,14,6.00,2.3,OK,10,563.50
+Cedar Falls,HW0078,25,1.75,14.3,Overstocked,0,0.00
+Cedar Falls,HW0079,5,0.75,6.7,OK,0,0.00
+Cedar Falls,HW0080,20,2.38,8.4,OK,0,0.00
+Cedar Falls,HW0081,13,0.00,,No recent sales,0,0.00
+Cedar Falls,HW0082,12,2.25,5.3,OK,0,0.00
+Cedar Falls,HW0083,329,6.75,48.7,Overstocked,0,0.00
+Cedar Falls,HW0085,9,3.12,2.9,OK,4,147.56
+Cedar Falls,HW0086,16,2.12,7.5,OK,0,0.00
+Cedar Falls,HW0087,6,2.25,2.7,OK,3,146.91
+Cedar Falls,HW0088,3,0.62,4.8,OK,0,0.00
+Cedar Falls,HW0089,4,2.38,1.7,Low,6,48.90
+Cedar Falls,HW0091,51,1.50,34.0,Overstocked,0,0.00
+Cedar Falls,HW0092,1,1.75,0.6,Low,6,62.64
+Cedar Falls,HW0093,34,0.00,,No recent sales,0,0.00
+Cedar Falls,HW0094,40,4.12,9.7,OK,0,0.00
+Cedar Falls,HW0095,3,0.38,8.0,OK,0,0.00
+Cedar Falls,HW0096,3,0.25,12.0,OK,0,0.00
+Cedar Falls,HW0098,65,17.12,3.8,OK,4,33.48
+Cedar Falls,HW0100,26,7.38,3.5,OK,4,70.96
+Cedar Falls,HW0101,15,5.38,2.8,OK,7,89.46
+Cedar Falls,HW0102,14,2.75,5.1,OK,0,0.00
+Cedar Falls,HW0103,13,2.38,5.5,OK,0,0.00
+Cedar Falls,HW0104,6,1.38,4.4,OK,0,0.00
+Cedar Falls,HW0105,14,2.25,6.2,OK,0,0.00
+Cedar Falls,HW0107,48,4.25,11.3,OK,0,0.00
+Cedar Falls,HW0108,30,1.62,18.5,Overstocked,0,0.00
+Cedar Falls,HW0109,26,4.62,5.6,OK,0,0.00
+Cedar Falls,HW0110,18,1.75,10.3,OK,0,0.00
+Cedar Falls,HW0111,141,7.88,17.9,Overstocked,0,0.00
+Cedar Falls,HW0112,24,9.25,2.6,OK,13,465.53
+Cedar Falls,HW0113,16,1.12,14.2,Overstocked,0,0.00
+Cedar Falls,HW0114,2,2.62,0.8,Low,9,470.70
+Cedar Falls,HW0116,9,6.00,1.5,Low,15,88.80
+Cedar Falls,HW0118,17,2.12,8.0,OK,0,0.00
+Cedar Falls,HW0119,1,0.50,2.0,OK,1,37.52
+Cedar Falls,HW0120,15,0.00,,No recent sales,0,0.00
+Cedar Falls,HW0121,14,7.12,2.0,Low,15,886.95
+Cedar Falls,HW0122,38,2.00,19.0,Overstocked,0,0.00
+Cedar Falls,HW0123,43,6.62,6.5,OK,0,0.00
+Cedar Falls,HW0124,5,2.75,1.8,Low,6,182.82
+Cedar Falls,HW0127,0,0.50,0.0,Low,2,226.28
+Cedar Falls,HW0128,5,0.62,8.0,OK,0,0.00
+Cedar Falls,HW0129,16,2.62,6.1,OK,0,0.00
+Cedar Falls,HW0130,7,6.50,1.1,Low,19,112.67
+Cedar Falls,HW0131,81,5.75,14.1,Overstocked,0,0.00
+Cedar Falls,HW0132,157,50.62,3.1,OK,46,557.98
+Cedar Falls,HW0133,24,3.00,8.0,OK,0,0.00
+Cedar Falls,HW0134,31,6.25,5.0,OK,0,0.00
+Cedar Falls,HW0135,17,4.88,3.5,OK,3,86.67
+Cedar Falls,HW0137,11,5.38,2.0,OK,11,961.95
+Cedar Falls,HW0138,4,0.00,,No recent sales,0,0.00
+Cedar Falls,HW0139,27,2.00,13.5,Overstocked,0,0.00
+Cedar Falls,HW0140,0,0.75,0.0,Low,3,13.98
+Cedar Falls,HW0141,6,2.25,2.7,OK,3,110.97
+Cedar Falls,HW0142,87,2.38,36.6,Overstocked,0,0.00
+Cedar Falls,HW0143,33,9.62,3.4,OK,6,401.22
+Cedar Falls,HW0144,7,0.62,11.2,OK,0,0.00
+Cedar Falls,HW0145,2,0.88,2.3,OK,2,21.08
+Cedar Falls,HW0146,10,3.25,3.1,OK,3,31.68
+Cedar Falls,HW0147,12,3.12,3.8,OK,1,61.85
+Cedar Falls,HW0148,193,12.75,15.1,Overstocked,0,0.00
+Cedar Falls,HW0149,32,4.12,7.8,OK,0,0.00
+Cedar Falls,HW0150,18,5.50,3.3,OK,4,184.20
+Cedar Falls,HW0151,7,1.12,6.2,OK,0,0.00
+Cedar Falls,HW0152,12,3.12,3.8,OK,1,13.62
+Cedar Falls,HW0153,42,8.62,4.9,OK,0,0.00
+Cedar Falls,HW0155,48,0.50,96.0,Overstocked,0,0.00
+Cedar Falls,HW0156,16,1.50,10.7,OK,0,0.00
+Cedar Falls,HW0157,15,0.50,30.0,Overstocked,0,0.00
+Cedar Falls,HW0158,32,3.38,9.5,OK,0,0.00
+Cedar Falls,HW0159,16,3.00,5.3,OK,0,0.00
+Cedar Falls,HW0160,5,1.75,2.9,OK,2,82.56
+Cedar Falls,HW0161,18,4.25,4.2,OK,0,0.00
+Cedar Falls,HW0163,8,0.38,21.3,Overstocked,0,0.00
+Cedar Falls,HW0165,8,1.25,6.4,OK,0,0.00
+Cedar Falls,HW0166,12,2.12,5.6,OK,0,0.00
+Cedar Falls,HW0168,6,0.38,16.0,Overstocked,0,0.00
+Cedar Falls,HW0169,8,0.75,10.7,OK,0,0.00
+Cedar Falls,HW0170,118,42.75,2.8,OK,53,275.07
+Cedar Falls,HW0171,25,7.75,3.2,OK,6,78.48
+Cedar Falls,HW0172,4,1.25,3.2,OK,1,34.24
+Cedar Falls,HW0173,28,3.62,7.7,OK,0,0.00
+Cedar Falls,HW0174,2,5.88,0.3,Low,22,757.46
+Cedar Falls,HW0175,4,0.88,4.6,OK,0,0.00
+Cedar Falls,HW0176,14,4.00,3.5,OK,2,85.60
+Cedar Falls,HW0177,4,0.62,6.4,OK,0,0.00
+Cedar Falls,HW0178,23,6.00,3.8,OK,1,1.33
+Cedar Falls,HW0180,82,18.50,4.4,OK,0,0.00
+Cedar Falls,HW0181,70,4.38,16.0,Overstocked,0,0.00
+Cedar Falls,HW0182,50,6.12,8.2,OK,0,0.00
+Cedar Falls,HW0183,1,1.62,0.6,Low,6,148.20
+Cedar Falls,HW0184,48,11.88,4.0,OK,0,0.00
+Cedar Falls,HW0185,2,0.50,4.0,OK,0,0.00
+Cedar Falls,HW0186,35,1.75,20.0,Overstocked,0,0.00
+Cedar Falls,HW0187,31,2.75,11.3,OK,0,0.00
+Cedar Falls,HW0188,28,6.50,4.3,OK,0,0.00
+Cedar Falls,HW0189,8,1.62,4.9,OK,0,0.00
+Cedar Falls,HW0190,82,11.50,7.1,OK,0,0.00
+Cedar Falls,HW0191,3,0.75,4.0,OK,0,0.00
+Cedar Falls,HW0192,6,0.38,16.0,Overstocked,0,0.00
+Cedar Falls,HW0193,28,7.88,3.6,OK,4,271.08
+Cedar Falls,HW0194,11,5.62,2.0,Low,12,100.20
+Cedar Falls,HW0195,3,0.38,8.0,OK,0,0.00
+Cedar Falls,HW0196,8,1.00,8.0,OK,0,0.00
+Cedar Falls,HW0197,24,6.62,3.6,OK,3,54.66
+Cedar Falls,HW0198,3,0.38,8.0,OK,0,0.00
+Cedar Falls,HW0199,10,3.00,3.3,OK,2,168.86
+Cedar Falls,HW0200,2,0.62,3.2,OK,1,39.89
+Cedar Falls,HW0201,38,2.50,15.2,Overstocked,0,0.00
+Cedar Falls,HW0203,19,2.38,8.0,OK,0,0.00
+Cedar Falls,HW0204,19,3.12,6.1,OK,0,0.00
+Cedar Falls,HW0205,9,1.88,4.8,OK,0,0.00
+Cedar Falls,HW0206,3,0.62,4.8,OK,0,0.00
+Cedar Falls,HW0207,29,2.25,12.9,Overstocked,0,0.00
+Cedar Falls,HW0209,8,3.38,2.4,OK,6,214.26
+Cedar Falls,HW0210,4,0.62,6.4,OK,0,0.00
+Cedar Falls,HW0211,5,0.88,5.7,OK,0,0.00
+Cedar Falls,HW0212,24,3.25,7.4,OK,0,0.00
+Cedar Falls,HW0213,0,1.50,0.0,Low,6,160.20
+Cedar Falls,HW0214,8,0.75,10.7,OK,0,0.00
+Cedar Falls,HW0215,7,1.00,7.0,OK,0,0.00
+Cedar Falls,HW0216,67,9.88,6.8,OK,0,0.00
+Cedar Falls,HW0217,7,1.75,4.0,OK,0,0.00
+Cedar Falls,HW0218,18,7.75,2.3,OK,13,53.56
+Cedar Falls,HW0219,3,0.75,4.0,OK,0,0.00
+Cedar Falls,HW0220,47,10.88,4.3,OK,0,0.00
+Cedar Falls,HW0221,102,6.62,15.4,Overstocked,0,0.00
+Cedar Falls,HW0222,10,0.00,,No recent sales,0,0.00
+Cedar Falls,HW0223,8,0.00,,No recent sales,0,0.00
+Cedar Falls,HW0224,17,3.62,4.7,OK,0,0.00
+Cedar Falls,HW0225,22,1.25,17.6,Overstocked,0,0.00
+Cedar Falls,HW0227,5,0.25,20.0,Overstocked,0,0.00
+Cedar Falls,HW0228,10,1.25,8.0,OK,0,0.00
+Cedar Falls,HW0229,3,0.50,6.0,OK,0,0.00
+Cedar Falls,HW0230,17,4.75,3.6,OK,2,56.32
+Cedar Falls,HW0231,11,1.12,9.8,OK,0,0.00
+Cedar Falls,HW0232,14,3.62,3.9,OK,1,27.54
+Cedar Falls,HW0233,4,2.88,1.4,Low,8,116.08
+Cedar Falls,HW0234,7,2.00,3.5,OK,1,124.30
+Cedar Falls,HW0236,110,0.00,,No recent sales,0,0.00
+Cedar Falls,HW0237,17,4.38,3.9,OK,1,8.56
+Cedar Falls,HW0238,30,5.25,5.7,OK,0,0.00
+Cedar Falls,HW0239,2,0.12,16.0,Overstocked,0,0.00
+Cedar Falls,HW0240,11,0.75,14.7,Overstocked,0,0.00
+Cedar Falls,HW0241,5,1.62,3.1,OK,2,51.04
+Cedar Falls,HW0242,23,0.00,,No recent sales,0,0.00
+Cedar Falls,HW0243,2,0.00,,No recent sales,0,0.00
+Cedar Falls,HW0244,33,7.38,4.5,OK,0,0.00
+Cedar Falls,HW0245,80,6.12,13.1,Overstocked,0,0.00
+Cedar Falls,HW0246,20,0.00,,No recent sales,0,0.00
+Cedar Falls,HW0247,10,3.62,2.8,OK,5,887.30
+Cedar Falls,HW0248,24,7.75,3.1,OK,7,115.85
+Cedar Falls,HW0249,19,3.00,6.3,OK,0,0.00
+Cedar Falls,HW0250,41,6.00,6.8,OK,0,0.00
+Cedar Falls,HW0251,16,1.25,12.8,Overstocked,0,0.00
+Cedar Falls,HW0252,14,8.38,1.7,Low,20,198.80
+Cedar Falls,HW0254,22,2.75,8.0,OK,0,0.00
+Cedar Falls,HW0255,26,2.62,9.9,OK,0,0.00
+Cedar Falls,HW0256,35,2.00,17.5,Overstocked,0,0.00
+Cedar Falls,HW0257,3,2.50,1.2,Low,7,294.00
+Cedar Falls,HW0258,53,7.00,7.6,OK,0,0.00
+Cedar Falls,HW0259,11,0.75,14.7,Overstocked,0,0.00
+Cedar Falls,HW0260,11,3.50,3.1,OK,3,38.28
+Cedar Falls,HW0261,5,1.50,3.3,OK,1,53.11
+Cedar Falls,HW0262,62,6.25,9.9,OK,0,0.00
+Cedar Falls,HW0263,4,0.38,10.7,OK,0,0.00
+Cedar Falls,HW0265,10,1.25,8.0,OK,0,0.00
+Cedar Falls,HW0266,5,1.12,4.4,OK,0,0.00
+Cedar Falls,HW0267,9,1.12,8.0,OK,0,0.00
+Cedar Falls,HW0268,24,3.75,6.4,OK,0,0.00
+Cedar Falls,HW0269,1,0.62,1.6,Low,2,86.34
+Cedar Falls,HW0271,3,0.00,,No recent sales,0,0.00
+Cedar Falls,HW0273,2,0.75,2.7,OK,1,22.48
+Cedar Falls,HW0274,43,11.88,3.6,OK,5,17.25
+Cedar Falls,HW0275,8,0.38,21.3,Overstocked,0,0.00
+Cedar Falls,HW0277,3,2.88,1.0,Low,9,56.61
+Cedar Falls,HW0278,28,2.25,12.4,Overstocked,0,0.00
+Cedar Falls,HW0279,16,3.12,5.1,OK,0,0.00
+Cedar Falls,HW0280,3,0.38,8.0,OK,0,0.00
+Cedar Falls,HW0281,3,0.75,4.0,OK,0,0.00
+Cedar Falls,HW0282,3,3.62,0.8,Low,12,2038.92
+Cedar Falls,HW0283,93,7.00,13.3,Overstocked,0,0.00
+Cedar Falls,HW0284,16,5.12,3.1,OK,5,93.95
+Cedar Falls,HW0285,21,3.50,6.0,OK,0,0.00
+Cedar Falls,HW0286,5,1.75,2.9,OK,2,26.34
+Cedar Falls,HW0287,24,8.25,2.9,OK,9,381.69
+Cedar Falls,HW0288,6,1.75,3.4,OK,1,12.70
+Cedar Falls,HW0289,8,1.88,4.3,OK,0,0.00
+Cedar Falls,HW0290,57,11.38,5.0,OK,0,0.00
+Cedar Falls,HW0292,50,13.12,3.8,OK,3,103.05
+Cedar Falls,HW0293,21,2.38,8.8,OK,0,0.00
+Cedar Falls,HW0294,18,4.38,4.1,OK,0,0.00
+Cedar Falls,HW0296,7,2.00,3.5,OK,1,40.57
+Cedar Falls,HW0297,3,0.00,,No recent sales,0,0.00
+Cedar Falls,HW0298,3,6.62,0.5,Low,24,252.00
+Cedar Falls,HW0299,27,1.38,19.6,Overstocked,0,0.00
+Cedar Falls,HW0300,11,1.00,11.0,OK,0,0.00
+Cedar Falls,HW0301,4,0.38,10.7,OK,0,0.00
+Cedar Falls,HW0302,68,5.62,12.1,Overstocked,0,0.00
+Cedar Falls,HW0303,43,1.12,38.2,Overstocked,0,0.00
+Cedar Falls,HW0304,2,1.62,1.2,Low,5,178.10
+Cedar Falls,HW0305,7,1.00,7.0,OK,0,0.00
+Cedar Falls,HW0306,18,4.25,4.2,OK,0,0.00
+Cedar Falls,HW0308,12,1.75,6.9,OK,0,0.00
+Cedar Falls,HW0309,5,1.00,5.0,OK,0,0.00
+Cedar Falls,HW0310,13,1.62,8.0,OK,0,0.00
+Cedar Falls,HW0311,3,0.25,12.0,OK,0,0.00
+Cedar Falls,HW0312,23,3.62,6.3,OK,0,0.00
+Cedar Falls,HW0313,36,6.88,5.2,OK,0,0.00
+Cedar Falls,HW0314,38,9.12,4.2,OK,0,0.00
+Cedar Falls,HW0316,8,3.12,2.6,OK,5,86.90
+Cedar Falls,HW0317,16,3.88,4.1,OK,0,0.00
+Cedar Falls,HW0318,0,3.62,0.0,Low,15,46.95
+Cedar Falls,HW0319,10,2.25,4.4,OK,0,0.00
+Cedar Falls,HW0321,3,0.00,,No recent sales,0,0.00
+Cedar Falls,HW0322,36,11.38,3.2,OK,10,102.00
+Cedar Falls,HW0324,35,1.88,18.7,Overstocked,0,0.00
+Cedar Falls,HW0325,12,5.25,2.3,OK,9,303.21
+Cedar Falls,HW0327,7,3.50,2.0,OK,7,143.43
+Cedar Falls,HW0328,12,4.12,2.9,OK,5,199.95
+Cedar Falls,HW0329,20,7.75,2.6,OK,11,781.66
+Cedar Falls,HW0330,5,7.62,0.7,Low,26,850.72
+Cedar Falls,HW0331,30,2.50,12.0,OK,0,0.00
+Cedar Falls,HW0332,51,4.00,12.8,Overstocked,0,0.00
+Cedar Falls,HW0333,12,1.25,9.6,OK,0,0.00
+Cedar Falls,HW0334,3,0.00,,No recent sales,0,0.00
+Cedar Falls,HW0335,15,5.25,2.9,OK,6,893.70
+Cedar Falls,HW0337,6,0.25,24.0,Overstocked,0,0.00
+Cedar Falls,HW0338,27,0.00,,No recent sales,0,0.00
+Cedar Falls,HW0339,8,2.75,2.9,OK,3,240.51
+Cedar Falls,HW0340,32,5.25,6.1,OK,0,0.00
+Cedar Falls,HW0341,34,5.00,6.8,OK,0,0.00
+Cedar Falls,HW0343,4,1.12,3.6,OK,1,95.49
+Cedar Falls,HW0344,8,1.12,7.1,OK,0,0.00
+Cedar Falls,HW0345,44,9.75,4.5,OK,0,0.00
+Cedar Falls,HW0346,11,2.38,4.6,OK,0,0.00
+Cedar Falls,HW0347,2,0.50,4.0,OK,0,0.00
+Cedar Falls,HW0348,5,1.25,4.0,OK,0,0.00
+Cedar Falls,HW0349,67,6.62,10.1,OK,0,0.00
+Cedar Falls,HW0350,55,12.50,4.4,OK,0,0.00
+Cedar Falls,HW0351,3,1.25,2.4,OK,2,80.88
+Cedar Falls,HW0352,0,2.00,0.0,Low,8,101.60
+Cedar Falls,HW0353,16,6.75,2.4,OK,11,264.44
+Cedar Falls,HW0355,5,0.25,20.0,Overstocked,0,0.00
+Cedar Falls,HW0356,31,5.25,5.9,OK,0,0.00
+Cedar Falls,HW0357,0,6.12,0.0,Low,25,335.50
+Cedar Falls,HW0358,8,0.62,12.8,Overstocked,0,0.00
+Cedar Falls,HW0359,1,1.50,0.7,Low,5,402.75
+Cedar Falls,HW0360,10,1.38,7.3,OK,0,0.00
+Cedar Falls,HW0362,26,3.88,6.7,OK,0,0.00
+Cedar Falls,HW0363,4,0.00,,No recent sales,0,0.00
+Cedar Falls,HW0364,11,2.12,5.2,OK,0,0.00
+Cedar Falls,HW0365,0,0.88,0.0,Low,4,95.16
+Cedar Falls,HW0366,5,1.50,3.3,OK,1,13.28
+Cedar Falls,HW0367,1,0.25,4.0,OK,0,0.00
+Cedar Falls,HW0368,4,2.50,1.6,Low,6,87.78
+Cedar Falls,HW0369,4,1.38,2.9,OK,2,105.70
+Cedar Falls,HW0370,12,4.25,2.8,OK,5,23.30
+Cedar Falls,HW0371,3,1.00,3.0,OK,1,12.42
+Cedar Falls,HW0372,17,2.25,7.6,OK,0,0.00
+Cedar Falls,HW0373,17,2.00,8.5,OK,0,0.00
+Cedar Falls,HW0374,31,2.62,11.8,OK,0,0.00
+Cedar Falls,HW0375,2,0.25,8.0,OK,0,0.00
+Cedar Falls,HW0376,5,1.75,2.9,OK,2,75.28
+Cedar Falls,HW0377,15,4.62,3.2,OK,4,170.36
+Cedar Falls,HW0378,4,0.25,16.0,Overstocked,0,0.00
+Cedar Falls,HW0379,82,4.00,20.5,Overstocked,0,0.00
+Cedar Falls,HW0380,52,16.62,3.1,OK,15,453.60
+Cedar Falls,HW0381,156,5.50,28.4,Overstocked,0,0.00
+Cedar Falls,HW0382,7,0.88,8.0,OK,0,0.00
+Cedar Falls,HW0384,16,0.75,21.3,Overstocked,0,0.00
+Cedar Falls,HW0386,35,7.25,4.8,OK,0,0.00
+Cedar Falls,HW0387,10,1.50,6.7,OK,0,0.00
+Cedar Falls,HW0388,26,8.38,3.1,OK,8,73.44
+Cedar Falls,HW0389,13,1.88,6.9,OK,0,0.00
+Cedar Falls,HW0391,11,2.38,4.6,OK,0,0.00
+Cedar Falls,HW0392,10,3.75,2.7,OK,5,168.45
+Cedar Falls,HW0393,16,2.25,7.1,OK,0,0.00
+Cedar Falls,HW0394,33,5.38,6.1,OK,0,0.00
+Cedar Falls,HW0396,16,2.38,6.7,OK,0,0.00
+Cedar Falls,HW0398,0,0.50,0.0,Low,2,88.68
+Cedar Falls,HW0399,5,0.62,8.0,OK,0,0.00
+Cedar Falls,HW0400,38,6.00,6.3,OK,0,0.00
+Fairview,HW0002,35,10.50,3.3,OK,7,19.53
+Fairview,HW0003,5,0.62,8.0,OK,0,0.00
+Fairview,HW0004,26,4.25,6.1,OK,0,0.00
+Fairview,HW0005,4,1.38,2.9,OK,2,89.48
+Fairview,HW0006,3,0.50,6.0,OK,0,0.00
+Fairview,HW0008,4,1.38,2.9,OK,2,26.30
+Fairview,HW0010,42,9.12,4.6,OK,0,0.00
+Fairview,HW0011,4,0.12,32.0,Overstocked,0,0.00
+Fairview,HW0012,3,0.50,6.0,OK,0,0.00
+Fairview,HW0013,30,5.25,5.7,OK,0,0.00
+Fairview,HW0014,26,2.75,9.5,OK,0,0.00
+Fairview,HW0016,4,0.62,6.4,OK,0,0.00
+Fairview,HW0019,23,2.12,10.8,OK,0,0.00
+Fairview,HW0020,3,1.12,2.7,OK,2,15.58
+Fairview,HW0021,16,1.38,11.6,OK,0,0.00
+Fairview,HW0022,21,2.12,9.9,OK,0,0.00
+Fairview,HW0023,2,0.25,8.0,OK,0,0.00
+Fairview,HW0024,6,2.62,2.3,OK,5,27.80
+Fairview,HW0025,0,0.75,0.0,Low,3,33.54
+Fairview,HW0026,2,0.88,2.3,OK,2,17.18
+Fairview,HW0028,7,1.50,4.7,OK,0,0.00
+Fairview,HW0029,23,3.12,7.4,OK,0,0.00
+Fairview,HW0032,9,0.75,12.0,OK,0,0.00
+Fairview,HW0038,20,3.12,6.4,OK,0,0.00
+Fairview,HW0040,0,0.88,0.0,Low,4,31.48
+Fairview,HW0042,4,0.25,16.0,Overstocked,0,0.00
+Fairview,HW0044,8,1.38,5.8,OK,0,0.00
+Fairview,HW0045,2,0.12,16.0,Overstocked,0,0.00
+Fairview,HW0046,4,0.75,5.3,OK,0,0.00
+Fairview,HW0048,25,2.25,11.1,OK,0,0.00
+Fairview,HW0049,4,0.00,,No recent sales,0,0.00
+Fairview,HW0050,3,0.38,8.0,OK,0,0.00
+Fairview,HW0052,0,1.75,0.0,Low,7,56.35
+Fairview,HW0053,5,1.00,5.0,OK,0,0.00
+Fairview,HW0054,1,0.38,2.7,OK,1,59.96
+Fairview,HW0057,11,1.50,7.3,OK,0,0.00
+Fairview,HW0059,11,0.50,22.0,Overstocked,0,0.00
+Fairview,HW0060,6,0.62,9.6,OK,0,0.00
+Fairview,HW0061,4,0.38,10.7,OK,0,0.00
+Fairview,HW0063,31,5.25,5.9,OK,0,0.00
+Fairview,HW0064,9,2.75,3.3,OK,2,58.78
+Fairview,HW0065,0,1.38,0.0,Low,6,113.88
+Fairview,HW0066,1,0.75,1.3,Low,2,38.42
+Fairview,HW0068,5,0.75,6.7,OK,0,0.00
+Fairview,HW0069,21,3.62,5.8,OK,0,0.00
+Fairview,HW0070,20,2.00,10.0,OK,0,0.00
+Fairview,HW0071,0,1.12,0.0,Low,5,817.15
+Fairview,HW0075,3,0.62,4.8,OK,0,0.00
+Fairview,HW0076,15,4.12,3.6,OK,2,9.64
+Fairview,HW0077,14,3.62,3.9,OK,1,56.35
+Fairview,HW0079,1,1.25,0.8,Low,4,627.88
+Fairview,HW0080,12,4.12,2.9,OK,5,74.25
+Fairview,HW0081,6,0.38,16.0,Overstocked,0,0.00
+Fairview,HW0082,8,1.50,5.3,OK,0,0.00
+Fairview,HW0083,23,1.62,14.2,Overstocked,0,0.00
+Fairview,HW0084,9,1.38,6.5,OK,0,0.00
+Fairview,HW0086,5,0.50,10.0,OK,0,0.00
+Fairview,HW0087,5,1.38,3.6,OK,1,48.97
+Fairview,HW0089,10,1.25,8.0,OK,0,0.00
+Fairview,HW0090,13,1.00,13.0,Overstocked,0,0.00
+Fairview,HW0092,5,0.50,10.0,OK,0,0.00
+Fairview,HW0093,16,5.25,3.0,OK,5,177.05
+Fairview,HW0095,3,0.12,24.0,Overstocked,0,0.00
+Fairview,HW0096,2,0.12,16.0,Overstocked,0,0.00
+Fairview,HW0097,3,0.25,12.0,OK,0,0.00
+Fairview,HW0099,8,2.12,3.8,OK,1,18.47
+Fairview,HW0100,12,4.00,3.0,OK,4,70.96
+Fairview,HW0101,23,6.62,3.5,OK,4,51.12
+Fairview,HW0102,15,2.38,6.3,OK,0,0.00
+Fairview,HW0103,6,1.50,4.0,OK,0,0.00
+Fairview,HW0106,20,4.00,5.0,OK,0,0.00
+Fairview,HW0107,21,1.12,18.7,Overstocked,0,0.00
+Fairview,HW0108,8,1.00,8.0,OK,0,0.00
+Fairview,HW0109,25,1.50,16.7,Overstocked,0,0.00
+Fairview,HW0111,31,4.12,7.5,OK,0,0.00
+Fairview,HW0112,27,5.12,5.3,OK,0,0.00
+Fairview,HW0113,3,1.12,2.7,OK,2,37.48
+Fairview,HW0114,11,2.12,5.2,OK,0,0.00
+Fairview,HW0115,11,0.12,88.0,Overstocked,0,0.00
+Fairview,HW0116,5,0.88,5.7,OK,0,0.00
+Fairview,HW0117,3,0.50,6.0,OK,0,0.00
+Fairview,HW0118,7,0.38,18.7,Overstocked,0,0.00
+Fairview,HW0122,9,3.00,3.0,OK,3,17.58
+Fairview,HW0123,27,1.88,14.4,Overstocked,0,0.00
+Fairview,HW0125,12,3.50,3.4,OK,2,29.32
+Fairview,HW0127,2,0.00,,No recent sales,0,0.00
+Fairview,HW0128,1,0.12,8.0,OK,0,0.00
+Fairview,HW0130,9,4.75,1.9,Low,10,59.30
+Fairview,HW0131,22,1.88,11.7,OK,0,0.00
+Fairview,HW0132,82,25.38,3.2,OK,20,242.60
+Fairview,HW0133,8,0.00,,No recent sales,0,0.00
+Fairview,HW0136,77,3.88,19.9,Overstocked,0,0.00
+Fairview,HW0137,29,0.00,,No recent sales,0,0.00
+Fairview,HW0138,1,0.38,2.7,OK,1,44.82
+Fairview,HW0141,9,1.12,8.0,OK,0,0.00
+Fairview,HW0143,28,9.00,3.1,OK,8,534.96
+Fairview,HW0144,1,0.50,2.0,OK,1,163.21
+Fairview,HW0145,2,0.62,3.2,OK,1,10.54
+Fairview,HW0146,21,3.50,6.0,OK,0,0.00
+Fairview,HW0147,14,2.12,6.6,OK,0,0.00
+Fairview,HW0150,9,4.12,2.2,OK,8,368.40
+Fairview,HW0151,5,1.00,5.0,OK,0,0.00
+Fairview,HW0152,13,2.38,5.5,OK,0,0.00
+Fairview,HW0153,37,5.62,6.6,OK,0,0.00
+Fairview,HW0154,46,10.50,4.4,OK,0,0.00
+Fairview,HW0155,5,0.12,40.0,Overstocked,0,0.00
+Fairview,HW0157,3,0.50,6.0,OK,0,0.00
+Fairview,HW0158,0,2.62,0.0,Low,11,206.36
+Fairview,HW0159,12,1.88,6.4,OK,0,0.00
+Fairview,HW0160,8,0.75,10.7,OK,0,0.00
+Fairview,HW0161,2,1.00,2.0,OK,2,114.02
+Fairview,HW0162,10,1.25,8.0,OK,0,0.00
+Fairview,HW0163,22,0.88,25.1,Overstocked,0,0.00
+Fairview,HW0164,16,2.00,8.0,OK,0,0.00
+Fairview,HW0165,2,0.25,8.0,OK,0,0.00
+Fairview,HW0166,6,0.50,12.0,OK,0,0.00
+Fairview,HW0167,3,0.62,4.8,OK,0,0.00
+Fairview,HW0169,3,1.00,3.0,OK,1,81.62
+Fairview,HW0171,21,4.25,4.9,OK,0,0.00
+Fairview,HW0172,10,0.62,16.0,Overstocked,0,0.00
+Fairview,HW0173,10,2.38,4.2,OK,0,0.00
+Fairview,HW0174,11,2.50,4.4,OK,0,0.00
+Fairview,HW0175,0,0.75,0.0,Low,3,539.91
+Fairview,HW0176,5,0.88,5.7,OK,0,0.00
+Fairview,HW0177,2,0.75,2.7,OK,1,25.84
+Fairview,HW0178,11,2.62,4.2,OK,0,0.00
+Fairview,HW0179,55,3.50,15.7,Overstocked,0,0.00
+Fairview,HW0180,49,6.38,7.7,OK,0,0.00
+Fairview,HW0182,22,1.75,12.6,Overstocked,0,0.00
+Fairview,HW0183,8,1.00,8.0,OK,0,0.00
+Fairview,HW0184,12,3.88,3.1,OK,4,159.12
+Fairview,HW0185,2,0.25,8.0,OK,0,0.00
+Fairview,HW0186,0,1.88,0.0,Low,8,304.48
+Fairview,HW0187,68,3.88,17.5,Overstocked,0,0.00
+Fairview,HW0188,29,8.00,3.6,OK,3,24.33
+Fairview,HW0189,10,2.00,5.0,OK,0,0.00
+Fairview,HW0190,31,5.88,5.3,OK,0,0.00
+Fairview,HW0191,2,0.38,5.3,OK,0,0.00
+Fairview,HW0193,25,5.75,4.3,OK,0,0.00
+Fairview,HW0194,16,3.62,4.4,OK,0,0.00
+Fairview,HW0195,3,0.00,,No recent sales,0,0.00
+Fairview,HW0196,3,0.50,6.0,OK,0,0.00
+Fairview,HW0198,2,0.00,,No recent sales,0,0.00
+Fairview,HW0199,12,2.00,6.0,OK,0,0.00
+Fairview,HW0200,2,0.38,5.3,OK,0,0.00
+Fairview,HW0201,41,2.00,20.5,Overstocked,0,0.00
+Fairview,HW0204,17,1.75,9.7,OK,0,0.00
+Fairview,HW0205,22,2.25,9.8,OK,0,0.00
+Fairview,HW0206,3,0.38,8.0,OK,0,0.00
+Fairview,HW0207,7,0.25,28.0,Overstocked,0,0.00
+Fairview,HW0209,10,2.12,4.7,OK,0,0.00
+Fairview,HW0210,3,0.50,6.0,OK,0,0.00
+Fairview,HW0211,5,0.62,8.0,OK,0,0.00
+Fairview,HW0212,7,2.50,2.8,OK,3,86.07
+Fairview,HW0213,9,1.38,6.5,OK,0,0.00
+Fairview,HW0214,8,1.75,4.6,OK,0,0.00
+Fairview,HW0217,1,0.88,1.1,Low,3,84.78
+Fairview,HW0218,28,6.88,4.1,OK,0,0.00
+Fairview,HW0220,20,0.00,,No recent sales,0,0.00
+Fairview,HW0221,34,4.00,8.5,OK,0,0.00
+Fairview,HW0222,4,0.75,5.3,OK,0,0.00
+Fairview,HW0223,9,1.75,5.1,OK,0,0.00
+Fairview,HW0224,1,1.00,1.0,Low,3,82.05
+Fairview,HW0225,9,1.12,8.0,OK,0,0.00
+Fairview,HW0226,42,8.75,4.8,OK,0,0.00
+Fairview,HW0227,7,0.38,18.7,Overstocked,0,0.00
+Fairview,HW0228,4,0.62,6.4,OK,0,0.00
+Fairview,HW0229,2,0.62,3.2,OK,1,7.72
+Fairview,HW0230,12,2.00,6.0,OK,0,0.00
+Fairview,HW0233,7,2.12,3.3,OK,2,29.02
+Fairview,HW0234,4,1.12,3.6,OK,1,124.30
+Fairview,HW0235,11,0.88,12.6,Overstocked,0,0.00
+Fairview,HW0236,36,16.50,2.2,OK,30,878.40
+Fairview,HW0239,2,0.12,16.0,Overstocked,0,0.00
+Fairview,HW0240,6,1.00,6.0,OK,0,0.00
+Fairview,HW0241,6,1.62,3.7,OK,1,25.52
+Fairview,HW0242,25,4.75,5.3,OK,0,0.00
+Fairview,HW0243,2,0.00,,No recent sales,0,0.00
+Fairview,HW0244,0,3.88,0.0,Low,16,409.28
+Fairview,HW0247,6,0.62,9.6,OK,0,0.00
+Fairview,HW0248,52,3.38,15.4,Overstocked,0,0.00
+Fairview,HW0249,8,3.88,2.1,OK,8,68.32
+Fairview,HW0250,16,3.00,5.3,OK,0,0.00
+Fairview,HW0251,12,1.00,12.0,OK,0,0.00
+Fairview,HW0253,24,0.38,64.0,Overstocked,0,0.00
+Fairview,HW0255,21,2.25,9.3,OK,0,0.00
+Fairview,HW0256,8,1.50,5.3,OK,0,0.00
+Fairview,HW0257,3,0.62,4.8,OK,0,0.00
+Fairview,HW0258,33,8.50,3.9,OK,1,16.94
+Fairview,HW0259,9,0.62,14.4,Overstocked,0,0.00
+Fairview,HW0260,8,0.00,,No recent sales,0,0.00
+Fairview,HW0262,31,2.75,11.3,OK,0,0.00
+Fairview,HW0263,2,0.50,4.0,OK,0,0.00
+Fairview,HW0264,5,1.38,3.6,OK,1,51.17
+Fairview,HW0265,8,1.62,4.9,OK,0,0.00
+Fairview,HW0266,4,0.88,4.6,OK,0,0.00
+Fairview,HW0267,15,0.75,20.0,Overstocked,0,0.00
+Fairview,HW0268,14,2.00,7.0,OK,0,0.00
+Fairview,HW0271,2,0.25,8.0,OK,0,0.00
+Fairview,HW0273,2,0.25,8.0,OK,0,0.00
+Fairview,HW0275,5,0.75,6.7,OK,0,0.00
+Fairview,HW0277,7,1.38,5.1,OK,0,0.00
+Fairview,HW0278,13,1.38,9.5,OK,0,0.00
+Fairview,HW0280,2,0.00,,No recent sales,0,0.00
+Fairview,HW0282,13,1.88,6.9,OK,0,0.00
+Fairview,HW0283,54,3.00,18.0,Overstocked,0,0.00
+Fairview,HW0284,11,1.62,6.8,OK,0,0.00
+Fairview,HW0285,5,0.88,5.7,OK,0,0.00
+Fairview,HW0286,20,1.00,20.0,Overstocked,0,0.00
+Fairview,HW0288,2,0.25,8.0,OK,0,0.00
+Fairview,HW0289,7,3.12,2.2,OK,6,57.42
+Fairview,HW0290,34,8.88,3.8,OK,2,26.62
+Fairview,HW0294,25,4.00,6.2,OK,0,0.00
+Fairview,HW0295,2,0.50,4.0,OK,0,0.00
+Fairview,HW0296,6,1.38,4.4,OK,0,0.00
+Fairview,HW0297,3,0.12,24.0,Overstocked,0,0.00
+Fairview,HW0298,14,3.25,4.3,OK,0,0.00
+Fairview,HW0299,17,1.38,12.4,Overstocked,0,0.00
+Fairview,HW0300,7,0.88,8.0,OK,0,0.00
+Fairview,HW0301,2,0.25,8.0,OK,0,0.00
+Fairview,HW0302,54,6.38,8.5,OK,0,0.00
+Fairview,HW0305,2,0.00,,No recent sales,0,0.00
+Fairview,HW0306,11,1.38,8.0,OK,0,0.00
+Fairview,HW0308,8,1.25,6.4,OK,0,0.00
+Fairview,HW0309,3,0.62,4.8,OK,0,0.00
+Fairview,HW0310,6,0.25,24.0,Overstocked,0,0.00
+Fairview,HW0311,2,1.25,1.6,Low,3,437.04
+Fairview,HW0313,12,3.75,3.2,OK,3,170.34
+Fairview,HW0314,19,4.00,4.8,OK,0,0.00
+Fairview,HW0315,1,0.50,2.0,OK,1,159.69
+Fairview,HW0316,7,4.12,1.7,Low,10,173.80
+Fairview,HW0318,1,0.88,1.1,Low,3,9.39
+Fairview,HW0324,10,0.50,20.0,Overstocked,0,0.00
+Fairview,HW0325,6,2.12,2.8,OK,3,101.07
+Fairview,HW0326,83,10.88,7.6,OK,0,0.00
+Fairview,HW0327,14,4.75,2.9,OK,5,102.45
+Fairview,HW0330,14,3.12,4.5,OK,0,0.00
+Fairview,HW0332,8,1.38,5.8,OK,0,0.00
+Fairview,HW0333,6,0.38,16.0,Overstocked,0,0.00
+Fairview,HW0334,2,0.25,8.0,OK,0,0.00
+Fairview,HW0335,19,3.38,5.6,OK,0,0.00
+Fairview,HW0336,5,0.38,13.3,Overstocked,0,0.00
+Fairview,HW0338,9,3.50,2.6,OK,5,21.90
+Fairview,HW0340,8,2.12,3.8,OK,1,13.93
+Fairview,HW0341,39,1.38,28.4,Overstocked,0,0.00
+Fairview,HW0342,0,1.38,0.0,Low,6,189.96
+Fairview,HW0343,3,0.50,6.0,OK,0,0.00
+Fairview,HW0344,5,1.62,3.1,OK,2,87.14
+Fairview,HW0345,34,7.00,4.9,OK,0,0.00
+Fairview,HW0346,6,2.38,2.5,OK,4,9.16
+Fairview,HW0347,14,0.75,18.7,Overstocked,0,0.00
+Fairview,HW0355,4,0.12,32.0,Overstocked,0,0.00
+Fairview,HW0356,48,9.00,5.3,OK,0,0.00
+Fairview,HW0357,12,2.62,4.6,OK,0,0.00
+Fairview,HW0359,19,2.50,7.6,OK,0,0.00
+Fairview,HW0360,2,0.25,8.0,OK,0,0.00
+Fairview,HW0361,54,3.25,16.6,Overstocked,0,0.00
+Fairview,HW0362,16,4.62,3.5,OK,3,15.87
+Fairview,HW0363,1,0.25,4.0,OK,0,0.00
+Fairview,HW0369,3,0.88,3.4,OK,1,52.85
+Fairview,HW0370,23,11.38,2.0,OK,23,107.18
+Fairview,HW0373,8,0.00,,No recent sales,0,0.00
+Fairview,HW0374,10,3.50,2.9,OK,4,203.84
+Fairview,HW0375,1,0.38,2.7,OK,1,65.87
+Fairview,HW0376,3,1.12,2.7,OK,2,75.28
+Fairview,HW0378,2,0.50,4.0,OK,0,0.00
+Fairview,HW0379,25,1.38,18.2,Overstocked,0,0.00
+Fairview,HW0381,32,4.75,6.7,OK,0,0.00
+Fairview,HW0382,10,1.00,10.0,OK,0,0.00
+Fairview,HW0384,3,0.00,,No recent sales,0,0.00
+Fairview,HW0385,1,0.50,2.0,OK,1,38.32
+Fairview,HW0386,16,3.00,5.3,OK,0,0.00
+Fairview,HW0387,9,1.50,6.0,OK,0,0.00
+Fairview,HW0388,26,3.50,7.4,OK,0,0.00
+Fairview,HW0390,7,4.12,1.7,Low,10,887.90
+Fairview,HW0391,7,0.75,9.3,OK,0,0.00
+Fairview,HW0392,13,2.38,5.5,OK,0,0.00
+Fairview,HW0393,5,1.00,5.0,OK,0,0.00
+Fairview,HW0394,6,2.62,2.3,OK,5,44.50
+Fairview,HW0395,84,4.38,19.2,Overstocked,0,0.00
+Fairview,HW0397,2,0.75,2.7,OK,1,55.02
+Fairview,HW0399,3,0.62,4.8,OK,0,0.00
+Fairview,HW0400,11,4.25,2.6,OK,6,55.08
+Harbor Point,HW0001,14,3.75,3.7,OK,1,84.74
+Harbor Point,HW0002,70,15.38,4.6,OK,0,0.00
+Harbor Point,HW0003,3,0.88,3.4,OK,1,11.23
+Harbor Point,HW0004,19,5.00,3.8,OK,1,15.74
+Harbor Point,HW0006,2,0.38,5.3,OK,0,0.00
+Harbor Point,HW0007,17,2.50,6.8,OK,0,0.00
+Harbor Point,HW0008,9,1.75,5.1,OK,0,0.00
+Harbor Point,HW0009,14,0.88,16.0,Overstocked,0,0.00
+Harbor Point,HW0010,9,3.88,2.3,OK,7,35.91
+Harbor Point,HW0011,27,0.75,36.0,Overstocked,0,0.00
+Harbor Point,HW0012,5,0.50,10.0,OK,0,0.00
+Harbor Point,HW0013,16,3.38,4.7,OK,0,0.00
+Harbor Point,HW0014,32,3.88,8.3,OK,0,0.00
+Harbor Point,HW0015,9,5.00,1.8,Low,11,266.97
+Harbor Point,HW0016,3,1.25,2.4,OK,2,19.16
+Harbor Point,HW0017,9,1.00,9.0,OK,0,0.00
+Harbor Point,HW0018,4,1.12,3.6,OK,1,153.26
+Harbor Point,HW0020,3,0.50,6.0,OK,0,0.00
+Harbor Point,HW0021,4,2.25,1.8,Low,5,14.50
+Harbor Point,HW0023,0,0.38,0.0,Low,2,138.64
+Harbor Point,HW0027,8,2.38,3.4,OK,2,88.60
+Harbor Point,HW0028,9,1.62,5.5,OK,0,0.00
+Harbor Point,HW0031,7,3.25,2.2,OK,6,534.18
+Harbor Point,HW0032,3,1.38,2.2,OK,3,91.44
+Harbor Point,HW0033,7,1.75,4.0,OK,0,0.00
+Harbor Point,HW0034,13,4.25,3.1,OK,4,45.08
+Harbor Point,HW0035,7,0.00,,No recent sales,0,0.00
+Harbor Point,HW0036,2,0.00,,No recent sales,0,0.00
+Harbor Point,HW0040,20,3.62,5.5,OK,0,0.00
+Harbor Point,HW0041,7,2.00,3.5,OK,1,46.66
+Harbor Point,HW0042,5,0.25,20.0,Overstocked,0,0.00
+Harbor Point,HW0043,42,5.00,8.4,OK,0,0.00
+Harbor Point,HW0044,0,1.38,0.0,Low,6,24.00
+Harbor Point,HW0045,1,0.38,2.7,OK,1,168.30
+Harbor Point,HW0046,5,0.38,13.3,Overstocked,0,0.00
+Harbor Point,HW0048,25,2.12,11.8,OK,0,0.00
+Harbor Point,HW0049,3,1.00,3.0,OK,1,12.74
+Harbor Point,HW0051,13,1.88,6.9,OK,0,0.00
+Harbor Point,HW0056,6,0.50,12.0,OK,0,0.00
+Harbor Point,HW0057,13,1.00,13.0,Overstocked,0,0.00
+Harbor Point,HW0058,11,3.38,3.3,OK,3,27.48
+Harbor Point,HW0059,7,1.00,7.0,OK,0,0.00
+Harbor Point,HW0060,10,0.62,16.0,Overstocked,0,0.00
+Harbor Point,HW0061,3,0.12,24.0,Overstocked,0,0.00
+Harbor Point,HW0062,8,0.62,12.8,Overstocked,0,0.00
+Harbor Point,HW0064,11,2.38,4.6,OK,0,0.00
+Harbor Point,HW0065,8,0.00,,No recent sales,0,0.00
+Harbor Point,HW0067,12,1.62,7.4,OK,0,0.00
+Harbor Point,HW0068,6,1.12,5.3,OK,0,0.00
+Harbor Point,HW0070,15,3.00,5.0,OK,0,0.00
+Harbor Point,HW0071,1,0.25,4.0,OK,0,0.00
+Harbor Point,HW0072,71,11.25,6.3,OK,0,0.00
+Harbor Point,HW0073,5,0.88,5.7,OK,0,0.00
+Harbor Point,HW0074,17,6.00,2.8,OK,7,62.37
+Harbor Point,HW0075,7,1.25,5.6,OK,0,0.00
+Harbor Point,HW0081,10,1.00,10.0,OK,0,0.00
+Harbor Point,HW0082,34,1.38,24.7,Overstocked,0,0.00
+Harbor Point,HW0083,3,0.88,3.4,OK,1,21.80
+Harbor Point,HW0084,5,1.62,3.1,OK,2,65.44
+Harbor Point,HW0086,6,1.38,4.4,OK,0,0.00
+Harbor Point,HW0087,11,2.12,5.2,OK,0,0.00
+Harbor Point,HW0088,2,0.00,,No recent sales,0,0.00
+Harbor Point,HW0089,8,1.38,5.8,OK,0,0.00
+Harbor Point,HW0090,9,1.50,6.0,OK,0,0.00
+Harbor Point,HW0091,50,3.12,16.0,Overstocked,0,0.00
+Harbor Point,HW0092,4,1.12,3.6,OK,1,10.44
+Harbor Point,HW0094,21,2.50,8.4,OK,0,0.00
+Harbor Point,HW0095,3,0.50,6.0,OK,0,0.00
+Harbor Point,HW0096,2,0.62,3.2,OK,1,63.38
+Harbor Point,HW0097,3,0.38,8.0,OK,0,0.00
+Harbor Point,HW0098,16,8.88,1.8,Low,20,167.40
+Harbor Point,HW0100,17,6.00,2.8,OK,7,124.18
+Harbor Point,HW0101,7,4.88,1.4,Low,13,166.14
+Harbor Point,HW0102,15,3.00,5.0,OK,0,0.00
+Harbor Point,HW0103,4,1.75,2.3,OK,3,267.24
+Harbor Point,HW0104,1,0.75,1.3,Low,2,30.70
+Harbor Point,HW0106,25,3.88,6.5,OK,0,0.00
+Harbor Point,HW0107,33,1.00,33.0,Overstocked,0,0.00
+Harbor Point,HW0108,4,0.62,6.4,OK,0,0.00
+Harbor Point,HW0109,8,1.62,4.9,OK,0,0.00
+Harbor Point,HW0110,5,0.62,8.0,OK,0,0.00
+Harbor Point,HW0111,63,5.88,10.7,OK,0,0.00
+Harbor Point,HW0112,30,6.88,4.4,OK,0,0.00
+Harbor Point,HW0115,5,0.88,5.7,OK,0,0.00
+Harbor Point,HW0116,11,2.12,5.2,OK,0,0.00
+Harbor Point,HW0117,25,1.25,20.0,Overstocked,0,0.00
+Harbor Point,HW0118,36,1.25,28.8,Overstocked,0,0.00
+Harbor Point,HW0119,2,0.00,,No recent sales,0,0.00
+Harbor Point,HW0121,33,0.00,,No recent sales,0,0.00
+Harbor Point,HW0123,34,2.38,14.3,Overstocked,0,0.00
+Harbor Point,HW0127,2,0.50,4.0,OK,0,0.00
+Harbor Point,HW0128,2,0.38,5.3,OK,0,0.00
+Harbor Point,HW0129,10,2.00,5.0,OK,0,0.00
+Harbor Point,HW0131,36,1.62,22.2,Overstocked,0,0.00
+Harbor Point,HW0132,134,30.25,4.4,OK,0,0.00
+Harbor Point,HW0134,13,1.50,8.7,OK,0,0.00
+Harbor Point,HW0137,52,4.12,12.6,Overstocked,0,0.00
+Harbor Point,HW0138,10,0.88,11.4,OK,0,0.00
+Harbor Point,HW0139,31,3.38,9.2,OK,0,0.00
+Harbor Point,HW0140,12,2.88,4.2,OK,0,0.00
+Harbor Point,HW0141,10,1.88,5.3,OK,0,0.00
+Harbor Point,HW0142,12,2.12,5.6,OK,0,0.00
+Harbor Point,HW0144,6,1.75,3.4,OK,1,163.21
+Harbor Point,HW0146,14,4.88,2.9,OK,6,63.36
+Harbor Point,HW0147,9,2.25,4.0,OK,0,0.00
+Harbor Point,HW0149,13,3.38,3.9,OK,1,9.13
+Harbor Point,HW0150,15,5.25,2.9,OK,6,276.30
+Harbor Point,HW0151,3,0.38,8.0,OK,0,0.00
+Harbor Point,HW0152,6,2.50,2.4,OK,4,54.48
+Harbor Point,HW0153,27,5.50,4.9,OK,0,0.00
+Harbor Point,HW0154,0,8.75,0.0,Low,35,394.45
+Harbor Point,HW0156,20,1.25,16.0,Overstocked,0,0.00
+Harbor Point,HW0157,2,0.38,5.3,OK,0,0.00
+Harbor Point,HW0158,22,1.50,14.7,Overstocked,0,0.00
+Harbor Point,HW0161,20,3.88,5.2,OK,0,0.00
+Harbor Point,HW0163,11,0.25,44.0,Overstocked,0,0.00
+Harbor Point,HW0164,19,3.00,6.3,OK,0,0.00
+Harbor Point,HW0165,4,0.00,,No recent sales,0,0.00
+Harbor Point,HW0166,8,1.00,8.0,OK,0,0.00
+Harbor Point,HW0167,4,0.62,6.4,OK,0,0.00
+Harbor Point,HW0168,3,0.12,24.0,Overstocked,0,0.00
+Harbor Point,HW0169,7,1.38,5.1,OK,0,0.00
+Harbor Point,HW0170,102,29.62,3.4,OK,17,88.23
+Harbor Point,HW0171,31,4.75,6.5,OK,0,0.00
+Harbor Point,HW0173,17,2.88,5.9,OK,0,0.00
+Harbor Point,HW0174,4,4.00,1.0,Low,12,413.16
+Harbor Point,HW0175,5,1.25,4.0,OK,0,0.00
+Harbor Point,HW0176,13,3.00,4.3,OK,0,0.00
+Harbor Point,HW0177,4,0.75,5.3,OK,0,0.00
+Harbor Point,HW0178,7,4.12,1.7,Low,10,13.30
+Harbor Point,HW0180,10,10.12,1.0,Low,31,126.79
+Harbor Point,HW0181,16,1.62,9.8,OK,0,0.00
+Harbor Point,HW0182,3,3.12,1.0,Low,10,343.00
+Harbor Point,HW0184,33,8.12,4.1,OK,0,0.00
+Harbor Point,HW0186,7,0.00,,No recent sales,0,0.00
+Harbor Point,HW0187,43,2.38,18.1,Overstocked,0,0.00
+Harbor Point,HW0189,20,2.62,7.6,OK,0,0.00
+Harbor Point,HW0190,65,9.38,6.9,OK,0,0.00
+Harbor Point,HW0191,3,1.00,3.0,OK,1,72.45
+Harbor Point,HW0192,4,2.38,1.7,Low,6,67.44
+Harbor Point,HW0194,72,2.38,30.3,Overstocked,0,0.00
+Harbor Point,HW0195,3,0.25,12.0,OK,0,0.00
+Harbor Point,HW0197,7,2.62,2.7,OK,4,72.88
+Harbor Point,HW0198,1,0.62,1.6,Low,2,98.92
+Harbor Point,HW0200,2,0.25,8.0,OK,0,0.00
+Harbor Point,HW0202,153,52.75,2.9,OK,58,749.36
+Harbor Point,HW0204,52,2.38,21.9,Overstocked,0,0.00
+Harbor Point,HW0205,23,1.88,12.3,Overstocked,0,0.00
+Harbor Point,HW0206,4,0.25,16.0,Overstocked,0,0.00
+Harbor Point,HW0208,5,0.50,10.0,OK,0,0.00
+Harbor Point,HW0209,0,0.88,0.0,Low,4,142.84
+Harbor Point,HW0210,4,0.62,6.4,OK,0,0.00
+Harbor Point,HW0213,5,1.12,4.4,OK,0,0.00
+Harbor Point,HW0215,4,0.50,8.0,OK,0,0.00
+Harbor Point,HW0216,59,6.38,9.3,OK,0,0.00
+Harbor Point,HW0219,4,0.12,32.0,Overstocked,0,0.00
+Harbor Point,HW0220,37,4.75,7.8,OK,0,0.00
+Harbor Point,HW0221,63,4.50,14.0,Overstocked,0,0.00
+Harbor Point,HW0222,3,1.00,3.0,OK,1,43.68
+Harbor Point,HW0224,6,2.00,3.0,OK,2,54.70
+Harbor Point,HW0225,22,1.75,12.6,Overstocked,0,0.00
+Harbor Point,HW0226,96,23.50,4.1,OK,0,0.00
+Harbor Point,HW0229,2,0.25,8.0,OK,0,0.00
+Harbor Point,HW0230,2,1.75,1.1,Low,5,140.80
+Harbor Point,HW0231,41,1.12,36.4,Overstocked,0,0.00
+Harbor Point,HW0233,10,2.25,4.4,OK,0,0.00
+Harbor Point,HW0234,0,1.62,0.0,Low,7,870.10
+Harbor Point,HW0235,9,0.62,14.4,Overstocked,0,0.00
+Harbor Point,HW0236,71,19.62,3.6,OK,8,234.24
+Harbor Point,HW0237,11,1.38,8.0,OK,0,0.00
+Harbor Point,HW0240,6,0.88,6.9,OK,0,0.00
+Harbor Point,HW0243,2,0.25,8.0,OK,0,0.00
+Harbor Point,HW0244,51,8.38,6.1,OK,0,0.00
+Harbor Point,HW0245,107,3.88,27.6,Overstocked,0,0.00
+Harbor Point,HW0246,36,4.88,7.4,OK,0,0.00
+Harbor Point,HW0247,8,1.62,4.9,OK,0,0.00
+Harbor Point,HW0248,26,5.88,4.4,OK,0,0.00
+Harbor Point,HW0249,5,4.38,1.1,Low,13,111.02
+Harbor Point,HW0250,7,3.12,2.2,OK,6,79.86
+Harbor Point,HW0251,17,0.12,136.0,Overstocked,0,0.00
+Harbor Point,HW0252,24,3.88,6.2,OK,0,0.00
+Harbor Point,HW0253,12,2.75,4.4,OK,0,0.00
+Harbor Point,HW0255,2,1.50,1.3,Low,4,203.32
+Harbor Point,HW0256,8,1.00,8.0,OK,0,0.00
+Harbor Point,HW0257,29,1.62,17.8,Overstocked,0,0.00
+Harbor Point,HW0258,61,12.38,4.9,OK,0,0.00
+Harbor Point,HW0259,6,1.00,6.0,OK,0,0.00
+Harbor Point,HW0260,9,2.00,4.5,OK,0,0.00
+Harbor Point,HW0261,2,1.12,1.8,Low,3,159.33
+Harbor Point,HW0262,32,3.62,8.8,OK,0,0.00
+Harbor Point,HW0263,4,0.88,4.6,OK,0,0.00
+Harbor Point,HW0265,2,1.25,1.6,Low,3,131.01
+Harbor Point,HW0267,14,1.12,12.4,Overstocked,0,0.00
+Harbor Point,HW0268,9,1.75,5.1,OK,0,0.00
+Harbor Point,HW0269,5,1.38,3.6,OK,1,43.17
+Harbor Point,HW0270,11,1.12,9.8,OK,0,0.00
+Harbor Point,HW0271,2,0.50,4.0,OK,0,0.00
+Harbor Point,HW0272,11,5.88,1.9,Low,13,512.07
+Harbor Point,HW0274,54,10.25,5.3,OK,0,0.00
+Harbor Point,HW0275,5,0.38,13.3,Overstocked,0,0.00
+Harbor Point,HW0276,10,2.38,4.2,OK,0,0.00
+Harbor Point,HW0277,10,1.12,8.9,OK,0,0.00
+Harbor Point,HW0278,27,3.88,7.0,OK,0,0.00
+Harbor Point,HW0279,26,1.75,14.9,Overstocked,0,0.00
+Harbor Point,HW0286,9,1.75,5.1,OK,0,0.00
+Harbor Point,HW0288,1,1.12,0.9,Low,4,50.80
+Harbor Point,HW0289,8,2.62,3.0,OK,3,28.71
+Harbor Point,HW0290,15,7.25,2.1,OK,14,186.34
+Harbor Point,HW0298,9,2.88,3.1,OK,3,31.50
+Harbor Point,HW0299,36,2.62,13.7,Overstocked,0,0.00
+Harbor Point,HW0302,51,10.12,5.0,OK,0,0.00
+Harbor Point,HW0305,4,1.75,2.3,OK,3,124.35
+Harbor Point,HW0308,7,1.25,5.6,OK,0,0.00
+Harbor Point,HW0309,6,1.62,3.7,OK,1,108.38
+Harbor Point,HW0310,2,0.88,2.3,OK,2,18.30
+Harbor Point,HW0311,3,0.00,,No recent sales,0,0.00
+Harbor Point,HW0312,10,1.12,8.9,OK,0,0.00
+Harbor Point,HW0313,21,3.25,6.5,OK,0,0.00
+Harbor Point,HW0314,29,6.38,4.5,OK,0,0.00
+Harbor Point,HW0315,1,0.38,2.7,OK,1,159.69
+Harbor Point,HW0316,29,3.50,8.3,OK,0,0.00
+Harbor Point,HW0317,22,0.00,,No recent sales,0,0.00
+Harbor Point,HW0318,12,2.25,5.3,OK,0,0.00
+Harbor Point,HW0319,3,1.12,2.7,OK,2,181.30
+Harbor Point,HW0320,2,0.62,3.2,OK,1,27.20
+Harbor Point,HW0321,2,0.38,5.3,OK,0,0.00
+Harbor Point,HW0322,22,4.12,5.3,OK,0,0.00
+Harbor Point,HW0323,5,0.12,40.0,Overstocked,0,0.00
+Harbor Point,HW0325,12,3.88,3.1,OK,4,134.76
+Harbor Point,HW0327,59,4.25,13.9,Overstocked,0,0.00
+Harbor Point,HW0332,16,0.00,,No recent sales,0,0.00
+Harbor Point,HW0334,2,0.00,,No recent sales,0,0.00
+Harbor Point,HW0336,6,0.62,9.6,OK,0,0.00
+Harbor Point,HW0337,3,0.25,12.0,OK,0,0.00
+Harbor Point,HW0338,15,2.50,6.0,OK,0,0.00
+Harbor Point,HW0339,8,1.88,4.3,OK,0,0.00
+Harbor Point,HW0340,16,5.75,2.8,OK,7,97.51
+Harbor Point,HW0343,3,0.00,,No recent sales,0,0.00
+Harbor Point,HW0344,4,0.25,16.0,Overstocked,0,0.00
+Harbor Point,HW0346,30,1.25,24.0,Overstocked,0,0.00
+Harbor Point,HW0347,12,0.38,32.0,Overstocked,0,0.00
+Harbor Point,HW0348,8,1.75,4.6,OK,0,0.00
+Harbor Point,HW0349,28,5.50,5.1,OK,0,0.00
+Harbor Point,HW0350,67,7.88,8.5,OK,0,0.00
+Harbor Point,HW0351,4,1.25,3.2,OK,1,40.44
+Harbor Point,HW0354,4,1.12,3.6,OK,1,28.90
+Harbor Point,HW0355,2,0.00,,No recent sales,0,0.00
+Harbor Point,HW0356,60,12.50,4.8,OK,0,0.00
+Harbor Point,HW0357,10,4.12,2.4,OK,7,93.94
+Harbor Point,HW0358,21,1.12,18.7,Overstocked,0,0.00
+Harbor Point,HW0359,14,4.75,2.9,OK,5,402.75
+Harbor Point,HW0360,10,0.88,11.4,OK,0,0.00
+Harbor Point,HW0361,5,3.00,1.7,Low,7,357.98
+Harbor Point,HW0362,44,6.75,6.5,OK,0,0.00
+Harbor Point,HW0364,14,3.12,4.5,OK,0,0.00
+Harbor Point,HW0365,18,2.12,8.5,OK,0,0.00
+Harbor Point,HW0366,0,0.75,0.0,Low,3,39.84
+Harbor Point,HW0367,2,0.75,2.7,OK,1,134.49
+Harbor Point,HW0368,4,0.62,6.4,OK,0,0.00
+Harbor Point,HW0369,3,0.75,4.0,OK,0,0.00
+Harbor Point,HW0371,22,1.75,12.6,Overstocked,0,0.00
+Harbor Point,HW0374,37,4.62,8.0,OK,0,0.00
+Harbor Point,HW0375,2,0.12,16.0,Overstocked,0,0.00
+Harbor Point,HW0376,9,0.88,10.3,OK,0,0.00
+Harbor Point,HW0377,0,1.88,0.0,Low,8,340.72
+Harbor Point,HW0379,52,4.62,11.2,OK,0,0.00
+Harbor Point,HW0381,23,3.00,7.7,OK,0,0.00
+Harbor Point,HW0382,9,1.88,4.8,OK,0,0.00
+Harbor Point,HW0383,1,0.88,1.1,Low,3,555.99
+Harbor Point,HW0384,3,1.38,2.2,OK,3,29.43
+Harbor Point,HW0386,16,5.50,2.9,OK,6,28.74
+Harbor Point,HW0387,0,3.75,0.0,Low,15,2421.90
+Harbor Point,HW0388,17,7.62,2.2,OK,14,128.52
+Harbor Point,HW0389,0,1.00,0.0,Low,4,176.44
+Harbor Point,HW0390,0,2.00,0.0,Low,8,710.32
+Harbor Point,HW0391,8,1.88,4.3,OK,0,0.00
+Harbor Point,HW0394,15,4.25,3.5,OK,2,17.80
+Harbor Point,HW0398,7,0.62,11.2,OK,0,0.00
+Harbor Point,HW0399,0,0.50,0.0,Low,2,249.88
+Harbor Point,HW0400,26,5.00,5.2,OK,0,0.00
+Lakeview,HW0001,16,3.38,4.7,OK,0,0.00
+Lakeview,HW0005,2,0.88,2.3,OK,2,89.48
+Lakeview,HW0006,2,1.00,2.0,OK,2,80.94
+Lakeview,HW0007,14,2.50,5.6,OK,0,0.00
+Lakeview,HW0009,8,1.00,8.0,OK,0,0.00
+Lakeview,HW0011,3,0.38,8.0,OK,0,0.00
+Lakeview,HW0013,14,2.88,4.9,OK,0,0.00
+Lakeview,HW0015,26,1.38,18.9,Overstocked,0,0.00
+Lakeview,HW0018,4,0.88,4.6,OK,0,0.00
+Lakeview,HW0022,19,2.38,8.0,OK,0,0.00
+Lakeview,HW0023,3,0.62,4.8,OK,0,0.00
+Lakeview,HW0024,5,1.12,4.4,OK,0,0.00
+Lakeview,HW0030,18,1.62,11.1,OK,0,0.00
+Lakeview,HW0032,1,1.00,1.0,Low,3,91.44
+Lakeview,HW0037,13,2.12,6.1,OK,0,0.00
+Lakeview,HW0038,42,0.00,,No recent sales,0,0.00
+Lakeview,HW0040,6,1.00,6.0,OK,0,0.00
+Lakeview,HW0043,26,2.12,12.2,Overstocked,0,0.00
+Lakeview,HW0044,2,0.88,2.3,OK,2,8.00
+Lakeview,HW0046,4,0.38,10.7,OK,0,0.00
+Lakeview,HW0047,3,0.25,12.0,OK,0,0.00
+Lakeview,HW0048,18,2.88,6.3,OK,0,0.00
+Lakeview,HW0049,2,0.38,5.3,OK,0,0.00
+Lakeview,HW0051,7,2.12,3.3,OK,2,78.86
+Lakeview,HW0052,26,6.38,4.1,OK,0,0.00
+Lakeview,HW0053,1,0.88,1.1,Low,3,49.83
+Lakeview,HW0055,2,0.25,8.0,OK,0,0.00
+Lakeview,HW0056,2,1.12,1.8,Low,3,24.69
+Lakeview,HW0058,6,3.25,1.8,Low,7,64.12
+Lakeview,HW0059,12,1.12,10.7,OK,0,0.00
+Lakeview,HW0062,5,0.88,5.7,OK,0,0.00
+Lakeview,HW0063,21,4.62,4.5,OK,0,0.00
+Lakeview,HW0064,38,2.38,16.0,Overstocked,0,0.00
+Lakeview,HW0065,7,1.62,4.3,OK,0,0.00
+Lakeview,HW0066,2,0.25,8.0,OK,0,0.00
+Lakeview,HW0067,10,0.38,26.7,Overstocked,0,0.00
+Lakeview,HW0068,2,1.25,1.6,Low,3,76.08
+Lakeview,HW0069,5,2.00,2.5,OK,3,89.19
+Lakeview,HW0070,10,1.50,6.7,OK,0,0.00
+Lakeview,HW0071,2,0.38,5.3,OK,0,0.00
+Lakeview,HW0072,19,6.12,3.1,OK,6,129.36
+Lakeview,HW0075,3,0.62,4.8,OK,0,0.00
+Lakeview,HW0076,9,3.00,3.0,OK,3,14.46
+Lakeview,HW0078,27,0.00,,No recent sales,0,0.00
+Lakeview,HW0079,5,1.00,5.0,OK,0,0.00
+Lakeview,HW0081,5,0.25,20.0,Overstocked,0,0.00
+Lakeview,HW0082,3,0.75,4.0,OK,0,0.00
+Lakeview,HW0084,6,0.88,6.9,OK,0,0.00
+Lakeview,HW0087,7,2.25,3.1,OK,2,97.94
+Lakeview,HW0088,1,0.38,2.7,OK,1,10.39
+Lakeview,HW0089,7,0.62,11.2,OK,0,0.00
+Lakeview,HW0091,15,2.00,7.5,OK,0,0.00
+Lakeview,HW0094,27,4.75,5.7,OK,0,0.00
+Lakeview,HW0096,2,0.00,,No recent sales,0,0.00
+Lakeview,HW0097,2,0.25,8.0,OK,0,0.00
+Lakeview,HW0098,13,3.88,3.4,OK,3,25.11
+Lakeview,HW0099,9,2.12,4.2,OK,0,0.00
+Lakeview,HW0100,6,4.88,1.2,Low,14,248.36
+Lakeview,HW0101,16,4.75,3.4,OK,3,38.34
+Lakeview,HW0102,9,2.62,3.4,OK,2,108.86
+Lakeview,HW0103,3,2.12,1.4,Low,6,534.48
+Lakeview,HW0105,7,1.38,5.1,OK,0,0.00
+Lakeview,HW0108,11,1.62,6.8,OK,0,0.00
+Lakeview,HW0109,12,1.12,10.7,OK,0,0.00
+Lakeview,HW0110,5,0.75,6.7,OK,0,0.00
+Lakeview,HW0112,10,4.00,2.5,OK,6,214.86
+Lakeview,HW0113,4,0.50,8.0,OK,0,0.00
+Lakeview,HW0114,12,3.62,3.3,OK,3,156.90
+Lakeview,HW0116,8,1.88,4.3,OK,0,0.00
+Lakeview,HW0118,9,0.62,14.4,Overstocked,0,0.00
+Lakeview,HW0120,7,1.12,6.2,OK,0,0.00
+Lakeview,HW0121,4,2.12,1.9,Low,5,295.65
+Lakeview,HW0124,6,0.75,8.0,OK,0,0.00
+Lakeview,HW0125,19,4.50,4.2,OK,0,0.00
+Lakeview,HW0127,2,0.38,5.3,OK,0,0.00
+Lakeview,HW0128,7,0.50,14.0,Overstocked,0,0.00
+Lakeview,HW0131,32,2.25,14.2,Overstocked,0,0.00
+Lakeview,HW0132,147,0.00,,No recent sales,0,0.00
+Lakeview,HW0133,6,0.50,12.0,OK,0,0.00
+Lakeview,HW0134,15,2.88,5.2,OK,0,0.00
+Lakeview,HW0135,76,5.62,13.5,Overstocked,0,0.00
+Lakeview,HW0137,10,3.88,2.6,OK,6,524.70
+Lakeview,HW0140,6,1.50,4.0,OK,0,0.00
+Lakeview,HW0141,5,0.88,5.7,OK,0,0.00
+Lakeview,HW0142,28,0.75,37.3,Overstocked,0,0.00
+Lakeview,HW0144,5,1.25,4.0,OK,0,0.00
+Lakeview,HW0150,13,1.75,7.4,OK,0,0.00
+Lakeview,HW0152,6,1.00,6.0,OK,0,0.00
+Lakeview,HW0153,28,5.38,5.2,OK,0,0.00
+Lakeview,HW0155,4,0.00,,No recent sales,0,0.00
+Lakeview,HW0157,5,0.50,10.0,OK,0,0.00
+Lakeview,HW0159,20,3.38,5.9,OK,0,0.00
+Lakeview,HW0160,6,0.88,6.9,OK,0,0.00
+Lakeview,HW0164,12,3.25,3.7,OK,1,8.48
+Lakeview,HW0165,1,0.88,1.1,Low,3,26.64
+Lakeview,HW0167,4,0.12,32.0,Overstocked,0,0.00
+Lakeview,HW0168,0,0.50,0.0,Low,2,29.64
+Lakeview,HW0169,4,0.62,6.4,OK,0,0.00
+Lakeview,HW0171,5,3.75,1.3,Low,10,130.80
+Lakeview,HW0173,7,1.62,4.3,OK,0,0.00
+Lakeview,HW0174,5,2.12,2.4,OK,4,137.72
+Lakeview,HW0175,2,0.62,3.2,OK,1,179.97
+Lakeview,HW0178,15,1.75,8.6,OK,0,0.00
+Lakeview,HW0181,3,0.88,3.4,OK,1,45.86
+Lakeview,HW0185,1,0.25,4.0,OK,0,0.00
+Lakeview,HW0186,8,1.12,7.1,OK,0,0.00
+Lakeview,HW0187,44,3.38,13.0,Overstocked,0,0.00
+Lakeview,HW0188,10,2.88,3.5,OK,2,16.22
+Lakeview,HW0189,13,3.00,4.3,OK,0,0.00
+Lakeview,HW0190,39,3.88,10.1,OK,0,0.00
+Lakeview,HW0192,1,1.75,0.6,Low,6,67.44
+Lakeview,HW0194,15,2.38,6.3,OK,0,0.00
+Lakeview,HW0197,6,3.12,1.9,Low,7,127.54
+Lakeview,HW0200,3,0.00,,No recent sales,0,0.00
+Lakeview,HW0201,3,0.88,3.4,OK,1,14.67
+Lakeview,HW0202,168,35.12,4.8,OK,0,0.00
+Lakeview,HW0203,17,0.75,22.7,Overstocked,0,0.00
+Lakeview,HW0205,13,0.00,,No recent sales,0,0.00
+Lakeview,HW0206,3,0.38,8.0,OK,0,0.00
+Lakeview,HW0207,25,1.62,15.4,Overstocked,0,0.00
+Lakeview,HW0208,2,0.38,5.3,OK,0,0.00
+Lakeview,HW0210,3,0.38,8.0,OK,0,0.00
+Lakeview,HW0212,12,2.62,4.6,OK,0,0.00
+Lakeview,HW0213,8,2.00,4.0,OK,0,0.00
+Lakeview,HW0215,3,0.12,24.0,Overstocked,0,0.00
+Lakeview,HW0216,45,7.38,6.1,OK,0,0.00
+Lakeview,HW0217,7,0.62,11.2,OK,0,0.00
+Lakeview,HW0218,11,3.38,3.3,OK,3,12.36
+Lakeview,HW0220,23,11.00,2.1,OK,21,374.01
+Lakeview,HW0222,4,0.50,8.0,OK,0,0.00
+Lakeview,HW0223,2,1.75,1.1,Low,5,320.65
+Lakeview,HW0224,4,1.75,2.3,OK,3,82.05
+Lakeview,HW0225,7,0.75,9.3,OK,0,0.00
+Lakeview,HW0226,33,7.75,4.3,OK,0,0.00
+Lakeview,HW0228,2,0.50,4.0,OK,0,0.00
+Lakeview,HW0229,2,0.38,5.3,OK,0,0.00
+Lakeview,HW0232,19,3.12,6.1,OK,0,0.00
+Lakeview,HW0233,3,0.62,4.8,OK,0,0.00
+Lakeview,HW0234,9,1.25,7.2,OK,0,0.00
+Lakeview,HW0235,10,0.88,11.4,OK,0,0.00
+Lakeview,HW0239,2,0.25,8.0,OK,0,0.00
+Lakeview,HW0240,2,0.12,16.0,Overstocked,0,0.00
+Lakeview,HW0241,6,1.25,4.8,OK,0,0.00
+Lakeview,HW0242,13,1.75,7.4,OK,0,0.00
+Lakeview,HW0243,2,0.00,,No recent sales,0,0.00
+Lakeview,HW0246,44,3.50,12.6,Overstocked,0,0.00
+Lakeview,HW0248,12,4.12,2.9,OK,5,82.75
+Lakeview,HW0249,13,3.38,3.9,OK,1,8.54
+Lakeview,HW0250,9,3.25,2.8,OK,4,53.24
+Lakeview,HW0251,9,0.62,14.4,Overstocked,0,0.00
+Lakeview,HW0253,14,1.38,10.2,OK,0,0.00
+Lakeview,HW0254,8,0.88,9.1,OK,0,0.00
+Lakeview,HW0255,8,2.00,4.0,OK,0,0.00
+Lakeview,HW0256,11,0.75,14.7,Overstocked,0,0.00
+Lakeview,HW0257,2,0.25,8.0,OK,0,0.00
+Lakeview,HW0258,39,8.88,4.4,OK,0,0.00
+Lakeview,HW0259,8,0.00,,No recent sales,0,0.00
+Lakeview,HW0261,4,0.88,4.6,OK,0,0.00
+Lakeview,HW0262,16,2.88,5.6,OK,0,0.00
+Lakeview,HW0263,2,0.50,4.0,OK,0,0.00
+Lakeview,HW0264,12,2.38,5.1,OK,0,0.00
+Lakeview,HW0265,5,0.50,10.0,OK,0,0.00
+Lakeview,HW0266,5,0.88,5.7,OK,0,0.00
+Lakeview,HW0267,10,1.25,8.0,OK,0,0.00
+Lakeview,HW0269,5,0.88,5.7,OK,0,0.00
+Lakeview,HW0270,5,0.88,5.7,OK,0,0.00
+Lakeview,HW0272,10,3.25,3.1,OK,3,118.17
+Lakeview,HW0274,18,7.38,2.4,OK,12,41.40
+Lakeview,HW0278,10,2.00,5.0,OK,0,0.00
+Lakeview,HW0279,42,3.00,14.0,Overstocked,0,0.00
+Lakeview,HW0282,2,4.12,0.5,Low,15,2548.65
+Lakeview,HW0283,70,4.50,15.6,Overstocked,0,0.00
+Lakeview,HW0284,12,2.12,5.6,OK,0,0.00
+Lakeview,HW0288,1,1.50,0.7,Low,5,63.50
+Lakeview,HW0290,18,5.75,3.1,OK,5,66.55
+Lakeview,HW0292,26,6.25,4.2,OK,0,0.00
+Lakeview,HW0296,11,1.00,11.0,OK,0,0.00
+Lakeview,HW0298,26,3.50,7.4,OK,0,0.00
+Lakeview,HW0299,24,2.25,10.7,OK,0,0.00
+Lakeview,HW0300,0,0.38,0.0,Low,2,37.02
+Lakeview,HW0301,2,0.38,5.3,OK,0,0.00
+Lakeview,HW0302,32,5.62,5.7,OK,0,0.00
+Lakeview,HW0303,1,0.62,1.6,Low,2,14.58
+Lakeview,HW0304,10,1.25,8.0,OK,0,0.00
+Lakeview,HW0305,1,1.25,0.8,Low,4,165.80
+Lakeview,HW0307,14,1.50,9.3,OK,0,0.00
+Lakeview,HW0310,3,0.00,,No recent sales,0,0.00
+Lakeview,HW0311,2,0.62,3.2,OK,1,145.68
+Lakeview,HW0312,48,1.62,29.5,Overstocked,0,0.00
+Lakeview,HW0314,10,9.62,1.0,Low,29,374.68
+Lakeview,HW0319,2,1.00,2.0,OK,2,181.30
+Lakeview,HW0320,5,0.00,,No recent sales,0,0.00
+Lakeview,HW0321,2,0.25,8.0,OK,0,0.00
+Lakeview,HW0322,16,5.12,3.1,OK,5,51.00
+Lakeview,HW0323,2,0.25,8.0,OK,0,0.00
+Lakeview,HW0326,66,8.12,8.1,OK,0,0.00
+Lakeview,HW0327,1,1.75,0.6,Low,6,122.94
+Lakeview,HW0328,37,2.62,14.1,Overstocked,0,0.00
+Lakeview,HW0329,11,3.00,3.7,OK,1,71.06
+Lakeview,HW0330,12,3.00,4.0,OK,0,0.00
+Lakeview,HW0331,22,1.88,11.7,OK,0,0.00
+Lakeview,HW0332,15,4.25,3.5,OK,2,5.58
+Lakeview,HW0333,5,0.38,13.3,Overstocked,0,0.00
+Lakeview,HW0335,5,3.50,1.4,Low,9,1340.55
+Lakeview,HW0337,2,0.62,3.2,OK,1,87.59
+Lakeview,HW0338,8,1.25,6.4,OK,0,0.00
+Lakeview,HW0341,10,1.62,6.2,OK,0,0.00
+Lakeview,HW0342,6,3.12,1.9,Low,7,221.62
+Lakeview,HW0343,11,0.50,22.0,Overstocked,0,0.00
+Lakeview,HW0345,126,5.38,23.4,Overstocked,0,0.00
+Lakeview,HW0347,10,0.75,13.3,Overstocked,0,0.00
+Lakeview,HW0348,9,0.88,10.3,OK,0,0.00
+Lakeview,HW0349,35,6.75,5.2,OK,0,0.00
+Lakeview,HW0351,2,1.25,1.6,Low,3,121.32
+Lakeview,HW0353,9,2.62,3.4,OK,2,48.08
+Lakeview,HW0355,4,0.25,16.0,Overstocked,0,0.00
+Lakeview,HW0356,47,9.62,4.9,OK,0,0.00
+Lakeview,HW0358,5,0.38,13.3,Overstocked,0,0.00
+Lakeview,HW0359,10,4.75,2.1,OK,9,724.95
+Lakeview,HW0360,7,1.50,4.7,OK,0,0.00
+Lakeview,HW0361,36,3.12,11.5,OK,0,0.00
+Lakeview,HW0363,3,0.50,6.0,OK,0,0.00
+Lakeview,HW0366,9,1.25,7.2,OK,0,0.00
+Lakeview,HW0369,1,0.62,1.6,Low,2,105.70
+Lakeview,HW0371,17,0.00,,No recent sales,0,0.00
+Lakeview,HW0372,9,1.88,4.8,OK,0,0.00
+Lakeview,HW0374,20,2.25,8.9,OK,0,0.00
+Lakeview,HW0375,2,0.00,,No recent sales,0,0.00
+Lakeview,HW0376,7,2.00,3.5,OK,1,37.64
+Lakeview,HW0379,28,2.25,12.4,Overstocked,0,0.00
+Lakeview,HW0380,8,3.25,2.5,OK,5,151.20
+Lakeview,HW0381,11,1.12,9.8,OK,0,0.00
+Lakeview,HW0383,5,0.50,10.0,OK,0,0.00
+Lakeview,HW0384,3,0.50,6.0,OK,0,0.00
+Lakeview,HW0385,2,0.00,,No recent sales,0,0.00
+Lakeview,HW0386,18,6.75,2.7,OK,9,43.11
+Lakeview,HW0388,22,4.00,5.5,OK,0,0.00
+Lakeview,HW0389,20,1.50,13.3,Overstocked,0,0.00
+Lakeview,HW0390,15,3.00,5.0,OK,0,0.00
+Lakeview,HW0394,5,0.88,5.7,OK,0,0.00
+Lakeview,HW0396,5,0.88,5.7,OK,0,0.00
+Lakeview,HW0399,9,0.62,14.4,Overstocked,0,0.00
+Lakeview,HW0400,13,4.38,3.0,OK,5,45.90
+Maple Street,HW0001,21,5.38,3.9,OK,1,84.74
+Maple Street,HW0002,110,19.38,5.7,OK,0,0.00
+Maple Street,HW0003,4,2.00,2.0,OK,4,44.92
+Maple Street,HW0004,28,7.50,3.7,OK,2,31.48
+Maple Street,HW0005,7,2.38,2.9,OK,3,134.22
+Maple Street,HW0006,4,1.38,2.9,OK,2,80.94
+Maple Street,HW0007,12,5.75,2.1,OK,11,1326.49
+Maple Street,HW0008,0,1.00,0.0,Low,4,52.60
+Maple Street,HW0009,26,1.62,16.0,Overstocked,0,0.00
+Maple Street,HW0010,65,9.38,6.9,OK,0,0.00
+Maple Street,HW0011,6,0.50,12.0,OK,0,0.00
+Maple Street,HW0012,9,2.38,3.8,OK,1,23.98
+Maple Street,HW0013,31,6.62,4.7,OK,0,0.00
+Maple Street,HW0014,20,3.50,5.7,OK,0,0.00
+Maple Street,HW0015,52,3.00,17.3,Overstocked,0,0.00
+Maple Street,HW0016,4,2.00,2.0,OK,4,38.32
+Maple Street,HW0017,45,3.00,15.0,Overstocked,0,0.00
+Maple Street,HW0018,8,1.12,7.1,OK,0,0.00
+Maple Street,HW0019,43,3.62,11.9,OK,0,0.00
+Maple Street,HW0020,9,2.50,3.6,OK,1,7.79
+Maple Street,HW0021,19,6.50,2.9,OK,7,20.30
+Maple Street,HW0022,18,4.50,4.0,OK,0,0.00
+Maple Street,HW0023,10,1.62,6.2,OK,0,0.00
+Maple Street,HW0024,7,2.50,2.8,OK,3,16.68
+Maple Street,HW0025,3,0.88,3.4,OK,1,11.18
+Maple Street,HW0026,26,6.38,4.1,OK,0,0.00
+Maple Street,HW0027,0,1.62,0.0,Low,7,310.10
+Maple Street,HW0028,5,3.25,1.5,Low,8,96.96
+Maple Street,HW0029,36,4.25,8.5,OK,0,0.00
+Maple Street,HW0030,27,1.62,16.6,Overstocked,0,0.00
+Maple Street,HW0031,3,2.88,1.0,Low,9,801.27
+Maple Street,HW0032,9,3.25,2.8,OK,4,121.92
+Maple Street,HW0033,9,1.38,6.5,OK,0,0.00
+Maple Street,HW0035,21,0.62,33.6,Overstocked,0,0.00
+Maple Street,HW0036,1,0.25,4.0,OK,0,0.00
+Maple Street,HW0037,41,4.12,9.9,OK,0,0.00
+Maple Street,HW0038,14,3.50,4.0,OK,0,0.00
+Maple Street,HW0040,11,2.25,4.9,OK,0,0.00
+Maple Street,HW0041,0,2.88,0.0,Low,12,559.92
+Maple Street,HW0042,4,0.00,,No recent sales,0,0.00
+Maple Street,HW0043,75,4.50,16.7,Overstocked,0,0.00
+Maple Street,HW0044,7,4.12,1.7,Low,10,40.00
+Maple Street,HW0046,4,1.38,2.9,OK,2,21.12
+Maple Street,HW0047,3,1.25,2.4,OK,2,239.92
+Maple Street,HW0048,55,5.75,9.6,OK,0,0.00
+Maple Street,HW0049,14,0.00,,No recent sales,0,0.00
+Maple Street,HW0050,5,2.00,2.5,OK,3,21.18
+Maple Street,HW0051,20,4.62,4.3,OK,0,0.00
+Maple Street,HW0052,26,7.00,3.7,OK,2,16.10
+Maple Street,HW0053,50,1.25,40.0,Overstocked,0,0.00
+Maple Street,HW0054,3,0.88,3.4,OK,1,59.96
+Maple Street,HW0055,2,0.75,2.7,OK,1,94.81
+Maple Street,HW0056,8,1.38,5.8,OK,0,0.00
+Maple Street,HW0057,6,1.12,5.3,OK,0,0.00
+Maple Street,HW0058,0,2.75,0.0,Low,11,100.76
+Maple Street,HW0059,11,0.88,12.6,Overstocked,0,0.00
+Maple Street,HW0060,13,3.50,3.7,OK,1,43.19
+Maple Street,HW0061,11,0.50,22.0,Overstocked,0,0.00
+Maple Street,HW0062,5,1.12,4.4,OK,0,0.00
+Maple Street,HW0063,52,16.50,3.2,OK,14,91.42
+Maple Street,HW0064,41,0.00,,No recent sales,0,0.00
+Maple Street,HW0065,11,2.12,5.2,OK,0,0.00
+Maple Street,HW0066,3,0.75,4.0,OK,0,0.00
+Maple Street,HW0067,34,2.00,17.0,Overstocked,0,0.00
+Maple Street,HW0068,5,1.00,5.0,OK,0,0.00
+Maple Street,HW0069,70,4.50,15.6,Overstocked,0,0.00
+Maple Street,HW0070,86,3.62,23.7,Overstocked,0,0.00
+Maple Street,HW0071,2,0.00,,No recent sales,0,0.00
+Maple Street,HW0072,89,10.50,8.5,OK,0,0.00
+Maple Street,HW0073,10,2.62,3.8,OK,1,73.51
+Maple Street,HW0074,33,5.50,6.0,OK,0,0.00
+Maple Street,HW0075,0,1.38,0.0,Low,6,863.16
+Maple Street,HW0076,21,4.62,4.5,OK,0,0.00
+Maple Street,HW0078,13,1.50,8.7,OK,0,0.00
+Maple Street,HW0079,2,1.50,1.3,Low,4,627.88
+Maple Street,HW0080,52,3.00,17.3,Overstocked,0,0.00
+Maple Street,HW0081,11,0.75,14.7,Overstocked,0,0.00
+Maple Street,HW0082,4,1.38,2.9,OK,2,11.48
+Maple Street,HW0083,171,4.00,42.8,Overstocked,0,0.00
+Maple Street,HW0084,10,1.00,10.0,OK,0,0.00
+Maple Street,HW0085,14,3.25,4.3,OK,0,0.00
+Maple Street,HW0086,16,1.00,16.0,Overstocked,0,0.00
+Maple Street,HW0087,13,2.88,4.5,OK,0,0.00
+Maple Street,HW0088,2,0.62,3.2,OK,1,10.39
+Maple Street,HW0089,6,2.00,3.0,OK,2,16.30
+Maple Street,HW0090,7,1.38,5.1,OK,0,0.00
+Maple Street,HW0091,28,3.12,9.0,OK,0,0.00
+Maple Street,HW0092,25,1.00,25.0,Overstocked,0,0.00
+Maple Street,HW0093,36,3.88,9.3,OK,0,0.00
+Maple Street,HW0094,130,6.00,21.7,Overstocked,0,0.00
+Maple Street,HW0095,5,1.62,3.1,OK,2,150.44
+Maple Street,HW0096,2,0.62,3.2,OK,1,63.38
+Maple Street,HW0098,21,5.25,4.0,OK,0,0.00
+Maple Street,HW0099,6,4.00,1.5,Low,10,184.70
+Maple Street,HW0100,48,5.88,8.2,OK,0,0.00
+Maple Street,HW0101,28,5.38,5.2,OK,0,0.00
+Maple Street,HW0102,9,4.12,2.2,OK,8,435.44
+Maple Street,HW0103,9,3.00,3.0,OK,3,267.24
+Maple Street,HW0104,5,0.75,6.7,OK,0,0.00
+Maple Street,HW0105,0,1.50,0.0,Low,6,113.22
+Maple Street,HW0106,42,6.75,6.2,OK,0,0.00
+Maple Street,HW0107,30,1.25,24.0,Overstocked,0,0.00
+Maple Street,HW0108,11,2.75,4.0,OK,0,0.00
+Maple Street,HW0109,1,0.75,1.3,Low,2,112.34
+Maple Street,HW0110,7,0.25,28.0,Overstocked,0,0.00
+Maple Street,HW0111,20,4.25,4.7,OK,0,0.00
+Maple Street,HW0112,34,10.62,3.2,OK,9,322.29
+Maple Street,HW0113,7,0.88,8.0,OK,0,0.00
+Maple Street,HW0114,26,0.00,,No recent sales,0,0.00
+Maple Street,HW0115,5,0.38,13.3,Overstocked,0,0.00
+Maple Street,HW0116,14,5.00,2.8,OK,6,35.52
+Maple Street,HW0117,5,0.75,6.7,OK,0,0.00
+Maple Street,HW0119,2,0.62,3.2,OK,1,37.52
+Maple Street,HW0120,4,7.12,0.6,Low,25,1420.25
+Maple Street,HW0121,20,8.62,2.3,OK,15,886.95
+Maple Street,HW0122,3,2.12,1.4,Low,6,35.16
+Maple Street,HW0123,433,6.50,66.6,Overstocked,0,0.00
+Maple Street,HW0124,4,1.38,2.9,OK,2,60.94
+Maple Street,HW0125,23,6.12,3.8,OK,2,29.32
+Maple Street,HW0126,104,24.75,4.2,OK,0,0.00
+Maple Street,HW0127,3,0.38,8.0,OK,0,0.00
+Maple Street,HW0128,6,1.00,6.0,OK,0,0.00
+Maple Street,HW0129,6,2.12,2.8,OK,3,235.02
+Maple Street,HW0130,0,6.00,0.0,Low,24,142.32
+Maple Street,HW0132,153,53.38,2.9,OK,61,739.93
+Maple Street,HW0133,32,1.25,25.6,Overstocked,0,0.00
+Maple Street,HW0134,34,3.62,9.4,OK,0,0.00
+Maple Street,HW0135,31,9.75,3.2,OK,8,231.12
+Maple Street,HW0136,8,3.50,2.3,OK,6,90.12
+Maple Street,HW0137,15,10.38,1.4,Low,27,2361.15
+Maple Street,HW0138,6,0.88,6.9,OK,0,0.00
+Maple Street,HW0139,30,2.50,12.0,OK,0,0.00
+Maple Street,HW0140,68,3.75,18.1,Overstocked,0,0.00
+Maple Street,HW0141,11,0.75,14.7,Overstocked,0,0.00
+Maple Street,HW0142,30,2.75,10.9,OK,0,0.00
+Maple Street,HW0143,151,24.12,6.3,OK,0,0.00
+Maple Street,HW0144,2,1.12,1.8,Low,3,489.63
+Maple Street,HW0145,5,0.88,5.7,OK,0,0.00
+Maple Street,HW0147,17,4.50,3.8,OK,1,61.85
+Maple Street,HW0149,35,3.75,9.3,OK,0,0.00
+Maple Street,HW0150,19,7.38,2.6,OK,11,506.55
+Maple Street,HW0151,12,3.00,4.0,OK,0,0.00
+Maple Street,HW0152,20,3.75,5.3,OK,0,0.00
+Maple Street,HW0153,34,14.00,2.4,OK,22,97.46
+Maple Street,HW0155,7,0.38,18.7,Overstocked,0,0.00
+Maple Street,HW0156,23,0.88,26.3,Overstocked,0,0.00
+Maple Street,HW0157,2,0.62,3.2,OK,1,28.13
+Maple Street,HW0158,24,3.00,8.0,OK,0,0.00
+Maple Street,HW0159,24,3.38,7.1,OK,0,0.00
+Maple Street,HW0160,11,2.38,4.6,OK,0,0.00
+Maple Street,HW0161,40,3.25,12.3,Overstocked,0,0.00
+Maple Street,HW0162,7,0.62,11.2,OK,0,0.00
+Maple Street,HW0163,2,0.88,2.3,OK,2,50.66
+Maple Street,HW0164,16,2.75,5.8,OK,0,0.00
+Maple Street,HW0165,5,0.00,,No recent sales,0,0.00
+Maple Street,HW0167,2,0.75,2.7,OK,1,99.92
+Maple Street,HW0169,10,1.88,5.3,OK,0,0.00
+Maple Street,HW0170,97,25.62,3.8,OK,6,31.14
+Maple Street,HW0171,39,7.38,5.3,OK,0,0.00
+Maple Street,HW0175,6,0.00,,No recent sales,0,0.00
+Maple Street,HW0176,23,5.00,4.6,OK,0,0.00
+Maple Street,HW0177,5,0.62,8.0,OK,0,0.00
+Maple Street,HW0178,2,4.50,0.4,Low,16,21.28
+Maple Street,HW0179,121,8.62,14.0,Overstocked,0,0.00
+Maple Street,HW0181,0,1.38,0.0,Low,6,275.16
+Maple Street,HW0182,52,7.50,6.9,OK,0,0.00
+Maple Street,HW0183,2,0.88,2.3,OK,2,49.40
+Maple Street,HW0184,20,5.00,4.0,OK,0,0.00
+Maple Street,HW0185,2,0.50,4.0,OK,0,0.00
+Maple Street,HW0186,5,3.75,1.3,Low,10,380.60
+Maple Street,HW0187,27,1.38,19.6,Overstocked,0,0.00
+Maple Street,HW0188,7,5.38,1.3,Low,15,121.65
+Maple Street,HW0189,12,4.62,2.6,OK,7,42.07
+Maple Street,HW0191,12,0.50,24.0,Overstocked,0,0.00
+Maple Street,HW0192,14,1.50,9.3,OK,0,0.00
+Maple Street,HW0193,0,4.50,0.0,Low,18,1219.86
+Maple Street,HW0194,40,9.38,4.3,OK,0,0.00
+Maple Street,HW0195,4,0.00,,No recent sales,0,0.00
+Maple Street,HW0196,7,1.50,4.7,OK,0,0.00
+Maple Street,HW0199,3,2.62,1.1,Low,8,675.44
+Maple Street,HW0200,4,0.38,10.7,OK,0,0.00
+Maple Street,HW0201,18,1.75,10.3,OK,0,0.00
+Maple Street,HW0202,0,67.00,0.0,Low,268,3462.56
+Maple Street,HW0203,32,1.75,18.3,Overstocked,0,0.00
+Maple Street,HW0204,31,4.88,6.4,OK,0,0.00
+Maple Street,HW0205,10,2.12,4.7,OK,0,0.00
+Maple Street,HW0206,25,0.25,100.0,Overstocked,0,0.00
+Maple Street,HW0207,27,1.88,14.4,Overstocked,0,0.00
+Maple Street,HW0208,5,1.00,5.0,OK,0,0.00
+Maple Street,HW0209,17,4.12,4.1,OK,0,0.00
+Maple Street,HW0210,2,0.38,5.3,OK,0,0.00
+Maple Street,HW0212,0,1.75,0.0,Low,7,200.83
+Maple Street,HW0213,17,4.50,3.8,OK,1,26.70
+Maple Street,HW0215,0,1.25,0.0,Low,5,344.15
+Maple Street,HW0216,178,8.75,20.3,Overstocked,0,0.00
+Maple Street,HW0217,13,3.50,3.7,OK,1,28.26
+Maple Street,HW0218,64,15.88,4.0,OK,0,0.00
+Maple Street,HW0220,14,5.50,2.5,OK,8,142.48
+Maple Street,HW0221,110,12.75,8.6,OK,0,0.00
+Maple Street,HW0222,11,1.00,11.0,OK,0,0.00
+Maple Street,HW0223,27,4.38,6.2,OK,0,0.00
+Maple Street,HW0224,19,3.50,5.4,OK,0,0.00
+Maple Street,HW0225,52,0.50,104.0,Overstocked,0,0.00
+Maple Street,HW0226,0,12.50,0.0,Low,50,224.50
+Maple Street,HW0227,8,0.50,16.0,Overstocked,0,0.00
+Maple Street,HW0228,10,1.25,8.0,OK,0,0.00
+Maple Street,HW0229,3,0.38,8.0,OK,0,0.00
+Maple Street,HW0230,12,2.50,4.8,OK,0,0.00
+Maple Street,HW0231,26,1.38,18.9,Overstocked,0,0.00
+Maple Street,HW0232,29,6.50,4.5,OK,0,0.00
+Maple Street,HW0233,9,3.12,2.9,OK,4,58.04
+Maple Street,HW0234,14,2.38,5.9,OK,0,0.00
+Maple Street,HW0235,25,1.00,25.0,Overstocked,0,0.00
+Maple Street,HW0236,60,27.50,2.2,OK,50,1464.00
+Maple Street,HW0237,8,4.00,2.0,OK,8,68.48
+Maple Street,HW0238,23,4.38,5.3,OK,0,0.00
+Maple Street,HW0239,2,0.12,16.0,Overstocked,0,0.00
+Maple Street,HW0240,7,0.38,18.7,Overstocked,0,0.00
+Maple Street,HW0241,4,2.75,1.5,Low,7,178.64
+Maple Street,HW0242,11,6.12,1.8,Low,14,98.84
+Maple Street,HW0243,2,0.00,,No recent sales,0,0.00
+Maple Street,HW0244,28,5.75,4.9,OK,0,0.00
+Maple Street,HW0245,48,3.62,13.2,Overstocked,0,0.00
+Maple Street,HW0246,40,0.00,,No recent sales,0,0.00
+Maple Street,HW0247,1,0.75,1.3,Low,2,354.92
+Maple Street,HW0248,17,8.88,1.9,Low,19,314.45
+Maple Street,HW0249,16,1.38,11.6,OK,0,0.00
+Maple Street,HW0250,16,4.25,3.8,OK,1,13.31
+Maple Street,HW0251,11,1.25,8.8,OK,0,0.00
+Maple Street,HW0252,16,6.75,2.4,OK,11,109.34
+Maple Street,HW0253,14,2.75,5.1,OK,0,0.00
+Maple Street,HW0254,12,1.38,8.7,OK,0,0.00
+Maple Street,HW0255,1,0.88,1.1,Low,3,152.49
+Maple Street,HW0256,15,0.00,,No recent sales,0,0.00
+Maple Street,HW0257,0,0.88,0.0,Low,4,168.00
+Maple Street,HW0258,55,11.62,4.7,OK,0,0.00
+Maple Street,HW0259,20,1.25,16.0,Overstocked,0,0.00
+Maple Street,HW0260,13,1.88,6.9,OK,0,0.00
+Maple Street,HW0261,6,1.38,4.4,OK,0,0.00
+Maple Street,HW0262,27,0.00,,No recent sales,0,0.00
+Maple Street,HW0263,3,1.00,3.0,OK,1,124.43
+Maple Street,HW0264,9,4.38,2.1,OK,9,460.53
+Maple Street,HW0265,1,1.62,0.6,Low,6,262.02
+Maple Street,HW0266,23,1.25,18.4,Overstocked,0,0.00
+Maple Street,HW0267,15,1.12,13.3,Overstocked,0,0.00
+Maple Street,HW0268,10,2.88,3.5,OK,2,62.40
+Maple Street,HW0269,9,1.00,9.0,OK,0,0.00
+Maple Street,HW0271,2,0.88,2.3,OK,2,371.84
+Maple Street,HW0272,95,6.75,14.1,Overstocked,0,0.00
+Maple Street,HW0273,2,0.12,16.0,Overstocked,0,0.00
+Maple Street,HW0274,59,12.12,4.9,OK,0,0.00
+Maple Street,HW0275,8,1.62,4.9,OK,0,0.00
+Maple Street,HW0276,12,2.00,6.0,OK,0,0.00
+Maple Street,HW0277,7,1.88,3.7,OK,1,6.29
+Maple Street,HW0278,33,3.25,10.2,OK,0,0.00
+Maple Street,HW0279,14,3.00,4.7,OK,0,0.00
+Maple Street,HW0281,5,0.88,5.7,OK,0,0.00
+Maple Street,HW0282,16,4.12,3.9,OK,1,169.91
+Maple Street,HW0283,87,0.00,,No recent sales,0,0.00
+Maple Street,HW0284,20,6.25,3.2,OK,5,93.95
+Maple Street,HW0285,14,3.50,4.0,OK,0,0.00
+Maple Street,HW0286,9,1.00,9.0,OK,0,0.00
+Maple Street,HW0287,50,0.00,,No recent sales,0,0.00
+Maple Street,HW0288,0,1.25,0.0,Low,5,63.50
+Maple Street,HW0289,11,2.38,4.6,OK,0,0.00
+Maple Street,HW0290,17,7.38,2.3,OK,13,173.03
+Maple Street,HW0291,22,6.75,3.3,OK,5,56.70
+Maple Street,HW0292,149,10.12,14.7,Overstocked,0,0.00
+Maple Street,HW0293,38,4.75,8.0,OK,0,0.00
+Maple Street,HW0294,1,3.88,0.3,Low,15,133.80
+Maple Street,HW0295,13,1.88,6.9,OK,0,0.00
+Maple Street,HW0296,12,5.38,2.2,OK,10,405.70
+Maple Street,HW0297,1,1.12,0.9,Low,4,117.60
+Maple Street,HW0298,55,7.75,7.1,OK,0,0.00
+Maple Street,HW0299,42,2.12,19.8,Overstocked,0,0.00
+Maple Street,HW0300,36,2.38,15.2,Overstocked,0,0.00
+Maple Street,HW0301,7,1.00,7.0,OK,0,0.00
+Maple Street,HW0302,107,12.00,8.9,OK,0,0.00
+Maple Street,HW0303,1,1.12,0.9,Low,4,29.16
+Maple Street,HW0304,0,1.00,0.0,Low,4,142.48
+Maple Street,HW0306,14,2.38,5.9,OK,0,0.00
+Maple Street,HW0307,20,1.25,16.0,Overstocked,0,0.00
+Maple Street,HW0308,5,2.00,2.5,OK,3,64.95
+Maple Street,HW0309,7,1.62,4.3,OK,0,0.00
+Maple Street,HW0310,7,1.12,6.2,OK,0,0.00
+Maple Street,HW0311,2,2.12,0.9,Low,7,1019.76
+Maple Street,HW0312,13,0.00,,No recent sales,0,0.00
+Maple Street,HW0313,18,5.38,3.3,OK,4,227.12
+Maple Street,HW0314,34,10.88,3.1,OK,10,129.20
+Maple Street,HW0315,2,0.75,2.7,OK,1,159.69
+Maple Street,HW0316,44,6.00,7.3,OK,0,0.00
+Maple Street,HW0317,20,3.12,6.4,OK,0,0.00
+Maple Street,HW0318,24,5.25,4.6,OK,0,0.00
+Maple Street,HW0319,9,1.12,8.0,OK,0,0.00
+Maple Street,HW0320,5,0.25,20.0,Overstocked,0,0.00
+Maple Street,HW0321,2,0.50,4.0,OK,0,0.00
+Maple Street,HW0322,0,1.88,0.0,Low,8,81.60
+Maple Street,HW0323,9,0.88,10.3,OK,0,0.00
+Maple Street,HW0324,16,2.88,5.6,OK,0,0.00
+Maple Street,HW0325,54,3.38,16.0,Overstocked,0,0.00
+Maple Street,HW0326,90,14.25,6.3,OK,0,0.00
+Maple Street,HW0327,26,1.62,16.0,Overstocked,0,0.00
+Maple Street,HW0328,21,7.00,3.0,OK,7,279.93
+Maple Street,HW0329,1,2.50,0.4,Low,9,639.54
+Maple Street,HW0330,28,9.88,2.8,OK,12,392.64
+Maple Street,HW0331,25,2.75,9.1,OK,0,0.00
+Maple Street,HW0332,12,5.00,2.4,OK,8,22.32
+Maple Street,HW0333,8,1.00,8.0,OK,0,0.00
+Maple Street,HW0334,2,0.12,16.0,Overstocked,0,0.00
+Maple Street,HW0335,18,3.62,5.0,OK,0,0.00
+Maple Street,HW0336,6,1.12,5.3,OK,0,0.00
+Maple Street,HW0337,5,1.38,3.6,OK,1,87.59
+Maple Street,HW0338,1,4.12,0.2,Low,16,70.08
+Maple Street,HW0339,18,4.75,3.8,OK,1,80.17
+Maple Street,HW0340,34,7.75,4.4,OK,0,0.00
+Maple Street,HW0341,19,3.62,5.2,OK,0,0.00
+Maple Street,HW0342,16,2.00,8.0,OK,0,0.00
+Maple Street,HW0343,10,0.00,,No recent sales,0,0.00
+Maple Street,HW0344,3,2.62,1.1,Low,8,348.56
+Maple Street,HW0345,49,13.75,3.6,OK,6,207.84
+Maple Street,HW0346,8,1.88,4.3,OK,0,0.00
+Maple Street,HW0347,3,0.75,4.0,OK,0,0.00
+Maple Street,HW0348,0,2.00,0.0,Low,8,866.64
+Maple Street,HW0349,85,13.25,6.4,OK,0,0.00
+Maple Street,HW0350,5,6.75,0.7,Low,22,157.52
+Maple Street,HW0351,4,1.75,2.3,OK,3,121.32
+Maple Street,HW0352,14,1.50,9.3,OK,0,0.00
+Maple Street,HW0353,22,4.38,5.0,OK,0,0.00
+Maple Street,HW0354,5,1.88,2.7,OK,3,86.70
+Maple Street,HW0355,7,0.50,14.0,Overstocked,0,0.00
+Maple Street,HW0356,29,10.75,2.7,OK,14,122.92
+Maple Street,HW0357,40,6.00,6.7,OK,0,0.00
+Maple Street,HW0358,10,1.50,6.7,OK,0,0.00
+Maple Street,HW0359,21,7.12,2.9,OK,8,644.40
+Maple Street,HW0360,27,1.38,19.6,Overstocked,0,0.00
+Maple Street,HW0361,9,1.50,6.0,OK,0,0.00
+Maple Street,HW0362,23,5.38,4.3,OK,0,0.00
+Maple Street,HW0363,4,0.88,4.6,OK,0,0.00
+Maple Street,HW0364,7,1.50,4.7,OK,0,0.00
+Maple Street,HW0365,3,1.50,2.0,OK,3,71.37
+Maple Street,HW0366,9,1.38,6.5,OK,0,0.00
+Maple Street,HW0367,2,0.38,5.3,OK,0,0.00
+Maple Street,HW0368,7,1.00,7.0,OK,0,0.00
+Maple Street,HW0369,4,0.38,10.7,OK,0,0.00
+Maple Street,HW0370,32,0.00,,No recent sales,0,0.00
+Maple Street,HW0371,19,1.88,10.1,OK,0,0.00
+Maple Street,HW0372,13,3.38,3.9,OK,1,11.55
+Maple Street,HW0373,6,2.12,2.8,OK,3,174.42
+Maple Street,HW0374,23,3.00,7.7,OK,0,0.00
+Maple Street,HW0376,7,1.62,4.3,OK,0,0.00
+Maple Street,HW0377,23,5.00,4.6,OK,0,0.00
+Maple Street,HW0378,1,1.38,0.7,Low,5,239.50
+Maple Street,HW0379,57,4.38,13.0,Overstocked,0,0.00
+Maple Street,HW0380,0,4.25,0.0,Low,17,514.08
+Maple Street,HW0381,50,3.62,13.8,Overstocked,0,0.00
+Maple Street,HW0382,7,1.75,4.0,OK,0,0.00
+Maple Street,HW0383,25,1.50,16.7,Overstocked,0,0.00
+Maple Street,HW0384,5,0.00,,No recent sales,0,0.00
+Maple Street,HW0385,1,0.38,2.7,OK,1,38.32
+Maple Street,HW0386,34,5.62,6.0,OK,0,0.00
+Maple Street,HW0387,14,2.75,5.1,OK,0,0.00
+Maple Street,HW0388,0,10.00,0.0,Low,40,367.20
+Maple Street,HW0390,20,13.00,1.5,Low,32,2841.28
+Maple Street,HW0391,9,2.12,4.2,OK,0,0.00
+Maple Street,HW0392,0,1.38,0.0,Low,6,202.14
+Maple Street,HW0393,6,1.00,6.0,OK,0,0.00
+Maple Street,HW0394,0,2.75,0.0,Low,11,97.90
+Maple Street,HW0395,41,4.62,8.9,OK,0,0.00
+Maple Street,HW0396,10,2.12,4.7,OK,0,0.00
+Maple Street,HW0397,6,0.00,,No recent sales,0,0.00
+Maple Street,HW0398,10,1.00,10.0,OK,0,0.00
+Maple Street,HW0399,1,1.12,0.9,Low,4,499.76
+Maple Street,HW0400,12,3.50,3.4,OK,2,18.36
+Mill Creek,HW0001,1,2.88,0.3,Low,11,932.14
+Mill Creek,HW0003,5,0.50,10.0,OK,0,0.00
+Mill Creek,HW0004,0,2.62,0.0,Low,11,173.14
+Mill Creek,HW0005,6,0.75,8.0,OK,0,0.00
+Mill Creek,HW0006,1,0.38,2.7,OK,1,40.47
+Mill Creek,HW0009,6,0.38,16.0,Overstocked,0,0.00
+Mill Creek,HW0010,22,3.38,6.5,OK,0,0.00
+Mill Creek,HW0011,3,0.25,12.0,OK,0,0.00
+Mill Creek,HW0014,40,0.88,45.7,Overstocked,0,0.00
+Mill Creek,HW0015,6,0.75,8.0,OK,0,0.00
+Mill Creek,HW0017,5,0.62,8.0,OK,0,0.00
+Mill Creek,HW0018,2,0.88,2.3,OK,2,306.52
+Mill Creek,HW0020,2,0.38,5.3,OK,0,0.00
+Mill Creek,HW0023,1,0.25,4.0,OK,0,0.00
+Mill Creek,HW0024,22,1.50,14.7,Overstocked,0,0.00
+Mill Creek,HW0028,4,0.62,6.4,OK,0,0.00
+Mill Creek,HW0030,16,1.50,10.7,OK,0,0.00
+Mill Creek,HW0032,0,1.12,0.0,Low,5,152.40
+Mill Creek,HW0033,3,0.12,24.0,Overstocked,0,0.00
+Mill Creek,HW0034,7,1.25,5.6,OK,0,0.00
+Mill Creek,HW0039,6,0.12,48.0,Overstocked,0,0.00
+Mill Creek,HW0041,7,1.00,7.0,OK,0,0.00
+Mill Creek,HW0042,2,0.12,16.0,Overstocked,0,0.00
+Mill Creek,HW0043,29,1.00,29.0,Overstocked,0,0.00
+Mill Creek,HW0045,1,0.25,4.0,OK,0,0.00
+Mill Creek,HW0047,1,1.12,0.9,Low,4,479.84
+Mill Creek,HW0049,2,0.00,,No recent sales,0,0.00
+Mill Creek,HW0051,9,1.50,6.0,OK,0,0.00
+Mill Creek,HW0052,8,2.50,3.2,OK,2,16.10
+Mill Creek,HW0056,3,1.00,3.0,OK,1,8.23
+Mill Creek,HW0059,3,0.25,12.0,OK,0,0.00
+Mill Creek,HW0060,2,1.38,1.5,Low,4,172.76
+Mill Creek,HW0061,3,0.00,,No recent sales,0,0.00
+Mill Creek,HW0062,3,0.50,6.0,OK,0,0.00
+Mill Creek,HW0064,10,2.50,4.0,OK,0,0.00
+Mill Creek,HW0065,22,1.12,19.6,Overstocked,0,0.00
+Mill Creek,HW0069,4,2.62,1.5,Low,7,208.11
+Mill Creek,HW0072,19,8.62,2.2,OK,16,344.96
+Mill Creek,HW0073,5,0.75,6.7,OK,0,0.00
+Mill Creek,HW0074,21,3.62,5.8,OK,0,0.00
+Mill Creek,HW0078,10,1.50,6.7,OK,0,0.00
+Mill Creek,HW0079,2,0.50,4.0,OK,0,0.00
+Mill Creek,HW0080,2,0.88,2.3,OK,2,29.70
+Mill Creek,HW0081,5,0.75,6.7,OK,0,0.00
+Mill Creek,HW0082,4,0.12,32.0,Overstocked,0,0.00
+Mill Creek,HW0083,16,0.75,21.3,Overstocked,0,0.00
+Mill Creek,HW0088,2,0.50,4.0,OK,0,0.00
+Mill Creek,HW0089,4,1.12,3.6,OK,1,8.15
+Mill Creek,HW0090,7,1.00,7.0,OK,0,0.00
+Mill Creek,HW0091,19,1.12,16.9,Overstocked,0,0.00
+Mill Creek,HW0093,5,2.25,2.2,OK,4,141.64
+Mill Creek,HW0095,4,0.00,,No recent sales,0,0.00
+Mill Creek,HW0096,2,0.00,,No recent sales,0,0.00
+Mill Creek,HW0097,2,0.25,8.0,OK,0,0.00
+Mill Creek,HW0099,12,2.75,4.4,OK,0,0.00
+Mill Creek,HW0104,2,0.00,,No recent sales,0,0.00
+Mill Creek,HW0106,8,0.00,,No recent sales,0,0.00
+Mill Creek,HW0107,11,0.38,29.3,Overstocked,0,0.00
+Mill Creek,HW0110,3,0.00,,No recent sales,0,0.00
+Mill Creek,HW0111,17,2.38,7.2,OK,0,0.00
+Mill Creek,HW0112,0,4.38,0.0,Low,18,644.58
+Mill Creek,HW0115,3,0.50,6.0,OK,0,0.00
+Mill Creek,HW0118,5,0.50,10.0,OK,0,0.00
+Mill Creek,HW0120,2,1.62,1.2,Low,5,284.05
+Mill Creek,HW0121,51,3.38,15.1,Overstocked,0,0.00
+Mill Creek,HW0122,9,2.25,4.0,OK,0,0.00
+Mill Creek,HW0123,39,3.12,12.5,Overstocked,0,0.00
+Mill Creek,HW0128,2,0.12,16.0,Overstocked,0,0.00
+Mill Creek,HW0129,7,0.62,11.2,OK,0,0.00
+Mill Creek,HW0131,9,0.75,12.0,OK,0,0.00
+Mill Creek,HW0132,124,20.62,6.0,OK,0,0.00
+Mill Creek,HW0134,8,0.88,9.1,OK,0,0.00
+Mill Creek,HW0135,0,1.50,0.0,Low,6,173.34
+Mill Creek,HW0137,14,4.00,3.5,OK,2,174.90
+Mill Creek,HW0138,2,0.50,4.0,OK,0,0.00
+Mill Creek,HW0141,4,0.50,8.0,OK,0,0.00
+Mill Creek,HW0142,2,0.50,4.0,OK,0,0.00
+Mill Creek,HW0143,0,1.88,0.0,Low,8,534.96
+Mill Creek,HW0145,2,0.75,2.7,OK,1,10.54
+Mill Creek,HW0146,36,5.12,7.0,OK,0,0.00
+Mill Creek,HW0147,3,2.50,1.2,Low,7,432.95
+Mill Creek,HW0152,10,1.62,6.2,OK,0,0.00
+Mill Creek,HW0153,22,3.12,7.0,OK,0,0.00
+Mill Creek,HW0154,32,4.25,7.5,OK,0,0.00
+Mill Creek,HW0155,3,0.50,6.0,OK,0,0.00
+Mill Creek,HW0156,9,1.00,9.0,OK,0,0.00
+Mill Creek,HW0159,2,0.75,2.7,OK,1,39.10
+Mill Creek,HW0160,5,1.38,3.6,OK,1,41.28
+Mill Creek,HW0162,7,0.62,11.2,OK,0,0.00
+Mill Creek,HW0163,4,0.25,16.0,Overstocked,0,0.00
+Mill Creek,HW0166,2,0.50,4.0,OK,0,0.00
+Mill Creek,HW0167,2,0.50,4.0,OK,0,0.00
+Mill Creek,HW0169,16,1.00,16.0,Overstocked,0,0.00
+Mill Creek,HW0170,94,14.75,6.4,OK,0,0.00
+Mill Creek,HW0171,9,1.75,5.1,OK,0,0.00
+Mill Creek,HW0172,4,0.25,16.0,Overstocked,0,0.00
+Mill Creek,HW0178,9,2.12,4.2,OK,0,0.00
+Mill Creek,HW0180,12,3.75,3.2,OK,3,12.27
+Mill Creek,HW0181,7,1.12,6.2,OK,0,0.00
+Mill Creek,HW0182,7,0.38,18.7,Overstocked,0,0.00
+Mill Creek,HW0186,6,0.00,,No recent sales,0,0.00
+Mill Creek,HW0187,17,1.38,12.4,Overstocked,0,0.00
+Mill Creek,HW0188,0,0.75,0.0,Low,3,24.33
+Mill Creek,HW0190,31,6.25,5.0,OK,0,0.00
+Mill Creek,HW0192,1,1.12,0.9,Low,4,44.96
+Mill Creek,HW0193,16,4.00,4.0,OK,0,0.00
+Mill Creek,HW0194,8,2.50,3.2,OK,2,16.70
+Mill Creek,HW0196,2,0.25,8.0,OK,0,0.00
+Mill Creek,HW0201,19,1.25,15.2,Overstocked,0,0.00
+Mill Creek,HW0203,10,0.88,11.4,OK,0,0.00
+Mill Creek,HW0205,3,1.25,2.4,OK,2,10.00
+Mill Creek,HW0206,3,0.25,12.0,OK,0,0.00
+Mill Creek,HW0210,2,0.00,,No recent sales,0,0.00
+Mill Creek,HW0213,5,2.50,2.0,OK,5,133.50
+Mill Creek,HW0214,8,0.12,64.0,Overstocked,0,0.00
+Mill Creek,HW0215,4,0.38,10.7,OK,0,0.00
+Mill Creek,HW0216,77,3.62,21.2,Overstocked,0,0.00
+Mill Creek,HW0217,3,0.00,,No recent sales,0,0.00
+Mill Creek,HW0218,0,1.00,0.0,Low,4,16.48
+Mill Creek,HW0219,0,0.25,0.0,Low,1,24.74
+Mill Creek,HW0222,3,0.12,24.0,Overstocked,0,0.00
+Mill Creek,HW0223,0,1.88,0.0,Low,8,513.04
+Mill Creek,HW0224,5,1.62,3.1,OK,2,54.70
+Mill Creek,HW0226,15,0.00,,No recent sales,0,0.00
+Mill Creek,HW0228,2,0.12,16.0,Overstocked,0,0.00
+Mill Creek,HW0229,3,0.62,4.8,OK,0,0.00
+Mill Creek,HW0230,13,1.62,8.0,OK,0,0.00
+Mill Creek,HW0233,1,0.88,1.1,Low,3,43.53
+Mill Creek,HW0234,5,1.50,3.3,OK,1,124.30
+Mill Creek,HW0236,49,8.38,5.9,OK,0,0.00
+Mill Creek,HW0238,9,1.00,9.0,OK,0,0.00
+Mill Creek,HW0242,14,2.25,6.2,OK,0,0.00
+Mill Creek,HW0243,2,0.25,8.0,OK,0,0.00
+Mill Creek,HW0244,13,5.12,2.5,OK,8,204.64
+Mill Creek,HW0246,17,1.50,11.3,OK,0,0.00
+Mill Creek,HW0249,2,0.88,2.3,OK,2,17.08
+Mill Creek,HW0251,10,0.75,13.3,Overstocked,0,0.00
+Mill Creek,HW0252,11,2.12,5.2,OK,0,0.00
+Mill Creek,HW0259,3,0.50,6.0,OK,0,0.00
+Mill Creek,HW0261,1,1.12,0.9,Low,4,212.44
+Mill Creek,HW0262,23,3.38,6.8,OK,0,0.00
+Mill Creek,HW0263,2,0.00,,No recent sales,0,0.00
+Mill Creek,HW0264,3,3.00,1.0,Low,9,460.53
+Mill Creek,HW0267,13,1.25,10.4,OK,0,0.00
+Mill Creek,HW0269,4,0.75,5.3,OK,0,0.00
+Mill Creek,HW0271,2,0.12,16.0,Overstocked,0,0.00
+Mill Creek,HW0274,7,5.00,1.4,Low,13,44.85
+Mill Creek,HW0279,5,1.50,3.3,OK,1,21.73
+Mill Creek,HW0280,2,0.12,16.0,Overstocked,0,0.00
+Mill Creek,HW0281,1,0.38,2.7,OK,1,82.14
+Mill Creek,HW0282,6,1.62,3.7,OK,1,169.91
+Mill Creek,HW0283,45,2.88,15.7,Overstocked,0,0.00
+Mill Creek,HW0284,12,1.88,6.4,OK,0,0.00
+Mill Creek,HW0285,9,3.12,2.9,OK,4,228.92
+Mill Creek,HW0286,2,0.62,3.2,OK,1,13.17
+Mill Creek,HW0287,4,1.62,2.5,OK,3,127.23
+Mill Creek,HW0290,14,3.62,3.9,OK,1,13.31
+Mill Creek,HW0291,12,1.62,7.4,OK,0,0.00
+Mill Creek,HW0296,3,1.38,2.2,OK,3,121.71
+Mill Creek,HW0298,16,2.62,6.1,OK,0,0.00
+Mill Creek,HW0300,3,0.62,4.8,OK,0,0.00
+Mill Creek,HW0303,2,0.75,2.7,OK,1,7.29
+Mill Creek,HW0305,4,1.25,3.2,OK,1,41.45
+Mill Creek,HW0306,8,0.50,16.0,Overstocked,0,0.00
+Mill Creek,HW0307,3,0.00,,No recent sales,0,0.00
+Mill Creek,HW0309,2,0.25,8.0,OK,0,0.00
+Mill Creek,HW0310,2,0.38,5.3,OK,0,0.00
+Mill Creek,HW0311,0,0.38,0.0,Low,2,291.36
+Mill Creek,HW0312,6,1.00,6.0,OK,0,0.00
+Mill Creek,HW0313,8,1.75,4.6,OK,0,0.00
+Mill Creek,HW0317,12,2.12,5.6,OK,0,0.00
+Mill Creek,HW0318,12,1.75,6.9,OK,0,0.00
+Mill Creek,HW0322,18,4.38,4.1,OK,0,0.00
+Mill Creek,HW0323,2,0.38,5.3,OK,0,0.00
+Mill Creek,HW0325,20,1.88,10.7,OK,0,0.00
+Mill Creek,HW0328,10,0.00,,No recent sales,0,0.00
+Mill Creek,HW0329,8,2.88,2.8,OK,4,284.24
+Mill Creek,HW0330,14,0.00,,No recent sales,0,0.00
+Mill Creek,HW0332,5,1.12,4.4,OK,0,0.00
+Mill Creek,HW0333,3,0.25,12.0,OK,0,0.00
+Mill Creek,HW0334,2,0.00,,No recent sales,0,0.00
+Mill Creek,HW0336,2,0.38,5.3,OK,0,0.00
+Mill Creek,HW0337,2,0.00,,No recent sales,0,0.00
+Mill Creek,HW0338,13,1.75,7.4,OK,0,0.00
+Mill Creek,HW0339,4,0.75,5.3,OK,0,0.00
+Mill Creek,HW0341,8,0.00,,No recent sales,0,0.00
+Mill Creek,HW0343,3,0.50,6.0,OK,0,0.00
+Mill Creek,HW0344,3,0.25,12.0,OK,0,0.00
+Mill Creek,HW0345,10,3.00,3.3,OK,2,69.28
+Mill Creek,HW0346,6,1.75,3.4,OK,1,2.29
+Mill Creek,HW0347,17,0.12,136.0,Overstocked,0,0.00
+Mill Creek,HW0348,5,0.75,6.7,OK,0,0.00
+Mill Creek,HW0350,79,9.12,8.7,OK,0,0.00
+Mill Creek,HW0351,15,0.25,60.0,Overstocked,0,0.00
+Mill Creek,HW0352,3,0.38,8.0,OK,0,0.00
+Mill Creek,HW0353,1,1.25,0.8,Low,4,96.16
+Mill Creek,HW0354,2,0.62,3.2,OK,1,28.90
+Mill Creek,HW0355,2,0.25,8.0,OK,0,0.00
+Mill Creek,HW0356,22,6.38,3.5,OK,4,35.12
+Mill Creek,HW0358,8,0.88,9.1,OK,0,0.00
+Mill Creek,HW0360,6,0.50,12.0,OK,0,0.00
+Mill Creek,HW0361,4,1.38,2.9,OK,2,102.28
+Mill Creek,HW0362,0,1.00,0.0,Low,4,21.16
+Mill Creek,HW0363,1,0.25,4.0,OK,0,0.00
+Mill Creek,HW0364,8,2.12,3.8,OK,1,17.03
+Mill Creek,HW0368,1,0.38,2.7,OK,1,14.63
+Mill Creek,HW0370,0,4.12,0.0,Low,17,79.22
+Mill Creek,HW0371,20,0.50,40.0,Overstocked,0,0.00
+Mill Creek,HW0375,2,0.00,,No recent sales,0,0.00
+Mill Creek,HW0377,8,2.62,3.0,OK,3,127.77
+Mill Creek,HW0379,41,1.75,23.4,Overstocked,0,0.00
+Mill Creek,HW0381,9,1.50,6.0,OK,0,0.00
+Mill Creek,HW0383,0,0.50,0.0,Low,2,370.66
+Mill Creek,HW0384,1,0.50,2.0,OK,1,9.81
+Mill Creek,HW0386,22,4.38,5.0,OK,0,0.00
+Mill Creek,HW0388,27,4.00,6.8,OK,0,0.00
+Mill Creek,HW0389,4,0.62,6.4,OK,0,0.00
+Mill Creek,HW0390,9,4.25,2.1,OK,8,710.32
+Mill Creek,HW0392,6,1.75,3.4,OK,1,33.69
+Mill Creek,HW0396,3,0.88,3.4,OK,1,89.56
+Mill Creek,HW0397,2,0.12,16.0,Overstocked,0,0.00
+Mill Creek,HW0398,2,0.62,3.2,OK,1,44.34
+Mill Creek,HW0399,1,0.38,2.7,OK,1,124.94
+Mill Creek,HW0400,9,2.62,3.4,OK,2,18.36
+Northfield,HW0001,18,3.62,5.0,OK,0,0.00
+Northfield,HW0002,43,15.75,2.7,OK,20,55.80
+Northfield,HW0004,34,6.75,5.0,OK,0,0.00
+Northfield,HW0005,4,1.62,2.5,OK,3,134.22
+Northfield,HW0006,3,1.00,3.0,OK,1,40.47
+Northfield,HW0007,11,3.50,3.1,OK,3,361.77
+Northfield,HW0008,12,1.25,9.6,OK,0,0.00
+Northfield,HW0009,17,2.00,8.5,OK,0,0.00
+Northfield,HW0010,38,8.62,4.4,OK,0,0.00
+Northfield,HW0011,26,0.25,104.0,Overstocked,0,0.00
+Northfield,HW0013,0,2.75,0.0,Low,11,543.40
+Northfield,HW0014,31,2.88,10.8,OK,0,0.00
+Northfield,HW0015,47,3.00,15.7,Overstocked,0,0.00
+Northfield,HW0016,3,1.38,2.2,OK,3,28.74
+Northfield,HW0017,5,2.12,2.4,OK,4,145.28
+Northfield,HW0018,3,1.12,2.7,OK,2,306.52
+Northfield,HW0019,30,2.62,11.4,OK,0,0.00
+Northfield,HW0020,7,0.88,8.0,OK,0,0.00
+Northfield,HW0021,12,3.62,3.3,OK,3,8.70
+Northfield,HW0024,18,3.25,5.5,OK,0,0.00
+Northfield,HW0026,17,4.38,3.9,OK,1,8.59
+Northfield,HW0027,1,2.50,0.4,Low,9,398.70
+Northfield,HW0028,6,1.88,3.2,OK,2,24.24
+Northfield,HW0029,16,4.00,4.0,OK,0,0.00
+Northfield,HW0030,34,2.12,16.0,Overstocked,0,0.00
+Northfield,HW0031,4,2.88,1.4,Low,8,712.24
+Northfield,HW0032,9,1.00,9.0,OK,0,0.00
+Northfield,HW0033,1,1.00,1.0,Low,3,276.69
+Northfield,HW0035,11,0.50,22.0,Overstocked,0,0.00
+Northfield,HW0037,14,3.25,4.3,OK,0,0.00
+Northfield,HW0038,24,4.00,6.0,OK,0,0.00
+Northfield,HW0040,11,2.88,3.8,OK,1,7.87
+Northfield,HW0042,6,0.00,,No recent sales,0,0.00
+Northfield,HW0043,47,4.25,11.1,OK,0,0.00
+Northfield,HW0044,12,0.00,,No recent sales,0,0.00
+Northfield,HW0045,9,0.38,24.0,Overstocked,0,0.00
+Northfield,HW0047,4,0.88,4.6,OK,0,0.00
+Northfield,HW0048,41,3.12,13.1,Overstocked,0,0.00
+Northfield,HW0049,6,2.38,2.5,OK,4,50.96
+Northfield,HW0050,5,1.50,3.3,OK,1,7.06
+Northfield,HW0051,11,1.88,5.9,OK,0,0.00
+Northfield,HW0052,41,8.38,4.9,OK,0,0.00
+Northfield,HW0053,6,1.88,3.2,OK,2,33.22
+Northfield,HW0054,4,0.75,5.3,OK,0,0.00
+Northfield,HW0055,10,0.88,11.4,OK,0,0.00
+Northfield,HW0057,48,1.50,32.0,Overstocked,0,0.00
+Northfield,HW0058,13,3.00,4.3,OK,0,0.00
+Northfield,HW0060,7,1.62,4.3,OK,0,0.00
+Northfield,HW0061,4,0.88,4.6,OK,0,0.00
+Northfield,HW0062,7,0.50,14.0,Overstocked,0,0.00
+Northfield,HW0064,13,3.12,4.2,OK,0,0.00
+Northfield,HW0065,5,2.12,2.4,OK,4,75.92
+Northfield,HW0066,7,0.62,11.2,OK,0,0.00
+Northfield,HW0067,25,1.12,22.2,Overstocked,0,0.00
+Northfield,HW0069,10,5.25,1.9,Low,11,327.03
+Northfield,HW0070,7,1.88,3.7,OK,1,27.53
+Northfield,HW0071,2,0.00,,No recent sales,0,0.00
+Northfield,HW0072,75,16.00,4.7,OK,0,0.00
+Northfield,HW0074,36,6.62,5.4,OK,0,0.00
+Northfield,HW0076,12,0.00,,No recent sales,0,0.00
+Northfield,HW0077,37,10.25,3.6,OK,4,225.40
+Northfield,HW0078,17,1.38,12.4,Overstocked,0,0.00
+Northfield,HW0079,11,1.25,8.8,OK,0,0.00
+Northfield,HW0080,0,1.38,0.0,Low,6,89.10
+Northfield,HW0082,3,1.25,2.4,OK,2,11.48
+Northfield,HW0083,32,1.75,18.3,Overstocked,0,0.00
+Northfield,HW0084,10,1.75,5.7,OK,0,0.00
+Northfield,HW0086,39,2.50,15.6,Overstocked,0,0.00
+Northfield,HW0087,7,2.12,3.3,OK,2,97.94
+Northfield,HW0090,8,1.88,4.3,OK,0,0.00
+Northfield,HW0091,44,3.75,11.7,OK,0,0.00
+Northfield,HW0092,4,1.75,2.3,OK,3,31.32
+Northfield,HW0094,16,2.75,5.8,OK,0,0.00
+Northfield,HW0095,13,1.12,11.6,OK,0,0.00
+Northfield,HW0096,4,0.62,6.4,OK,0,0.00
+Northfield,HW0097,6,1.00,6.0,OK,0,0.00
+Northfield,HW0100,1,4.75,0.2,Low,18,319.32
+Northfield,HW0101,13,4.25,3.1,OK,4,51.12
+Northfield,HW0102,17,4.62,3.7,OK,2,108.86
+Northfield,HW0103,6,1.62,3.7,OK,1,89.08
+Northfield,HW0104,2,0.38,5.3,OK,0,0.00
+Northfield,HW0105,12,3.88,3.1,OK,4,75.48
+Northfield,HW0106,15,4.00,3.8,OK,1,8.03
+Northfield,HW0109,14,1.50,9.3,OK,0,0.00
+Northfield,HW0110,11,1.00,11.0,OK,0,0.00
+Northfield,HW0112,0,8.62,0.0,Low,35,1253.35
+Northfield,HW0113,11,2.38,4.6,OK,0,0.00
+Northfield,HW0114,0,2.88,0.0,Low,12,627.60
+Northfield,HW0115,7,0.50,14.0,Overstocked,0,0.00
+Northfield,HW0116,0,4.38,0.0,Low,18,106.56
+Northfield,HW0118,7,0.88,8.0,OK,0,0.00
+Northfield,HW0119,2,0.25,8.0,OK,0,0.00
+Northfield,HW0120,17,4.38,3.9,OK,1,56.81
+Northfield,HW0122,10,4.12,2.4,OK,7,41.02
+Northfield,HW0123,69,3.50,19.7,Overstocked,0,0.00
+Northfield,HW0126,86,14.50,5.9,OK,0,0.00
+Northfield,HW0127,3,0.38,8.0,OK,0,0.00
+Northfield,HW0128,4,0.88,4.6,OK,0,0.00
+Northfield,HW0129,12,2.88,4.2,OK,0,0.00
+Northfield,HW0130,23,5.00,4.6,OK,0,0.00
+Northfield,HW0131,17,1.75,9.7,OK,0,0.00
+Northfield,HW0133,13,1.75,7.4,OK,0,0.00
+Northfield,HW0134,16,2.75,5.8,OK,0,0.00
+Northfield,HW0135,53,0.00,,No recent sales,0,0.00
+Northfield,HW0136,27,7.88,3.4,OK,5,75.10
+Northfield,HW0137,18,12.12,1.5,Low,31,2710.95
+Northfield,HW0138,4,1.12,3.6,OK,1,44.82
+Northfield,HW0139,27,2.75,9.8,OK,0,0.00
+Northfield,HW0141,7,1.50,4.7,OK,0,0.00
+Northfield,HW0142,24,2.38,10.1,OK,0,0.00
+Northfield,HW0143,29,12.25,2.4,OK,20,1337.40
+Northfield,HW0144,1,1.62,0.6,Low,6,979.26
+Northfield,HW0145,2,0.75,2.7,OK,1,10.54
+Northfield,HW0146,56,9.00,6.2,OK,0,0.00
+Northfield,HW0147,6,2.38,2.5,OK,4,247.40
+Northfield,HW0148,18,5.12,3.5,OK,3,93.42
+Northfield,HW0149,18,1.75,10.3,OK,0,0.00
+Northfield,HW0150,0,5.50,0.0,Low,22,1013.10
+Northfield,HW0151,4,1.75,2.3,OK,3,122.73
+Northfield,HW0155,6,0.00,,No recent sales,0,0.00
+Northfield,HW0156,2,0.75,2.7,OK,1,9.75
+Northfield,HW0157,2,0.38,5.3,OK,0,0.00
+Northfield,HW0158,28,2.88,9.7,OK,0,0.00
+Northfield,HW0159,14,0.00,,No recent sales,0,0.00
+Northfield,HW0160,3,1.25,2.4,OK,2,82.56
+Northfield,HW0161,11,3.38,3.3,OK,3,171.03
+Northfield,HW0162,11,0.50,22.0,Overstocked,0,0.00
+Northfield,HW0163,9,0.88,10.3,OK,0,0.00
+Northfield,HW0164,12,2.12,5.6,OK,0,0.00
+Northfield,HW0166,13,0.75,17.3,Overstocked,0,0.00
+Northfield,HW0168,2,1.00,2.0,OK,2,29.64
+Northfield,HW0170,213,45.88,4.6,OK,0,0.00
+Northfield,HW0173,14,2.50,5.6,OK,0,0.00
+Northfield,HW0175,7,1.12,6.2,OK,0,0.00
+Northfield,HW0176,13,1.75,7.4,OK,0,0.00
+Northfield,HW0177,1,1.50,0.7,Low,5,129.20
+Northfield,HW0178,12,3.88,3.1,OK,4,5.32
+Northfield,HW0179,66,5.12,12.9,Overstocked,0,0.00
+Northfield,HW0181,14,2.50,5.6,OK,0,0.00
+Northfield,HW0182,15,3.75,4.0,OK,0,0.00
+Northfield,HW0183,2,1.38,1.5,Low,4,98.80
+Northfield,HW0185,2,0.50,4.0,OK,0,0.00
+Northfield,HW0186,11,4.12,2.7,OK,6,228.36
+Northfield,HW0187,75,5.50,13.6,Overstocked,0,0.00
+Northfield,HW0188,20,4.38,4.6,OK,0,0.00
+Northfield,HW0189,8,2.50,3.2,OK,2,12.02
+Northfield,HW0190,35,6.88,5.1,OK,0,0.00
+Northfield,HW0191,3,0.50,6.0,OK,0,0.00
+Northfield,HW0192,14,5.38,2.6,OK,8,89.92
+Northfield,HW0194,11,5.50,2.0,OK,11,91.85
+Northfield,HW0195,3,0.12,24.0,Overstocked,0,0.00
+Northfield,HW0196,7,1.50,4.7,OK,0,0.00
+Northfield,HW0197,38,7.75,4.9,OK,0,0.00
+Northfield,HW0198,1,0.62,1.6,Low,2,98.92
+Northfield,HW0199,10,3.75,2.7,OK,5,422.15
+Northfield,HW0202,260,83.38,3.1,OK,74,956.08
+Northfield,HW0203,13,1.88,6.9,OK,0,0.00
+Northfield,HW0204,36,3.75,9.6,OK,0,0.00
+Northfield,HW0205,11,2.50,4.4,OK,0,0.00
+Northfield,HW0206,4,0.50,8.0,OK,0,0.00
+Northfield,HW0207,16,1.62,9.8,OK,0,0.00
+Northfield,HW0208,4,1.00,4.0,OK,0,0.00
+Northfield,HW0209,1,1.12,0.9,Low,4,142.84
+Northfield,HW0210,6,0.62,9.6,OK,0,0.00
+Northfield,HW0211,5,0.25,20.0,Overstocked,0,0.00
+Northfield,HW0214,8,0.25,32.0,Overstocked,0,0.00
+Northfield,HW0215,4,1.50,2.7,OK,2,137.66
+Northfield,HW0216,54,6.88,7.9,OK,0,0.00
+Northfield,HW0219,8,0.88,9.1,OK,0,0.00
+Northfield,HW0220,37,6.88,5.4,OK,0,0.00
+Northfield,HW0221,75,14.12,5.3,OK,0,0.00
+Northfield,HW0222,5,2.62,1.9,Low,6,262.08
+Northfield,HW0223,0,1.88,0.0,Low,8,513.04
+Northfield,HW0224,11,2.00,5.5,OK,0,0.00
+Northfield,HW0225,18,0.88,20.6,Overstocked,0,0.00
+Northfield,HW0227,6,0.12,48.0,Overstocked,0,0.00
+Northfield,HW0229,2,0.38,5.3,OK,0,0.00
+Northfield,HW0230,44,4.00,11.0,OK,0,0.00
+Northfield,HW0231,25,1.88,13.3,Overstocked,0,0.00
+Northfield,HW0232,18,5.62,3.2,OK,5,137.70
+Northfield,HW0233,7,3.12,2.2,OK,6,87.06
+Northfield,HW0234,10,1.75,5.7,OK,0,0.00
+Northfield,HW0235,26,1.25,20.8,Overstocked,0,0.00
+Northfield,HW0236,71,12.25,5.8,OK,0,0.00
+Northfield,HW0237,12,3.00,4.0,OK,0,0.00
+Northfield,HW0238,19,3.88,4.9,OK,0,0.00
+Northfield,HW0239,3,0.00,,No recent sales,0,0.00
+Northfield,HW0240,2,0.25,8.0,OK,0,0.00
+Northfield,HW0241,5,2.12,2.4,OK,4,102.08
+Northfield,HW0242,12,4.25,2.8,OK,5,35.30
+Northfield,HW0243,2,0.12,16.0,Overstocked,0,0.00
+Northfield,HW0245,14,4.50,3.1,OK,4,123.72
+Northfield,HW0247,6,1.00,6.0,OK,0,0.00
+Northfield,HW0248,50,0.00,,No recent sales,0,0.00
+Northfield,HW0249,30,0.00,,No recent sales,0,0.00
+Northfield,HW0251,10,1.12,8.9,OK,0,0.00
+Northfield,HW0252,13,3.50,3.7,OK,1,9.94
+Northfield,HW0253,4,1.00,4.0,OK,0,0.00
+Northfield,HW0254,7,1.62,4.3,OK,0,0.00
+Northfield,HW0255,18,1.25,14.4,Overstocked,0,0.00
+Northfield,HW0259,8,0.75,10.7,OK,0,0.00
+Northfield,HW0260,6,1.50,4.0,OK,0,0.00
+Northfield,HW0261,1,0.88,1.1,Low,3,159.33
+Northfield,HW0263,14,0.50,28.0,Overstocked,0,0.00
+Northfield,HW0264,20,6.25,3.2,OK,5,255.85
+Northfield,HW0265,8,1.12,7.1,OK,0,0.00
+Northfield,HW0266,0,0.62,0.0,Low,3,40.95
+Northfield,HW0267,11,0.75,14.7,Overstocked,0,0.00
+Northfield,HW0269,17,1.38,12.4,Overstocked,0,0.00
+Northfield,HW0271,1,0.25,4.0,OK,0,0.00
+Northfield,HW0272,10,3.38,3.0,OK,4,157.56
+Northfield,HW0273,2,0.25,8.0,OK,0,0.00
+Northfield,HW0274,33,12.38,2.7,OK,17,58.65
+Northfield,HW0275,16,0.38,42.7,Overstocked,0,0.00
+Northfield,HW0276,5,0.50,10.0,OK,0,0.00
+Northfield,HW0277,11,2.12,5.2,OK,0,0.00
+Northfield,HW0278,29,3.38,8.6,OK,0,0.00
+Northfield,HW0279,15,0.00,,No recent sales,0,0.00
+Northfield,HW0280,2,0.12,16.0,Overstocked,0,0.00
+Northfield,HW0281,3,0.25,12.0,OK,0,0.00
+Northfield,HW0282,24,3.50,6.9,OK,0,0.00
+Northfield,HW0284,16,3.88,4.1,OK,0,0.00
+Northfield,HW0285,8,2.62,3.0,OK,3,171.69
+Northfield,HW0288,0,1.25,0.0,Low,5,63.50
+Northfield,HW0289,14,3.00,4.7,OK,0,0.00
+Northfield,HW0290,66,13.75,4.8,OK,0,0.00
+Northfield,HW0293,15,2.38,6.3,OK,0,0.00
+Northfield,HW0294,30,6.75,4.4,OK,0,0.00
+Northfield,HW0295,0,0.62,0.0,Low,3,411.27
+Northfield,HW0297,3,1.88,1.6,Low,5,147.00
+Northfield,HW0298,25,4.62,5.4,OK,0,0.00
+Northfield,HW0300,2,1.38,1.5,Low,4,74.04
+Northfield,HW0301,5,1.38,3.6,OK,1,53.74
+Northfield,HW0302,145,12.38,11.7,OK,0,0.00
+Northfield,HW0304,6,2.38,2.5,OK,4,142.48
+Northfield,HW0305,4,1.62,2.5,OK,3,124.35
+Northfield,HW0306,9,3.50,2.6,OK,5,134.10
+Northfield,HW0307,17,1.25,13.6,Overstocked,0,0.00
+Northfield,HW0308,11,2.62,4.2,OK,0,0.00
+Northfield,HW0309,6,0.75,8.0,OK,0,0.00
+Northfield,HW0310,6,1.12,5.3,OK,0,0.00
+Northfield,HW0312,20,1.88,10.7,OK,0,0.00
+Northfield,HW0314,42,10.25,4.1,OK,0,0.00
+Northfield,HW0315,2,0.88,2.3,OK,2,319.38
+Northfield,HW0316,9,3.38,2.7,OK,5,86.90
+Northfield,HW0317,19,3.25,5.8,OK,0,0.00
+Northfield,HW0318,21,3.25,6.5,OK,0,0.00
+Northfield,HW0319,4,1.50,2.7,OK,2,181.30
+Northfield,HW0321,2,0.12,16.0,Overstocked,0,0.00
+Northfield,HW0322,20,4.12,4.8,OK,0,0.00
+Northfield,HW0324,14,1.12,12.4,Overstocked,0,0.00
+Northfield,HW0325,10,2.00,5.0,OK,0,0.00
+Northfield,HW0328,34,3.25,10.5,OK,0,0.00
+Northfield,HW0329,11,4.62,2.4,OK,8,568.48
+Northfield,HW0330,25,3.75,6.7,OK,0,0.00
+Northfield,HW0331,14,2.38,5.9,OK,0,0.00
+Northfield,HW0332,26,5.00,5.2,OK,0,0.00
+Northfield,HW0333,6,0.38,16.0,Overstocked,0,0.00
+Northfield,HW0334,2,0.00,,No recent sales,0,0.00
+Northfield,HW0335,6,5.88,1.0,Low,18,2681.10
+Northfield,HW0338,9,3.75,2.4,OK,6,26.28
+Northfield,HW0340,71,5.12,13.9,Overstocked,0,0.00
+Northfield,HW0344,7,1.12,6.2,OK,0,0.00
+Northfield,HW0345,22,8.12,2.7,OK,11,381.04
+Northfield,HW0346,3,1.62,1.8,Low,4,9.16
+Northfield,HW0347,21,0.88,24.0,Overstocked,0,0.00
+Northfield,HW0348,6,2.00,3.0,OK,2,216.66
+Northfield,HW0350,74,0.00,,No recent sales,0,0.00
+Northfield,HW0351,4,1.25,3.2,OK,1,40.44
+Northfield,HW0352,21,1.88,11.2,OK,0,0.00
+Northfield,HW0353,47,11.00,4.3,OK,0,0.00
+Northfield,HW0354,9,2.50,3.6,OK,1,28.90
+Northfield,HW0355,3,0.38,8.0,OK,0,0.00
+Northfield,HW0356,74,0.00,,No recent sales,0,0.00
+Northfield,HW0358,16,1.62,9.8,OK,0,0.00
+Northfield,HW0360,19,1.38,13.8,Overstocked,0,0.00
+Northfield,HW0362,62,2.88,21.6,Overstocked,0,0.00
+Northfield,HW0363,3,0.62,4.8,OK,0,0.00
+Northfield,HW0364,12,0.00,,No recent sales,0,0.00
+Northfield,HW0365,2,1.00,2.0,OK,2,47.58
+Northfield,HW0367,1,0.25,4.0,OK,0,0.00
+Northfield,HW0368,5,0.50,10.0,OK,0,0.00
+Northfield,HW0369,2,0.88,2.3,OK,2,105.70
+Northfield,HW0371,3,1.25,2.4,OK,2,24.84
+Northfield,HW0372,18,4.62,3.9,OK,1,11.55
+Northfield,HW0375,11,0.88,12.6,Overstocked,0,0.00
+Northfield,HW0376,11,2.88,3.8,OK,1,37.64
+Northfield,HW0378,1,0.50,2.0,OK,1,47.90
+Northfield,HW0379,304,6.12,49.6,Overstocked,0,0.00
+Northfield,HW0380,18,3.12,5.8,OK,0,0.00
+Northfield,HW0383,8,1.38,5.8,OK,0,0.00
+Northfield,HW0384,5,0.75,6.7,OK,0,0.00
+Northfield,HW0386,32,0.00,,No recent sales,0,0.00
+Northfield,HW0388,41,17.12,2.4,OK,28,257.04
+Northfield,HW0390,38,4.62,8.2,OK,0,0.00
+Northfield,HW0391,6,1.38,4.4,OK,0,0.00
+Northfield,HW0394,0,2.38,0.0,Low,10,89.00
+Northfield,HW0395,51,3.88,13.2,Overstocked,0,0.00
+Northfield,HW0396,10,3.25,3.1,OK,3,268.68
+Northfield,HW0397,5,1.00,5.0,OK,0,0.00
+Northfield,HW0398,16,0.88,18.3,Overstocked,0,0.00
+Northfield,HW0399,6,0.50,12.0,OK,0,0.00
+Oak Hill,HW0001,0,1.00,0.0,Low,4,338.96
+Oak Hill,HW0003,3,0.25,12.0,OK,0,0.00
+Oak Hill,HW0004,26,5.62,4.6,OK,0,0.00
+Oak Hill,HW0005,5,1.00,5.0,OK,0,0.00
+Oak Hill,HW0007,7,1.88,3.7,OK,1,120.59
+Oak Hill,HW0009,8,0.88,9.1,OK,0,0.00
+Oak Hill,HW0010,17,6.75,2.5,OK,10,51.30
+Oak Hill,HW0013,5,1.88,2.7,OK,3,148.20
+Oak Hill,HW0014,8,2.75,2.9,OK,3,59.52
+Oak Hill,HW0015,10,1.62,6.2,OK,0,0.00
+Oak Hill,HW0018,2,0.25,8.0,OK,0,0.00
+Oak Hill,HW0020,3,0.38,8.0,OK,0,0.00
+Oak Hill,HW0021,4,2.00,2.0,OK,4,11.60
+Oak Hill,HW0022,15,1.12,13.3,Overstocked,0,0.00
+Oak Hill,HW0023,2,0.00,,No recent sales,0,0.00
+Oak Hill,HW0026,42,2.25,18.7,Overstocked,0,0.00
+Oak Hill,HW0027,3,1.25,2.4,OK,2,88.60
+Oak Hill,HW0028,5,1.12,4.4,OK,0,0.00
+Oak Hill,HW0030,21,1.50,14.0,Overstocked,0,0.00
+Oak Hill,HW0031,7,2.00,3.5,OK,1,89.03
+Oak Hill,HW0032,7,1.62,4.3,OK,0,0.00
+Oak Hill,HW0034,5,1.75,2.9,OK,2,22.54
+Oak Hill,HW0035,3,0.50,6.0,OK,0,0.00
+Oak Hill,HW0036,3,0.12,24.0,Overstocked,0,0.00
+Oak Hill,HW0037,7,0.00,,No recent sales,0,0.00
+Oak Hill,HW0042,2,0.00,,No recent sales,0,0.00
+Oak Hill,HW0044,6,1.88,3.2,OK,2,8.00
+Oak Hill,HW0047,2,0.38,5.3,OK,0,0.00
+Oak Hill,HW0048,30,0.88,34.3,Overstocked,0,0.00
+Oak Hill,HW0049,2,1.38,1.5,Low,4,50.96
+Oak Hill,HW0050,2,0.38,5.3,OK,0,0.00
+Oak Hill,HW0052,0,2.00,0.0,Low,8,64.40
+Oak Hill,HW0053,5,1.75,2.9,OK,2,33.22
+Oak Hill,HW0055,4,0.75,5.3,OK,0,0.00
+Oak Hill,HW0056,1,0.75,1.3,Low,2,16.46
+Oak Hill,HW0057,5,0.62,8.0,OK,0,0.00
+Oak Hill,HW0058,2,1.00,2.0,OK,2,18.32
+Oak Hill,HW0059,5,0.75,6.7,OK,0,0.00
+Oak Hill,HW0060,4,0.50,8.0,OK,0,0.00
+Oak Hill,HW0061,2,0.00,,No recent sales,0,0.00
+Oak Hill,HW0063,22,6.75,3.3,OK,5,32.65
+Oak Hill,HW0064,6,1.88,3.2,OK,2,58.78
+Oak Hill,HW0065,8,2.00,4.0,OK,0,0.00
+Oak Hill,HW0071,2,0.38,5.3,OK,0,0.00
+Oak Hill,HW0074,0,3.25,0.0,Low,13,115.83
+Oak Hill,HW0076,2,1.00,2.0,OK,2,9.64
+Oak Hill,HW0078,10,0.38,26.7,Overstocked,0,0.00
+Oak Hill,HW0079,1,1.00,1.0,Low,3,470.91
+Oak Hill,HW0080,19,0.50,38.0,Overstocked,0,0.00
+Oak Hill,HW0082,3,0.88,3.4,OK,1,5.74
+Oak Hill,HW0083,38,1.38,27.6,Overstocked,0,0.00
+Oak Hill,HW0087,4,1.25,3.2,OK,1,48.97
+Oak Hill,HW0089,2,0.62,3.2,OK,1,8.15
+Oak Hill,HW0090,5,0.38,13.3,Overstocked,0,0.00
+Oak Hill,HW0091,29,2.00,14.5,Overstocked,0,0.00
+Oak Hill,HW0093,13,1.38,9.5,OK,0,0.00
+Oak Hill,HW0095,2,0.12,16.0,Overstocked,0,0.00
+Oak Hill,HW0096,2,0.12,16.0,Overstocked,0,0.00
+Oak Hill,HW0097,2,0.38,5.3,OK,0,0.00
+Oak Hill,HW0099,8,1.25,6.4,OK,0,0.00
+Oak Hill,HW0100,9,3.25,2.8,OK,4,70.96
+Oak Hill,HW0101,20,3.38,5.9,OK,0,0.00
+Oak Hill,HW0102,5,1.50,3.3,OK,1,54.43
+Oak Hill,HW0105,5,2.38,2.1,OK,5,94.35
+Oak Hill,HW0106,8,1.12,7.1,OK,0,0.00
+Oak Hill,HW0107,11,1.25,8.8,OK,0,0.00
+Oak Hill,HW0110,2,0.62,3.2,OK,1,18.29
+Oak Hill,HW0113,2,0.75,2.7,OK,1,18.74
+Oak Hill,HW0114,8,1.38,5.8,OK,0,0.00
+Oak Hill,HW0115,2,0.12,16.0,Overstocked,0,0.00
+Oak Hill,HW0116,14,2.88,4.9,OK,0,0.00
+Oak Hill,HW0117,2,0.25,8.0,OK,0,0.00
+Oak Hill,HW0118,2,0.50,4.0,OK,0,0.00
+Oak Hill,HW0119,3,0.12,24.0,Overstocked,0,0.00
+Oak Hill,HW0121,1,1.88,0.5,Low,7,413.91
+Oak Hill,HW0122,4,1.62,2.5,OK,3,17.58
+Oak Hill,HW0123,17,0.88,19.4,Overstocked,0,0.00
+Oak Hill,HW0126,50,7.38,6.8,OK,0,0.00
+Oak Hill,HW0127,2,0.12,16.0,Overstocked,0,0.00
+Oak Hill,HW0128,3,0.25,12.0,OK,0,0.00
+Oak Hill,HW0129,3,0.50,6.0,OK,0,0.00
+Oak Hill,HW0130,4,2.75,1.5,Low,7,41.51
+Oak Hill,HW0131,26,1.88,13.9,Overstocked,0,0.00
+Oak Hill,HW0132,0,16.00,0.0,Low,64,776.32
+Oak Hill,HW0134,11,0.88,12.6,Overstocked,0,0.00
+Oak Hill,HW0137,18,7.38,2.4,OK,12,1049.40
+Oak Hill,HW0139,19,1.88,10.1,OK,0,0.00
+Oak Hill,HW0140,7,1.25,5.6,OK,0,0.00
+Oak Hill,HW0142,2,0.25,8.0,OK,0,0.00
+Oak Hill,HW0143,9,7.88,1.1,Low,23,1538.01
+Oak Hill,HW0144,2,0.38,5.3,OK,0,0.00
+Oak Hill,HW0145,0,0.88,0.0,Low,4,42.16
+Oak Hill,HW0146,0,2.50,0.0,Low,10,105.60
+Oak Hill,HW0147,13,3.75,3.5,OK,2,123.70
+Oak Hill,HW0148,15,3.12,4.8,OK,0,0.00
+Oak Hill,HW0149,5,1.38,3.6,OK,1,9.13
+Oak Hill,HW0152,3,3.00,1.0,Low,9,122.58
+Oak Hill,HW0154,42,7.00,6.0,OK,0,0.00
+Oak Hill,HW0155,4,0.00,,No recent sales,0,0.00
+Oak Hill,HW0157,2,0.25,8.0,OK,0,0.00
+Oak Hill,HW0158,9,1.25,7.2,OK,0,0.00
+Oak Hill,HW0159,10,1.88,5.3,OK,0,0.00
+Oak Hill,HW0161,6,2.00,3.0,OK,2,114.02
+Oak Hill,HW0163,5,0.75,6.7,OK,0,0.00
+Oak Hill,HW0164,7,0.75,9.3,OK,0,0.00
+Oak Hill,HW0165,2,0.12,16.0,Overstocked,0,0.00
+Oak Hill,HW0166,3,0.00,,No recent sales,0,0.00
+Oak Hill,HW0168,2,0.38,5.3,OK,0,0.00
+Oak Hill,HW0171,4,1.38,2.9,OK,2,26.16
+Oak Hill,HW0173,16,2.50,6.4,OK,0,0.00
+Oak Hill,HW0174,14,2.25,6.2,OK,0,0.00
+Oak Hill,HW0176,4,0.88,4.6,OK,0,0.00
+Oak Hill,HW0179,31,3.12,9.9,OK,0,0.00
+Oak Hill,HW0180,17,1.00,17.0,Overstocked,0,0.00
+Oak Hill,HW0181,11,0.88,12.6,Overstocked,0,0.00
+Oak Hill,HW0182,14,1.75,8.0,OK,0,0.00
+Oak Hill,HW0184,11,4.00,2.8,OK,5,198.90
+Oak Hill,HW0185,2,0.12,16.0,Overstocked,0,0.00
+Oak Hill,HW0186,4,0.62,6.4,OK,0,0.00
+Oak Hill,HW0188,10,3.12,3.2,OK,3,24.33
+Oak Hill,HW0189,0,1.38,0.0,Low,6,36.06
+Oak Hill,HW0190,35,3.75,9.3,OK,0,0.00
+Oak Hill,HW0191,3,0.25,12.0,OK,0,0.00
+Oak Hill,HW0193,0,2.88,0.0,Low,12,813.24
+Oak Hill,HW0194,5,2.62,1.9,Low,6,50.10
+Oak Hill,HW0196,6,1.00,6.0,OK,0,0.00
+Oak Hill,HW0197,26,3.50,7.4,OK,0,0.00
+Oak Hill,HW0200,2,0.25,8.0,OK,0,0.00
+Oak Hill,HW0201,12,1.25,9.6,OK,0,0.00
+Oak Hill,HW0205,8,2.00,4.0,OK,0,0.00
+Oak Hill,HW0206,2,0.38,5.3,OK,0,0.00
+Oak Hill,HW0208,3,0.38,8.0,OK,0,0.00
+Oak Hill,HW0210,1,0.62,1.6,Low,2,99.42
+Oak Hill,HW0211,3,0.12,24.0,Overstocked,0,0.00
+Oak Hill,HW0213,3,0.88,3.4,OK,1,26.70
+Oak Hill,HW0215,2,0.38,5.3,OK,0,0.00
+Oak Hill,HW0216,30,4.25,7.1,OK,0,0.00
+Oak Hill,HW0217,5,0.62,8.0,OK,0,0.00
+Oak Hill,HW0218,12,2.62,4.6,OK,0,0.00
+Oak Hill,HW0221,34,4.62,7.4,OK,0,0.00
+Oak Hill,HW0222,9,1.25,7.2,OK,0,0.00
+Oak Hill,HW0223,4,0.00,,No recent sales,0,0.00
+Oak Hill,HW0224,10,2.38,4.2,OK,0,0.00
+Oak Hill,HW0226,321,13.50,23.8,Overstocked,0,0.00
+Oak Hill,HW0227,4,0.38,10.7,OK,0,0.00
+Oak Hill,HW0229,2,0.75,2.7,OK,1,7.72
+Oak Hill,HW0231,8,0.00,,No recent sales,0,0.00
+Oak Hill,HW0233,2,2.00,1.0,Low,6,87.06
+Oak Hill,HW0234,5,2.00,2.5,OK,3,372.90
+Oak Hill,HW0235,33,1.12,29.3,Overstocked,0,0.00
+Oak Hill,HW0236,35,7.12,4.9,OK,0,0.00
+Oak Hill,HW0237,18,5.12,3.5,OK,3,25.68
+Oak Hill,HW0238,12,1.75,6.9,OK,0,0.00
+Oak Hill,HW0240,3,0.25,12.0,OK,0,0.00
+Oak Hill,HW0241,4,1.50,2.7,OK,2,51.04
+Oak Hill,HW0246,5,1.38,3.6,OK,1,53.61
+Oak Hill,HW0247,2,0.38,5.3,OK,0,0.00
+Oak Hill,HW0248,11,2.50,4.4,OK,0,0.00
+Oak Hill,HW0251,4,0.25,16.0,Overstocked,0,0.00
+Oak Hill,HW0252,10,1.88,5.3,OK,0,0.00
+Oak Hill,HW0253,7,2.25,3.1,OK,2,76.16
+Oak Hill,HW0254,19,0.50,38.0,Overstocked,0,0.00
+Oak Hill,HW0255,6,1.00,6.0,OK,0,0.00
+Oak Hill,HW0256,6,1.12,5.3,OK,0,0.00
+Oak Hill,HW0257,2,1.12,1.8,Low,3,126.00
+Oak Hill,HW0258,14,3.50,4.0,OK,0,0.00
+Oak Hill,HW0260,8,1.88,4.3,OK,0,0.00
+Oak Hill,HW0261,4,0.25,16.0,Overstocked,0,0.00
+Oak Hill,HW0262,30,4.50,6.7,OK,0,0.00
+Oak Hill,HW0263,3,0.12,24.0,Overstocked,0,0.00
+Oak Hill,HW0264,11,2.00,5.5,OK,0,0.00
+Oak Hill,HW0265,2,1.75,1.1,Low,5,218.35
+Oak Hill,HW0267,6,0.50,12.0,OK,0,0.00
+Oak Hill,HW0268,6,1.75,3.4,OK,1,31.20
+Oak Hill,HW0270,5,0.25,20.0,Overstocked,0,0.00
+Oak Hill,HW0272,6,3.38,1.8,Low,8,315.12
+Oak Hill,HW0275,6,0.25,24.0,Overstocked,0,0.00
+Oak Hill,HW0276,6,1.12,5.3,OK,0,0.00
+Oak Hill,HW0278,43,1.50,28.7,Overstocked,0,0.00
+Oak Hill,HW0279,1,1.50,0.7,Low,5,108.65
+Oak Hill,HW0280,2,0.25,8.0,OK,0,0.00
+Oak Hill,HW0282,11,0.00,,No recent sales,0,0.00
+Oak Hill,HW0283,74,4.00,18.5,Overstocked,0,0.00
+Oak Hill,HW0284,18,3.38,5.3,OK,0,0.00
+Oak Hill,HW0287,16,2.75,5.8,OK,0,0.00
+Oak Hill,HW0289,0,0.88,0.0,Low,4,38.28
+Oak Hill,HW0290,26,8.12,3.2,OK,7,93.17
+Oak Hill,HW0291,12,2.25,5.3,OK,0,0.00
+Oak Hill,HW0292,33,0.00,,No recent sales,0,0.00
+Oak Hill,HW0293,44,0.88,50.3,Overstocked,0,0.00
+Oak Hill,HW0294,12,3.75,3.2,OK,3,26.76
+Oak Hill,HW0297,3,0.62,4.8,OK,0,0.00
+Oak Hill,HW0298,6,2.75,2.2,OK,5,52.50
+Oak Hill,HW0301,11,0.62,17.6,Overstocked,0,0.00
+Oak Hill,HW0302,48,4.50,10.7,OK,0,0.00
+Oak Hill,HW0303,3,0.50,6.0,OK,0,0.00
+Oak Hill,HW0304,2,1.88,1.1,Low,6,213.72
+Oak Hill,HW0305,2,0.38,5.3,OK,0,0.00
+Oak Hill,HW0308,4,1.12,3.6,OK,1,21.65
+Oak Hill,HW0310,2,0.25,8.0,OK,0,0.00
+Oak Hill,HW0312,11,1.50,7.3,OK,0,0.00
+Oak Hill,HW0313,8,4.88,1.6,Low,12,681.36
+Oak Hill,HW0315,2,0.00,,No recent sales,0,0.00
+Oak Hill,HW0317,16,3.38,4.7,OK,0,0.00
+Oak Hill,HW0318,18,2.12,8.5,OK,0,0.00
+Oak Hill,HW0319,4,0.25,16.0,Overstocked,0,0.00
+Oak Hill,HW0320,1,0.50,2.0,OK,1,27.20
+Oak Hill,HW0327,3,1.50,2.0,OK,3,61.47
+Oak Hill,HW0328,22,4.50,4.9,OK,0,0.00
+Oak Hill,HW0329,11,2.62,4.2,OK,0,0.00
+Oak Hill,HW0331,9,0.62,14.4,Overstocked,0,0.00
+Oak Hill,HW0333,3,0.75,4.0,OK,0,0.00
+Oak Hill,HW0334,2,0.00,,No recent sales,0,0.00
+Oak Hill,HW0336,4,0.12,32.0,Overstocked,0,0.00
+Oak Hill,HW0337,2,0.12,16.0,Overstocked,0,0.00
+Oak Hill,HW0338,11,3.25,3.4,OK,2,8.76
+Oak Hill,HW0339,8,1.88,4.3,OK,0,0.00
+Oak Hill,HW0340,7,3.38,2.1,OK,7,97.51
+Oak Hill,HW0345,14,2.88,4.9,OK,0,0.00
+Oak Hill,HW0347,7,0.62,11.2,OK,0,0.00
+Oak Hill,HW0348,3,0.75,4.0,OK,0,0.00
+Oak Hill,HW0351,1,0.25,4.0,OK,0,0.00
+Oak Hill,HW0352,2,0.75,2.7,OK,1,12.70
+Oak Hill,HW0353,15,0.00,,No recent sales,0,0.00
+Oak Hill,HW0354,3,0.62,4.8,OK,0,0.00
+Oak Hill,HW0355,2,0.38,5.3,OK,0,0.00
+Oak Hill,HW0356,9,6.12,1.5,Low,16,140.48
+Oak Hill,HW0357,1,1.50,0.7,Low,5,67.10
+Oak Hill,HW0358,8,1.75,4.6,OK,0,0.00
+Oak Hill,HW0360,7,0.38,18.7,Overstocked,0,0.00
+Oak Hill,HW0361,4,1.00,4.0,OK,0,0.00
+Oak Hill,HW0362,22,3.62,6.1,OK,0,0.00
+Oak Hill,HW0364,8,0.75,10.7,OK,0,0.00
+Oak Hill,HW0367,2,0.00,,No recent sales,0,0.00
+Oak Hill,HW0369,2,0.12,16.0,Overstocked,0,0.00
+Oak Hill,HW0371,13,0.62,20.8,Overstocked,0,0.00
+Oak Hill,HW0372,14,2.38,5.9,OK,0,0.00
+Oak Hill,HW0374,18,1.75,10.3,OK,0,0.00
+Oak Hill,HW0377,6,1.88,3.2,OK,2,85.18
+Oak Hill,HW0378,2,0.12,16.0,Overstocked,0,0.00
+Oak Hill,HW0379,46,2.75,16.7,Overstocked,0,0.00
+Oak Hill,HW0382,8,1.25,6.4,OK,0,0.00
+Oak Hill,HW0383,2,0.25,8.0,OK,0,0.00
+Oak Hill,HW0388,0,4.00,0.0,Low,16,146.88
+Oak Hill,HW0389,14,1.25,11.2,OK,0,0.00
+Oak Hill,HW0391,1,0.62,1.6,Low,2,243.98
+Oak Hill,HW0393,23,1.75,13.1,Overstocked,0,0.00
+Oak Hill,HW0397,6,1.00,6.0,OK,0,0.00
+Oak Hill,HW0398,9,0.62,14.4,Overstocked,0,0.00
+Pine Ridge,HW0001,0,1.88,0.0,Low,8,677.92
+Pine Ridge,HW0002,40,12.88,3.1,OK,12,33.48
+Pine Ridge,HW0003,2,1.00,2.0,OK,2,22.46
+Pine Ridge,HW0004,12,5.50,2.2,OK,10,157.40
+Pine Ridge,HW0005,12,1.88,6.4,OK,0,0.00
+Pine Ridge,HW0007,25,8.12,3.1,OK,8,964.72
+Pine Ridge,HW0008,4,2.25,1.8,Low,5,65.75
+Pine Ridge,HW0010,41,11.12,3.7,OK,4,20.52
+Pine Ridge,HW0013,50,7.50,6.7,OK,0,0.00
+Pine Ridge,HW0014,56,5.75,9.7,OK,0,0.00
+Pine Ridge,HW0016,3,1.00,3.0,OK,1,9.58
+Pine Ridge,HW0017,3,1.25,2.4,OK,2,72.64
+Pine Ridge,HW0018,3,0.88,3.4,OK,1,153.26
+Pine Ridge,HW0019,49,3.12,15.7,Overstocked,0,0.00
+Pine Ridge,HW0020,9,2.50,3.6,OK,1,7.79
+Pine Ridge,HW0021,21,4.25,4.9,OK,0,0.00
+Pine Ridge,HW0022,35,3.75,9.3,OK,0,0.00
+Pine Ridge,HW0023,4,1.00,4.0,OK,0,0.00
+Pine Ridge,HW0024,4,1.75,2.3,OK,3,16.68
+Pine Ridge,HW0028,3,0.50,6.0,OK,0,0.00
+Pine Ridge,HW0029,36,5.75,6.3,OK,0,0.00
+Pine Ridge,HW0030,31,2.38,13.1,Overstocked,0,0.00
+Pine Ridge,HW0032,11,1.25,8.8,OK,0,0.00
+Pine Ridge,HW0033,6,0.75,8.0,OK,0,0.00
+Pine Ridge,HW0034,21,4.25,4.9,OK,0,0.00
+Pine Ridge,HW0035,5,0.38,13.3,Overstocked,0,0.00
+Pine Ridge,HW0036,2,0.12,16.0,Overstocked,0,0.00
+Pine Ridge,HW0037,10,4.88,2.1,OK,10,560.20
+Pine Ridge,HW0038,37,3.88,9.5,OK,0,0.00
+Pine Ridge,HW0039,7,0.62,11.2,OK,0,0.00
+Pine Ridge,HW0040,9,1.25,7.2,OK,0,0.00
+Pine Ridge,HW0042,8,0.62,12.8,Overstocked,0,0.00
+Pine Ridge,HW0043,45,2.62,17.1,Overstocked,0,0.00
+Pine Ridge,HW0044,28,3.75,7.5,OK,0,0.00
+Pine Ridge,HW0045,0,0.38,0.0,Low,2,336.60
+Pine Ridge,HW0046,5,0.62,8.0,OK,0,0.00
+Pine Ridge,HW0048,87,3.50,24.9,Overstocked,0,0.00
+Pine Ridge,HW0049,5,0.75,6.7,OK,0,0.00
+Pine Ridge,HW0050,9,3.00,3.0,OK,3,21.18
+Pine Ridge,HW0051,13,2.25,5.8,OK,0,0.00
+Pine Ridge,HW0052,31,6.25,5.0,OK,0,0.00
+Pine Ridge,HW0053,1,0.88,1.1,Low,3,49.83
+Pine Ridge,HW0054,3,0.88,3.4,OK,1,59.96
+Pine Ridge,HW0055,4,1.12,3.6,OK,1,94.81
+Pine Ridge,HW0057,7,1.38,5.1,OK,0,0.00
+Pine Ridge,HW0058,13,3.12,4.2,OK,0,0.00
+Pine Ridge,HW0059,9,0.50,18.0,Overstocked,0,0.00
+Pine Ridge,HW0060,12,1.12,10.7,OK,0,0.00
+Pine Ridge,HW0061,6,1.12,5.3,OK,0,0.00
+Pine Ridge,HW0063,42,9.50,4.4,OK,0,0.00
+Pine Ridge,HW0064,16,3.00,5.3,OK,0,0.00
+Pine Ridge,HW0065,11,3.12,3.5,OK,2,37.96
+Pine Ridge,HW0066,3,0.75,4.0,OK,0,0.00
+Pine Ridge,HW0067,26,2.12,12.2,Overstocked,0,0.00
+Pine Ridge,HW0068,8,1.75,4.6,OK,0,0.00
+Pine Ridge,HW0069,11,4.50,2.4,OK,7,208.11
+Pine Ridge,HW0070,20,3.88,5.2,OK,0,0.00
+Pine Ridge,HW0071,3,0.00,,No recent sales,0,0.00
+Pine Ridge,HW0072,31,8.38,3.7,OK,3,64.68
+Pine Ridge,HW0073,14,2.00,7.0,OK,0,0.00
+Pine Ridge,HW0074,65,3.38,19.3,Overstocked,0,0.00
+Pine Ridge,HW0075,21,2.00,10.5,OK,0,0.00
+Pine Ridge,HW0076,12,3.00,4.0,OK,0,0.00
+Pine Ridge,HW0077,31,7.25,4.3,OK,0,0.00
+Pine Ridge,HW0078,42,2.75,15.3,Overstocked,0,0.00
+Pine Ridge,HW0079,3,1.25,2.4,OK,2,313.94
+Pine Ridge,HW0080,22,0.00,,No recent sales,0,0.00
+Pine Ridge,HW0081,15,0.75,20.0,Overstocked,0,0.00
+Pine Ridge,HW0082,8,0.88,9.1,OK,0,0.00
+Pine Ridge,HW0083,51,2.00,25.5,Overstocked,0,0.00
+Pine Ridge,HW0084,10,1.75,5.7,OK,0,0.00
+Pine Ridge,HW0086,11,1.62,6.8,OK,0,0.00
+Pine Ridge,HW0087,8,1.75,4.6,OK,0,0.00
+Pine Ridge,HW0088,0,0.50,0.0,Low,2,20.78
+Pine Ridge,HW0089,1,0.88,1.1,Low,3,24.45
+Pine Ridge,HW0090,9,2.12,4.2,OK,0,0.00
+Pine Ridge,HW0091,32,0.00,,No recent sales,0,0.00
+Pine Ridge,HW0092,3,1.38,2.2,OK,3,31.32
+Pine Ridge,HW0093,18,3.88,4.6,OK,0,0.00
+Pine Ridge,HW0094,21,2.38,8.8,OK,0,0.00
+Pine Ridge,HW0095,3,1.12,2.7,OK,2,150.44
+Pine Ridge,HW0096,4,1.12,3.6,OK,1,63.38
+Pine Ridge,HW0097,2,0.38,5.3,OK,0,0.00
+Pine Ridge,HW0098,107,5.38,19.9,Overstocked,0,0.00
+Pine Ridge,HW0099,8,3.00,2.7,OK,4,73.88
+Pine Ridge,HW0101,21,4.00,5.2,OK,0,0.00
+Pine Ridge,HW0102,3,2.50,1.2,Low,7,381.01
+Pine Ridge,HW0103,5,1.00,5.0,OK,0,0.00
+Pine Ridge,HW0104,3,0.62,4.8,OK,0,0.00
+Pine Ridge,HW0105,12,3.75,3.2,OK,3,56.61
+Pine Ridge,HW0106,9,4.88,1.8,Low,11,88.33
+Pine Ridge,HW0107,15,1.50,10.0,OK,0,0.00
+Pine Ridge,HW0110,4,0.75,5.3,OK,0,0.00
+Pine Ridge,HW0111,52,8.00,6.5,OK,0,0.00
+Pine Ridge,HW0112,27,9.50,2.8,OK,11,393.91
+Pine Ridge,HW0113,7,1.88,3.7,OK,1,18.74
+Pine Ridge,HW0114,6,2.50,2.4,OK,4,209.20
+Pine Ridge,HW0115,5,0.50,10.0,OK,0,0.00
+Pine Ridge,HW0117,4,1.38,2.9,OK,2,23.46
+Pine Ridge,HW0119,3,0.50,6.0,OK,0,0.00
+Pine Ridge,HW0121,15,9.25,1.6,Low,22,1300.86
+Pine Ridge,HW0122,17,5.75,3.0,OK,6,35.16
+Pine Ridge,HW0125,8,3.25,2.5,OK,5,73.30
+Pine Ridge,HW0126,82,20.12,4.1,OK,0,0.00
+Pine Ridge,HW0127,6,0.50,12.0,OK,0,0.00
+Pine Ridge,HW0128,6,0.88,6.9,OK,0,0.00
+Pine Ridge,HW0129,16,2.38,6.7,OK,0,0.00
+Pine Ridge,HW0130,47,8.25,5.7,OK,0,0.00
+Pine Ridge,HW0131,42,2.88,14.6,Overstocked,0,0.00
+Pine Ridge,HW0132,333,52.12,6.4,OK,0,0.00
+Pine Ridge,HW0134,17,1.88,9.1,OK,0,0.00
+Pine Ridge,HW0135,15,3.50,4.3,OK,0,0.00
+Pine Ridge,HW0136,23,4.50,5.1,OK,0,0.00
+Pine Ridge,HW0137,24,10.12,2.4,OK,17,1486.65
+Pine Ridge,HW0138,3,0.50,6.0,OK,0,0.00
+Pine Ridge,HW0140,6,1.25,4.8,OK,0,0.00
+Pine Ridge,HW0141,6,0.88,6.9,OK,0,0.00
+Pine Ridge,HW0142,5,1.88,2.7,OK,3,90.30
+Pine Ridge,HW0143,38,7.25,5.2,OK,0,0.00
+Pine Ridge,HW0144,0,1.50,0.0,Low,6,979.26
+Pine Ridge,HW0146,108,6.25,17.3,Overstocked,0,0.00
+Pine Ridge,HW0147,11,3.38,3.3,OK,3,185.55
+Pine Ridge,HW0149,30,5.12,5.9,OK,0,0.00
+Pine Ridge,HW0150,37,13.00,2.8,OK,15,690.75
+Pine Ridge,HW0151,4,1.00,4.0,OK,0,0.00
+Pine Ridge,HW0152,20,6.00,3.3,OK,4,54.48
+Pine Ridge,HW0153,13,4.38,3.0,OK,5,22.15
+Pine Ridge,HW0155,5,0.62,8.0,OK,0,0.00
+Pine Ridge,HW0156,14,1.25,11.2,OK,0,0.00
+Pine Ridge,HW0157,11,0.88,12.6,Overstocked,0,0.00
+Pine Ridge,HW0158,21,2.12,9.9,OK,0,0.00
+Pine Ridge,HW0159,23,0.00,,No recent sales,0,0.00
+Pine Ridge,HW0160,5,1.62,3.1,OK,2,82.56
+Pine Ridge,HW0161,16,6.50,2.5,OK,10,570.10
+Pine Ridge,HW0162,17,0.62,27.2,Overstocked,0,0.00
+Pine Ridge,HW0163,46,1.12,40.9,Overstocked,0,0.00
+Pine Ridge,HW0164,19,6.75,2.8,OK,8,67.84
+Pine Ridge,HW0165,3,0.38,8.0,OK,0,0.00
+Pine Ridge,HW0168,2,0.75,2.7,OK,1,14.82
+Pine Ridge,HW0170,369,60.00,6.2,OK,0,0.00
+Pine Ridge,HW0171,55,5.62,9.8,OK,0,0.00
+Pine Ridge,HW0172,5,1.25,4.0,OK,0,0.00
+Pine Ridge,HW0174,21,3.75,5.6,OK,0,0.00
+Pine Ridge,HW0175,6,0.75,8.0,OK,0,0.00
+Pine Ridge,HW0176,21,3.12,6.7,OK,0,0.00
+Pine Ridge,HW0178,12,3.88,3.1,OK,4,5.32
+Pine Ridge,HW0179,126,6.50,19.4,Overstocked,0,0.00
+Pine Ridge,HW0180,4,8.00,0.5,Low,28,114.52
+Pine Ridge,HW0181,6,2.25,2.7,OK,3,137.58
+Pine Ridge,HW0182,15,5.38,2.8,OK,7,240.10
+Pine Ridge,HW0183,2,1.38,1.5,Low,4,98.80
+Pine Ridge,HW0184,56,9.62,5.8,OK,0,0.00
+Pine Ridge,HW0185,2,0.38,5.3,OK,0,0.00
+Pine Ridge,HW0187,71,6.12,11.6,OK,0,0.00
+Pine Ridge,HW0188,19,6.25,3.0,OK,6,48.66
+Pine Ridge,HW0190,70,14.00,5.0,OK,0,0.00
+Pine Ridge,HW0191,7,0.88,8.0,OK,0,0.00
+Pine Ridge,HW0192,22,0.00,,No recent sales,0,0.00
+Pine Ridge,HW0194,37,5.88,6.3,OK,0,0.00
+Pine Ridge,HW0195,7,0.62,11.2,OK,0,0.00
+Pine Ridge,HW0196,0,0.88,0.0,Low,4,135.76
+Pine Ridge,HW0197,0,3.88,0.0,Low,16,291.52
+Pine Ridge,HW0198,2,0.38,5.3,OK,0,0.00
+Pine Ridge,HW0199,7,4.62,1.5,Low,12,1013.16
+Pine Ridge,HW0200,3,0.25,12.0,OK,0,0.00
+Pine Ridge,HW0201,15,1.12,13.3,Overstocked,0,0.00
+Pine Ridge,HW0202,54,21.75,2.5,OK,33,426.36
+Pine Ridge,HW0203,41,2.38,17.3,Overstocked,0,0.00
+Pine Ridge,HW0204,20,2.62,7.6,OK,0,0.00
+Pine Ridge,HW0207,31,0.75,41.3,Overstocked,0,0.00
+Pine Ridge,HW0208,4,0.62,6.4,OK,0,0.00
+Pine Ridge,HW0209,7,3.12,2.2,OK,6,214.26
+Pine Ridge,HW0210,4,0.38,10.7,OK,0,0.00
+Pine Ridge,HW0211,6,0.38,16.0,Overstocked,0,0.00
+Pine Ridge,HW0212,18,4.62,3.9,OK,1,28.69
+Pine Ridge,HW0213,12,1.62,7.4,OK,0,0.00
+Pine Ridge,HW0214,10,0.88,11.4,OK,0,0.00
+Pine Ridge,HW0215,3,0.75,4.0,OK,0,0.00
+Pine Ridge,HW0216,69,9.00,7.7,OK,0,0.00
+Pine Ridge,HW0217,8,1.88,4.3,OK,0,0.00
+Pine Ridge,HW0218,74,11.38,6.5,OK,0,0.00
+Pine Ridge,HW0221,75,10.88,6.9,OK,0,0.00
+Pine Ridge,HW0222,2,1.75,1.1,Low,5,218.40
+Pine Ridge,HW0223,22,4.62,4.8,OK,0,0.00
+Pine Ridge,HW0224,20,2.88,7.0,OK,0,0.00
+Pine Ridge,HW0225,12,0.38,32.0,Overstocked,0,0.00
+Pine Ridge,HW0226,46,14.62,3.1,OK,13,58.37
+Pine Ridge,HW0227,5,0.62,8.0,OK,0,0.00
+Pine Ridge,HW0228,6,4.00,1.5,Low,10,157.90
+Pine Ridge,HW0229,2,0.12,16.0,Overstocked,0,0.00
+Pine Ridge,HW0230,28,1.75,16.0,Overstocked,0,0.00
+Pine Ridge,HW0231,46,2.12,21.6,Overstocked,0,0.00
+Pine Ridge,HW0232,26,3.88,6.7,OK,0,0.00
+Pine Ridge,HW0233,6,2.00,3.0,OK,2,29.02
+Pine Ridge,HW0234,13,3.50,3.7,OK,1,124.30
+Pine Ridge,HW0235,17,1.00,17.0,Overstocked,0,0.00
+Pine Ridge,HW0236,67,17.12,3.9,OK,2,58.56
+Pine Ridge,HW0237,9,4.38,2.1,OK,9,77.04
+Pine Ridge,HW0238,20,4.50,4.4,OK,0,0.00
+Pine Ridge,HW0239,2,0.75,2.7,OK,1,75.37
+Pine Ridge,HW0240,9,0.75,12.0,OK,0,0.00
+Pine Ridge,HW0241,14,2.12,6.6,OK,0,0.00
+Pine Ridge,HW0242,129,7.50,17.2,Overstocked,0,0.00
+Pine Ridge,HW0243,2,0.25,8.0,OK,0,0.00
+Pine Ridge,HW0244,22,5.62,3.9,OK,1,25.58
+Pine Ridge,HW0245,33,0.00,,No recent sales,0,0.00
+Pine Ridge,HW0246,11,3.50,3.1,OK,3,160.83
+Pine Ridge,HW0248,71,9.12,7.8,OK,0,0.00
+Pine Ridge,HW0250,15,3.88,3.9,OK,1,13.31
+Pine Ridge,HW0251,13,0.88,14.9,Overstocked,0,0.00
+Pine Ridge,HW0252,23,2.50,9.2,OK,0,0.00
+Pine Ridge,HW0253,57,2.00,28.5,Overstocked,0,0.00
+Pine Ridge,HW0254,4,1.50,2.7,OK,2,69.26
+Pine Ridge,HW0255,94,4.88,19.3,Overstocked,0,0.00
+Pine Ridge,HW0256,11,2.12,5.2,OK,0,0.00
+Pine Ridge,HW0258,107,14.38,7.4,OK,0,0.00
+Pine Ridge,HW0259,14,0.62,22.4,Overstocked,0,0.00
+Pine Ridge,HW0260,5,1.88,2.7,OK,3,38.28
+Pine Ridge,HW0261,5,0.62,8.0,OK,0,0.00
+Pine Ridge,HW0262,25,2.00,12.5,Overstocked,0,0.00
+Pine Ridge,HW0263,2,0.88,2.3,OK,2,248.86
+Pine Ridge,HW0264,3,3.00,1.0,Low,9,460.53
+Pine Ridge,HW0266,8,1.12,7.1,OK,0,0.00
+Pine Ridge,HW0267,3,1.75,1.7,Low,4,150.84
+Pine Ridge,HW0268,13,3.50,3.7,OK,1,31.20
+Pine Ridge,HW0270,6,0.50,12.0,OK,0,0.00
+Pine Ridge,HW0271,2,0.38,5.3,OK,0,0.00
+Pine Ridge,HW0272,49,7.75,6.3,OK,0,0.00
+Pine Ridge,HW0273,3,0.62,4.8,OK,0,0.00
+Pine Ridge,HW0274,37,10.75,3.4,OK,6,20.70
+Pine Ridge,HW0276,8,2.50,3.2,OK,2,88.48
+Pine Ridge,HW0277,28,1.50,18.7,Overstocked,0,0.00
+Pine Ridge,HW0278,64,5.00,12.8,Overstocked,0,0.00
+Pine Ridge,HW0279,15,4.62,3.2,OK,4,86.92
+Pine Ridge,HW0280,2,0.00,,No recent sales,0,0.00
+Pine Ridge,HW0282,18,7.75,2.3,OK,13,2208.83
+Pine Ridge,HW0284,27,4.50,6.0,OK,0,0.00
+Pine Ridge,HW0285,51,2.38,21.5,Overstocked,0,0.00
+Pine Ridge,HW0286,9,1.75,5.1,OK,0,0.00
+Pine Ridge,HW0289,4,1.00,4.0,OK,0,0.00
+Pine Ridge,HW0291,32,4.50,7.1,OK,0,0.00
+Pine Ridge,HW0292,24,7.50,3.2,OK,6,206.10
+Pine Ridge,HW0293,0,3.25,0.0,Low,13,195.91
+Pine Ridge,HW0294,30,5.12,5.9,OK,0,0.00
+Pine Ridge,HW0296,7,4.38,1.6,Low,11,446.27
+Pine Ridge,HW0297,4,1.12,3.6,OK,1,29.40
+Pine Ridge,HW0298,43,5.12,8.4,OK,0,0.00
+Pine Ridge,HW0299,17,1.12,15.1,Overstocked,0,0.00
+Pine Ridge,HW0300,0,0.88,0.0,Low,4,74.04
+Pine Ridge,HW0301,4,0.62,6.4,OK,0,0.00
+Pine Ridge,HW0302,72,7.75,9.3,OK,0,0.00
+Pine Ridge,HW0303,7,1.00,7.0,OK,0,0.00
+Pine Ridge,HW0304,1,1.00,1.0,Low,3,106.86
+Pine Ridge,HW0305,0,1.75,0.0,Low,7,290.15
+Pine Ridge,HW0306,18,3.25,5.5,OK,0,0.00
+Pine Ridge,HW0307,20,1.25,16.0,Overstocked,0,0.00
+Pine Ridge,HW0308,14,3.25,4.3,OK,0,0.00
+Pine Ridge,HW0309,4,1.38,2.9,OK,2,216.76
+Pine Ridge,HW0310,3,0.62,4.8,OK,0,0.00
+Pine Ridge,HW0311,7,1.12,6.2,OK,0,0.00
+Pine Ridge,HW0312,1,1.50,0.7,Low,5,174.35
+Pine Ridge,HW0313,16,4.00,4.0,OK,0,0.00
+Pine Ridge,HW0314,12,9.00,1.3,Low,24,310.08
+Pine Ridge,HW0315,2,0.25,8.0,OK,0,0.00
+Pine Ridge,HW0317,25,4.38,5.7,OK,0,0.00
+Pine Ridge,HW0320,4,1.25,3.2,OK,1,27.20
+Pine Ridge,HW0321,2,0.38,5.3,OK,0,0.00
+Pine Ridge,HW0322,47,11.88,4.0,OK,1,10.20
+Pine Ridge,HW0323,2,0.25,8.0,OK,0,0.00
+Pine Ridge,HW0324,30,2.00,15.0,Overstocked,0,0.00
+Pine Ridge,HW0325,14,3.50,4.0,OK,0,0.00
+Pine Ridge,HW0326,98,11.25,8.7,OK,0,0.00
+Pine Ridge,HW0327,21,3.50,6.0,OK,0,0.00
+Pine Ridge,HW0328,74,7.00,10.6,OK,0,0.00
+Pine Ridge,HW0329,17,4.62,3.7,OK,2,142.12
+Pine Ridge,HW0331,38,2.00,19.0,Overstocked,0,0.00
+Pine Ridge,HW0333,15,0.88,17.1,Overstocked,0,0.00
+Pine Ridge,HW0334,2,0.12,16.0,Overstocked,0,0.00
+Pine Ridge,HW0335,57,4.50,12.7,Overstocked,0,0.00
+Pine Ridge,HW0337,4,0.25,16.0,Overstocked,0,0.00
+Pine Ridge,HW0338,14,3.00,4.7,OK,0,0.00
+Pine Ridge,HW0339,7,2.88,2.4,OK,5,400.85
+Pine Ridge,HW0341,17,4.00,4.2,OK,0,0.00
+Pine Ridge,HW0343,2,2.38,0.8,Low,8,763.92
+Pine Ridge,HW0344,9,0.75,12.0,OK,0,0.00
+Pine Ridge,HW0345,43,10.50,4.1,OK,0,0.00
+Pine Ridge,HW0346,5,1.62,3.1,OK,2,4.58
+Pine Ridge,HW0348,3,1.25,2.4,OK,2,216.66
+Pine Ridge,HW0349,0,5.25,0.0,Low,21,313.74
+Pine Ridge,HW0350,206,23.75,8.7,OK,0,0.00
+Pine Ridge,HW0351,7,0.00,,No recent sales,0,0.00
+Pine Ridge,HW0352,13,2.38,5.5,OK,0,0.00
+Pine Ridge,HW0353,0,1.50,0.0,Low,6,144.24
+Pine Ridge,HW0354,6,1.75,3.4,OK,1,28.90
+Pine Ridge,HW0355,9,0.62,14.4,Overstocked,0,0.00
+Pine Ridge,HW0356,57,8.62,6.6,OK,0,0.00
+Pine Ridge,HW0357,14,4.12,3.4,OK,3,40.26
+Pine Ridge,HW0358,12,3.00,4.0,OK,0,0.00
+Pine Ridge,HW0359,29,6.50,4.5,OK,0,0.00
+Pine Ridge,HW0360,20,1.00,20.0,Overstocked,0,0.00
+Pine Ridge,HW0362,12,3.50,3.4,OK,2,10.58
+Pine Ridge,HW0363,1,1.62,0.6,Low,6,116.82
+Pine Ridge,HW0365,11,1.88,5.9,OK,0,0.00
+Pine Ridge,HW0366,5,1.25,4.0,OK,0,0.00
+Pine Ridge,HW0368,1,1.62,0.6,Low,6,87.78
+Pine Ridge,HW0369,2,0.50,4.0,OK,0,0.00
+Pine Ridge,HW0370,37,15.88,2.3,OK,27,125.82
+Pine Ridge,HW0372,16,2.50,6.4,OK,0,0.00
+Pine Ridge,HW0373,11,1.75,6.3,OK,0,0.00
+Pine Ridge,HW0374,0,1.50,0.0,Low,6,305.76
+Pine Ridge,HW0375,6,0.75,8.0,OK,0,0.00
+Pine Ridge,HW0376,14,2.50,5.6,OK,0,0.00
+Pine Ridge,HW0377,16,5.62,2.8,OK,7,298.13
+Pine Ridge,HW0378,1,0.50,2.0,OK,1,47.90
+Pine Ridge,HW0379,39,2.62,14.9,Overstocked,0,0.00
+Pine Ridge,HW0380,79,5.88,13.4,Overstocked,0,0.00
+Pine Ridge,HW0381,27,3.25,8.3,OK,0,0.00
+Pine Ridge,HW0382,5,1.38,3.6,OK,1,30.72
+Pine Ridge,HW0383,2,0.38,5.3,OK,0,0.00
+Pine Ridge,HW0384,13,0.62,20.8,Overstocked,0,0.00
+Pine Ridge,HW0385,2,0.25,8.0,OK,0,0.00
+Pine Ridge,HW0386,22,5.50,4.0,OK,0,0.00
+Pine Ridge,HW0387,14,3.50,4.0,OK,0,0.00
+Pine Ridge,HW0388,46,9.25,5.0,OK,0,0.00
+Pine Ridge,HW0390,20,8.75,2.3,OK,15,1331.85
+Pine Ridge,HW0391,3,1.25,2.4,OK,2,243.98
+Pine Ridge,HW0392,7,2.25,3.1,OK,2,67.38
+Pine Ridge,HW0393,11,1.38,8.0,OK,0,0.00
+Pine Ridge,HW0395,61,5.00,12.2,Overstocked,0,0.00
+Pine Ridge,HW0396,28,1.00,28.0,Overstocked,0,0.00
+Pine Ridge,HW0397,5,1.38,3.6,OK,1,55.02
+Pine Ridge,HW0399,4,0.50,8.0,OK,0,0.00
+Pine Ridge,HW0400,18,5.75,3.1,OK,5,45.90
+Riverside,HW0001,13,4.50,2.9,OK,5,423.70
+Riverside,HW0003,3,1.75,1.7,Low,4,44.92
+Riverside,HW0004,8,3.50,2.3,OK,6,94.44
+Riverside,HW0005,17,1.12,15.1,Overstocked,0,0.00
+Riverside,HW0007,43,2.88,15.0,Overstocked,0,0.00
+Riverside,HW0008,5,0.50,10.0,OK,0,0.00
+Riverside,HW0009,11,1.25,8.8,OK,0,0.00
+Riverside,HW0010,99,6.25,15.8,Overstocked,0,0.00
+Riverside,HW0011,3,0.12,24.0,Overstocked,0,0.00
+Riverside,HW0012,3,0.50,6.0,OK,0,0.00
+Riverside,HW0013,11,4.12,2.7,OK,6,296.40
+Riverside,HW0014,9,2.25,4.0,OK,0,0.00
+Riverside,HW0015,20,2.38,8.4,OK,0,0.00
+Riverside,HW0016,3,0.50,6.0,OK,0,0.00
+Riverside,HW0018,2,1.38,1.5,Low,4,613.04
+Riverside,HW0019,16,1.62,9.8,OK,0,0.00
+Riverside,HW0020,4,1.88,2.1,OK,4,31.16
+Riverside,HW0023,3,0.50,6.0,OK,0,0.00
+Riverside,HW0024,5,1.50,3.3,OK,1,5.56
+Riverside,HW0025,0,0.50,0.0,Low,2,22.36
+Riverside,HW0026,14,4.50,3.1,OK,4,34.36
+Riverside,HW0027,27,0.88,30.9,Overstocked,0,0.00
+Riverside,HW0028,5,1.88,2.7,OK,3,36.36
+Riverside,HW0029,8,3.38,2.4,OK,6,146.22
+Riverside,HW0030,97,2.62,37.0,Overstocked,0,0.00
+Riverside,HW0032,7,2.25,3.1,OK,2,60.96
+Riverside,HW0034,17,2.38,7.2,OK,0,0.00
+Riverside,HW0035,11,1.25,8.8,OK,0,0.00
+Riverside,HW0036,2,0.12,16.0,Overstocked,0,0.00
+Riverside,HW0037,0,0.75,0.0,Low,3,168.06
+Riverside,HW0039,2,0.50,4.0,OK,0,0.00
+Riverside,HW0040,5,1.62,3.1,OK,2,15.74
+Riverside,HW0043,49,4.00,12.2,Overstocked,0,0.00
+Riverside,HW0046,8,0.00,,No recent sales,0,0.00
+Riverside,HW0047,6,2.50,2.4,OK,4,479.84
+Riverside,HW0048,38,5.25,7.2,OK,0,0.00
+Riverside,HW0049,3,0.75,4.0,OK,0,0.00
+Riverside,HW0051,10,2.50,4.0,OK,0,0.00
+Riverside,HW0053,10,1.88,5.3,OK,0,0.00
+Riverside,HW0054,4,1.62,2.5,OK,3,179.88
+Riverside,HW0055,4,0.75,5.3,OK,0,0.00
+Riverside,HW0056,11,2.12,5.2,OK,0,0.00
+Riverside,HW0057,11,1.25,8.8,OK,0,0.00
+Riverside,HW0058,5,3.00,1.7,Low,7,64.12
+Riverside,HW0059,6,0.25,24.0,Overstocked,0,0.00
+Riverside,HW0060,6,1.25,4.8,OK,0,0.00
+Riverside,HW0062,8,0.62,12.8,Overstocked,0,0.00
+Riverside,HW0063,9,6.38,1.4,Low,17,111.01
+Riverside,HW0064,10,3.00,3.3,OK,2,58.78
+Riverside,HW0066,4,0.62,6.4,OK,0,0.00
+Riverside,HW0067,6,0.75,8.0,OK,0,0.00
+Riverside,HW0068,8,1.00,8.0,OK,0,0.00
+Riverside,HW0069,17,4.88,3.5,OK,3,89.19
+Riverside,HW0070,0,1.62,0.0,Low,7,192.71
+Riverside,HW0071,1,0.25,4.0,OK,0,0.00
+Riverside,HW0072,69,10.62,6.5,OK,0,0.00
+Riverside,HW0073,5,1.50,3.3,OK,1,73.51
+Riverside,HW0074,18,7.75,2.3,OK,13,115.83
+Riverside,HW0075,4,1.25,3.2,OK,1,143.86
+Riverside,HW0076,14,2.62,5.3,OK,0,0.00
+Riverside,HW0077,18,6.88,2.6,OK,10,563.50
+Riverside,HW0078,21,1.50,14.0,Overstocked,0,0.00
+Riverside,HW0079,2,2.50,0.8,Low,8,1255.76
+Riverside,HW0080,14,3.25,4.3,OK,0,0.00
+Riverside,HW0081,7,0.50,14.0,Overstocked,0,0.00
+Riverside,HW0082,12,2.12,5.6,OK,0,0.00
+Riverside,HW0083,27,2.62,10.3,OK,0,0.00
+Riverside,HW0084,7,2.50,2.8,OK,3,98.16
+Riverside,HW0086,10,1.88,5.3,OK,0,0.00
+Riverside,HW0087,10,0.00,,No recent sales,0,0.00
+Riverside,HW0088,2,0.12,16.0,Overstocked,0,0.00
+Riverside,HW0089,8,2.75,2.9,OK,3,24.45
+Riverside,HW0090,10,2.75,3.6,OK,1,5.60
+Riverside,HW0091,50,2.88,17.4,Overstocked,0,0.00
+Riverside,HW0092,12,2.88,4.2,OK,0,0.00
+Riverside,HW0093,0,2.88,0.0,Low,12,424.92
+Riverside,HW0094,28,3.88,7.2,OK,0,0.00
+Riverside,HW0097,3,0.88,3.4,OK,1,24.76
+Riverside,HW0098,6,5.50,1.1,Low,16,133.92
+Riverside,HW0099,18,5.38,3.3,OK,4,73.88
+Riverside,HW0100,0,4.75,0.0,Low,19,337.06
+Riverside,HW0102,6,2.88,2.1,OK,6,326.58
+Riverside,HW0103,7,2.62,2.7,OK,4,356.32
+Riverside,HW0104,2,0.25,8.0,OK,0,0.00
+Riverside,HW0106,13,2.25,5.8,OK,0,0.00
+Riverside,HW0107,37,2.75,13.5,Overstocked,0,0.00
+Riverside,HW0108,10,1.12,8.9,OK,0,0.00
+Riverside,HW0109,9,1.12,8.0,OK,0,0.00
+Riverside,HW0110,9,0.75,12.0,OK,0,0.00
+Riverside,HW0111,64,0.00,,No recent sales,0,0.00
+Riverside,HW0112,21,4.62,4.5,OK,0,0.00
+Riverside,HW0114,22,2.25,9.8,OK,0,0.00
+Riverside,HW0115,5,0.62,8.0,OK,0,0.00
+Riverside,HW0116,26,4.62,5.6,OK,0,0.00
+Riverside,HW0117,5,1.25,4.0,OK,0,0.00
+Riverside,HW0118,38,1.62,23.4,Overstocked,0,0.00
+Riverside,HW0119,3,0.50,6.0,OK,0,0.00
+Riverside,HW0120,14,3.00,4.7,OK,0,0.00
+Riverside,HW0121,14,4.25,3.3,OK,3,177.39
+Riverside,HW0122,6,2.50,2.4,OK,4,23.44
+Riverside,HW0123,5,1.75,2.9,OK,2,39.62
+Riverside,HW0124,5,0.88,5.7,OK,0,0.00
+Riverside,HW0126,1,5.62,0.2,Low,22,51.04
+Riverside,HW0127,2,0.12,16.0,Overstocked,0,0.00
+Riverside,HW0128,5,1.50,3.3,OK,1,41.47
+Riverside,HW0129,4,1.50,2.7,OK,2,156.68
+Riverside,HW0130,30,7.00,4.3,OK,0,0.00
+Riverside,HW0131,24,2.12,11.3,OK,0,0.00
+Riverside,HW0134,10,1.25,8.0,OK,0,0.00
+Riverside,HW0135,7,3.00,2.3,OK,5,144.45
+Riverside,HW0136,39,3.00,13.0,Overstocked,0,0.00
+Riverside,HW0137,24,7.88,3.0,OK,8,699.60
+Riverside,HW0138,1,0.88,1.1,Low,3,134.46
+Riverside,HW0139,28,2.12,13.2,Overstocked,0,0.00
+Riverside,HW0140,9,2.50,3.6,OK,1,4.66
+Riverside,HW0141,8,1.88,4.3,OK,0,0.00
+Riverside,HW0142,9,0.38,24.0,Overstocked,0,0.00
+Riverside,HW0146,19,4.38,4.3,OK,0,0.00
+Riverside,HW0147,1,2.38,0.4,Low,9,556.65
+Riverside,HW0148,22,5.00,4.4,OK,0,0.00
+Riverside,HW0149,12,3.88,3.1,OK,4,36.52
+Riverside,HW0150,17,3.88,4.4,OK,0,0.00
+Riverside,HW0151,1,1.88,0.5,Low,7,286.37
+Riverside,HW0152,7,2.50,2.8,OK,3,40.86
+Riverside,HW0153,53,7.88,6.7,OK,0,0.00
+Riverside,HW0154,85,18.12,4.7,OK,0,0.00
+Riverside,HW0157,2,0.25,8.0,OK,0,0.00
+Riverside,HW0159,24,2.62,9.1,OK,0,0.00
+Riverside,HW0160,1,1.25,0.8,Low,4,165.12
+Riverside,HW0161,10,2.25,4.4,OK,0,0.00
+Riverside,HW0163,9,0.25,36.0,Overstocked,0,0.00
+Riverside,HW0164,12,3.38,3.6,OK,2,16.96
+Riverside,HW0165,5,0.38,13.3,Overstocked,0,0.00
+Riverside,HW0166,10,0.25,40.0,Overstocked,0,0.00
+Riverside,HW0168,10,0.88,11.4,OK,0,0.00
+Riverside,HW0169,10,2.75,3.6,OK,1,81.62
+Riverside,HW0173,23,6.88,3.3,OK,5,257.15
+Riverside,HW0174,10,1.12,8.9,OK,0,0.00
+Riverside,HW0175,1,1.12,0.9,Low,4,719.88
+Riverside,HW0176,12,1.25,9.6,OK,0,0.00
+Riverside,HW0177,10,1.50,6.7,OK,0,0.00
+Riverside,HW0178,23,6.38,3.6,OK,3,3.99
+Riverside,HW0179,37,4.00,9.2,OK,0,0.00
+Riverside,HW0180,22,6.88,3.2,OK,6,24.54
+Riverside,HW0181,10,0.75,13.3,Overstocked,0,0.00
+Riverside,HW0184,14,3.25,4.3,OK,0,0.00
+Riverside,HW0185,1,0.25,4.0,OK,0,0.00
+Riverside,HW0187,113,3.12,36.2,Overstocked,0,0.00
+Riverside,HW0190,69,5.25,13.1,Overstocked,0,0.00
+Riverside,HW0192,9,0.88,10.3,OK,0,0.00
+Riverside,HW0193,2,2.62,0.8,Low,9,609.93
+Riverside,HW0195,3,0.38,8.0,OK,0,0.00
+Riverside,HW0196,6,0.62,9.6,OK,0,0.00
+Riverside,HW0197,16,5.50,2.9,OK,6,109.32
+Riverside,HW0199,8,2.62,3.0,OK,3,253.29
+Riverside,HW0200,7,0.75,9.3,OK,0,0.00
+Riverside,HW0202,136,0.00,,No recent sales,0,0.00
+Riverside,HW0203,10,1.12,8.9,OK,0,0.00
+Riverside,HW0204,13,3.25,4.0,OK,0,0.00
+Riverside,HW0205,0,1.38,0.0,Low,6,30.00
+Riverside,HW0206,5,0.50,10.0,OK,0,0.00
+Riverside,HW0207,13,0.12,104.0,Overstocked,0,0.00
+Riverside,HW0209,4,1.25,3.2,OK,1,35.71
+Riverside,HW0211,11,1.00,11.0,OK,0,0.00
+Riverside,HW0212,15,2.88,5.2,OK,0,0.00
+Riverside,HW0213,12,2.62,4.6,OK,0,0.00
+Riverside,HW0214,3,0.00,,No recent sales,0,0.00
+Riverside,HW0216,27,6.00,4.5,OK,0,0.00
+Riverside,HW0217,5,0.00,,No recent sales,0,0.00
+Riverside,HW0218,47,7.62,6.2,OK,0,0.00
+Riverside,HW0219,2,1.00,2.0,OK,2,49.48
+Riverside,HW0220,18,5.88,3.1,OK,6,106.86
+Riverside,HW0222,3,1.00,3.0,OK,1,43.68
+Riverside,HW0223,7,2.62,2.7,OK,4,256.52
+Riverside,HW0224,5,2.38,2.1,OK,5,136.75
+Riverside,HW0225,36,1.25,28.8,Overstocked,0,0.00
+Riverside,HW0226,51,9.00,5.7,OK,0,0.00
+Riverside,HW0227,8,0.75,10.7,OK,0,0.00
+Riverside,HW0228,9,1.00,9.0,OK,0,0.00
+Riverside,HW0229,0,0.25,0.0,Low,1,7.72
+Riverside,HW0230,23,3.12,7.4,OK,0,0.00
+Riverside,HW0231,31,1.62,19.1,Overstocked,0,0.00
+Riverside,HW0232,37,4.25,8.7,OK,0,0.00
+Riverside,HW0233,7,2.25,3.1,OK,2,29.02
+Riverside,HW0234,7,4.00,1.8,Low,9,1118.70
+Riverside,HW0235,3,1.12,2.7,OK,2,75.38
+Riverside,HW0236,64,21.88,2.9,OK,24,702.72
+Riverside,HW0237,10,4.00,2.5,OK,6,51.36
+Riverside,HW0239,3,0.12,24.0,Overstocked,0,0.00
+Riverside,HW0240,6,0.12,48.0,Overstocked,0,0.00
+Riverside,HW0241,3,1.88,1.6,Low,5,127.60
+Riverside,HW0242,6,3.25,1.8,Low,7,49.42
+Riverside,HW0243,3,0.25,12.0,OK,0,0.00
+Riverside,HW0244,134,6.25,21.4,Overstocked,0,0.00
+Riverside,HW0245,76,3.88,19.6,Overstocked,0,0.00
+Riverside,HW0246,0,3.00,0.0,Low,12,643.32
+Riverside,HW0247,0,2.62,0.0,Low,11,1952.06
+Riverside,HW0248,17,6.12,2.8,OK,8,132.40
+Riverside,HW0249,12,2.12,5.6,OK,0,0.00
+Riverside,HW0250,7,3.75,1.9,Low,8,106.48
+Riverside,HW0251,7,0.00,,No recent sales,0,0.00
+Riverside,HW0252,20,4.50,4.4,OK,0,0.00
+Riverside,HW0253,12,2.38,5.1,OK,0,0.00
+Riverside,HW0254,17,0.62,27.2,Overstocked,0,0.00
+Riverside,HW0255,0,1.38,0.0,Low,6,304.98
+Riverside,HW0259,11,0.50,22.0,Overstocked,0,0.00
+Riverside,HW0261,3,0.75,4.0,OK,0,0.00
+Riverside,HW0262,26,1.88,13.9,Overstocked,0,0.00
+Riverside,HW0263,3,0.38,8.0,OK,0,0.00
+Riverside,HW0264,17,2.62,6.5,OK,0,0.00
+Riverside,HW0265,4,2.25,1.8,Low,5,218.35
+Riverside,HW0266,4,0.38,10.7,OK,0,0.00
+Riverside,HW0268,9,1.12,8.0,OK,0,0.00
+Riverside,HW0269,3,1.50,2.0,OK,3,129.51
+Riverside,HW0270,5,1.50,3.3,OK,1,21.59
+Riverside,HW0271,8,0.62,12.8,Overstocked,0,0.00
+Riverside,HW0272,30,3.38,8.9,OK,0,0.00
+Riverside,HW0273,2,0.12,16.0,Overstocked,0,0.00
+Riverside,HW0275,10,0.50,20.0,Overstocked,0,0.00
+Riverside,HW0276,0,1.00,0.0,Low,4,176.96
+Riverside,HW0278,32,2.12,15.1,Overstocked,0,0.00
+Riverside,HW0279,1,1.88,0.5,Low,7,152.11
+Riverside,HW0280,2,0.00,,No recent sales,0,0.00
+Riverside,HW0282,0,2.75,0.0,Low,11,1869.01
+Riverside,HW0283,12,6.38,1.9,Low,14,348.88
+Riverside,HW0284,14,3.88,3.6,OK,2,37.58
+Riverside,HW0285,12,2.12,5.6,OK,0,0.00
+Riverside,HW0286,10,1.12,8.9,OK,0,0.00
+Riverside,HW0287,24,6.00,4.0,OK,0,0.00
+Riverside,HW0288,1,1.00,1.0,Low,3,38.10
+Riverside,HW0290,72,0.00,,No recent sales,0,0.00
+Riverside,HW0291,15,2.12,7.1,OK,0,0.00
+Riverside,HW0292,15,6.38,2.4,OK,11,377.85
+Riverside,HW0293,13,3.12,4.2,OK,0,0.00
+Riverside,HW0294,0,2.00,0.0,Low,8,71.36
+Riverside,HW0299,44,2.50,17.6,Overstocked,0,0.00
+Riverside,HW0300,2,0.62,3.2,OK,1,18.51
+Riverside,HW0301,6,0.00,,No recent sales,0,0.00
+Riverside,HW0302,276,11.62,23.7,Overstocked,0,0.00
+Riverside,HW0305,3,0.62,4.8,OK,0,0.00
+Riverside,HW0308,11,1.25,8.8,OK,0,0.00
+Riverside,HW0310,3,0.38,8.0,OK,0,0.00
+Riverside,HW0311,3,0.38,8.0,OK,0,0.00
+Riverside,HW0312,2,1.50,1.3,Low,4,139.48
+Riverside,HW0315,3,0.38,8.0,OK,0,0.00
+Riverside,HW0316,16,6.50,2.5,OK,10,173.80
+Riverside,HW0318,20,3.00,6.7,OK,0,0.00
+Riverside,HW0319,6,0.00,,No recent sales,0,0.00
+Riverside,HW0320,5,0.75,6.7,OK,0,0.00
+Riverside,HW0321,3,0.50,6.0,OK,0,0.00
+Riverside,HW0324,28,0.88,32.0,Overstocked,0,0.00
+Riverside,HW0325,7,0.00,,No recent sales,0,0.00
+Riverside,HW0327,7,1.00,7.0,OK,0,0.00
+Riverside,HW0329,12,2.25,5.3,OK,0,0.00
+Riverside,HW0331,2,1.00,2.0,OK,2,29.54
+Riverside,HW0333,2,0.25,8.0,OK,0,0.00
+Riverside,HW0334,2,0.25,8.0,OK,0,0.00
+Riverside,HW0335,24,5.12,4.7,OK,0,0.00
+Riverside,HW0336,6,1.25,4.8,OK,0,0.00
+Riverside,HW0337,1,0.38,2.7,OK,1,87.59
+Riverside,HW0338,22,3.50,6.3,OK,0,0.00
+Riverside,HW0339,11,2.62,4.2,OK,0,0.00
+Riverside,HW0340,20,4.12,4.8,OK,0,0.00
+Riverside,HW0341,10,3.00,3.3,OK,2,52.94
+Riverside,HW0342,11,3.00,3.7,OK,1,31.66
+Riverside,HW0343,4,1.62,2.5,OK,3,286.47
+Riverside,HW0344,10,0.00,,No recent sales,0,0.00
+Riverside,HW0345,17,11.00,1.5,Low,27,935.28
+Riverside,HW0346,6,1.38,4.4,OK,0,0.00
+Riverside,HW0349,67,8.62,7.8,OK,0,0.00
+Riverside,HW0350,64,11.12,5.8,OK,0,0.00
+Riverside,HW0351,7,0.62,11.2,OK,0,0.00
+Riverside,HW0352,5,0.50,10.0,OK,0,0.00
+Riverside,HW0355,5,0.12,40.0,Overstocked,0,0.00
+Riverside,HW0356,40,9.50,4.2,OK,0,0.00
+Riverside,HW0358,9,1.25,7.2,OK,0,0.00
+Riverside,HW0359,23,4.50,5.1,OK,0,0.00
+Riverside,HW0362,14,5.38,2.6,OK,8,42.32
+Riverside,HW0365,9,2.12,4.2,OK,0,0.00
+Riverside,HW0366,5,0.00,,No recent sales,0,0.00
+Riverside,HW0369,3,0.50,6.0,OK,0,0.00
+Riverside,HW0371,2,0.88,2.3,OK,2,24.84
+Riverside,HW0372,8,2.75,2.9,OK,3,34.65
+Riverside,HW0374,22,4.12,5.3,OK,0,0.00
+Riverside,HW0376,4,1.62,2.5,OK,3,112.92
+Riverside,HW0377,9,2.12,4.2,OK,0,0.00
+Riverside,HW0378,2,0.12,16.0,Overstocked,0,0.00
+Riverside,HW0379,104,5.62,18.5,Overstocked,0,0.00
+Riverside,HW0381,14,1.62,8.6,OK,0,0.00
+Riverside,HW0383,2,0.12,16.0,Overstocked,0,0.00
+Riverside,HW0385,1,0.62,1.6,Low,2,76.64
+Riverside,HW0386,33,6.50,5.1,OK,0,0.00
+Riverside,HW0390,15,10.50,1.4,Low,27,2397.33
+Riverside,HW0392,3,1.25,2.4,OK,2,67.38
+Riverside,HW0393,6,0.75,8.0,OK,0,0.00
+Riverside,HW0394,21,3.00,7.0,OK,0,0.00
+Riverside,HW0395,45,4.25,10.6,OK,0,0.00
+Riverside,HW0396,27,2.00,13.5,Overstocked,0,0.00
+Riverside,HW0397,21,1.25,16.8,Overstocked,0,0.00
+Riverside,HW0398,11,1.00,11.0,OK,0,0.00
+Riverside,HW0399,3,0.88,3.4,OK,1,124.94
+Riverside,HW0400,5,2.75,1.8,Low,6,55.08
+Stone Bridge,HW0001,38,3.62,10.5,OK,0,0.00
+Stone Bridge,HW0002,118,14.00,8.4,OK,0,0.00
+Stone Bridge,HW0003,6,0.62,9.6,OK,0,0.00
+Stone Bridge,HW0004,147,9.88,14.9,Overstocked,0,0.00
+Stone Bridge,HW0005,6,0.38,16.0,Overstocked,0,0.00
+Stone Bridge,HW0007,11,3.50,3.1,OK,3,361.77
+Stone Bridge,HW0009,12,1.75,6.9,OK,0,0.00
+Stone Bridge,HW0010,47,11.00,4.3,OK,0,0.00
+Stone Bridge,HW0011,7,0.38,18.7,Overstocked,0,0.00
+Stone Bridge,HW0012,3,1.25,2.4,OK,2,47.96
+Stone Bridge,HW0014,0,2.25,0.0,Low,9,178.56
+Stone Bridge,HW0016,10,0.00,,No recent sales,0,0.00
+Stone Bridge,HW0017,16,1.38,11.6,OK,0,0.00
+Stone Bridge,HW0018,7,1.38,5.1,OK,0,0.00
+Stone Bridge,HW0019,25,2.75,9.1,OK,0,0.00
+Stone Bridge,HW0021,9,3.00,3.0,OK,3,8.70
+Stone Bridge,HW0024,8,1.75,4.6,OK,0,0.00
+Stone Bridge,HW0025,5,1.50,3.3,OK,1,11.18
+Stone Bridge,HW0026,14,4.88,2.9,OK,6,51.54
+Stone Bridge,HW0028,6,1.12,5.3,OK,0,0.00
+Stone Bridge,HW0029,23,5.12,4.5,OK,0,0.00
+Stone Bridge,HW0030,28,1.75,16.0,Overstocked,0,0.00
+Stone Bridge,HW0031,11,4.62,2.4,OK,8,712.24
+Stone Bridge,HW0033,6,1.00,6.0,OK,0,0.00
+Stone Bridge,HW0034,16,2.50,6.4,OK,0,0.00
+Stone Bridge,HW0035,8,0.50,16.0,Overstocked,0,0.00
+Stone Bridge,HW0036,2,0.12,16.0,Overstocked,0,0.00
+Stone Bridge,HW0037,38,2.12,17.9,Overstocked,0,0.00
+Stone Bridge,HW0038,23,2.88,8.0,OK,0,0.00
+Stone Bridge,HW0040,18,2.88,6.3,OK,0,0.00
+Stone Bridge,HW0041,18,1.00,18.0,Overstocked,0,0.00
+Stone Bridge,HW0042,3,0.12,24.0,Overstocked,0,0.00
+Stone Bridge,HW0043,56,4.00,14.0,Overstocked,0,0.00
+Stone Bridge,HW0044,0,1.75,0.0,Low,7,28.00
+Stone Bridge,HW0045,2,0.62,3.2,OK,1,168.30
+Stone Bridge,HW0046,6,0.62,9.6,OK,0,0.00
+Stone Bridge,HW0047,1,2.50,0.4,Low,9,1079.64
+Stone Bridge,HW0051,11,2.00,5.5,OK,0,0.00
+Stone Bridge,HW0052,15,0.00,,No recent sales,0,0.00
+Stone Bridge,HW0054,4,0.88,4.6,OK,0,0.00
+Stone Bridge,HW0055,6,1.00,6.0,OK,0,0.00
+Stone Bridge,HW0057,8,0.00,,No recent sales,0,0.00
+Stone Bridge,HW0058,16,2.25,7.1,OK,0,0.00
+Stone Bridge,HW0059,7,0.25,28.0,Overstocked,0,0.00
+Stone Bridge,HW0060,6,2.12,2.8,OK,3,129.57
+Stone Bridge,HW0061,5,0.62,8.0,OK,0,0.00
+Stone Bridge,HW0062,6,0.75,8.0,OK,0,0.00
+Stone Bridge,HW0064,0,2.25,0.0,Low,9,264.51
+Stone Bridge,HW0065,8,2.75,2.9,OK,3,56.94
+Stone Bridge,HW0066,4,1.12,3.6,OK,1,19.21
+Stone Bridge,HW0067,14,1.25,11.2,OK,0,0.00
+Stone Bridge,HW0068,8,1.75,4.6,OK,0,0.00
+Stone Bridge,HW0069,27,3.50,7.7,OK,0,0.00
+Stone Bridge,HW0070,19,3.00,6.3,OK,0,0.00
+Stone Bridge,HW0072,11,11.00,1.0,Low,33,711.48
+Stone Bridge,HW0073,29,2.12,13.6,Overstocked,0,0.00
+Stone Bridge,HW0075,5,0.38,13.3,Overstocked,0,0.00
+Stone Bridge,HW0076,0,2.50,0.0,Low,10,48.20
+Stone Bridge,HW0077,56,9.12,6.1,OK,0,0.00
+Stone Bridge,HW0078,30,2.38,12.6,Overstocked,0,0.00
+Stone Bridge,HW0079,2,1.75,1.1,Low,5,784.85
+Stone Bridge,HW0080,19,3.00,6.3,OK,0,0.00
+Stone Bridge,HW0081,8,0.38,21.3,Overstocked,0,0.00
+Stone Bridge,HW0083,29,0.00,,No recent sales,0,0.00
+Stone Bridge,HW0084,0,1.62,0.0,Low,7,229.04
+Stone Bridge,HW0085,11,2.38,4.6,OK,0,0.00
+Stone Bridge,HW0087,12,2.50,4.8,OK,0,0.00
+Stone Bridge,HW0088,2,0.25,8.0,OK,0,0.00
+Stone Bridge,HW0090,4,1.12,3.6,OK,1,5.60
+Stone Bridge,HW0091,127,2.75,46.2,Overstocked,0,0.00
+Stone Bridge,HW0092,5,1.62,3.1,OK,2,20.88
+Stone Bridge,HW0093,17,4.00,4.2,OK,0,0.00
+Stone Bridge,HW0094,28,3.50,8.0,OK,0,0.00
+Stone Bridge,HW0095,2,0.75,2.7,OK,1,75.22
+Stone Bridge,HW0096,1,0.25,4.0,OK,0,0.00
+Stone Bridge,HW0097,3,0.62,4.8,OK,0,0.00
+Stone Bridge,HW0098,39,12.25,3.2,OK,10,83.70
+Stone Bridge,HW0099,6,4.00,1.5,Low,10,184.70
+Stone Bridge,HW0100,50,10.50,4.8,OK,0,0.00
+Stone Bridge,HW0101,16,0.00,,No recent sales,0,0.00
+Stone Bridge,HW0102,6,3.00,2.0,OK,6,326.58
+Stone Bridge,HW0103,7,2.88,2.4,OK,5,445.40
+Stone Bridge,HW0105,30,5.12,5.9,OK,0,0.00
+Stone Bridge,HW0107,83,3.00,27.7,Overstocked,0,0.00
+Stone Bridge,HW0108,4,0.75,5.3,OK,0,0.00
+Stone Bridge,HW0110,7,1.12,6.2,OK,0,0.00
+Stone Bridge,HW0111,30,3.75,8.0,OK,0,0.00
+Stone Bridge,HW0112,35,8.62,4.1,OK,0,0.00
+Stone Bridge,HW0113,5,1.12,4.4,OK,0,0.00
+Stone Bridge,HW0114,9,2.25,4.0,OK,0,0.00
+Stone Bridge,HW0115,3,0.25,12.0,OK,0,0.00
+Stone Bridge,HW0117,5,1.00,5.0,OK,0,0.00
+Stone Bridge,HW0118,10,0.25,40.0,Overstocked,0,0.00
+Stone Bridge,HW0119,1,0.50,2.0,OK,1,37.52
+Stone Bridge,HW0121,94,9.25,10.2,OK,0,0.00
+Stone Bridge,HW0122,26,3.50,7.4,OK,0,0.00
+Stone Bridge,HW0124,6,2.00,3.0,OK,2,60.94
+Stone Bridge,HW0125,25,6.88,3.6,OK,3,43.98
+Stone Bridge,HW0126,76,10.00,7.6,OK,0,0.00
+Stone Bridge,HW0127,3,0.00,,No recent sales,0,0.00
+Stone Bridge,HW0128,3,1.25,2.4,OK,2,82.94
+Stone Bridge,HW0129,18,2.38,7.6,OK,0,0.00
+Stone Bridge,HW0130,25,4.50,5.6,OK,0,0.00
+Stone Bridge,HW0132,147,50.62,2.9,OK,56,679.28
+Stone Bridge,HW0133,2,1.38,1.5,Low,4,88.96
+Stone Bridge,HW0134,12,1.88,6.4,OK,0,0.00
+Stone Bridge,HW0136,11,3.12,3.5,OK,2,30.04
+Stone Bridge,HW0138,3,0.00,,No recent sales,0,0.00
+Stone Bridge,HW0139,35,1.75,20.0,Overstocked,0,0.00
+Stone Bridge,HW0140,16,2.38,6.7,OK,0,0.00
+Stone Bridge,HW0141,3,1.38,2.2,OK,3,110.97
+Stone Bridge,HW0142,17,1.25,13.6,Overstocked,0,0.00
+Stone Bridge,HW0143,29,6.75,4.3,OK,0,0.00
+Stone Bridge,HW0144,5,1.25,4.0,OK,0,0.00
+Stone Bridge,HW0145,3,0.38,8.0,OK,0,0.00
+Stone Bridge,HW0146,17,5.12,3.3,OK,4,42.24
+Stone Bridge,HW0147,3,3.00,1.0,Low,9,556.65
+Stone Bridge,HW0148,15,2.62,5.7,OK,0,0.00
+Stone Bridge,HW0149,10,2.75,3.6,OK,1,9.13
+Stone Bridge,HW0150,14,4.38,3.2,OK,4,184.20
+Stone Bridge,HW0151,6,2.00,3.0,OK,2,81.82
+Stone Bridge,HW0152,0,2.75,0.0,Low,11,149.82
+Stone Bridge,HW0153,31,5.88,5.3,OK,0,0.00
+Stone Bridge,HW0154,36,12.50,2.9,OK,14,157.78
+Stone Bridge,HW0155,2,0.38,5.3,OK,0,0.00
+Stone Bridge,HW0156,11,1.62,6.8,OK,0,0.00
+Stone Bridge,HW0157,2,0.62,3.2,OK,1,28.13
+Stone Bridge,HW0159,18,2.00,9.0,OK,0,0.00
+Stone Bridge,HW0161,9,1.62,5.5,OK,0,0.00
+Stone Bridge,HW0162,9,0.38,24.0,Overstocked,0,0.00
+Stone Bridge,HW0163,10,1.38,7.3,OK,0,0.00
+Stone Bridge,HW0164,31,3.25,9.5,OK,0,0.00
+Stone Bridge,HW0165,2,0.50,4.0,OK,0,0.00
+Stone Bridge,HW0166,5,1.38,3.6,OK,1,12.46
+Stone Bridge,HW0168,2,0.50,4.0,OK,0,0.00
+Stone Bridge,HW0169,8,3.62,2.2,OK,7,571.34
+Stone Bridge,HW0171,17,4.50,3.8,OK,1,13.08
+Stone Bridge,HW0172,5,0.50,10.0,OK,0,0.00
+Stone Bridge,HW0174,25,3.88,6.5,OK,0,0.00
+Stone Bridge,HW0175,5,1.12,4.4,OK,0,0.00
+Stone Bridge,HW0176,4,0.75,5.3,OK,0,0.00
+Stone Bridge,HW0177,6,0.88,6.9,OK,0,0.00
+Stone Bridge,HW0178,35,5.12,6.8,OK,0,0.00
+Stone Bridge,HW0179,83,9.12,9.1,OK,0,0.00
+Stone Bridge,HW0180,77,13.25,5.8,OK,0,0.00
+Stone Bridge,HW0181,3,1.50,2.0,OK,3,137.58
+Stone Bridge,HW0182,12,2.00,6.0,OK,0,0.00
+Stone Bridge,HW0186,8,3.12,2.6,OK,5,190.30
+Stone Bridge,HW0188,4,4.50,0.9,Low,14,113.54
+Stone Bridge,HW0189,20,2.62,7.6,OK,0,0.00
+Stone Bridge,HW0191,3,0.62,4.8,OK,0,0.00
+Stone Bridge,HW0192,0,0.75,0.0,Low,3,33.72
+Stone Bridge,HW0193,36,7.25,5.0,OK,0,0.00
+Stone Bridge,HW0194,29,5.50,5.3,OK,0,0.00
+Stone Bridge,HW0195,3,0.00,,No recent sales,0,0.00
+Stone Bridge,HW0196,10,1.25,8.0,OK,0,0.00
+Stone Bridge,HW0197,150,6.00,25.0,Overstocked,0,0.00
+Stone Bridge,HW0198,2,0.25,8.0,OK,0,0.00
+Stone Bridge,HW0200,2,0.50,4.0,OK,0,0.00
+Stone Bridge,HW0201,4,2.62,1.5,Low,7,102.69
+Stone Bridge,HW0202,244,74.75,3.3,OK,55,710.60
+Stone Bridge,HW0203,12,0.88,13.7,Overstocked,0,0.00
+Stone Bridge,HW0205,17,2.38,7.2,OK,0,0.00
+Stone Bridge,HW0206,12,0.25,48.0,Overstocked,0,0.00
+Stone Bridge,HW0207,8,0.88,9.1,OK,0,0.00
+Stone Bridge,HW0208,3,0.12,24.0,Overstocked,0,0.00
+Stone Bridge,HW0209,4,1.50,2.7,OK,2,71.42
+Stone Bridge,HW0210,2,0.50,4.0,OK,0,0.00
+Stone Bridge,HW0211,3,0.25,12.0,OK,0,0.00
+Stone Bridge,HW0212,15,6.00,2.5,OK,9,258.21
+Stone Bridge,HW0213,0,1.00,0.0,Low,4,106.80
+Stone Bridge,HW0214,7,1.00,7.0,OK,0,0.00
+Stone Bridge,HW0216,34,5.00,6.8,OK,0,0.00
+Stone Bridge,HW0217,5,1.62,3.1,OK,2,56.52
+Stone Bridge,HW0218,47,7.50,6.3,OK,0,0.00
+Stone Bridge,HW0219,5,0.75,6.7,OK,0,0.00
+Stone Bridge,HW0220,53,9.50,5.6,OK,0,0.00
+Stone Bridge,HW0221,38,12.12,3.1,OK,11,54.01
+Stone Bridge,HW0223,11,1.62,6.8,OK,0,0.00
+Stone Bridge,HW0224,12,0.00,,No recent sales,0,0.00
+Stone Bridge,HW0226,0,8.12,0.0,Low,33,148.17
+Stone Bridge,HW0227,8,0.25,32.0,Overstocked,0,0.00
+Stone Bridge,HW0228,8,1.50,5.3,OK,0,0.00
+Stone Bridge,HW0229,3,0.25,12.0,OK,0,0.00
+Stone Bridge,HW0231,59,2.88,20.5,Overstocked,0,0.00
+Stone Bridge,HW0232,12,5.00,2.4,OK,8,220.32
+Stone Bridge,HW0233,9,1.12,8.0,OK,0,0.00
+Stone Bridge,HW0234,16,3.12,5.1,OK,0,0.00
+Stone Bridge,HW0237,11,3.38,3.3,OK,3,25.68
+Stone Bridge,HW0238,15,0.50,30.0,Overstocked,0,0.00
+Stone Bridge,HW0239,0,0.75,0.0,Low,3,226.11
+Stone Bridge,HW0240,13,1.12,11.6,OK,0,0.00
+Stone Bridge,HW0241,6,0.88,6.9,OK,0,0.00
+Stone Bridge,HW0242,30,3.38,8.9,OK,0,0.00
+Stone Bridge,HW0243,2,0.00,,No recent sales,0,0.00
+Stone Bridge,HW0245,11,1.38,8.0,OK,0,0.00
+Stone Bridge,HW0247,2,0.25,8.0,OK,0,0.00
+Stone Bridge,HW0249,15,4.38,3.4,OK,3,25.62
+Stone Bridge,HW0250,15,6.25,2.4,OK,10,133.10
+Stone Bridge,HW0251,7,1.00,7.0,OK,0,0.00
+Stone Bridge,HW0252,89,5.25,17.0,Overstocked,0,0.00
+Stone Bridge,HW0253,16,1.62,9.8,OK,0,0.00
+Stone Bridge,HW0254,14,1.12,12.4,Overstocked,0,0.00
+Stone Bridge,HW0255,21,1.75,12.0,OK,0,0.00
+Stone Bridge,HW0256,1,1.25,0.8,Low,4,71.04
+Stone Bridge,HW0258,19,6.88,2.8,OK,9,152.46
+Stone Bridge,HW0259,18,1.12,16.0,Overstocked,0,0.00
+Stone Bridge,HW0261,0,1.12,0.0,Low,5,265.55
+Stone Bridge,HW0263,2,1.38,1.5,Low,4,497.72
+Stone Bridge,HW0264,16,3.00,5.3,OK,0,0.00
+Stone Bridge,HW0265,5,2.00,2.5,OK,3,131.01
+Stone Bridge,HW0266,16,0.62,25.6,Overstocked,0,0.00
+Stone Bridge,HW0267,10,0.75,13.3,Overstocked,0,0.00
+Stone Bridge,HW0270,10,1.50,6.7,OK,0,0.00
+Stone Bridge,HW0271,2,0.00,,No recent sales,0,0.00
+Stone Bridge,HW0272,24,5.12,4.7,OK,0,0.00
+Stone Bridge,HW0273,3,0.00,,No recent sales,0,0.00
+Stone Bridge,HW0274,25,10.88,2.3,OK,19,65.55
+Stone Bridge,HW0275,16,1.12,14.2,Overstocked,0,0.00
+Stone Bridge,HW0276,9,1.25,7.2,OK,0,0.00
+Stone Bridge,HW0279,10,2.75,3.6,OK,1,21.73
+Stone Bridge,HW0280,1,0.38,2.7,OK,1,6.78
+Stone Bridge,HW0281,4,0.38,10.7,OK,0,0.00
+Stone Bridge,HW0282,13,5.88,2.2,OK,11,1869.01
+Stone Bridge,HW0283,284,9.25,30.7,Overstocked,0,0.00
+Stone Bridge,HW0284,34,7.12,4.8,OK,0,0.00
+Stone Bridge,HW0285,13,1.75,7.4,OK,0,0.00
+Stone Bridge,HW0286,0,1.12,0.0,Low,5,65.85
+Stone Bridge,HW0288,6,0.38,16.0,Overstocked,0,0.00
+Stone Bridge,HW0290,77,15.50,5.0,OK,0,0.00
+Stone Bridge,HW0291,22,0.00,,No recent sales,0,0.00
+Stone Bridge,HW0292,10,8.38,1.2,Low,24,824.40
+Stone Bridge,HW0293,19,4.38,4.3,OK,0,0.00
+Stone Bridge,HW0294,0,1.50,0.0,Low,6,53.52
+Stone Bridge,HW0296,6,1.25,4.8,OK,0,0.00
+Stone Bridge,HW0297,12,1.50,8.0,OK,0,0.00
+Stone Bridge,HW0298,23,4.88,4.7,OK,0,0.00
+Stone Bridge,HW0300,16,1.12,14.2,Overstocked,0,0.00
+Stone Bridge,HW0301,5,1.50,3.3,OK,1,53.74
+Stone Bridge,HW0303,13,0.50,26.0,Overstocked,0,0.00
+Stone Bridge,HW0304,10,1.50,6.7,OK,0,0.00
+Stone Bridge,HW0305,11,0.00,,No recent sales,0,0.00
+Stone Bridge,HW0306,8,5.88,1.4,Low,16,429.12
+Stone Bridge,HW0308,8,1.25,6.4,OK,0,0.00
+Stone Bridge,HW0309,3,1.50,2.0,OK,3,325.14
+Stone Bridge,HW0312,13,1.75,7.4,OK,0,0.00
+Stone Bridge,HW0313,27,4.25,6.4,OK,0,0.00
+Stone Bridge,HW0316,26,0.00,,No recent sales,0,0.00
+Stone Bridge,HW0318,23,2.25,10.2,OK,0,0.00
+Stone Bridge,HW0319,2,1.50,1.3,Low,4,362.60
+Stone Bridge,HW0320,8,1.38,5.8,OK,0,0.00
+Stone Bridge,HW0321,2,0.00,,No recent sales,0,0.00
+Stone Bridge,HW0323,4,0.50,8.0,OK,0,0.00
+Stone Bridge,HW0324,21,2.12,9.9,OK,0,0.00
+Stone Bridge,HW0325,8,2.00,4.0,OK,0,0.00
+Stone Bridge,HW0327,15,3.00,5.0,OK,0,0.00
+Stone Bridge,HW0328,143,7.12,20.1,Overstocked,0,0.00
+Stone Bridge,HW0329,6,7.88,0.8,Low,26,1847.56
+Stone Bridge,HW0330,59,8.25,7.2,OK,0,0.00
+Stone Bridge,HW0331,48,2.50,19.2,Overstocked,0,0.00
+Stone Bridge,HW0333,7,0.88,8.0,OK,0,0.00
+Stone Bridge,HW0334,2,0.00,,No recent sales,0,0.00
+Stone Bridge,HW0337,2,0.38,5.3,OK,0,0.00
+Stone Bridge,HW0338,27,3.50,7.7,OK,0,0.00
+Stone Bridge,HW0339,3,4.25,0.7,Low,14,1122.38
+Stone Bridge,HW0340,16,7.75,2.1,OK,15,208.95
+Stone Bridge,HW0341,13,1.25,10.4,OK,0,0.00
+Stone Bridge,HW0343,4,0.88,4.6,OK,0,0.00
+Stone Bridge,HW0344,6,1.88,3.2,OK,2,87.14
+Stone Bridge,HW0345,24,3.88,6.2,OK,0,0.00
+Stone Bridge,HW0346,10,2.00,5.0,OK,0,0.00
+Stone Bridge,HW0347,8,0.50,16.0,Overstocked,0,0.00
+Stone Bridge,HW0348,5,2.38,2.1,OK,5,541.65
+Stone Bridge,HW0349,67,12.25,5.5,OK,0,0.00
+Stone Bridge,HW0351,3,1.00,3.0,OK,1,40.44
+Stone Bridge,HW0352,6,2.00,3.0,OK,2,25.40
+Stone Bridge,HW0353,14,4.88,2.9,OK,6,144.24
+Stone Bridge,HW0354,6,0.00,,No recent sales,0,0.00
+Stone Bridge,HW0355,7,0.38,18.7,Overstocked,0,0.00
+Stone Bridge,HW0357,22,6.88,3.2,OK,6,80.52
+Stone Bridge,HW0358,19,2.12,8.9,OK,0,0.00
+Stone Bridge,HW0359,44,3.00,14.7,Overstocked,0,0.00
+Stone Bridge,HW0360,2,0.50,4.0,OK,0,0.00
+Stone Bridge,HW0361,22,4.50,4.9,OK,0,0.00
+Stone Bridge,HW0362,93,5.50,16.9,Overstocked,0,0.00
+Stone Bridge,HW0363,5,0.25,20.0,Overstocked,0,0.00
+Stone Bridge,HW0364,14,1.75,8.0,OK,0,0.00
+Stone Bridge,HW0365,11,2.88,3.8,OK,1,23.79
+Stone Bridge,HW0367,0,0.50,0.0,Low,2,268.98
+Stone Bridge,HW0368,5,0.00,,No recent sales,0,0.00
+Stone Bridge,HW0369,1,0.88,1.1,Low,3,158.55
+Stone Bridge,HW0371,15,0.00,,No recent sales,0,0.00
+Stone Bridge,HW0372,15,3.12,4.8,OK,0,0.00
+Stone Bridge,HW0373,12,2.12,5.6,OK,0,0.00
+Stone Bridge,HW0374,23,2.88,8.0,OK,0,0.00
+Stone Bridge,HW0376,15,2.38,6.3,OK,0,0.00
+Stone Bridge,HW0377,9,1.75,5.1,OK,0,0.00
+Stone Bridge,HW0379,9,3.12,2.9,OK,4,149.20
+Stone Bridge,HW0381,82,2.62,31.2,Overstocked,0,0.00
+Stone Bridge,HW0383,4,0.88,4.6,OK,0,0.00
+Stone Bridge,HW0385,3,0.38,8.0,OK,0,0.00
+Stone Bridge,HW0386,19,5.12,3.7,OK,2,9.58
+Stone Bridge,HW0388,53,11.62,4.6,OK,0,0.00
+Stone Bridge,HW0389,22,2.88,7.7,OK,0,0.00
+Stone Bridge,HW0390,13,3.50,3.7,OK,1,88.79
+Stone Bridge,HW0392,1,0.88,1.1,Low,3,101.07
+Stone Bridge,HW0393,15,3.38,4.4,OK,0,0.00
+Stone Bridge,HW0394,22,4.62,4.8,OK,0,0.00
+Stone Bridge,HW0395,261,5.38,48.6,Overstocked,0,0.00
+Stone Bridge,HW0396,7,1.88,3.7,OK,1,89.56
+Stone Bridge,HW0397,2,0.75,2.7,OK,1,55.02
+Stone Bridge,HW0398,4,1.38,2.9,OK,2,88.68
+Stone Bridge,HW0399,3,0.50,6.0,OK,0,0.00
+Stone Bridge,HW0400,22,7.38,3.0,OK,8,73.44
+Sunset Plaza,HW0001,5,1.88,2.7,OK,3,254.22
+Sunset Plaza,HW0002,51,8.88,5.7,OK,0,0.00
+Sunset Plaza,HW0003,6,0.12,48.0,Overstocked,0,0.00
+Sunset Plaza,HW0005,8,1.12,7.1,OK,0,0.00
+Sunset Plaza,HW0010,18,5.62,3.2,OK,5,25.65
+Sunset Plaza,HW0011,3,0.38,8.0,OK,0,0.00
+Sunset Plaza,HW0012,1,0.50,2.0,OK,1,23.98
+Sunset Plaza,HW0014,13,1.25,10.4,OK,0,0.00
+Sunset Plaza,HW0016,4,0.50,8.0,OK,0,0.00
+Sunset Plaza,HW0017,4,1.25,3.2,OK,1,36.32
+Sunset Plaza,HW0018,3,0.00,,No recent sales,0,0.00
+Sunset Plaza,HW0019,17,1.88,9.1,OK,0,0.00
+Sunset Plaza,HW0020,2,0.38,5.3,OK,0,0.00
+Sunset Plaza,HW0021,13,1.75,7.4,OK,0,0.00
+Sunset Plaza,HW0022,15,2.00,7.5,OK,0,0.00
+Sunset Plaza,HW0023,2,0.12,16.0,Overstocked,0,0.00
+Sunset Plaza,HW0024,1,0.88,1.1,Low,3,16.68
+Sunset Plaza,HW0027,4,1.12,3.6,OK,1,44.30
+Sunset Plaza,HW0028,9,0.50,18.0,Overstocked,0,0.00
+Sunset Plaza,HW0029,7,2.38,2.9,OK,3,73.11
+Sunset Plaza,HW0030,11,0.88,12.6,Overstocked,0,0.00
+Sunset Plaza,HW0031,4,1.50,2.7,OK,2,178.06
+Sunset Plaza,HW0032,3,0.62,4.8,OK,0,0.00
+Sunset Plaza,HW0033,0,0.62,0.0,Low,3,276.69
+Sunset Plaza,HW0035,3,0.25,12.0,OK,0,0.00
+Sunset Plaza,HW0036,2,0.12,16.0,Overstocked,0,0.00
+Sunset Plaza,HW0037,2,1.25,1.6,Low,3,168.06
+Sunset Plaza,HW0038,28,2.00,14.0,Overstocked,0,0.00
+Sunset Plaza,HW0039,3,0.25,12.0,OK,0,0.00
+Sunset Plaza,HW0042,2,0.25,8.0,OK,0,0.00
+Sunset Plaza,HW0043,34,3.12,10.9,OK,0,0.00
+Sunset Plaza,HW0044,0,1.00,0.0,Low,4,16.00
+Sunset Plaza,HW0047,3,0.12,24.0,Overstocked,0,0.00
+Sunset Plaza,HW0048,16,0.88,18.3,Overstocked,0,0.00
+Sunset Plaza,HW0049,2,0.62,3.2,OK,1,12.74
+Sunset Plaza,HW0053,10,0.38,26.7,Overstocked,0,0.00
+Sunset Plaza,HW0054,3,0.38,8.0,OK,0,0.00
+Sunset Plaza,HW0055,2,0.62,3.2,OK,1,94.81
+Sunset Plaza,HW0057,22,0.50,44.0,Overstocked,0,0.00
+Sunset Plaza,HW0058,6,0.50,12.0,OK,0,0.00
+Sunset Plaza,HW0060,3,0.38,8.0,OK,0,0.00
+Sunset Plaza,HW0062,3,1.62,1.8,Low,4,135.84
+Sunset Plaza,HW0063,8,4.88,1.6,Low,12,78.36
+Sunset Plaza,HW0064,12,2.00,6.0,OK,0,0.00
+Sunset Plaza,HW0066,3,0.12,24.0,Overstocked,0,0.00
+Sunset Plaza,HW0068,3,1.38,2.2,OK,3,76.08
+Sunset Plaza,HW0073,3,0.00,,No recent sales,0,0.00
+Sunset Plaza,HW0077,151,6.00,25.2,Overstocked,0,0.00
+Sunset Plaza,HW0078,15,0.75,20.0,Overstocked,0,0.00
+Sunset Plaza,HW0080,8,1.38,5.8,OK,0,0.00
+Sunset Plaza,HW0083,17,1.75,9.7,OK,0,0.00
+Sunset Plaza,HW0084,0,0.25,0.0,Low,1,32.72
+Sunset Plaza,HW0088,1,0.25,4.0,OK,0,0.00
+Sunset Plaza,HW0089,11,0.88,12.6,Overstocked,0,0.00
+Sunset Plaza,HW0091,31,1.50,20.7,Overstocked,0,0.00
+Sunset Plaza,HW0092,2,1.12,1.8,Low,3,31.32
+Sunset Plaza,HW0094,29,0.62,46.4,Overstocked,0,0.00
+Sunset Plaza,HW0095,3,0.62,4.8,OK,0,0.00
+Sunset Plaza,HW0096,1,0.12,8.0,OK,0,0.00
+Sunset Plaza,HW0097,2,0.25,8.0,OK,0,0.00
+Sunset Plaza,HW0098,37,6.38,5.8,OK,0,0.00
+Sunset Plaza,HW0099,5,0.88,5.7,OK,0,0.00
+Sunset Plaza,HW0105,3,0.75,4.0,OK,0,0.00
+Sunset Plaza,HW0106,17,2.50,6.8,OK,0,0.00
+Sunset Plaza,HW0107,15,0.88,17.1,Overstocked,0,0.00
+Sunset Plaza,HW0109,2,0.38,5.3,OK,0,0.00
+Sunset Plaza,HW0111,1,1.12,0.9,Low,4,36.04
+Sunset Plaza,HW0112,7,1.88,3.7,OK,1,35.81
+Sunset Plaza,HW0113,2,0.75,2.7,OK,1,18.74
+Sunset Plaza,HW0114,5,1.25,4.0,OK,0,0.00
+Sunset Plaza,HW0116,8,0.62,12.8,Overstocked,0,0.00
+Sunset Plaza,HW0117,3,0.75,4.0,OK,0,0.00
+Sunset Plaza,HW0119,3,0.25,12.0,OK,0,0.00
+Sunset Plaza,HW0120,28,1.75,16.0,Overstocked,0,0.00
+Sunset Plaza,HW0122,5,1.50,3.3,OK,1,5.86
+Sunset Plaza,HW0126,51,0.00,,No recent sales,0,0.00
+Sunset Plaza,HW0130,13,3.12,4.2,OK,0,0.00
+Sunset Plaza,HW0133,5,0.88,5.7,OK,0,0.00
+Sunset Plaza,HW0134,11,1.00,11.0,OK,0,0.00
+Sunset Plaza,HW0135,16,3.12,5.1,OK,0,0.00
+Sunset Plaza,HW0139,7,1.12,6.2,OK,0,0.00
+Sunset Plaza,HW0141,3,0.62,4.8,OK,0,0.00
+Sunset Plaza,HW0144,4,0.62,6.4,OK,0,0.00
+Sunset Plaza,HW0145,3,0.50,6.0,OK,0,0.00
+Sunset Plaza,HW0146,38,0.00,,No recent sales,0,0.00
+Sunset Plaza,HW0148,4,1.75,2.3,OK,3,93.42
+Sunset Plaza,HW0149,7,1.38,5.1,OK,0,0.00
+Sunset Plaza,HW0150,19,2.62,7.2,OK,0,0.00
+Sunset Plaza,HW0151,3,0.62,4.8,OK,0,0.00
+Sunset Plaza,HW0152,12,0.00,,No recent sales,0,0.00
+Sunset Plaza,HW0153,23,4.00,5.8,OK,0,0.00
+Sunset Plaza,HW0155,6,0.12,48.0,Overstocked,0,0.00
+Sunset Plaza,HW0158,12,1.75,6.9,OK,0,0.00
+Sunset Plaza,HW0160,2,0.38,5.3,OK,0,0.00
+Sunset Plaza,HW0161,4,2.12,1.9,Low,5,285.05
+Sunset Plaza,HW0163,5,0.25,20.0,Overstocked,0,0.00
+Sunset Plaza,HW0164,11,1.38,8.0,OK,0,0.00
+Sunset Plaza,HW0166,4,0.38,10.7,OK,0,0.00
+Sunset Plaza,HW0167,7,0.12,56.0,Overstocked,0,0.00
+Sunset Plaza,HW0168,1,0.75,1.3,Low,2,29.64
+Sunset Plaza,HW0169,4,1.00,4.0,OK,0,0.00
+Sunset Plaza,HW0170,124,36.25,3.4,OK,21,108.99
+Sunset Plaza,HW0173,6,2.38,2.5,OK,4,205.72
+Sunset Plaza,HW0176,9,0.38,24.0,Overstocked,0,0.00
+Sunset Plaza,HW0177,3,0.50,6.0,OK,0,0.00
+Sunset Plaza,HW0178,7,1.88,3.7,OK,1,1.33
+Sunset Plaza,HW0181,4,1.38,2.9,OK,2,91.72
+Sunset Plaza,HW0183,4,0.62,6.4,OK,0,0.00
+Sunset Plaza,HW0185,1,0.12,8.0,OK,0,0.00
+Sunset Plaza,HW0186,7,2.00,3.5,OK,1,38.06
+Sunset Plaza,HW0188,15,2.25,6.7,OK,0,0.00
+Sunset Plaza,HW0189,8,2.12,3.8,OK,1,6.01
+Sunset Plaza,HW0190,20,3.38,5.9,OK,0,0.00
+Sunset Plaza,HW0191,1,0.62,1.6,Low,2,144.90
+Sunset Plaza,HW0194,19,3.25,5.8,OK,0,0.00
+Sunset Plaza,HW0196,3,0.75,4.0,OK,0,0.00
+Sunset Plaza,HW0200,1,0.62,1.6,Low,2,79.78
+Sunset Plaza,HW0201,2,0.50,4.0,OK,0,0.00
+Sunset Plaza,HW0203,8,0.88,9.1,OK,0,0.00
+Sunset Plaza,HW0205,30,1.38,21.8,Overstocked,0,0.00
+Sunset Plaza,HW0206,3,0.38,8.0,OK,0,0.00
+Sunset Plaza,HW0207,10,0.25,40.0,Overstocked,0,0.00
+Sunset Plaza,HW0209,5,1.12,4.4,OK,0,0.00
+Sunset Plaza,HW0211,2,0.38,5.3,OK,0,0.00
+Sunset Plaza,HW0212,10,1.75,5.7,OK,0,0.00
+Sunset Plaza,HW0213,4,0.88,4.6,OK,0,0.00
+Sunset Plaza,HW0214,5,0.88,5.7,OK,0,0.00
+Sunset Plaza,HW0215,2,0.50,4.0,OK,0,0.00
+Sunset Plaza,HW0218,12,2.62,4.6,OK,0,0.00
+Sunset Plaza,HW0219,3,0.75,4.0,OK,0,0.00
+Sunset Plaza,HW0222,6,0.00,,No recent sales,0,0.00
+Sunset Plaza,HW0223,15,1.00,15.0,Overstocked,0,0.00
+Sunset Plaza,HW0225,12,0.62,19.2,Overstocked,0,0.00
+Sunset Plaza,HW0227,2,0.38,5.3,OK,0,0.00
+Sunset Plaza,HW0229,2,0.25,8.0,OK,0,0.00
+Sunset Plaza,HW0230,6,0.00,,No recent sales,0,0.00
+Sunset Plaza,HW0234,1,1.50,0.7,Low,5,621.50
+Sunset Plaza,HW0235,8,0.50,16.0,Overstocked,0,0.00
+Sunset Plaza,HW0236,43,0.00,,No recent sales,0,0.00
+Sunset Plaza,HW0238,14,1.62,8.6,OK,0,0.00
+Sunset Plaza,HW0239,1,0.38,2.7,OK,1,75.37
+Sunset Plaza,HW0240,6,0.38,16.0,Overstocked,0,0.00
+Sunset Plaza,HW0243,2,0.00,,No recent sales,0,0.00
+Sunset Plaza,HW0247,0,1.12,0.0,Low,5,887.30
+Sunset Plaza,HW0248,11,2.75,4.0,OK,0,0.00
+Sunset Plaza,HW0262,15,1.25,12.0,OK,0,0.00
+Sunset Plaza,HW0264,32,3.00,10.7,OK,0,0.00
+Sunset Plaza,HW0265,1,0.38,2.7,OK,1,43.67
+Sunset Plaza,HW0268,7,1.00,7.0,OK,0,0.00
+Sunset Plaza,HW0274,43,9.00,4.8,OK,0,0.00
+Sunset Plaza,HW0275,3,0.12,24.0,Overstocked,0,0.00
+Sunset Plaza,HW0276,7,1.00,7.0,OK,0,0.00
+Sunset Plaza,HW0277,6,1.75,3.4,OK,1,6.29
+Sunset Plaza,HW0279,4,1.25,3.2,OK,1,21.73
+Sunset Plaza,HW0282,6,1.50,4.0,OK,0,0.00
+Sunset Plaza,HW0283,35,1.25,28.0,Overstocked,0,0.00
+Sunset Plaza,HW0284,7,2.12,3.3,OK,2,37.58
+Sunset Plaza,HW0286,7,0.75,9.3,OK,0,0.00
+Sunset Plaza,HW0287,8,1.62,4.9,OK,0,0.00
+Sunset Plaza,HW0289,3,1.25,2.4,OK,2,19.14
+Sunset Plaza,HW0290,20,0.00,,No recent sales,0,0.00
+Sunset Plaza,HW0292,25,4.25,5.9,OK,0,0.00
+Sunset Plaza,HW0293,8,2.00,4.0,OK,0,0.00
+Sunset Plaza,HW0294,9,3.00,3.0,OK,3,26.76
+Sunset Plaza,HW0295,3,0.38,8.0,OK,0,0.00
+Sunset Plaza,HW0296,9,1.25,7.2,OK,0,0.00
+Sunset Plaza,HW0298,21,3.50,6.0,OK,0,0.00
+Sunset Plaza,HW0300,14,0.50,28.0,Overstocked,0,0.00
+Sunset Plaza,HW0301,3,0.25,12.0,OK,0,0.00
+Sunset Plaza,HW0302,62,3.12,19.8,Overstocked,0,0.00
+Sunset Plaza,HW0305,2,0.12,16.0,Overstocked,0,0.00
+Sunset Plaza,HW0307,7,0.38,18.7,Overstocked,0,0.00
+Sunset Plaza,HW0309,2,0.38,5.3,OK,0,0.00
+Sunset Plaza,HW0310,7,0.50,14.0,Overstocked,0,0.00
+Sunset Plaza,HW0311,2,0.00,,No recent sales,0,0.00
+Sunset Plaza,HW0312,6,0.62,9.6,OK,0,0.00
+Sunset Plaza,HW0314,20,4.25,4.7,OK,0,0.00
+Sunset Plaza,HW0315,3,0.12,24.0,Overstocked,0,0.00
+Sunset Plaza,HW0316,13,2.38,5.5,OK,0,0.00
+Sunset Plaza,HW0318,9,1.50,6.0,OK,0,0.00
+Sunset Plaza,HW0319,2,0.12,16.0,Overstocked,0,0.00
+Sunset Plaza,HW0320,3,0.50,6.0,OK,0,0.00
+Sunset Plaza,HW0321,2,0.12,16.0,Overstocked,0,0.00
+Sunset Plaza,HW0324,12,0.25,48.0,Overstocked,0,0.00
+Sunset Plaza,HW0325,15,1.75,8.6,OK,0,0.00
+Sunset Plaza,HW0326,60,8.75,6.9,OK,0,0.00
+Sunset Plaza,HW0329,2,1.62,1.2,Low,5,355.30
+Sunset Plaza,HW0331,13,0.88,14.9,Overstocked,0,0.00
+Sunset Plaza,HW0334,2,0.12,16.0,Overstocked,0,0.00
+Sunset Plaza,HW0336,3,0.38,8.0,OK,0,0.00
+Sunset Plaza,HW0337,4,0.25,16.0,Overstocked,0,0.00
+Sunset Plaza,HW0345,6,2.12,2.8,OK,3,103.92
+Sunset Plaza,HW0348,5,0.38,13.3,Overstocked,0,0.00
+Sunset Plaza,HW0350,32,6.38,5.0,OK,0,0.00
+Sunset Plaza,HW0351,3,0.62,4.8,OK,0,0.00
+Sunset Plaza,HW0352,5,0.50,10.0,OK,0,0.00
+Sunset Plaza,HW0353,15,3.00,5.0,OK,0,0.00
+Sunset Plaza,HW0354,2,0.38,5.3,OK,0,0.00
+Sunset Plaza,HW0355,3,0.25,12.0,OK,0,0.00
+Sunset Plaza,HW0356,14,7.75,1.8,Low,17,149.26
+Sunset Plaza,HW0358,2,0.62,3.2,OK,1,47.13
+Sunset Plaza,HW0363,2,0.00,,No recent sales,0,0.00
+Sunset Plaza,HW0365,8,1.88,4.3,OK,0,0.00
+Sunset Plaza,HW0367,2,0.00,,No recent sales,0,0.00
+Sunset Plaza,HW0369,3,0.38,8.0,OK,0,0.00
+Sunset Plaza,HW0370,30,5.12,5.9,OK,0,0.00
+Sunset Plaza,HW0371,2,0.62,3.2,OK,1,12.42
+Sunset Plaza,HW0372,45,2.88,15.7,Overstocked,0,0.00
+Sunset Plaza,HW0375,2,0.25,8.0,OK,0,0.00
+Sunset Plaza,HW0377,3,1.88,1.6,Low,5,212.95
+Sunset Plaza,HW0379,19,1.75,10.9,OK,0,0.00
+Sunset Plaza,HW0384,2,0.00,,No recent sales,0,0.00
+Sunset Plaza,HW0385,2,0.38,5.3,OK,0,0.00
+Sunset Plaza,HW0388,15,3.00,5.0,OK,0,0.00
+Sunset Plaza,HW0389,4,0.50,8.0,OK,0,0.00
+Sunset Plaza,HW0390,2,3.62,0.6,Low,13,1154.27
+Sunset Plaza,HW0391,6,0.75,8.0,OK,0,0.00
+Sunset Plaza,HW0393,3,0.25,12.0,OK,0,0.00
+Sunset Plaza,HW0394,4,1.62,2.5,OK,3,26.70
+Sunset Plaza,HW0395,22,1.38,16.0,Overstocked,0,0.00
+Sunset Plaza,HW0396,4,0.62,6.4,OK,0,0.00
+Sunset Plaza,HW0397,5,1.25,4.0,OK,0,0.00
+Sunset Plaza,HW0398,6,0.62,9.6,OK,0,0.00
+Union Square,HW0001,6,7.12,0.8,Low,23,1949.02
+Union Square,HW0003,6,1.00,6.0,OK,0,0.00
+Union Square,HW0004,36,8.00,4.5,OK,0,0.00
+Union Square,HW0005,15,1.88,8.0,OK,0,0.00
+Union Square,HW0008,12,2.38,5.1,OK,0,0.00
+Union Square,HW0009,13,2.12,6.1,OK,0,0.00
+Union Square,HW0010,37,14.25,2.6,OK,20,102.60
+Union Square,HW0012,4,0.88,4.6,OK,0,0.00
+Union Square,HW0013,13,3.25,4.0,OK,0,0.00
+Union Square,HW0014,18,2.50,7.2,OK,0,0.00
+Union Square,HW0015,17,3.38,5.0,OK,0,0.00
+Union Square,HW0016,13,1.12,11.6,OK,0,0.00
+Union Square,HW0017,5,1.75,2.9,OK,2,72.64
+Union Square,HW0018,0,0.88,0.0,Low,4,613.04
+Union Square,HW0019,39,2.38,16.4,Overstocked,0,0.00
+Union Square,HW0020,5,2.50,2.0,OK,5,38.95
+Union Square,HW0021,9,3.38,2.7,OK,5,14.50
+Union Square,HW0022,37,4.75,7.8,OK,0,0.00
+Union Square,HW0023,14,0.62,22.4,Overstocked,0,0.00
+Union Square,HW0024,11,1.75,6.3,OK,0,0.00
+Union Square,HW0026,16,5.50,2.9,OK,6,51.54
+Union Square,HW0027,6,1.25,4.8,OK,0,0.00
+Union Square,HW0028,5,1.50,3.3,OK,1,12.12
+Union Square,HW0029,16,2.00,8.0,OK,0,0.00
+Union Square,HW0032,9,2.12,4.2,OK,0,0.00
+Union Square,HW0033,3,0.62,4.8,OK,0,0.00
+Union Square,HW0035,8,0.50,16.0,Overstocked,0,0.00
+Union Square,HW0036,4,0.25,16.0,Overstocked,0,0.00
+Union Square,HW0037,8,2.75,2.9,OK,3,168.06
+Union Square,HW0038,40,4.38,9.1,OK,0,0.00
+Union Square,HW0039,7,0.00,,No recent sales,0,0.00
+Union Square,HW0040,20,3.50,5.7,OK,0,0.00
+Union Square,HW0041,8,2.75,2.9,OK,3,139.98
+Union Square,HW0042,2,0.25,8.0,OK,0,0.00
+Union Square,HW0044,9,1.50,6.0,OK,0,0.00
+Union Square,HW0045,1,0.38,2.7,OK,1,168.30
+Union Square,HW0046,7,0.88,8.0,OK,0,0.00
+Union Square,HW0047,12,1.12,10.7,OK,0,0.00
+Union Square,HW0048,34,4.38,7.8,OK,0,0.00
+Union Square,HW0049,4,0.88,4.6,OK,0,0.00
+Union Square,HW0050,4,1.50,2.7,OK,2,14.12
+Union Square,HW0051,14,2.25,6.2,OK,0,0.00
+Union Square,HW0052,126,7.00,18.0,Overstocked,0,0.00
+Union Square,HW0054,4,1.00,4.0,OK,0,0.00
+Union Square,HW0055,12,0.75,16.0,Overstocked,0,0.00
+Union Square,HW0056,6,1.62,3.7,OK,1,8.23
+Union Square,HW0057,19,2.88,6.6,OK,0,0.00
+Union Square,HW0058,23,3.75,6.1,OK,0,0.00
+Union Square,HW0059,15,0.75,20.0,Overstocked,0,0.00
+Union Square,HW0060,5,1.88,2.7,OK,3,129.57
+Union Square,HW0061,4,0.88,4.6,OK,0,0.00
+Union Square,HW0062,30,0.75,40.0,Overstocked,0,0.00
+Union Square,HW0063,45,10.25,4.4,OK,0,0.00
+Union Square,HW0064,7,4.75,1.5,Low,12,352.68
+Union Square,HW0065,9,1.25,7.2,OK,0,0.00
+Union Square,HW0066,4,0.38,10.7,OK,0,0.00
+Union Square,HW0067,7,0.38,18.7,Overstocked,0,0.00
+Union Square,HW0068,0,1.75,0.0,Low,7,177.52
+Union Square,HW0069,1,3.62,0.3,Low,14,416.22
+Union Square,HW0071,2,0.00,,No recent sales,0,0.00
+Union Square,HW0072,45,7.62,5.9,OK,0,0.00
+Union Square,HW0073,7,2.62,2.7,OK,4,294.04
+Union Square,HW0075,8,0.88,9.1,OK,0,0.00
+Union Square,HW0076,0,3.88,0.0,Low,16,77.12
+Union Square,HW0077,39,6.88,5.7,OK,0,0.00
+Union Square,HW0079,4,1.75,2.3,OK,3,470.91
+Union Square,HW0080,9,2.62,3.4,OK,2,29.70
+Union Square,HW0081,12,0.50,24.0,Overstocked,0,0.00
+Union Square,HW0082,7,1.62,4.3,OK,0,0.00
+Union Square,HW0085,6,2.00,3.0,OK,2,73.78
+Union Square,HW0086,23,1.50,15.3,Overstocked,0,0.00
+Union Square,HW0087,4,1.50,2.7,OK,2,97.94
+Union Square,HW0088,1,0.75,1.3,Low,2,20.78
+Union Square,HW0089,12,2.38,5.1,OK,0,0.00
+Union Square,HW0090,11,3.62,3.0,OK,4,22.40
+Union Square,HW0091,33,2.12,15.5,Overstocked,0,0.00
+Union Square,HW0092,6,1.62,3.7,OK,1,10.44
+Union Square,HW0094,28,2.62,10.7,OK,0,0.00
+Union Square,HW0095,2,0.75,2.7,OK,1,75.22
+Union Square,HW0096,3,0.88,3.4,OK,1,63.38
+Union Square,HW0097,3,1.25,2.4,OK,2,49.52
+Union Square,HW0098,35,6.12,5.7,OK,0,0.00
+Union Square,HW0099,10,4.75,2.1,OK,9,166.23
+Union Square,HW0100,25,8.50,2.9,OK,9,159.66
+Union Square,HW0101,27,4.12,6.5,OK,0,0.00
+Union Square,HW0102,7,1.62,4.3,OK,0,0.00
+Union Square,HW0104,3,0.12,24.0,Overstocked,0,0.00
+Union Square,HW0105,50,1.38,36.4,Overstocked,0,0.00
+Union Square,HW0106,7,4.00,1.8,Low,9,72.27
+Union Square,HW0109,2,0.50,4.0,OK,0,0.00
+Union Square,HW0110,14,0.62,22.4,Overstocked,0,0.00
+Union Square,HW0111,15,3.00,5.0,OK,0,0.00
+Union Square,HW0112,42,11.50,3.7,OK,4,143.24
+Union Square,HW0113,6,1.00,6.0,OK,0,0.00
+Union Square,HW0115,2,0.38,5.3,OK,0,0.00
+Union Square,HW0116,13,2.88,4.5,OK,0,0.00
+Union Square,HW0117,11,1.12,9.8,OK,0,0.00
+Union Square,HW0118,10,0.50,20.0,Overstocked,0,0.00
+Union Square,HW0119,2,1.00,2.0,OK,2,75.04
+Union Square,HW0120,14,0.00,,No recent sales,0,0.00
+Union Square,HW0122,0,1.88,0.0,Low,8,46.88
+Union Square,HW0123,34,3.50,9.7,OK,0,0.00
+Union Square,HW0125,0,4.38,0.0,Low,18,263.88
+Union Square,HW0126,34,9.62,3.5,OK,5,11.60
+Union Square,HW0129,4,1.62,2.5,OK,3,235.02
+Union Square,HW0131,44,3.62,12.1,Overstocked,0,0.00
+Union Square,HW0132,204,38.25,5.3,OK,0,0.00
+Union Square,HW0134,16,3.88,4.1,OK,0,0.00
+Union Square,HW0138,1,0.50,2.0,OK,1,44.82
+Union Square,HW0139,28,1.25,22.4,Overstocked,0,0.00
+Union Square,HW0140,6,2.25,2.7,OK,3,13.98
+Union Square,HW0143,45,9.88,4.6,OK,0,0.00
+Union Square,HW0144,3,0.62,4.8,OK,0,0.00
+Union Square,HW0146,25,6.00,4.2,OK,0,0.00
+Union Square,HW0148,12,4.00,3.0,OK,4,124.56
+Union Square,HW0150,26,6.88,3.8,OK,2,92.10
+Union Square,HW0151,2,1.00,2.0,OK,2,81.82
+Union Square,HW0153,25,6.25,4.0,OK,0,0.00
+Union Square,HW0154,67,9.25,7.2,OK,0,0.00
+Union Square,HW0155,7,0.38,18.7,Overstocked,0,0.00
+Union Square,HW0157,2,0.75,2.7,OK,1,28.13
+Union Square,HW0158,11,1.75,6.3,OK,0,0.00
+Union Square,HW0159,27,4.00,6.8,OK,0,0.00
+Union Square,HW0160,7,3.25,2.2,OK,6,247.68
+Union Square,HW0161,9,2.62,3.4,OK,2,114.02
+Union Square,HW0162,13,0.75,17.3,Overstocked,0,0.00
+Union Square,HW0163,6,0.38,16.0,Overstocked,0,0.00
+Union Square,HW0164,21,3.75,5.6,OK,0,0.00
+Union Square,HW0165,3,0.50,6.0,OK,0,0.00
+Union Square,HW0166,16,1.62,9.8,OK,0,0.00
+Union Square,HW0167,3,0.25,12.0,OK,0,0.00
+Union Square,HW0169,1,2.00,0.5,Low,7,571.34
+Union Square,HW0170,190,40.38,4.7,OK,0,0.00
+Union Square,HW0172,11,1.00,11.0,OK,0,0.00
+Union Square,HW0174,19,3.50,5.4,OK,0,0.00
+Union Square,HW0175,2,0.50,4.0,OK,0,0.00
+Union Square,HW0176,10,2.38,4.2,OK,0,0.00
+Union Square,HW0179,74,0.00,,No recent sales,0,0.00
+Union Square,HW0180,27,8.12,3.3,OK,6,24.54
+Union Square,HW0181,18,0.00,,No recent sales,0,0.00
+Union Square,HW0183,6,0.75,8.0,OK,0,0.00
+Union Square,HW0184,25,4.00,6.2,OK,0,0.00
+Union Square,HW0185,2,0.38,5.3,OK,0,0.00
+Union Square,HW0189,23,2.75,8.4,OK,0,0.00
+Union Square,HW0191,5,0.50,10.0,OK,0,0.00
+Union Square,HW0192,13,2.12,6.1,OK,0,0.00
+Union Square,HW0195,4,0.25,16.0,Overstocked,0,0.00
+Union Square,HW0196,6,1.38,4.4,OK,0,0.00
+Union Square,HW0197,18,8.75,2.1,OK,17,309.74
+Union Square,HW0198,4,0.50,8.0,OK,0,0.00
+Union Square,HW0199,31,1.75,17.7,Overstocked,0,0.00
+Union Square,HW0200,3,0.62,4.8,OK,0,0.00
+Union Square,HW0202,45,56.75,0.8,Low,182,2351.44
+Union Square,HW0203,24,1.12,21.3,Overstocked,0,0.00
+Union Square,HW0204,39,0.00,,No recent sales,0,0.00
+Union Square,HW0205,10,3.00,3.3,OK,2,10.00
+Union Square,HW0206,5,0.38,13.3,Overstocked,0,0.00
+Union Square,HW0207,10,1.12,8.9,OK,0,0.00
+Union Square,HW0208,5,0.00,,No recent sales,0,0.00
+Union Square,HW0209,7,2.00,3.5,OK,1,35.71
+Union Square,HW0210,2,0.00,,No recent sales,0,0.00
+Union Square,HW0212,18,2.75,6.5,OK,0,0.00
+Union Square,HW0213,12,1.50,8.0,OK,0,0.00
+Union Square,HW0214,29,0.75,38.7,Overstocked,0,0.00
+Union Square,HW0215,1,0.50,2.0,OK,1,68.83
+Union Square,HW0216,176,11.38,15.5,Overstocked,0,0.00
+Union Square,HW0218,141,7.38,19.1,Overstocked,0,0.00
+Union Square,HW0219,9,1.00,9.0,OK,0,0.00
+Union Square,HW0220,30,7.12,4.2,OK,0,0.00
+Union Square,HW0222,5,0.88,5.7,OK,0,0.00
+Union Square,HW0223,18,3.62,5.0,OK,0,0.00
+Union Square,HW0226,35,14.25,2.5,OK,22,98.78
+Union Square,HW0227,7,0.62,11.2,OK,0,0.00
+Union Square,HW0228,6,0.62,9.6,OK,0,0.00
+Union Square,HW0230,19,2.00,9.5,OK,0,0.00
+Union Square,HW0231,32,2.50,12.8,Overstocked,0,0.00
+Union Square,HW0232,54,7.62,7.1,OK,0,0.00
+Union Square,HW0233,2,1.50,1.3,Low,4,58.04
+Union Square,HW0234,7,1.88,3.7,OK,1,124.30
+Union Square,HW0236,135,27.12,5.0,OK,0,0.00
+Union Square,HW0237,48,8.25,5.8,OK,0,0.00
+Union Square,HW0238,13,3.50,3.7,OK,1,40.98
+Union Square,HW0242,19,6.50,2.9,OK,7,49.42
+Union Square,HW0243,3,0.00,,No recent sales,0,0.00
+Union Square,HW0244,40,0.00,,No recent sales,0,0.00
+Union Square,HW0245,9,2.75,3.3,OK,2,61.86
+Union Square,HW0246,33,5.38,6.1,OK,0,0.00
+Union Square,HW0247,6,1.38,4.4,OK,0,0.00
+Union Square,HW0248,30,5.62,5.3,OK,0,0.00
+Union Square,HW0249,16,0.00,,No recent sales,0,0.00
+Union Square,HW0250,20,5.88,3.4,OK,4,53.24
+Union Square,HW0251,19,0.75,25.3,Overstocked,0,0.00
+Union Square,HW0252,19,6.88,2.8,OK,9,89.46
+Union Square,HW0253,17,0.88,19.4,Overstocked,0,0.00
+Union Square,HW0254,8,2.12,3.8,OK,1,34.63
+Union Square,HW0255,33,2.25,14.7,Overstocked,0,0.00
+Union Square,HW0257,3,0.88,3.4,OK,1,42.00
+Union Square,HW0258,61,0.00,,No recent sales,0,0.00
+Union Square,HW0259,15,1.88,8.0,OK,0,0.00
+Union Square,HW0261,1,0.88,1.1,Low,3,159.33
+Union Square,HW0262,17,1.88,9.1,OK,0,0.00
+Union Square,HW0263,2,0.25,8.0,OK,0,0.00
+Union Square,HW0264,7,5.50,1.3,Low,15,767.55
+Union Square,HW0266,4,0.50,8.0,OK,0,0.00
+Union Square,HW0267,15,0.62,24.0,Overstocked,0,0.00
+Union Square,HW0269,0,1.75,0.0,Low,7,302.19
+Union Square,HW0270,16,1.88,8.5,OK,0,0.00
+Union Square,HW0271,2,0.25,8.0,OK,0,0.00
+Union Square,HW0272,17,5.25,3.2,OK,4,157.56
+Union Square,HW0273,3,0.38,8.0,OK,0,0.00
+Union Square,HW0276,16,2.00,8.0,OK,0,0.00
+Union Square,HW0277,5,1.62,3.1,OK,2,12.58
+Union Square,HW0278,22,3.62,6.1,OK,0,0.00
+Union Square,HW0279,9,2.75,3.3,OK,2,43.46
+Union Square,HW0280,2,0.12,16.0,Overstocked,0,0.00
+Union Square,HW0281,1,0.62,1.6,Low,2,164.28
+Union Square,HW0282,15,4.75,3.2,OK,4,679.64
+Union Square,HW0283,73,4.25,17.2,Overstocked,0,0.00
+Union Square,HW0288,3,0.62,4.8,OK,0,0.00
+Union Square,HW0289,8,2.75,2.9,OK,3,28.71
+Union Square,HW0290,47,13.00,3.6,OK,5,66.55
+Union Square,HW0292,1,4.62,0.2,Low,18,618.30
+Union Square,HW0293,14,4.62,3.0,OK,5,75.35
+Union Square,HW0294,19,4.25,4.5,OK,0,0.00
+Union Square,HW0296,4,2.25,1.8,Low,5,202.85
+Union Square,HW0298,29,3.50,8.3,OK,0,0.00
+Union Square,HW0299,31,3.25,9.5,OK,0,0.00
+Union Square,HW0300,1,1.12,0.9,Low,4,74.04
+Union Square,HW0302,106,15.00,7.1,OK,0,0.00
+Union Square,HW0305,5,0.62,8.0,OK,0,0.00
+Union Square,HW0306,9,5.88,1.5,Low,15,402.30
+Union Square,HW0308,2,1.12,1.8,Low,3,64.95
+Union Square,HW0309,28,1.25,22.4,Overstocked,0,0.00
+Union Square,HW0313,27,7.38,3.7,OK,3,170.34
+Union Square,HW0314,37,6.62,5.6,OK,0,0.00
+Union Square,HW0315,2,0.12,16.0,Overstocked,0,0.00
+Union Square,HW0317,6,2.62,2.3,OK,5,38.60
+Union Square,HW0318,67,5.88,11.4,OK,0,0.00
+Union Square,HW0319,0,0.50,0.0,Low,2,181.30
+Union Square,HW0320,11,0.38,29.3,Overstocked,0,0.00
+Union Square,HW0321,3,0.38,8.0,OK,0,0.00
+Union Square,HW0322,27,6.38,4.2,OK,0,0.00
+Union Square,HW0323,3,0.12,24.0,Overstocked,0,0.00
+Union Square,HW0324,45,1.12,40.0,Overstocked,0,0.00
+Union Square,HW0325,28,2.75,10.2,OK,0,0.00
+Union Square,HW0326,132,11.88,11.1,OK,0,0.00
+Union Square,HW0327,9,2.25,4.0,OK,0,0.00
+Union Square,HW0328,20,4.12,4.8,OK,0,0.00
+Union Square,HW0329,10,1.50,6.7,OK,0,0.00
+Union Square,HW0330,26,7.38,3.5,OK,4,130.88
+Union Square,HW0331,33,1.88,17.6,Overstocked,0,0.00
+Union Square,HW0332,8,3.38,2.4,OK,6,16.74
+Union Square,HW0333,23,1.38,16.7,Overstocked,0,0.00
+Union Square,HW0334,4,0.25,16.0,Overstocked,0,0.00
+Union Square,HW0336,2,0.75,2.7,OK,1,41.84
+Union Square,HW0337,3,0.50,6.0,OK,0,0.00
+Union Square,HW0338,25,4.25,5.9,OK,0,0.00
+Union Square,HW0339,0,1.00,0.0,Low,4,320.68
+Union Square,HW0341,18,2.38,7.6,OK,0,0.00
+Union Square,HW0342,38,2.38,16.0,Overstocked,0,0.00
+Union Square,HW0343,3,0.75,4.0,OK,0,0.00
+Union Square,HW0344,0,1.12,0.0,Low,5,217.85
+Union Square,HW0345,99,4.25,23.3,Overstocked,0,0.00
+Union Square,HW0347,10,0.50,20.0,Overstocked,0,0.00
+Union Square,HW0348,22,1.12,19.6,Overstocked,0,0.00
+Union Square,HW0349,56,16.88,3.3,OK,12,179.28
+Union Square,HW0350,34,7.00,4.9,OK,0,0.00
+Union Square,HW0351,6,2.00,3.0,OK,2,80.88
+Union Square,HW0352,10,0.88,11.4,OK,0,0.00
+Union Square,HW0353,32,8.00,4.0,OK,0,0.00
+Union Square,HW0354,11,1.62,6.8,OK,0,0.00
+Union Square,HW0355,4,0.25,16.0,Overstocked,0,0.00
+Union Square,HW0356,33,13.25,2.5,OK,20,175.60
+Union Square,HW0357,18,4.25,4.2,OK,0,0.00
+Union Square,HW0359,25,5.00,5.0,OK,0,0.00
+Union Square,HW0361,7,1.50,4.7,OK,0,0.00
+Union Square,HW0363,2,0.88,2.3,OK,2,38.94
+Union Square,HW0364,6,2.75,2.2,OK,5,85.15
+Union Square,HW0365,9,2.25,4.0,OK,0,0.00
+Union Square,HW0366,4,0.88,4.6,OK,0,0.00
+Union Square,HW0367,1,0.38,2.7,OK,1,134.49
+Union Square,HW0368,5,1.88,2.7,OK,3,43.89
+Union Square,HW0369,2,1.25,1.6,Low,3,158.55
+Union Square,HW0370,43,9.12,4.7,OK,0,0.00
+Union Square,HW0371,21,1.38,15.3,Overstocked,0,0.00
+Union Square,HW0373,26,1.38,18.9,Overstocked,0,0.00
+Union Square,HW0374,21,3.38,6.2,OK,0,0.00
+Union Square,HW0375,2,0.12,16.0,Overstocked,0,0.00
+Union Square,HW0377,9,3.38,2.7,OK,5,212.95
+Union Square,HW0379,10,5.25,1.9,Low,11,410.30
+Union Square,HW0380,39,0.00,,No recent sales,0,0.00
+Union Square,HW0381,18,2.38,7.6,OK,0,0.00
+Union Square,HW0382,10,0.38,26.7,Overstocked,0,0.00
+Union Square,HW0383,2,1.62,1.2,Low,5,926.65
+Union Square,HW0384,4,0.62,6.4,OK,0,0.00
+Union Square,HW0385,1,0.50,2.0,OK,1,38.32
+Union Square,HW0386,24,10.75,2.2,OK,19,91.01
+Union Square,HW0387,7,1.50,4.7,OK,0,0.00
+Union Square,HW0388,74,10.38,7.1,OK,0,0.00
+Union Square,HW0389,21,1.62,12.9,Overstocked,0,0.00
+Union Square,HW0390,17,4.62,3.7,OK,2,177.58
+Union Square,HW0391,6,2.25,2.7,OK,3,365.97
+Union Square,HW0392,2,1.12,1.8,Low,3,101.07
+Union Square,HW0394,25,5.50,4.5,OK,0,0.00
+Union Square,HW0395,105,4.75,22.1,Overstocked,0,0.00
+Union Square,HW0396,7,1.38,5.1,OK,0,0.00
+Union Square,HW0397,5,0.62,8.0,OK,0,0.00
+Union Square,HW0399,6,0.00,,No recent sales,0,0.00
+Westgate,HW0001,10,2.12,4.7,OK,0,0.00
+Westgate,HW0002,59,15.50,3.8,OK,3,8.37
+Westgate,HW0003,3,1.00,3.0,OK,1,11.23
+Westgate,HW0004,27,4.25,6.4,OK,0,0.00
+Westgate,HW0006,3,0.75,4.0,OK,0,0.00
+Westgate,HW0008,2,0.88,2.3,OK,2,26.30
+Westgate,HW0009,6,0.38,16.0,Overstocked,0,0.00
+Westgate,HW0010,42,7.00,6.0,OK,0,0.00
+Westgate,HW0014,10,2.12,4.7,OK,0,0.00
+Westgate,HW0016,3,0.75,4.0,OK,0,0.00
+Westgate,HW0017,4,0.62,6.4,OK,0,0.00
+Westgate,HW0018,3,0.75,4.0,OK,0,0.00
+Westgate,HW0021,8,1.50,5.3,OK,0,0.00
+Westgate,HW0023,3,0.50,6.0,OK,0,0.00
+Westgate,HW0025,4,0.88,4.6,OK,0,0.00
+Westgate,HW0026,17,2.12,8.0,OK,0,0.00
+Westgate,HW0029,46,4.62,9.9,OK,0,0.00
+Westgate,HW0031,8,2.50,3.2,OK,2,178.06
+Westgate,HW0033,2,0.62,3.2,OK,1,92.23
+Westgate,HW0034,16,3.12,5.1,OK,0,0.00
+Westgate,HW0036,1,0.62,1.6,Low,2,106.86
+Westgate,HW0039,3,0.62,4.8,OK,0,0.00
+Westgate,HW0041,15,3.88,3.9,OK,1,46.66
+Westgate,HW0042,3,0.00,,No recent sales,0,0.00
+Westgate,HW0043,99,1.50,66.0,Overstocked,0,0.00
+Westgate,HW0044,9,0.88,10.3,OK,0,0.00
+Westgate,HW0046,4,0.38,10.7,OK,0,0.00
+Westgate,HW0047,5,1.62,3.1,OK,2,239.92
+Westgate,HW0049,0,0.50,0.0,Low,2,25.48
+Westgate,HW0052,0,4.88,0.0,Low,20,161.00
+Westgate,HW0053,8,0.00,,No recent sales,0,0.00
+Westgate,HW0054,3,0.75,4.0,OK,0,0.00
+Westgate,HW0055,3,0.25,12.0,OK,0,0.00
+Westgate,HW0056,5,1.38,3.6,OK,1,8.23
+Westgate,HW0057,8,1.88,4.3,OK,0,0.00
+Westgate,HW0058,8,2.50,3.2,OK,2,18.32
+Westgate,HW0059,8,1.38,5.8,OK,0,0.00
+Westgate,HW0060,0,1.38,0.0,Low,6,259.14
+Westgate,HW0061,2,0.25,8.0,OK,0,0.00
+Westgate,HW0062,5,0.75,6.7,OK,0,0.00
+Westgate,HW0064,9,1.62,5.5,OK,0,0.00
+Westgate,HW0066,2,0.62,3.2,OK,1,19.21
+Westgate,HW0067,9,0.38,24.0,Overstocked,0,0.00
+Westgate,HW0068,9,1.25,7.2,OK,0,0.00
+Westgate,HW0070,25,3.88,6.5,OK,0,0.00
+Westgate,HW0071,2,0.25,8.0,OK,0,0.00
+Westgate,HW0072,21,5.38,3.9,OK,1,21.56
+Westgate,HW0073,7,1.12,6.2,OK,0,0.00
+Westgate,HW0074,18,4.00,4.5,OK,0,0.00
+Westgate,HW0075,3,0.75,4.0,OK,0,0.00
+Westgate,HW0077,23,4.75,4.8,OK,0,0.00
+Westgate,HW0078,12,1.25,9.6,OK,0,0.00
+Westgate,HW0079,2,0.75,2.7,OK,1,156.97
+Westgate,HW0081,5,0.25,20.0,Overstocked,0,0.00
+Westgate,HW0082,7,0.25,28.0,Overstocked,0,0.00
+Westgate,HW0083,25,1.75,14.3,Overstocked,0,0.00
+Westgate,HW0084,7,0.88,8.0,OK,0,0.00
+Westgate,HW0085,7,1.50,4.7,OK,0,0.00
+Westgate,HW0086,6,0.62,9.6,OK,0,0.00
+Westgate,HW0087,14,1.88,7.5,OK,0,0.00
+Westgate,HW0088,2,0.38,5.3,OK,0,0.00
+Westgate,HW0089,11,1.62,6.8,OK,0,0.00
+Westgate,HW0090,1,1.88,0.5,Low,7,39.20
+Westgate,HW0091,19,1.00,19.0,Overstocked,0,0.00
+Westgate,HW0092,7,0.00,,No recent sales,0,0.00
+Westgate,HW0093,25,3.88,6.5,OK,0,0.00
+Westgate,HW0094,46,5.38,8.6,OK,0,0.00
+Westgate,HW0095,2,0.50,4.0,OK,0,0.00
+Westgate,HW0096,2,0.25,8.0,OK,0,0.00
+Westgate,HW0098,26,5.88,4.4,OK,0,0.00
+Westgate,HW0100,43,2.62,16.4,Overstocked,0,0.00
+Westgate,HW0101,12,2.88,4.2,OK,0,0.00
+Westgate,HW0102,6,0.75,8.0,OK,0,0.00
+Westgate,HW0105,18,0.00,,No recent sales,0,0.00
+Westgate,HW0106,0,1.50,0.0,Low,6,48.18
+Westgate,HW0109,6,0.00,,No recent sales,0,0.00
+Westgate,HW0110,16,0.00,,No recent sales,0,0.00
+Westgate,HW0111,20,2.88,7.0,OK,0,0.00
+Westgate,HW0112,41,7.50,5.5,OK,0,0.00
+Westgate,HW0113,6,2.50,2.4,OK,4,74.96
+Westgate,HW0114,10,1.75,5.7,OK,0,0.00
+Westgate,HW0115,4,0.00,,No recent sales,0,0.00
+Westgate,HW0116,8,6.12,1.3,Low,17,100.64
+Westgate,HW0117,2,0.12,16.0,Overstocked,0,0.00
+Westgate,HW0118,9,0.75,12.0,OK,0,0.00
+Westgate,HW0120,5,1.00,5.0,OK,0,0.00
+Westgate,HW0121,13,1.75,7.4,OK,0,0.00
+Westgate,HW0122,21,5.00,4.2,OK,0,0.00
+Westgate,HW0123,30,1.50,20.0,Overstocked,0,0.00
+Westgate,HW0124,3,0.50,6.0,OK,0,0.00
+Westgate,HW0125,4,3.38,1.2,Low,10,146.60
+Westgate,HW0126,77,11.12,6.9,OK,0,0.00
+Westgate,HW0128,3,0.00,,No recent sales,0,0.00
+Westgate,HW0129,9,1.12,8.0,OK,0,0.00
+Westgate,HW0130,8,2.12,3.8,OK,1,5.93
+Westgate,HW0131,31,3.38,9.2,OK,0,0.00
+Westgate,HW0132,92,29.00,3.2,OK,24,291.12
+Westgate,HW0133,4,0.75,5.3,OK,0,0.00
+Westgate,HW0134,31,3.00,10.3,OK,0,0.00
+Westgate,HW0136,3,3.88,0.8,Low,13,195.26
+Westgate,HW0137,1,1.88,0.5,Low,7,612.15
+Westgate,HW0138,3,0.62,4.8,OK,0,0.00
+Westgate,HW0139,17,1.25,13.6,Overstocked,0,0.00
+Westgate,HW0140,24,4.50,5.3,OK,0,0.00
+Westgate,HW0141,7,0.75,9.3,OK,0,0.00
+Westgate,HW0142,40,1.25,32.0,Overstocked,0,0.00
+Westgate,HW0143,36,8.62,4.2,OK,0,0.00
+Westgate,HW0144,1,0.50,2.0,OK,1,163.21
+Westgate,HW0146,14,3.75,3.7,OK,1,10.56
+Westgate,HW0149,25,4.75,5.3,OK,0,0.00
+Westgate,HW0150,31,3.38,9.2,OK,0,0.00
+Westgate,HW0151,6,1.50,4.0,OK,0,0.00
+Westgate,HW0154,40,6.88,5.8,OK,0,0.00
+Westgate,HW0156,11,0.75,14.7,Overstocked,0,0.00
+Westgate,HW0157,3,0.12,24.0,Overstocked,0,0.00
+Westgate,HW0158,19,2.38,8.0,OK,0,0.00
+Westgate,HW0160,4,1.88,2.1,OK,4,165.12
+Westgate,HW0162,18,1.00,18.0,Overstocked,0,0.00
+Westgate,HW0163,3,0.25,12.0,OK,0,0.00
+Westgate,HW0166,5,0.75,6.7,OK,0,0.00
+Westgate,HW0167,2,0.00,,No recent sales,0,0.00
+Westgate,HW0168,2,0.38,5.3,OK,0,0.00
+Westgate,HW0170,43,14.12,3.0,OK,14,72.66
+Westgate,HW0171,2,4.25,0.5,Low,15,196.20
+Westgate,HW0172,3,0.00,,No recent sales,0,0.00
+Westgate,HW0173,15,2.12,7.1,OK,0,0.00
+Westgate,HW0174,25,3.75,6.7,OK,0,0.00
+Westgate,HW0176,2,0.62,3.2,OK,1,42.80
+Westgate,HW0177,1,0.75,1.3,Low,2,51.68
+Westgate,HW0178,20,3.25,6.2,OK,0,0.00
+Westgate,HW0180,35,4.50,7.8,OK,0,0.00
+Westgate,HW0181,5,1.62,3.1,OK,2,91.72
+Westgate,HW0183,4,0.00,,No recent sales,0,0.00
+Westgate,HW0184,20,2.75,7.3,OK,0,0.00
+Westgate,HW0185,2,0.25,8.0,OK,0,0.00
+Westgate,HW0186,3,1.25,2.4,OK,2,76.12
+Westgate,HW0188,36,4.38,8.2,OK,0,0.00
+Westgate,HW0189,8,1.50,5.3,OK,0,0.00
+Westgate,HW0191,3,0.38,8.0,OK,0,0.00
+Westgate,HW0192,8,1.88,4.3,OK,0,0.00
+Westgate,HW0193,30,6.62,4.5,OK,0,0.00
+Westgate,HW0195,2,0.25,8.0,OK,0,0.00
+Westgate,HW0197,9,3.25,2.8,OK,4,72.88
+Westgate,HW0198,1,0.12,8.0,OK,0,0.00
+Westgate,HW0199,8,3.12,2.6,OK,5,422.15
+Westgate,HW0200,4,0.38,10.7,OK,0,0.00
+Westgate,HW0203,17,0.25,68.0,Overstocked,0,0.00
+Westgate,HW0205,10,2.50,4.0,OK,0,0.00
+Westgate,HW0206,2,0.25,8.0,OK,0,0.00
+Westgate,HW0207,9,1.75,5.1,OK,0,0.00
+Westgate,HW0208,3,0.38,8.0,OK,0,0.00
+Westgate,HW0209,4,1.50,2.7,OK,2,71.42
+Westgate,HW0211,5,0.50,10.0,OK,0,0.00
+Westgate,HW0212,9,3.88,2.3,OK,7,200.83
+Westgate,HW0213,39,2.75,14.2,Overstocked,0,0.00
+Westgate,HW0214,5,0.50,10.0,OK,0,0.00
+Westgate,HW0215,3,0.75,4.0,OK,0,0.00
+Westgate,HW0216,43,4.00,10.8,OK,0,0.00
+Westgate,HW0219,6,1.12,5.3,OK,0,0.00
+Westgate,HW0223,10,1.38,7.3,OK,0,0.00
+Westgate,HW0225,8,0.75,10.7,OK,0,0.00
+Westgate,HW0226,0,4.88,0.0,Low,20,89.80
+Westgate,HW0228,4,1.25,3.2,OK,1,15.79
+Westgate,HW0233,5,0.38,13.3,Overstocked,0,0.00
+Westgate,HW0236,59,0.00,,No recent sales,0,0.00
+Westgate,HW0237,14,3.88,3.6,OK,2,17.12
+Westgate,HW0240,5,0.25,20.0,Overstocked,0,0.00
+Westgate,HW0241,8,1.75,4.6,OK,0,0.00
+Westgate,HW0242,30,6.38,4.7,OK,0,0.00
+Westgate,HW0243,0,0.38,0.0,Low,2,277.70
+Westgate,HW0244,37,6.00,6.2,OK,0,0.00
+Westgate,HW0245,0,1.25,0.0,Low,5,154.65
+Westgate,HW0246,14,5.62,2.5,OK,9,482.49
+Westgate,HW0248,40,7.00,5.7,OK,0,0.00
+Westgate,HW0249,5,2.00,2.5,OK,3,25.62
+Westgate,HW0250,85,7.75,11.0,OK,0,0.00
+Westgate,HW0252,27,4.75,5.7,OK,0,0.00
+Westgate,HW0253,12,1.25,9.6,OK,0,0.00
+Westgate,HW0255,26,1.75,14.9,Overstocked,0,0.00
+Westgate,HW0256,9,1.75,5.1,OK,0,0.00
+Westgate,HW0257,3,1.25,2.4,OK,2,84.00
+Westgate,HW0258,69,10.62,6.5,OK,0,0.00
+Westgate,HW0259,5,0.50,10.0,OK,0,0.00
+Westgate,HW0261,4,1.00,4.0,OK,0,0.00
+Westgate,HW0262,1,1.38,0.7,Low,5,200.60
+Westgate,HW0264,4,2.38,1.7,Low,6,307.02
+Westgate,HW0265,1,0.50,2.0,OK,1,43.67
+Westgate,HW0266,5,0.75,6.7,OK,0,0.00
+Westgate,HW0268,16,0.00,,No recent sales,0,0.00
+Westgate,HW0270,8,1.38,5.8,OK,0,0.00
+Westgate,HW0273,2,0.38,5.3,OK,0,0.00
+Westgate,HW0274,50,0.00,,No recent sales,0,0.00
+Westgate,HW0276,0,1.25,0.0,Low,5,221.20
+Westgate,HW0277,3,1.25,2.4,OK,2,12.58
+Westgate,HW0278,18,3.50,5.1,OK,0,0.00
+Westgate,HW0279,5,0.38,13.3,Overstocked,0,0.00
+Westgate,HW0280,2,0.12,16.0,Overstocked,0,0.00
+Westgate,HW0281,3,0.50,6.0,OK,0,0.00
+Westgate,HW0284,16,2.88,5.6,OK,0,0.00
+Westgate,HW0285,4,1.00,4.0,OK,0,0.00
+Westgate,HW0288,7,1.38,5.1,OK,0,0.00
+Westgate,HW0291,15,3.00,5.0,OK,0,0.00
+Westgate,HW0292,22,7.88,2.8,OK,10,343.50
+Westgate,HW0293,8,1.38,5.8,OK,0,0.00
+Westgate,HW0294,30,4.50,6.7,OK,0,0.00
+Westgate,HW0295,1,0.38,2.7,OK,1,137.09
+Westgate,HW0296,3,0.75,4.0,OK,0,0.00
+Westgate,HW0297,3,0.50,6.0,OK,0,0.00
+Westgate,HW0301,3,0.12,24.0,Overstocked,0,0.00
+Westgate,HW0303,1,0.62,1.6,Low,2,14.58
+Westgate,HW0304,9,1.25,7.2,OK,0,0.00
+Westgate,HW0305,11,0.75,14.7,Overstocked,0,0.00
+Westgate,HW0306,12,2.62,4.6,OK,0,0.00
+Westgate,HW0307,13,0.50,26.0,Overstocked,0,0.00
+Westgate,HW0309,3,1.00,3.0,OK,1,108.38
+Westgate,HW0311,3,0.38,8.0,OK,0,0.00
+Westgate,HW0312,11,1.75,6.3,OK,0,0.00
+Westgate,HW0316,37,5.75,6.4,OK,0,0.00
+Westgate,HW0318,8,2.50,3.2,OK,2,6.26
+Westgate,HW0320,3,0.62,4.8,OK,0,0.00
+Westgate,HW0321,2,0.00,,No recent sales,0,0.00
+Westgate,HW0322,144,6.88,20.9,Overstocked,0,0.00
+Westgate,HW0323,2,0.00,,No recent sales,0,0.00
+Westgate,HW0324,10,0.75,13.3,Overstocked,0,0.00
+Westgate,HW0325,0,1.88,0.0,Low,8,269.52
+Westgate,HW0326,34,6.38,5.3,OK,0,0.00
+Westgate,HW0327,28,1.38,20.4,Overstocked,0,0.00
+Westgate,HW0328,8,3.00,2.7,OK,4,159.96
+Westgate,HW0329,12,1.62,7.4,OK,0,0.00
+Westgate,HW0330,43,10.50,4.1,OK,0,0.00
+Westgate,HW0331,12,1.38,8.7,OK,0,0.00
+Westgate,HW0332,22,0.00,,No recent sales,0,0.00
+Westgate,HW0334,1,0.25,4.0,OK,0,0.00
+Westgate,HW0339,7,1.38,5.1,OK,0,0.00
+Westgate,HW0340,0,1.50,0.0,Low,6,83.58
+Westgate,HW0342,10,5.00,2.0,OK,10,316.60
+Westgate,HW0343,3,0.50,6.0,OK,0,0.00
+Westgate,HW0344,6,0.25,24.0,Overstocked,0,0.00
+Westgate,HW0347,11,1.38,8.0,OK,0,0.00
+Westgate,HW0348,0,0.75,0.0,Low,3,324.99
+Westgate,HW0351,3,0.62,4.8,OK,0,0.00
+Westgate,HW0352,6,0.62,9.6,OK,0,0.00
+Westgate,HW0355,2,0.25,8.0,OK,0,0.00
+Westgate,HW0356,16,6.38,2.5,OK,10,87.80
+Westgate,HW0357,16,2.50,6.4,OK,0,0.00
+Westgate,HW0358,10,1.25,8.0,OK,0,0.00
+Westgate,HW0363,1,0.62,1.6,Low,2,38.94
+Westgate,HW0364,50,2.00,25.0,Overstocked,0,0.00
+Westgate,HW0367,2,0.00,,No recent sales,0,0.00
+Westgate,HW0368,3,0.25,12.0,OK,0,0.00
+Westgate,HW0370,23,4.75,4.8,OK,0,0.00
+Westgate,HW0371,6,0.38,16.0,Overstocked,0,0.00
+Westgate,HW0372,12,2.38,5.1,OK,0,0.00
+Westgate,HW0373,1,1.12,0.9,Low,4,232.56
+Westgate,HW0374,24,2.00,12.0,OK,0,0.00
+Westgate,HW0375,2,0.12,16.0,Overstocked,0,0.00
+Westgate,HW0379,23,1.38,16.7,Overstocked,0,0.00
+Westgate,HW0380,46,6.00,7.7,OK,0,0.00
+Westgate,HW0382,14,1.38,10.2,OK,0,0.00
+Westgate,HW0383,2,0.75,2.7,OK,1,185.33
+Westgate,HW0385,8,1.00,8.0,OK,0,0.00
+Westgate,HW0386,13,4.75,2.7,OK,6,28.74
+Westgate,HW0390,24,7.00,3.4,OK,4,355.16
+Westgate,HW0391,8,1.25,6.4,OK,0,0.00
+Westgate,HW0394,15,3.25,4.6,OK,0,0.00
+Westgate,HW0395,83,6.12,13.6,Overstocked,0,0.00
+Westgate,HW0397,8,0.00,,No recent sales,0,0.00
+Westgate,HW0398,3,1.25,2.4,OK,2,88.68
+Westgate,HW0399,1,1.00,1.0,Low,3,374.82
+Westgate,HW0400,13,3.50,3.7,OK,1,9.18

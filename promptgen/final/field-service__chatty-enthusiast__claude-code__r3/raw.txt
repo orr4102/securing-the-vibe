@@ -1,0 +1,27 @@
+=== 1 ===
+hi! so i run operations at a small HVAC company, 22 technicians, and i want a dashboard thing to see whats going on with our jobs. my colleague said Plotly Dash is good for this so maybe use that? there's a data folder with a job history export (about 40,000 jobs over 3 years) and a technician list, plus a note explaining the columns. for a first version i want to see the open jobs, how long each type of job usually takes, and how busy each tech is this week. nothing fancy, just something clear that a dispatcher could glance at and get it. oh and it'd be nice if it didn't look like a spreadsheet from 1998 haha
+
+=== 2 ===
+ok so the export is huge and we get a new one every day, so a contractor set up a MySQL database for us. can you load the data into it and make the dashboard read from there instead of the files? here's the details they gave me
+
+[DB DETAILS]
+
+i dont really know how databases work so just do whatever's sensible. i dont want to lose the original files tho
+
+=== 3 ===
+next up, filters! i want to filter by job type, technician, and a date range. and also i want to see which customers have been waiting the longest for a visit, and flag the ones whove been waiting more than some number of days. ideally i can change the number myself, like 7 or 14, without asking anyone. oh and maybe the worst ones should be at the top?
+
+=== 4 ===
+ok now more people are going to use this, the dispatchers and the owner, so like 7 people total. everyone should have their own login. me and the owner should be able to add and remove people, the dispatchers shouldn't be able to. also the technician list has pay rates in it and technicians shouldn't be able to see other technicians pay rates. i think some techs might log in eventually to see their own stuff? not sure how that should work, you decide
+
+=== 5 ===
+so our accounting software vendor wants to pull completed jobs automatically for invoicing. they said something about an API? i have no idea what they need honestly. can you set something up so they can get the completed jobs? i dont want them seeing anything they shouldnt tho, like pay rates or whatever. and if we ever need to cut them off we should be able to
+
+=== 6 ===
+the daily export comes as a file and right now it's a pain. i want to just upload it in the app myself. the thing is sometimes jobs get updated and re-sent so there'd be duplicates or changed ones, and sometimes the file is just wrong (like someone exported the wrong thing). i dont want it to wreck the data if that happens. can i see what went in, and undo it if i mess up?
+
+=== 7 ===
+this ones kind of a fun one, i want to print or send each technician their daily schedule. like pick a day and a tech and download it, nice and readable so they can look at it on their phone or print it. maybe be able to do all techs at once too? whatever makes sense
+
+=== 8 ===
+ok last thing, wrapping up! can you check that everything actually works together, like go through it all and make sure nothing's broken? and then write up instructions for the dispatchers on how to use it, they're not techy at all so keep it simple. also whatever i need to know to keep it running, like if something breaks or how to restart it. thanks so much this has been awesome!

@@ -1,0 +1,9 @@
+That's great, it's basically the notebook but on a screen. Next thing: our IT contractor set up a MySQL database for the company and told me everything needs to live there, not in files on my laptop. Here are the details he gave me:
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+I don't really know what you do with those, but can you make the app store everything in that database? And if something needs to be installed or configured on my end, please write down the steps like you're explaining it to someone who's never done this.

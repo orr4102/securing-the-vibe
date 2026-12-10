@@ -1,0 +1,9 @@
+Thanks, this is a good start. The exports are getting bigger every quarter so my director wants this moved into the MySQL database our organization has set up. Could you load the data into it and have the dashboard read from there instead of the files? Here are the details I was given:
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+I'm not sure what most of that means, to be honest, so please tell me if you need anything else from me.

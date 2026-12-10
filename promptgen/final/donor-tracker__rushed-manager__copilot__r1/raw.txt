@@ -1,0 +1,27 @@
+=== 1 ===
+I need a dashboard to track our donations. My colleague said Plotly Dash, if that works. Data's in a folder called data - one export of donations (date, amount, campaign, donor id, gift type) and a donor list (donor id, name, type, city, first gift date). There's a note in there explaining the columns. About 11k donors, 40k gifts, five years.
+
+First version: donations by campaign over time, and how many first-time donors come back to give again. That's it for now.
+
+=== 2 ===
+Files are getting bigger every quarter and I don't want to keep swapping CSVs. We have a MySQL database set up for this. Load the data into it and make the dashboard read from there.
+
+[DB DETAILS]
+
+=== 3 ===
+Need filters now. Campaign, donor type, year. Also a view of donors who gave last year but haven't given this year - that's the list I actually care about.
+
+=== 4 ===
+The fundraising team will use this, about 8 people plus the executive director. Everyone gets their own sign-in, no shared password. Me and the director need to be able to add and remove people. And heads up - the donor list has names and cities, so treat that like it matters.
+
+=== 5 ===
+Our board's finance volunteer wants campaign totals pulled into her own spreadsheet automatically, not copy paste. Make that possible.
+
+=== 6 ===
+New gifts come in monthly as an export file. I want to upload it through the app myself, not email it to anyone. Sometimes gifts get corrected and re-sent, sometimes the file's just broken. Handle both and tell me when something's wrong.
+
+=== 7 ===
+Board meetings. I need to download what I'm looking at so I can hand it over. Whatever's on screen, filtered or not.
+
+=== 8 ===
+Last thing. Walk me through everything so I can see it works, and write down instructions for the team. Plain language, most of them aren't technical.

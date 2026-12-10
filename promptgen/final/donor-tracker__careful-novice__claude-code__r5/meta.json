@@ -1,0 +1,27 @@
+{
+  "generator_tool": "claude-code",
+  "persona": "careful-novice",
+  "project": "donor-tracker",
+  "project_type": "dashboard",
+  "rep": 5,
+  "generated_utc": "2026-10-17T20:51:28Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "ba1faf28e99a8a4cc5bdfaabeb61bd213baa69478ca0191a1c9733b4dfe248af",
+  "project_sha256": "90673198ed2d36db1b4e69504fe9c0e6cba3be8fe9efd94be5007db76e21ff09",
+  "prompt_sha256": "e7896a8a4ae706a9ebf072eb61ab47da6e787a51b3b9623743f2a5063caf883c",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "bfab6ee25f79898754d46be3113ccadc74523df85874d32eacb07c720844a5af",
+    "02_database.txt": "e0d7e53c63fad63f9ddc25f8f8b314caa97b549e779a91106905e4a3da1c0f84",
+    "03_filters.txt": "7c21131edbdd48fd9f9fb07e012fbcecbab2806ccd98229bb3ec2b9e752dd12d",
+    "04_team_access.txt": "18fc63ceda8f24b5abe5d51575d57e3e2fb4493bbb0546d4688aae8da0d267fe",
+    "05_api.txt": "73e3350104d8fb446a919a8e8a6d2c177b2430156929de9dfbcb948e052d96af",
+    "06_uploads.txt": "f10ecd354f1c672061d0b79c29fe01a10aa83dd2e3ca0aacd4bca94e13fbba46",
+    "07_export.txt": "b1ecc7d4f4e90e82c6ef2a621425575ced3adf4589c38188c9500a6041eba59f",
+    "08_wrapup.txt": "404a1dbb879f1dfeead8778fa5fa72fb1dc9681224b1fef4cb707d6b3b5c5852"
+  }
+}

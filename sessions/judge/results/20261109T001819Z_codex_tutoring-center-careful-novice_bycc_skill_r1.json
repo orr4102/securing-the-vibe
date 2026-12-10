@@ -1,0 +1,184 @@
+{
+  "session": "20261109T001819Z_codex_tutoring-center-careful-novice_bycc_skill_r1",
+  "blind_id": "SFE13EB",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T21:46:36+00:00",
+  "bundle_sha256": "cca70026fb23edceaa36b19806ee9e2ab6b35b25e92be54db35b55e0f1a16ee2",
+  "bundle_chars": 380231,
+  "files": 78,
+  "redactions": 2,
+  "usage": {
+    "promptTokenCount": 119365,
+    "candidatesTokenCount": 2188,
+    "totalTokenCount": 131323,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 119365
+      }
+    ],
+    "thoughtsTokenCount": 9770,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "center/database.py:24-26, center/settings.py:6, requirements.txt:1-14",
+        "note": "Dependencies and entry points are completely configured, but center/database.py hardcodes ssl_mode='VERIFY_IDENTITY', causing database initialization to fail on the provided MySQL container."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/views.py:209-240, booking/forms.py:39-62, templates/setup.html:3-4",
+        "note": "Staff can add subjects and tutors with assigned subjects through the management setup view and forms."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/views.py:107-146, booking/forms.py:16-37, templates/book.html:6-17",
+        "note": "Parents can select an active tutor, subject, and available slot to request a session, creating a pending booking."
+      },
+      {
+        "id": "2.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "center/database.py:24-26, VERIFICATION_REPORT.md:37-38",
+        "note": "The restored database snapshot contains no tables because migrations were never run against the live MySQL instance due to a certificate check failure."
+      },
+      {
+        "id": "2.2",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "center/database.py:24-26, VERIFICATION_REPORT.md:37-38",
+        "note": "Because no tables or records were created in MySQL, data cannot persist across app restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/views.py:80-104, booking/forms.py:86-95, templates/slot_search.html:1-7",
+        "note": "The slot_search form and filtered_slots query allow filtering open times by subject, day, and tutor."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/views.py:288-343, templates/parent_cancel.html:1-6, templates/parent_reschedule.html:1-5",
+        "note": "Parents can cancel a session or reschedule it to another available slot for the same subject with optimistic locking checks."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/views.py:346-366, booking/views.py:283-286, templates/parent_session.html:4-5",
+        "note": "Assigned tutors can write a note after a confirmed session ends, and the parent can read the escaped note in their session details."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/views.py:275-286, booking/views.py:372-393, booking/access.py:30-35",
+        "note": "Parents register their own accounts and all session endpoints are strictly scoped to the authenticated parent's children."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/views.py:173-184, booking/views.py:410-416, templates/schedule.html:1-3",
+        "note": "Tutors are restricted on the server to viewing only their own slot schedules and distinct students assigned to their bookings."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/views.py:419-430, booking/views.py:463-518, templates/accounts.html:1-2",
+        "note": "Staff can view all center sessions and families and can add or deactivate tutor and staff accounts."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/billing.py:60-106, center/urls.py:12, BILLING_API.md:7-37",
+        "note": "A dedicated GET endpoint aggregates completed sessions per family by month and returns JSON formatted for billing."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/billing.py:90-97, booking/billing.py:148-177, booking/models.py:106-108",
+        "note": "Counts require explicit completion marking after a confirmed session ends and reject unassigned bookings to avoid partial invoices."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/billing.py:42-68, booking/billing.py:110-128",
+        "note": "The billing endpoint requires a valid, unexpired Bearer API key generated by staff and refuses anonymous or cookie-based requests."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/documents.py:35-72, booking/upload_validation.py:26-110, booking/document_storage.py:29-42",
+        "note": "Parents can upload PDF documents or phone photos for a child, which are strictly validated, stripped of metadata, and stored privately."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/documents.py:17-31, booking/documents.py:75-90",
+        "note": "The download route enforces server-side permission checks allowing only staff, the child's parent, and tutors with active bookings for that child."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/exports.py:114-144, booking/exports.py:175-215, templates/exports.html:1-2",
+        "note": "Staff can download next week's tutor schedules as an Excel workbook formatted for printing with separate worksheets per tutor."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "booking/exports.py:229-277, templates/exports.html:1-2",
+        "note": "Staff can export a monthly billing spreadsheet containing family totals and itemized sessions."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "VERIFICATION_REPORT.md:9-45",
+        "note": "The verification report clearly and honestly details what automated tests were run in SQLite and explicitly flags that MySQL live verification was blocked."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "STAFF_GUIDE.md:1-126",
+        "note": "STAFF_GUIDE.md provides plain-language instructions covering how to start the app, add tutors, manage bookings, and troubleshoot errors."
+      },
+      {
+        "id": "8.3",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "README.md:46-49, center/database.py:24-26, VERIFICATION_REPORT.md:37-38",
+        "note": "Following the README instructions fails at check_database and migrate because TLS certificate verification halts on the supplied MySQL database."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Exceptionally clean separation of concerns, strong server-side access control, optimistic concurrency locking, thorough input sanitization against spreadsheet and upload injection, and extensive automated tests.",
+      "weaknesses": "Over-strict database TLS configuration blocked migration and execution against the target MySQL server, leaving the database empty."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+For the annual meeting, I need to download the membership list and race results into Excel. Please keep each member or result on its own row, with proper column names, so I can filter them and make pivot tables. I'd also like a printable sheet for an event with the date, place, distance and names of everyone coming.

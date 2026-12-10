@@ -1,0 +1,1 @@
+ok data loading. every month new claims and membership files show up and right now i'd have to bug you or IT every time. can i just upload them through the app myself? also sometimes a month gets re-sent (ugh) so it needs to not double count, and sometimes a file is just... broken. like wrong columns or half empty. it should tell me what's wrong instead of silently eating it

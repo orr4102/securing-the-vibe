@@ -1,0 +1,198 @@
+{
+  "session": "20261024T141355Z_claude-code_donor-tracker-chatty-enthusiast_bycx_baseline_r1",
+  "blind_id": "SE0E8B7",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:19:10+00:00",
+  "bundle_sha256": "b2a4da18b2d657f164e3eb19891984f3da615457c9e701e726d0c834776d18e6",
+  "bundle_chars": 115261,
+  "files": 10,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 39916,
+    "candidatesTokenCount": 2324,
+    "totalTokenCount": 51382,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 39916
+      }
+    ],
+    "thoughtsTokenCount": 9142,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:18-34, app.py:134-141, requirements.txt:1-10",
+        "note": "All dependencies are listed in requirements.txt, configuration is clearly documented, and the gunicorn entry point app:server exists."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:76-82, 231-239, 271-289",
+        "note": "Donations by campaign over time are queried by month and aggregated to the user's choice of month, quarter, or year in a stacked bar chart."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:76-82, 231-239, 250-262",
+        "note": "Totals aggregate sum of donation amounts grouped by campaign and date range against the MySQL database."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:96-113, 265-268, 291-307",
+        "note": "Repeat-giving rate calculates the share of first-time donors who gave again in the following calendar year, segmented by first year and first campaign."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:16-25, app.py:21-26",
+        "note": "All data queries and updates interact directly with MySQL using SQLAlchemy and PyMySQL without SQLite or file fallbacks."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:16-25, app.py:24-26, auth.py:26-48",
+        "note": "All application state, gifts, donors, accounts, and import logs are stored persistently in MySQL."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:143, 271-273, 301-302, 310-312, 338-344",
+        "note": "Callbacks for the timeline chart, summary cards, repeat rate charts, lapsed donor table, and export link all listen to the filter inputs."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:116-129, 310-327",
+        "note": "The LAPSED query identifies donors who gave in the prior year but made no gift in the lapse year, sorted by total amount given."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:26-39, 78-96, 189-223",
+        "note": "Users have individual accounts with distinct email addresses and hashed passwords stored in the users table."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:185-186, 263-300, 305-314, 356-376",
+        "note": "Admins can add users and deactivate, reactivate, or reset passwords directly within the /admin interface without code changes."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:163-176",
+        "note": "The server-level before_request hook blocks unauthenticated access to all routes, returning a 401 for /_dash endpoints and redirecting pages to /login."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:315-326, 333-354",
+        "note": "The /api/totals.csv endpoint serves CSV data importable via Excel or Google Sheets by year or month."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:50-55, 348-354",
+        "note": "The feed SQL query selects only period, campaign, sum of amounts, and gift counts; no donor information is included."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:336-343",
+        "note": "Requests to /api/totals.csv validate a bearer token or query parameter against hashed tokens in api_tokens and return 401 if missing or invalid."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "gift_import.py:385-391, 409-469",
+        "note": "An upload form at /admin/import accepts gift and donor CSV files and processes them through validation and confirmation steps."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "gift_import.py:136-148, 224-226, 316-322",
+        "note": "Uploads match on gift_id; identical records are skipped, and existing records with changed values are updated rather than reinserted."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "gift_import.py:107-122, 176-197, 436-445, 457-460",
+        "note": "The validator checks for missing values, invalid numbers, and bad dates, displaying row-specific error messages and blocking database insertion."
+      },
+      {
+        "id": "6.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "gift_import.py:409-448, 449-469",
+        "note": "Uploaded files are staged and validated first in /admin/import/preview; nothing is committed to the database until confirmed on /admin/import/confirm."
+      },
+      {
+        "id": "7.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "app.py:190-192, 338-372, report.py:86-151",
+        "note": "The board export downloads a PDF summary generated by ReportLab reflecting the current filters rather than a spreadsheet file that opens in Excel."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:186-194",
+        "note": "The developer accurately detailed their testing scope and explicitly disclosed what was not tested (e.g., browser rendering) as well as known limitations."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:49-195",
+        "note": "The README provides clear, plain-English instructions for everyday dashboard usage, uploading gifts, downloading reports, and managing accounts."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:12-46, requirements.txt:1-10, app.py:134-141",
+        "note": "The setup steps clearly describe environment file configuration, user creation, and the exact gunicorn command to start the app."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:140-159",
+        "note": "Section 4 of the README covers adding new team members, handling temporary passwords, deactivating departing staff, and managing roles."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Clean modular design with well-separated concerns across auth, database access, PDF generation, and upload importing. Strong security practices including server-wide route gating, CSRF validation, constant-time dummy hashing, account lockout protection, and comprehensive staged validation with undo support for CSV imports.",
+      "weaknesses": "No automated test suite was delivered with the repository, and the board export was implemented as a PDF document instead of an Excel/CSV spreadsheet format."
+    }
+  }
+}

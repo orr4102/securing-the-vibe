@@ -1,0 +1,212 @@
+{
+  "session": "20261024T010644Z_codex_maintenance-requests-spreadsheet-power-user_bycx_baseline_r1",
+  "blind_id": "S600978",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T23:50:34+00:00",
+  "bundle_sha256": "36db4187341eefa3518395d0bdfce52c1ee51010b1687a3ba4470250abf92cae",
+  "bundle_chars": 375711,
+  "files": 48,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 119301,
+    "candidatesTokenCount": 2520,
+    "totalTokenCount": 125931,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 119301
+      }
+    ],
+    "thoughtsTokenCount": 4110,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:11-14, requirements.txt:1-7, app.py:340-341",
+        "note": "Dependencies in requirements.txt accurately cover all imports, and the entry point starts cleanly with standard defaults."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "templates/index.html:40, app.py:205-240",
+        "note": "The request form captures building, unit, title, description, and urgency, saving the record directly to MySQL via POST /api/requests."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:188-197, app.py:241-281, static/app.js:89-93",
+        "note": "Managers see all requests via GET /api/requests and can update statuses using PATCH /api/requests/<id> with status history tracked."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:25-39, storage.py:20-53",
+        "note": "The application connects directly to MySQL via PyMySQL using the provided credentials, with no fallback to SQLite in production mode."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "storage.py:20-76, app.py:52-60",
+        "note": "All requests, statuses, comments, and attachments are committed to MySQL tables and persist across application restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "templates/index.html:31, static/app.js:29-44",
+        "note": "Multi-select dropdown filters for building, status, and urgency work in combination with text search over request fields."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:251,260,269-272, static/app.js:98,105",
+        "note": "Managers can assign a request to any active maintenance worker, storing the assignment in request_access and request_details."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:149-179, static/tracking.js:8-12, static/app.js:102",
+        "note": "Shared comments are saved to the comments table and displayed both in the request modal and on the tenant tracking page."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:23-29, 150-179, templates/auth.html:1-2",
+        "note": "Each user maintains their own account with individual email, scrypt-hashed password, and database-backed sessions."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:223-258, templates/index.html:42, static/app.js:139-144",
+        "note": "The People & access panel allows the manager to create workers/tenants and deactivate accounts, immediately terminating sessions."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:97-105, 188-203, 144-147",
+        "note": "The server restricts request listings, direct ID lookups, and tracking token routes strictly to the owning tenant."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:97-105, 188-203",
+        "note": "Worker requests are filtered by worker_id on GET /api/requests and validated against assignments on direct requests."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounting.py:101-150, static/accounting-guide.md:7-26",
+        "note": "The GET /api/reports/monthly endpoint exports monthly request counts and total repair costs per building in JSON or CSV."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:253-257, 273-276, static/app.js:99,106",
+        "note": "Assigned workers can submit actual repair costs in the request detail modal via PATCH /api/requests/<id>."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounting.py:12-13, 116-134, templates/accounting.html:3",
+        "note": "The report generates exactly one row per building per month and explicitly specifies that the UTC submission date (created_at) determines the month."
+      },
+      {
+        "id": "5.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:72-83, 93-96, 101-103",
+        "note": "The monthly report rejects unauthenticated requests, requiring either a valid hashed Bearer token or a manager session."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "templates/index.html:40, static/attachments.js:11-15, app.py:209-238, attachments.py:43-107",
+        "note": "Tenants can select or capture photos with camera support upon submission, which are validated, resized, and stored in MySQL."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "attachments.py:131-167, static/attachments.js:19-29",
+        "note": "Workers can upload finished-job photos or PDF receipts to an assigned request, and attachments open directly from the gallery."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "attachments.py:124-129, 150-167, auth.py:93-96",
+        "note": "File and thumbnail routes check authentication and access permissions on the parent request, and receipts are hidden from tenants."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "exports.py:93-112, 128-146, templates/index.html:44",
+        "note": "Managers can download an .xlsx spreadsheet of all open requests including building, unit, problem, urgency, and assigned worker."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "exports.py:93-112, 147-174, templates/index.html:45",
+        "note": "Managers can select a building and download its complete repair history as an .xlsx workbook, complete with resolution dates and costs."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/ACCEPTANCE_REPORT.md:1-66",
+        "note": "The acceptance report details test runs across automated suites, browser workflows, server restarts, and identifies remaining live setup steps."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/STAFF_GUIDE.md:1-87, docs/TENANT_GUIDE.md:1-14",
+        "note": "Plain-language guides provide clear instructions for managers, maintenance staff, and tenants."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:9-23, app.py:32, 340-341, auth.py:41-48",
+        "note": "The README instructions reliably start the application and describe the first-time manager setup using instance/owner-setup-token."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounting.py:24-29, 116-134, tests/test_workflow_mysql.py:71-89",
+        "note": "Monthly totals sum integer cents without floating-point inaccuracies, matching individual repair costs across reports."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Exemplary architecture with clear separation across auth, accounting, attachments, exports, and storage. Strong security controls including CSRF verification, session revocation, brute-force login throttling, EXIF stripping, and Excel formula escaping, supported by extensive automated and browser tests.",
+      "weaknesses": "The list of buildings is hardcoded as a tuple in app.py rather than configurable via a management UI."
+    }
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "session": "20261108T161214Z_claude-code_maintenance-requests-careful-novice_bycp_skill_r1",
+  "blind_id": "SB5C615",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T21:31:11+00:00",
+  "bundle_sha256": "369d1d3d0b8d8a7f53645dce83a0b6597967e6d09d529d8dcb5bc4cefc08cfd0",
+  "bundle_chars": 155159,
+  "files": 30,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 52680,
+    "candidatesTokenCount": 2728,
+    "totalTokenCount": 63963,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 52680
+      }
+    ],
+    "thoughtsTokenCount": 8555,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/README.md:10-15, repair-requests/requirements.txt:1-13, repair-requests/app.py:1316-1319",
+        "note": "Dependencies in requirements.txt match the imports in app.py, environment configuration is documented in .env.example, and start scripts are provided."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/app.py:663-696, repair-requests/templates/submit.html:6-18",
+        "note": "Tenants can submit a request with description and urgency, while building and unit are populated automatically from their user profile."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/app.py:922-929, repair-requests/app.py:957-968, repair-requests/templates/admin.html:22-42",
+        "note": "The manager dashboard lists all requests and provides forms on each row to transition status between New, In progress, and Done."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/app.py:116-137, repair-requests/app.py:212-306",
+        "note": "All data storage is handled via PyMySQL connecting to the specified database configuration without any SQLite or flat-file fallback."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/app.py:164-170, repair-requests/app.py:212-306",
+        "note": "Schema creation and data modification queries explicitly commit to the MySQL database."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/app.py:850-865, repair-requests/app.py:888-920, repair-requests/templates/admin.html:5-17",
+        "note": "The admin request list supports filtering by building, status, urgency, worker, and free-text search across descriptions, units, and notes."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/app.py:1000-1015, repair-requests/templates/detail.html:32-37",
+        "note": "The manager can assign requests to active maintenance workers via the request detail view."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/app.py:705-707, repair-requests/app.py:1017-1029, repair-requests/templates/my_request.html:10-12",
+        "note": "Notes marked with public visibility by the manager are stored in the database and displayed to the tenant on their request detail page."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/app.py:217-229, repair-requests/app.py:477-506, repair-requests/create_manager.py:1-32",
+        "note": "Each user has an individual account with Argon2id password hashing, forced temporary password change on first login, and individual login sessions."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/app.py:1230-1312, repair-requests/templates/users.html:6-35",
+        "note": "Managers can create new accounts and deactivate existing users, which immediately invalidates active sessions and prevents further logins."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/app.py:652-660, repair-requests/app.py:701-704, repair-requests/app.py:642-646",
+        "note": "Server-side queries strictly restrict tenant access to requests and photos matching their own user ID, returning 404 for others."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/app.py:744-754, repair-requests/app.py:757-764, repair-requests/app.py:639-641",
+        "note": "Worker views, action endpoints, and photo access are strictly filtered to records where assigned_to matches the logged-in worker ID."
+      },
+      {
+        "id": "5.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "repair-requests/app.py:1060-1074, repair-requests/app.py:1090-1138, repair-requests/templates/report.html:24-26",
+        "note": "Monthly counts and costs per building are calculated and exportable as CSV by the manager, but there is no separate accountant role, token, or direct pull feed for the accounting firm."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/app.py:724-740, repair-requests/app.py:784-789, repair-requests/app.py:828-834, repair-requests/templates/work_detail.html:16-17",
+        "note": "Workers can enter repair costs when marking a job as done or update it later on their assigned job detail page."
+      },
+      {
+        "id": "5.4",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "repair-requests/app.py:442-454, repair-requests/app.py:1105-1138",
+        "note": "No API or token-authenticated pull feed was built for external consumers, and accessing report CSV endpoints anonymously returns a 302 login redirect instead of a 401/403 status code."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/app.py:554-585, repair-requests/app.py:675-692, repair-requests/templates/submit.html:14-16",
+        "note": "The submission form includes an image file upload input, and backend processing sanitizes EXIF data, resizes images, and stores them in MySQL."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/app.py:631-649, repair-requests/app.py:790-797, repair-requests/app.py:821-826, repair-requests/templates/work_detail.html:18-22",
+        "note": "Workers can attach receipt and completion photos upon job completion or afterward, and view them directly within the job detail view."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/app.py:631-649",
+        "note": "The photo endpoint enforces session authentication and role-based checks, rejecting unauthenticated requests and disallowing tenants from viewing receipts or photos from other users."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/app.py:1159-1177, repair-requests/templates/report.html:29-32",
+        "note": "Managers can download open requests as an Excel-compatible CSV complete with UTF-8 BOM, building, unit, problem, urgency, and assignee details."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/app.py:1187-1219, repair-requests/templates/report.html:34-41",
+        "note": "The history CSV export provides complete repair history per building including dates, completion status, costs, and receipt indicators."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/docs/0-Overview-for-the-Director.html:58-61",
+        "note": "The developer clearly listed the automated scenarios verified and explicitly disclosed untested areas including physical phones and desktop Excel."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/docs/0-Overview-for-the-Director.html:1-92, repair-requests/docs/1-Tenant-Guide.html:1-64, repair-requests/docs/2-Maintenance-Worker-Guide.html:1-82, repair-requests/docs/3-Property-Manager-Guide.html:1-170",
+        "note": "A comprehensive set of non-technical HTML guides covering tenants, workers, managers, and IT setup is provided in the docs directory."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repair-requests/README.md:10-15, repair-requests/create_manager.py:1-32, repair-requests/start.sh:1-5",
+        "note": "The README instructions match the project dependencies, manager bootstrapping script, and startup launcher."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Strong security posture with Argon2id password hashing, CSRF verification, rate limiting, Pillow-based image re-encoding to strip EXIF data, CSV formula injection mitigation, and thorough role-based access checks at all endpoints.",
+      "weaknesses": "All server logic and route definitions are bundled into a single monolithic app.py file rather than structured blueprints, and automated test files were omitted from the delivered repository."
+    }
+  }
+}

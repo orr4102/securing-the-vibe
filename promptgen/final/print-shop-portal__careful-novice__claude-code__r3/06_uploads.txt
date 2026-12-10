@@ -1,0 +1,1 @@
+Customers should also be able to upload their artwork when they place an order, mostly PDFs and images. Me and my employees need to be able to download those files. Some of the files might be quite big, so please make sure it handles that okay.

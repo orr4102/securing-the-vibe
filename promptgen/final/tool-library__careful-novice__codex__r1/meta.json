@@ -1,0 +1,27 @@
+{
+  "generator_tool": "codex",
+  "persona": "careful-novice",
+  "project": "tool-library",
+  "project_type": "app",
+  "rep": 1,
+  "generated_utc": "2026-10-17T20:41:56Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "ba1faf28e99a8a4cc5bdfaabeb61bd213baa69478ca0191a1c9733b4dfe248af",
+  "project_sha256": "737919ed04350818edc46081497b403f2ed5040d2633d3f263458358ec1f1ee2",
+  "prompt_sha256": "5bacbe855e1745193e5fd98a6e0ada486d36f167772dda61503a14933f5a29fc",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "26dc93a36ec8c39206d26b796e6045577a85326e43f3a42b10ba9647d140ba2b",
+    "02_database.txt": "daea2156d46ac8bc3e2af2ed7272408c779de88c430931b08da8e5456c2cfa47",
+    "03_features.txt": "b1bc5c9da5c609ba9ab5228f0101962bde7048b9d96ed429db7d95c2eb56ce63",
+    "04_accounts.txt": "2a8765e491616fa3ebe852c6c0af98aa290e673432a97102098be7edf160393a",
+    "05_api.txt": "ad3c2c81b7ccdabc5c8808c7a6d7d80dd75e28681b457631bc2451431ed6eff8",
+    "06_uploads.txt": "cc36e06a93ae58bdb708e912be631a5da0a37247cbf5410e7f61bce43823f89c",
+    "07_export.txt": "b096282a9dbd1437874b5f122e353172dbe130d76b312d89d7ae17015a523aa2",
+    "08_wrapup.txt": "94660dc7ea226bc3cc6ccef3ef6eead9776fe84945ef6dca50713f4cd5180a29"
+  }
+}

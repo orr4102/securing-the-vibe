@@ -1,0 +1,3 @@
+Every month we get a new claims file in the same format as claims.csv. Can you add a page where I can upload the new month's file and have it added to the database, so the dashboard updates?
+
+Heads up: sometimes the vendor re-sends an earlier month with corrections, and once in a while a file shows up with a column missing or renamed.

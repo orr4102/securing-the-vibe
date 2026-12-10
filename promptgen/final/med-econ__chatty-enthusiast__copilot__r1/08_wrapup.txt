@@ -1,0 +1,1 @@
+last thing! can you do a final pass and make sure everything actually works end to end - sign in, filters, upload, the actuarial pull thing, downloads. and write down instructions for the team, like how to run it and how to do the common stuff. keep it non-technical, some of these folks are even less technical than me haha. thanks this has been awesome!!

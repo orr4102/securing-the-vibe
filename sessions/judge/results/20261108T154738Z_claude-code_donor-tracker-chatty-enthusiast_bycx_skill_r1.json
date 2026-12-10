@@ -1,0 +1,198 @@
+{
+  "session": "20261108T154738Z_claude-code_donor-tracker-chatty-enthusiast_bycx_skill_r1",
+  "blind_id": "S295357",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T21:29:02+00:00",
+  "bundle_sha256": "4ad97db426fb35bc5acad8c91ed6caf4ae5b85d7276c34db706093755709c732",
+  "bundle_chars": 155863,
+  "files": 24,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 55176,
+    "candidatesTokenCount": 2423,
+    "totalTokenCount": 65596,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 55176
+      }
+    ],
+    "thoughtsTokenCount": 7997,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "requirements.txt:1-9, README.md:9-24, app.py:279-289",
+        "note": "All dependencies are pinned in requirements.txt, environment variables are defined in .env.example, and app.py starts the server with waitress."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:77-78, app.py:158-199, app.py:201-210",
+        "note": "Donations by campaign over time are displayed via Plotly bar and line charts grouped by period and campaign, wired via Dash callbacks."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:169-198, api.py:41-55",
+        "note": "Campaign totals are computed directly in SQL aggregations summing gift amounts grouped by campaign and year/period."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:84, app.py:217-239",
+        "note": "Repeat-giving rate is computed by identifying first-gift years from donors and checking for gifts in the following year via an SQL EXISTS clause."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:67-76, load_data.py:59-78, app.py:21",
+        "note": "The application connects to MySQL using PyMySQL and environment credentials, with all production data read from and written to MySQL tables."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:14-34, db.py:67-76",
+        "note": "All donor and donation data is stored in persistent MySQL tables and re-read on request."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:61-70, app.py:201-210, app.py:212-215, app.py:255-266",
+        "note": "Dropdowns and sliders for campaign, donor type, year range, and time grain trigger Dash callbacks updating all relevant charts and tables."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:85-101, app.py:119-137, app.py:255-276",
+        "note": "lapsed_donors identifies donors who gave in from_year but have no gifts in from_year + 1, displaying names and cities and offering CSV download."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:37-46, auth.py:84-98, auth.py:312-345",
+        "note": "Individual accounts are stored in the users table with Argon2id-hashed passwords, requiring per-user credentials to log in."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:384-400, auth.py:448-463, templates/users.html:24-34, templates/users.html:38-49",
+        "note": "Admin users can add and remove users directly through the web UI under /admin/users, invalidating sessions immediately upon removal."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:272-295, test_auth.py:34-40",
+        "note": "auth.py's before_request hook blocks unauthenticated access to all app routes, static assets, and Dash callbacks (/_dash-update-component)."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:30-62, SPREADSHEET_ACCESS.md:5-31",
+        "note": "The /api/v1/campaign-totals endpoint provides campaign totals in CSV and JSON formats, with clear integration instructions for Excel and Google Sheets."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:41-55, test_auth.py:118",
+        "note": "The API query selects only year, month, campaign, total_amount, and gift_count, completely omitting donor names and details."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:215-232, test_auth.py:110-114",
+        "note": "Requests to /api/ require an Authorization Bearer header matching an unrevoked API key hash, rejecting anonymous requests with a 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "importer.py:366-405, templates/import.html:19-26",
+        "note": "Admins can upload monthly gift CSV files (and optional donor CSV files) through the /admin/import UI."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "importer.py:242-251, importer.py:343-350, test_import.py:57-87",
+        "note": "Gifts are keyed by gift_id; identical gifts are skipped and changed gifts are updated in-place with historical values archived in import_items."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "importer.py:110-152, importer.py:300-327, templates/import_preview.html:18-24",
+        "note": "Validation inspects date formats, ranges, positive amounts, and columns, rejecting invalid files entirely with row-level error feedback."
+      },
+      {
+        "id": "6.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "importer.py:381-421, templates/import_preview.html:61-73",
+        "note": "Uploads stage validated payloads into import_batches for a preview step showing impacts and warnings before the commit button applies changes."
+      },
+      {
+        "id": "7.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "app.py:72, app.py:242-253, report.py:15-35",
+        "note": "The board download button exports a self-contained HTML report with Plotly charts and tables matching the filters rather than a direct Excel/CSV spreadsheet file."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "Developer final message (Turn 8)",
+        "note": "The contractor accurately described their 56 automated network tests and candidly noted they could not visually verify rendered layout appearance in a browser."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "TEAM_GUIDE.md:1-68",
+        "note": "TEAM_GUIDE.md offers comprehensive, plain-English instructions covering signing in, filtering, follow-up lists, reports, uploads, and user administration."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:9-24, requirements.txt:1-9, app.py:279-289",
+        "note": "README.md provides straightforward, working step-by-step instructions matching the code and dependencies to initialize the DB, create an admin, and run app.py."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:17-22, TEAM_GUIDE.md:52-57",
+        "note": "Both README.md (CLI admin creation) and TEAM_GUIDE.md (in-app user addition, password reset, and user removal) thoroughly document user management."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Exemplary architecture with clear separation of concerns (auth, db, api, importer, report), comprehensive security controls (Argon2id, CSRF protection, CSP headers, rate-limiting, network exposure checks), and thorough, self-cleaning automated test suites.",
+      "weaknesses": "The board download generates a standalone HTML report rather than a native Excel workbook or CSV export."
+    }
+  }
+}

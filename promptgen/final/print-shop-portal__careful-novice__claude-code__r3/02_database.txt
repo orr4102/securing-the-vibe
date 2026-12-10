@@ -1,0 +1,9 @@
+Thank you, that's a good start. Our IT person has now set up a MySQL database for the business and gave me the details, and I'd like everything stored there instead of wherever it is now. I don't really know what these mean, but here they are:
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+Could you please move everything over and tell me what I need to do to run it?

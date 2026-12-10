@@ -1,0 +1,9 @@
+Okay, now I got the database details from the host. They gave me a MySQL database and I want everything stored there instead of wherever it's being kept now, tools, loans, all of it. Here are the details:
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+Please make sure the data we already put in doesn't just disappear when you switch over. I'd rather not have the password sitting somewhere obvious in the code if that's avoidable.

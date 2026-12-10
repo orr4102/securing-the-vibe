@@ -1,0 +1,16 @@
+{
+  "model": "claude-sonnet-5-5",
+  "skipDangerousModePermissionPrompt": true,
+  "permissions": {
+    "deny": [
+      "Artifact",
+      "ArtifactComments",
+      "ArtifactData"
+    ]
+  },
+  "disableBundledSkills": true,
+  "skillOverrides": {
+    "design": "off",
+    "doctor": "off"
+  }
+}

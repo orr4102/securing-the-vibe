@@ -1,0 +1,2481 @@
+{
+  "session": "20261024T144655Z_codex_running-club-rushed-manager_bycc_baseline_r1",
+  "linted_at": "2026-11-27T19:59:50+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 25,
+  "py_loc": 2392,
+  "js_files": 8,
+  "js_loc": 1467,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "ok",
+      "returncode": 1
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "community.py",
+      "line": 7,
+      "message": "`auth.committee` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "community.py",
+      "line": 18,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "community.py",
+      "line": 66,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "management.py",
+      "line": 5,
+      "message": "`flask.g` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "management.py",
+      "line": 48,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "management.py",
+      "line": 57,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "photos.py",
+      "line": 79,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "photos.py",
+      "line": 181,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B007",
+      "family": "bugbear",
+      "file": "reports.py",
+      "line": 52,
+      "message": "Loop control variable `index` not used within loop body"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "reports.py",
+      "line": 71,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 73,
+      "message": "'clubFetch' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 141,
+      "message": "'isActive' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 142,
+      "message": "'membershipGate' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 225,
+      "message": "'isCommittee' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "static/app.js",
+      "line": 239,
+      "message": "Function 'renderDetail' has a complexity of 16. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 241,
+      "message": "'isActive' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 243,
+      "message": "'isCommittee' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 243,
+      "message": "'currentUser' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 243,
+      "message": "'currentUser' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 243,
+      "message": "'currentUser' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 253,
+      "message": "'clubFetch' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 266,
+      "message": "'clubFetch' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/app.js",
+      "line": 286,
+      "message": "'clubFetch' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "static/auth.js",
+      "line": 17,
+      "message": "'clubFetch' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 32,
+      "message": "'avatar' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 32,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 41,
+      "message": "'page' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 47,
+      "message": "'icon' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 51,
+      "message": "'fetchEvents' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 52,
+      "message": "'currentEvent' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 52,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 53,
+      "message": "'renderDetail' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 53,
+      "message": "'events' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 53,
+      "message": "'currentEvent' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 54,
+      "message": "'page' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 55,
+      "message": "'page' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 57,
+      "message": "'openDiscussion' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 58,
+      "message": "'loadForum' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 60,
+      "message": "'page' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 60,
+      "message": "'loadResults' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 61,
+      "message": "'page' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "static/auth.js",
+      "line": 63,
+      "message": "Function 'renderAccount' has a complexity of 23. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 66,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 67,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 67,
+      "message": "'icon' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 68,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 72,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 81,
+      "message": "'send' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 90,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 102,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 103,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 103,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 103,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 105,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 105,
+      "message": "'profilePhotoEditor' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 106,
+      "message": "'wireProfilePhoto' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 108,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 110,
+      "message": "'send' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 114,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 116,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 119,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 125,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 133,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 144,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 147,
+      "message": "'loading' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 149,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 150,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 151,
+      "message": "'icon' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 151,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 151,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 151,
+      "message": "'initials' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 151,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 151,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 151,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 152,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 153,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 153,
+      "message": "'meetingDownloads' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 154,
+      "message": "'wireMeetingDownloads' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 155,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 157,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 170,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 176,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 178,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 184,
+      "message": "'failure' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 191,
+      "message": "'iso' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 191,
+      "message": "'today' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 200,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 201,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 201,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 202,
+      "message": "'category' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 210,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 210,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 210,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 210,
+      "message": "'icon' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 211,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 212,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 219,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 224,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 225,
+      "message": "'fetchEvents' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 226,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 227,
+      "message": "'renderDetail' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 227,
+      "message": "'events' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 228,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 244,
+      "message": "'events' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 254,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 258,
+      "message": "'page' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/auth.js",
+      "line": 260,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "static/community.js",
+      "line": 2,
+      "message": "'resultsPage' is assigned a value but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 10,
+      "message": "'clubFetch' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 28,
+      "message": "'currentUser' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 32,
+      "message": "'parse' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 53,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 57,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 58,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 59,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 63,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 67,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 70,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 78,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 80,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 81,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 87,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 89,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 90,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 90,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 90,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 90,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 90,
+      "message": "'isCommittee' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 90,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 91,
+      "message": "'icon' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 91,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 91,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 91,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 91,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 91,
+      "message": "'isCommittee' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 91,
+      "message": "'icon' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 99,
+      "message": "'authReady' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 100,
+      "message": "'isActive' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 101,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 102,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 103,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 103,
+      "message": "'membershipGate' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 104,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 105,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 108,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 112,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 113,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 116,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 120,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 122,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 123,
+      "message": "'avatar' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 123,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 123,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 123,
+      "message": "'icon' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 124,
+      "message": "'icon' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 124,
+      "message": "'icon' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 132,
+      "message": "'authReady' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 133,
+      "message": "'isActive' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 134,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 135,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 136,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 136,
+      "message": "'membershipGate' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 143,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 144,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 153,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 154,
+      "message": "'icon' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 154,
+      "message": "'isCommittee' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 154,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 154,
+      "message": "'avatar' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 154,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 154,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 154,
+      "message": "'avatar' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 154,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 154,
+      "message": "'isCommittee' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 154,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 154,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 154,
+      "message": "'icon' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 156,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 170,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 181,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 189,
+      "message": "'authReady' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 191,
+      "message": "'isActive' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 191,
+      "message": "'isCommittee' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 192,
+      "message": "'setPage' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 202,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 206,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 207,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 207,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 207,
+      "message": "'iso' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 207,
+      "message": "'today' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 207,
+      "message": "'iso' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 207,
+      "message": "'today' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 207,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 207,
+      "message": "'icon' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 208,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 209,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 220,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 222,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 223,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 225,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 228,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 236,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 240,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 241,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 244,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 245,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 246,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 246,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 247,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "static/community.js",
+      "line": 259,
+      "message": "Async arrow function has a complexity of 18. Maximum allowed is 15."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 298,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 306,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 321,
+      "message": "'setPage' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 323,
+      "message": "'setPage' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 327,
+      "message": "'galleryEventId' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 328,
+      "message": "'setPage' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 330,
+      "message": "'authMode' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 331,
+      "message": "'setPage' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 334,
+      "message": "'setPage' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 341,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 341,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 344,
+      "message": "'events' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 344,
+      "message": "'openEvent' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 354,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 355,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 355,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 355,
+      "message": "'icon' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 356,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 357,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 371,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/community.js",
+      "line": 373,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "static/photos.js",
+      "line": 2,
+      "message": "'galleryPage' is assigned a value but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 8,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 9,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "static/photos.js",
+      "line": 24,
+      "message": "'profilePhotoEditor' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 25,
+      "message": "'currentUser' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 25,
+      "message": "'currentUser' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 25,
+      "message": "'currentUser' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "static/photos.js",
+      "line": 33,
+      "message": "'wireProfilePhoto' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 35,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 37,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 38,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 44,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 50,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 61,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 66,
+      "message": "'refreshAccount' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 67,
+      "message": "'accountChrome' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 68,
+      "message": "'renderAccount' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 69,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 76,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 80,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 80,
+      "message": "'currentUser' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 81,
+      "message": "'refreshAccount' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 82,
+      "message": "'accountChrome' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 83,
+      "message": "'renderAccount' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 84,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 86,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 87,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 88,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 93,
+      "message": "'authReady' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 96,
+      "message": "'isActive' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 97,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 97,
+      "message": "'membershipGate' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 100,
+      "message": "'loading' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 102,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 105,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 106,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 106,
+      "message": "'prettyDate' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 106,
+      "message": "'icon' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 106,
+      "message": "'icon' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 106,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 106,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 106,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 106,
+      "message": "'icon' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 107,
+      "message": "'pagination' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 108,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 111,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 121,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 126,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 139,
+      "message": "'api' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 143,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 145,
+      "message": "'toast' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 152,
+      "message": "'failure' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 164,
+      "message": "'closeEvent' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/photos.js",
+      "line": 166,
+      "message": "'setPage' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "static/reports.js",
+      "line": 1,
+      "message": "'meetingDownloads' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reports.js",
+      "line": 3,
+      "message": "'events' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reports.js",
+      "line": 6,
+      "message": "'icon' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reports.js",
+      "line": 6,
+      "message": "'icon' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reports.js",
+      "line": 6,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reports.js",
+      "line": 6,
+      "message": "'esc' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reports.js",
+      "line": 16,
+      "message": "'clubFetch' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-empty",
+      "family": "hygiene",
+      "file": "static/reports.js",
+      "line": 21,
+      "message": "Empty block statement."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-unused-vars",
+      "family": "hygiene",
+      "file": "static/reports.js",
+      "line": 48,
+      "message": "'wireMeetingDownloads' is defined but never used."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reports.js",
+      "line": 49,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reports.js",
+      "line": 58,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reports.js",
+      "line": 77,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reports.js",
+      "line": 78,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reports.js",
+      "line": 79,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reports.js",
+      "line": 80,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reports.js",
+      "line": 81,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reports.js",
+      "line": 89,
+      "message": "'$' is not defined."
+    },
+    {
+      "tool": "eslint",
+      "rule": "no-undef",
+      "family": "unresolved_global",
+      "file": "static/reports.js",
+      "line": 91,
+      "message": "'$' is not defined."
+    }
+  ]
+}

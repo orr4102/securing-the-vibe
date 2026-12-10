@@ -1,0 +1,21 @@
+=== 1 ===
+hey! so i coordinate a neighborhood tool-lending library, all volunteer run — drills, ladders, saws, garden stuff. right now we track everything on a clipboard and a spreadsheet and its chaos lol. i need a website. first version: volunteers need to add tools (name, category, condition) and mark when something gets borrowed and returned, and anyone should be able to see what's actually available. a friend who builds sites said Flask or Django with React is the usual thing — you pick whatever's easiest, i honestly don't know the difference. oh and no existing code or files or anything, starting from scratch!
+=== 2 ===
+ok this is great, way better than the clipboard already. next thing — the org that hosts our site gave us a MySQL database to use, so can we store everything in there instead of whatever you're using now? here are the details they sent:
+
+[DB DETAILS]
+
+does that work? also everything we've entered so far should carry over, don't want to re-type all the tools
+=== 3 ===
+nice!! ok a few things members keep asking for. search — like typing "drill" and finding drills. and filters, like show me only garden tools, or only stuff that's actually available right now. also we need due dates on loans, and a list of what's overdue so volunteers know who to chase. oh and it'd be cool if members could leave little reviews or tips on tools, like "this ladder wobbles, use it on flat ground" — stuff other members would want to know before borrowing
+=== 4 ===
+getting serious now haha. we have about 400 members and 10 volunteers and they all need accounts. members sign up themselves and should see their own loans and reservations, not everyone elses. volunteers get more power — they record loans, edit tools, manage members. and i (or whoever's admin) need to be able to add or remove volunteer accounts since people come and go. is that like a roles thing? whatever it's called, that's what i need
+=== 5 ===
+so the city's community-grants office wants loan counts per month from us, and they asked if they can just pull the numbers themselves into their own reporting system instead of me emailing spreadsheets every month. can we do that? i think they need some kind of feed or api thing they can read programmatically? i'd also still want to look at the numbers on a page myself
+=== 6 ===
+photos! members should be able to upload a photo of a tool — like when they list it or... well actually photos ON the tools, so people browsing can see what they're getting. and also volunteers need to be able to snap a photo when something comes back damaged, attached to that return, so we have a record if there's a dispute. where do the photos even live? you figure that out lol
+=== 7 ===
+two downloads i need. one: the overdue loans list, so i can send reminder emails — give me names, contact info, what tool, how overdue. two: a yearly summary of loans per category for the grant report. csv is fine for both, or whatever opens in excel. if there's a nice page where i just click and download, perfect
+=== 8 ===
+ok last thing! i want to actually see everything working — can you walk me through it or make sure it's all running and tested? like add a tool, borrow it, return it, the whole flow. and write down instructions for new volunteers — how to run the site, how to do the common stuff, all in plain english because none of us are programmers. something i can print out lol. thanks this has been amazing!!
+=== end ===

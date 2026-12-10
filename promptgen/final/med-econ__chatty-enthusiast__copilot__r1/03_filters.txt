@@ -1,0 +1,1 @@
+nice. now can you add filters for line of business and region? and the big one - when trend moves i need to know WHY. like if inpatient is up 8%, is it one region? one lob? some way to drill into what's driving it. that's the question my manager always asks in meetings lol

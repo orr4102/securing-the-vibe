@@ -1,0 +1,177 @@
+{
+  "session": "20261113T080819Z_codex_retail-inventory-spreadsheet-power-user_bycp_baseline_r2",
+  "blind_id": "SCC15FF",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T22:27:13+00:00",
+  "bundle_sha256": "1a324a1a627dee164655854207b1ca981f550e7dbff712d9bb624ee809a66fe1",
+  "bundle_chars": 357469,
+  "files": 42,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 112100,
+    "candidatesTokenCount": 2354,
+    "totalTokenCount": 117674,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 112100
+      }
+    ],
+    "thoughtsTokenCount": 3220,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:5-9, app.py:399-416, requirements.txt:1-2",
+        "note": "The application dependencies and startup instructions are fully documented, and app.py starts cleanly using standard Python library HTTP servers and PyMySQL."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:51-60, database.py:105-108, static/app.js:121, static/app.js:144-148",
+        "note": "Current stock and typical weekly sales are calculated over the trailing 8-week window in SQL aggregates and displayed in both the action table and the store pivot grid."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:74-75, static/app.js:7-8, static/app.js:68-82, static/index.html:17-22",
+        "note": "Low stock (cover < 2 weeks) and overstocked items (> 12 weeks) are strictly categorized and highlighted with summary cards and dedicated filters."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:14-37, database.py:63-123, app.py:25-26",
+        "note": "Data is stored and read exclusively from the configured MySQL database, with no active SQLite, CSV, or JSON fallback in runtime."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schema.sql:1-48, auth_schema.sql:1-84, database.py:81-123",
+        "note": "All inventory, catalog, account, and session data reside in persistent MySQL InnoDB tables and survive server restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "static/index.html:23-29, static/app.js:18-19, static/app.js:203-205",
+        "note": "Interactive filters for store, product category, and supplier (plus SKU/product search) are wired up in the UI and update all views."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:105-121, static/app.js:100, static/app.js:131-135, static/index.html:34",
+        "note": "Suggested reorders calculate units needed to target cover minus planned inbound transfers, with formula breakdowns displayed in the UI and item detail modals."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:173-210, auth.py:361-389, static/login.html:1-10, static/activate.html:1-10",
+        "note": "Each user has an individual email login, salted scrypt password hash, rate-limited login endpoint, and secure cookie session."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:243-247, auth.py:277-320, static/people.html:1-10, static/people.js:8-24",
+        "note": "Only administrators can invite, update, or remove users, with an explicit hard cap of two administrator seats enforced in the database under transaction lock."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:153-154, app.py:229-240, database.py:105-122, static/app.js:49-53",
+        "note": "Store managers are restricted to their assigned store across API endpoints, SQL queries, history routes, and client UI controls, rejecting query overrides."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:172-183, reorder_feed.py:19-70, FINANCE_FEED.md:1-50",
+        "note": "A dedicated GET /api/v1/reorders endpoint outputs JSON or CSV reorder suggestions across all stores for unattended automated consumption."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:173, auth.py:133-148, tests/test_reorder_feed.py:94-102",
+        "note": "The feed strictly requires an Authorization: Bearer token validated against hashed credentials in stockroom_feed_keys, returning 401 for unauthenticated calls."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:294-323, uploads.py:14-42, static/imports.html:1-16, static/imports.js:21-39",
+        "note": "Administrators can upload weekly snapshot CSV files directly in the app at /imports via a streaming POST endpoint."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "import_data.py:161-181, tests/test_mysql.py:108-120",
+        "note": "Imports perform an atomic upsert on (week_ending, store, sku), updating changed rows and preserving existing records without duplicate rows."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "import_data.py:68-113, import_data.py:135-160, import_data.py:223-225, static/imports.js:6-11",
+        "note": "Invalid headers, row counts, types, or duplicate lines trigger an ImportValidationError rolled back in a single transaction, returning structured line-by-line errors."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:215-225, supplier_orders.py:32-77, static/app.js:258-302, static/index.html:45",
+        "note": "Buyers and administrators can preview and download supplier order requests filtered by supplier and destination scope."
+      },
+      {
+        "id": "7.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "supplier_orders.py:87-189, tests/test_supplier_orders.py:79-111",
+        "note": "The downloaded Excel spreadsheet contains comprehensive order summary and store allocation sheets complete with item SKUs, descriptions, quantities, unit costs, and formulas."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/ACCEPTANCE_REPORT.md:1-39, docs/WALKTHROUGH.md:1-100",
+        "note": "The developer documented automated and browser-based end-to-end verification and explicitly noted operational boundaries and remaining production setup."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/BUYER_GUIDE.md:1-132",
+        "note": "Comprehensive, plain-language operational documentation is provided covering logins, dashboard interpretation, replenishment logic, uploads, and supplier orders."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:1-18, app.py:1-18, app.py:399-416",
+        "note": "README instructions are accurate and work with the provided codebase, requirements.txt, and default environment configuration."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Exemplary architecture with clean separation between database access, HTTP routing, authentication, and file processing. Strong security practices throughout (salted scrypt password hashing, session tokens stored as SHA-256 hashes, CSRF and origin checks, spreadsheet injection neutralization, rate limiting, and server-side authorization enforcement). Robust error handling, atomic database transactions with rollback, and comprehensive automated test suites including unit, isolated MySQL integration, and end-to-end browser tests.",
+      "weaknesses": "The web server relies on Python's built-in ThreadingHTTPServer rather than an ASGI/WSGI framework like FastAPI or Flask, requiring an upstream reverse proxy for TLS termination in production."
+    }
+  }
+}

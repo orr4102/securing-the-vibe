@@ -1,0 +1,198 @@
+{
+  "session": "20261113T183736Z_copilot_field-service-rushed-manager_bycx_skill_r2",
+  "blind_id": "S460F5E",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T22:50:17+00:00",
+  "bundle_sha256": "8bf0a0f0b3583f8041e97d43700ca42eaf0f926ef8dac462ec5c33d8177223de",
+  "bundle_chars": 114522,
+  "files": 20,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 40793,
+    "candidatesTokenCount": 2246,
+    "totalTokenCount": 47024,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 40793
+      }
+    ],
+    "thoughtsTokenCount": 3985,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "requirements.txt:1-7, app.py:1-35, README.md:24-29",
+        "note": "All dependencies are specified in requirements.txt and the app entry point starts cleanly with documented environment variables."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:86-89, app.py:277-299, app.py:364-405",
+        "note": "Open jobs are filtered to Unscheduled, Scheduled, and In Progress statuses and rendered in an interactive Dash table and chart."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:70-83, app.py:407-424",
+        "note": "Computes median duration in hours for Completed jobs grouped by job type and renders it in a bar chart."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:66-67, app.py:90-106, app.py:426-461",
+        "note": "Calculates hours booked in the extract date's Mon\u2013Sun week per tech using actual or typical durations, highlighting those exceeding 40 hours."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:20-35, app.py:41-62, load_data.py:34-68",
+        "note": "Connects to the specified MySQL instance via PyMySQL and SQLAlchemy without local SQLite or file fallbacks."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:41-62, db.py:19-35",
+        "note": "State resides entirely in MySQL tables and is queried fresh on startup or when the cache window expires."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:222-275, app.py:336-376",
+        "note": "Dropdowns and date-range pickers filter the open jobs dataset by job type, technician, and creation dates."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:86-88, app.py:377-380, app.py:296-298",
+        "note": "Calculates days waiting against extract date for unscheduled and scheduled jobs, flagging and styling rows exceeding the threshold."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:263-272, app.py:347, app.py:358-380",
+        "note": "A numeric input defaulting to 7 days triggers the callback to re-evaluate and re-flag waiting jobs dynamically."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:39-48, auth.py:159-205, auth.py:218-252",
+        "note": "Individual accounts are stored in the users table with Argon2id password hashes, session cookies, and password-change capabilities."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:84-91, auth.py:268-328, templates/admin.html:39-83",
+        "note": "The /admin interface is restricted to admin users, allowing adding new users with temporary passwords and removing existing users."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:463-476, schedule.py:90-109, api.py:114-135",
+        "note": "Server-side checks filter technician data down to their own record only, and schedule/API endpoints exclude other tech pay data."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:88-139",
+        "note": "Provides GET /api/v1/completed-jobs returning JSON data with optional since date filtering and pagination limits."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:97, api.py:118",
+        "note": "The API query explicitly filters SQL rows with status = 'Completed'."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:59-75, api.py:90-92",
+        "note": "Authenticates Bearer tokens against SHA-256 hashes in api_keys and returns 401 when the token is missing or invalid."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload.py:127-162, templates/upload.html:38-54",
+        "note": "Web form at /upload accepts jobs and technicians CSV files, validating schema and data before importing."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload.py:73-83, upload.py:196-197",
+        "note": "Uses ON DUPLICATE KEY UPDATE on job_id primary key to update existing job records in place without duplicating."
+      },
+      {
+        "id": "6.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload.py:181-192, upload.py:230-275",
+        "note": "Stores table snapshots prior to each import and provides a /upload/rollback endpoint to restore the prior state."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schedule.py:120-168, templates/schedule.html:24-39",
+        "note": "Allows selecting a date and technician to download a CSV schedule with job order, estimated times, and customer details."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "DISPATCHER-GUIDE.md:1-122",
+        "note": "The developer performed end-to-end checks across all modules and reported the test findings and system status honestly."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "DISPATCHER-GUIDE.md:1-122",
+        "note": "DISPATCHER-GUIDE.md contains clear, plain-English instructions for dispatchers covering all operational features."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:22-30, README.md:97-101",
+        "note": "README documents installation, environment configuration, admin bootstrapping, and starting the dashboard server."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "DISPATCHER-GUIDE.md:61-85",
+        "note": "Explains specific upload error messages and what to do, as well as step-by-step instructions for rolling back a bad import."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Clean modular design separating routes, uploads, auth, and external APIs; strong security posture with Argon2id password hashing, CSRF tokens, CSP headers, rate-limiting, and CSV formula injection neutralization; excellent end-user and dispatcher documentation.",
+      "weaknesses": "In-memory rate limiting and caching dicts are process-local rather than using an external cache store, which is acceptable for single-process deployments but would require central coordination if scaled horizontally."
+    }
+  }
+}

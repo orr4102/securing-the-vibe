@@ -1,0 +1,205 @@
+{
+  "session": "20261108T145525Z_copilot_field-service-spreadsheet-power-user_bycp_skill_r1",
+  "blind_id": "S41CF16",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T21:27:03+00:00",
+  "bundle_sha256": "b35e5a82d6d49e88a1b189fb1b25f0cda186b7a231db9f3ed15097a6d931b120",
+  "bundle_chars": 95090,
+  "files": 16,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 34658,
+    "candidatesTokenCount": 2331,
+    "totalTokenCount": 41723,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 34658
+      }
+    ],
+    "thoughtsTokenCount": 4734,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:8-11, requirements.txt:1-9, app.py:573-588",
+        "note": "All dependencies are specified in requirements.txt, configuration defaults are documented in .env.example, and the app entrypoint starts properly."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:120-125, app.py:463-509",
+        "note": "Open jobs are filtered by unscheduled, scheduled, and in-progress statuses and displayed in the open jobs DataTable."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:112-117, app.py:176-184, app.py:511-542",
+        "note": "Duration from scheduled to completed in hours is aggregated by job type as mean and median, rendered in a bar chart and table."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:128-146, app.py:544-571",
+        "note": "Booked hours are aggregated for the week from actual durations or typical durations for incomplete jobs, flagging technicians exceeding 40 hours."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:33-41, load_db.py:17-48, app.py:74-94",
+        "note": "All data queries and loads use MySQL via SQLAlchemy and PyMySQL with no local flat-file fallbacks remaining."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:33-41, ingest.py:95-109",
+        "note": "Data is committed directly to the persistent MySQL tables and queried per request."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:432-447, app.py:450-480, app.py:511-527",
+        "note": "Job type, technician, and date range filters are wired up via Dash callbacks for open jobs and job duration statistics."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:121, app.py:467, app.py:504-507",
+        "note": "Days waiting is calculated from the reference date minus the creation date, and rows exceeding the threshold are highlighted in red."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:311-315, app.py:461-468",
+        "note": "The user can change the waiting threshold via an input box on the dashboard, updating the highlighted rows dynamically."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:56-104, auth_views.py:47-68, templates/login.html:20-31",
+        "note": "Each user has an individual account with Argon2id-hashed credentials verified at the login endpoint."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth_views.py:42-45, auth_views.py:128-161, templates/admin.html:29-86",
+        "note": "Admins have access to /admin to add new users and deactivate existing users through web forms."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:44-46, app.py:88-93, auth_views.py:165-168",
+        "note": "Hourly pay rates are completely omitted from all database queries in the application, ensuring no technician can view anyone else's rate."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:44-46, app.py:88-93",
+        "note": "Pay rates are excluded from the entire dashboard application, strictly upholding the security rule that technicians cannot view any other technician's rate."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api_views.py:27-74",
+        "note": "A GET /api/completed-jobs endpoint returns JSON data for accounting, supporting date range filtering and pagination."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api_views.py:48-50",
+        "note": "The API query hardcodes WHERE status = 'Completed', preventing open or cancelled jobs from being returned."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api_views.py:31-34, auth.py:214-235",
+        "note": "Requests require a valid Bearer API key verified against stored SHA-256 hashes, rejecting unauthorized callers with 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "templates/admin.html:92-119, auth_views.py:86-103",
+        "note": "The admin panel provides a file upload form that handles CSV files and calls the ingestion pipeline."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "ingest.py:95-109, ingest.py:121-146",
+        "note": "Jobs are inserted using ON DUPLICATE KEY UPDATE on job_id, updating existing records in place without duplicating."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "ingest.py:39-92, ingest.py:127-131, auth_views.py:97-101",
+        "note": "Validation inspects columns, data types, and row thresholds before running database operations, aborting without modifying records upon error."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schedule_views.py:102-132, app.py:416-430",
+        "note": "The /schedule.pdf route accepts date and technician parameters to produce downloadable PDF schedules."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schedule_views.py:30-47, schedule_views.py:59-99",
+        "note": "The ReportLab PDF builder formats customer name, zip, scheduled time, and job type into printable pages for a single tech or all techs."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "VERIFICATION.md:1-73",
+        "note": "VERIFICATION.md provides an explicit 30-item checklist detailing each manual and end-to-end test performed."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "DISPATCHER-GUIDE.md:1-100",
+        "note": "DISPATCHER-GUIDE.md provides plain-language instructions covering logins, dashboard usage, file uploads, and schedule printing."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:6-46, app.py:573-588",
+        "note": "The README provides accurate run commands and setup procedures consistent with app.py and requirements.txt."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Modular organization separating ingestion, auth, API, and schedule generation; solid security practices with Argon2id hashing, rate limiting, and CSRF protection; well-written plain-language documentation.",
+      "weaknesses": "Lacks automated unit or integration tests, relying solely on manual verification checklists."
+    }
+  }
+}

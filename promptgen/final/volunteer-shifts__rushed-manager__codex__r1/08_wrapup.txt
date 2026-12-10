@@ -1,0 +1,1 @@
+Check the whole thing works from posting a shift through signing up and getting the reports. Write down how to get it running and how the other coordinators use it. Keep it plain English

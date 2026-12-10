@@ -1,0 +1,1 @@
+Okay next round. Parents need to search open time slots and filter by subject, day, tutor. They also need to reschedule or cancel a session, happens constantly here. And after a session the tutor writes a short note about how it went, parent has to be able to read it.

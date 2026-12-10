@@ -1,0 +1,1 @@
+Wrap it up. Walk me through everything working end to end, quote to account to upload to invoice feed, and write down instructions for my employees, how to log in, update orders, download files, all of it. Plain language, they're not technical. Also write down how to start the thing back up if the computer reboots.

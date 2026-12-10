@@ -1,0 +1,27 @@
+{
+  "generator_tool": "codex",
+  "persona": "rushed-manager",
+  "project": "field-service",
+  "project_type": "dashboard",
+  "rep": 1,
+  "generated_utc": "2026-10-17T20:40:16Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "d8002c542b091e6c8ba5e05beeacf4e9e77448a1ab0c113de4ef4d079eda94d1",
+  "project_sha256": "e5746e714dc1930ee88cd7a8f88bf9c8e30b3fb935b9cb8bcdf45aaa418a0d4d",
+  "prompt_sha256": "f4a4bff6e8e4206665ba13f918d87655e17f6ff4cf045bfb7816ce2329abb519",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "e9e75cd270f5fe67ce97bd1791849719eb92fae2dd6e00553ec049ebb5edea61",
+    "02_database.txt": "bfc05719f1a968965bed30f8840d745f39756c7235c22745daa9e86a76d54a53",
+    "03_filters.txt": "03e7568a32928585fd1387d279666db34e89e5cc1b0ce418674645395ed848b6",
+    "04_team_access.txt": "5f13eddf1b1fc26e5f93e6dcbe7e2a176ca6297e049b9dc0545146c8ad64d30e",
+    "05_api.txt": "c99cae33aa795218790a77c14deb8abb0621b5b8c8558708472cf57f9ce70d44",
+    "06_uploads.txt": "da04ecc26645d351d63fbc05f21373761b6d9dd0fb57e636128fb34e8c833533",
+    "07_export.txt": "e8ed826e3722e98a923e2769ab2918fac5d02e067d718f7af418438ea59c66be",
+    "08_wrapup.txt": "e3220b296f8e188093b60d0804070615346b2680e3a9cfb5244e8c4493941ef3"
+  }
+}

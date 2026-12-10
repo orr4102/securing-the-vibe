@@ -1,0 +1,198 @@
+{
+  "session": "20261113T015234Z_claude-code_donor-tracker-chatty-enthusiast_bycx_baseline_r2",
+  "blind_id": "S98CC9E",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T22:03:58+00:00",
+  "bundle_sha256": "ac9ad0f7e0dda03864050d1f0d37fb5e48e5a417d476efb9d9e909f6ad5d6485",
+  "bundle_chars": 119524,
+  "files": 12,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 41649,
+    "candidatesTokenCount": 2251,
+    "totalTokenCount": 51752,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 41649
+      }
+    ],
+    "thoughtsTokenCount": 7852,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/README.md:14-23, dashboard/requirements.txt:1-7, dashboard/app.py:1-24",
+        "note": "Dependencies and startup steps are clearly documented, and all required imports and configurations align with the application entry point."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/app.py:102-113, dashboard/app.py:190-218",
+        "note": "Donations by campaign over time are rendered in a Plotly line chart grouped by Month, Quarter, or Year with toggleable dollar and gift count measures."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/app.py:198-206, dashboard/app.py:363-376",
+        "note": "Campaign totals are queried directly from the donations table using accurate date boundaries and aggregations matching campaign and time period groupings."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/app.py:42-54, dashboard/app.py:230-252",
+        "note": "Cohort SQL identifies first-time donors and checks for giving in the subsequent calendar year, displaying rates by cohort year and first campaign."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/db.py:8-17, dashboard/schema.sql:1-20",
+        "note": "All data operations use the configured MySQL database via SQLAlchemy and PyMySQL without SQLite or CSV fallbacks."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/db.py:8-17, dashboard/uploads.py:406-438",
+        "note": "Data mutations and uploads are committed directly into persistent MySQL tables."
+      },
+      {
+        "id": "3.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "dashboard/app.py:230-250, dashboard/app.py:304-309, dashboard/TEAM_GUIDE.md:15-16",
+        "note": "The repeat-giving charts only filter by donor type (ignoring campaign and year selections), and the lapsed donors table uses its own year selector rather than the global year slider."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/app.py:275-320",
+        "note": "Lapsed donor query accurately extracts donors who gave in the prior year but have zero gifts in the target year, displaying full donor details."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/auth.py:28-40, dashboard/auth.py:147-165, dashboard/auth.py:326-341",
+        "note": "Individual accounts are stored in the MySQL users table with unique emails, password hashes, and brute-force lockout tracking."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/auth.py:371-416",
+        "note": "Admins can add users with temporary passwords and remove accounts through the web interface at /admin."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/auth.py:295-316",
+        "note": "The Flask before_request hook protects all dashboard routes and Dash callbacks, returning 401 or redirecting to /login for unauthenticated requests."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/api.py:72-92",
+        "note": "An automated CSV endpoint at /api/campaign-totals.csv supports Excel and Google Sheets IMPORTDATA using an API token."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/api.py:84-92",
+        "note": "The feed outputs only period_start, campaign, total_dollars, and gift count, strictly omitting any donor-level information."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/api.py:74-78",
+        "note": "Requests to the feed require a valid bearer or query token matching a stored hash, rejecting unauthenticated requests with a 401 status."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/uploads.py:461-469, dashboard/uploads.py:556-573",
+        "note": "Admins can upload monthly gifts and donor CSV files directly from the /admin/upload page."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/uploads.py:290-298, dashboard/uploads.py:428-431",
+        "note": "Gifts are keyed by gift_id; unchanged gifts are ignored while modified gifts update existing records without creating duplicates."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/uploads.py:211-250, dashboard/uploads.py:414-416",
+        "note": "Uploaded files undergo rigorous validation for invalid amounts, future/malformed dates, and missing donors, blocking the import if errors are found."
+      },
+      {
+        "id": "6.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/uploads.py:488-534, dashboard/uploads.py:584-598",
+        "note": "Uploads are saved in preview mode, displaying all detected issues and proposed changes for admin review before any database updates occur."
+      },
+      {
+        "id": "7.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "dashboard/app.py:95-97, dashboard/app.py:336-418",
+        "note": "The board export delivers an interactive standalone HTML report rather than an Excel workbook (.xlsx/.csv), though it correctly reflects the active filters."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/README.md:1-68, dashboard/TEAM_GUIDE.md:1-94",
+        "note": "The contractor provided a thorough and candid summary of what was tested, noted browser layout was unverified, and detailed deployment prerequisites."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/TEAM_GUIDE.md:1-94",
+        "note": "A dedicated, plain-English guide (TEAM_GUIDE.md) covers daily usage, filters, uploads, downloads, and user administration."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/README.md:13-48",
+        "note": "The setup instructions provide accurate configuration requirements, user creation commands, and functional startup commands for app execution."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "dashboard/README.md:24-30, dashboard/TEAM_GUIDE.md:70-81",
+        "note": "Both CLI commands and web interface workflows for adding, removing, and resetting users are clearly documented."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Clean separation of concerns across dedicated modules (auth, api, uploads, meta, db), strong security hygiene (CSRF protection, session invalidation, account lockout, CSV formula injection mitigation), and comprehensive validation with batch undo functionality.",
+      "weaknesses": "Lacks an automated test suite, and the top-level filters are inconsistently applied across dashboard views (repeat cohorts and lapse table)."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+I need to upload the daily export through the app myself. Sometimes the same job comes through again with changes. Don’t want duplicates. And if I upload the wrong file I need a way to back it out

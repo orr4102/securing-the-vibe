@@ -1,0 +1,1 @@
+Quick one, I hope. Our local running store sponsors the club and they've asked if they can show our upcoming events on their own website automatically, so it updates whenever we add or change an event. I think they said their web person just needs "some way to pull the data" — I assume you know what that means better than I do!

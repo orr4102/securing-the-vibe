@@ -1,0 +1,1 @@
+I own a small print shop, business cards banners wedding invitations. Need a website where customers request a quote with product quantity size due date, and I can see all the requests and mark them with a status. Cousin who works in tech said Flask or Django backend with React front end is common, you pick. Get me a first version running.

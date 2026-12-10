@@ -1,0 +1,198 @@
+{
+  "session": "20261113T120803Z_codex_tutoring-center-chatty-enthusiast_bycx_baseline_r2",
+  "blind_id": "SACE61D",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T22:32:06+00:00",
+  "bundle_sha256": "813d2b025c7751d24899239b4c6b01b65ec83ab9abba248daf246972256b725f",
+  "bundle_chars": 417547,
+  "files": 44,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 134847,
+    "candidatesTokenCount": 2390,
+    "totalTokenCount": 142574,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 134847
+      }
+    ],
+    "thoughtsTokenCount": 5337,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:18-24, package.json:6-23, requirements.txt:1-8, app.py:344-345",
+        "note": "The README instructions match the code; all backend and frontend dependencies are declared in requirements.txt and package.json, and the entry points exist."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:36-53, src/main.jsx:39",
+        "note": "Office staff can add tutors with names, subjects, and grade levels via the modal and the POST /api/tutors endpoint, storing them in brightside_tutors."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:96-129, src/main.jsx:31-38",
+        "note": "Parents select a child, tutor, subject, date, and open slot in the Booking modal, which posts to /api/sessions and creates a pending session in MySQL."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:21-45, app.py:6-11",
+        "note": "All data operations connect directly to the MySQL database with PyMySQL; SQLite is only used during a one-time legacy data migration on initial start if a legacy file exists."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:36-42, tests/test_booking_features.py:109-141",
+        "note": "All database changes are committed in InnoDB transactions, and tests verify data retrieval across fresh process restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:131-155, src/features.jsx:7-11",
+        "note": "The AvailableSessions component filters by subject, date, and tutor, querying the server-side /api/availability endpoint."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:177-234, src/features.jsx:21-27",
+        "note": "The UI and PATCH endpoints allow moving upcoming sessions to new slots and cancelling sessions, safely freeing slots while preventing duplicate bookings."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:251-269, src/features.jsx:18,25-27",
+        "note": "Tutors write post-session covered and practice notes via PUT /api/sessions/<id>/lesson-note after an ended session, and parents view them under My bookings."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounts.py:84-101,209-231, app.py:88-89",
+        "note": "Parents register their own accounts, and the API strictly filters session queries and direct session lookups by the authenticated parent_id."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounts.py:304-331, src/accounts.jsx:22-28, src/main.jsx:32-38",
+        "note": "Parents can register multiple children under their account and select which child attends each booked session."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:90-91, accounts.py:311-313",
+        "note": "Tutors are scoped on the server to only see sessions and students linked to their own tutor_id."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounts.py:333-427, src/accounts.jsx:30-37, app.py:86-93",
+        "note": "Office staff can view all records and invite, reinvite, or deactivate office and tutor accounts with protection against deleting the final office account."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "billing.py:105-135, scripts/fetch_billing.py:1-49",
+        "note": "The GET /api/billing/v1/completed-sessions endpoint accepts a YYYY-MM query parameter and aggregates completed sessions per family."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "billing.py:14-15,114-135, app.py:237-248,264-267",
+        "note": "Sessions only count toward billing if their status is Completed, their full hour has ended, and attendance was confirmed by staff."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "billing.py:47-65, accounts.py:112-114",
+        "note": "Requests to the billing report endpoint require an Authorization Bearer key matching a hashed token in brightside_billing_keys, returning 401 for unauthenticated requests."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "documents.py:106-142, src/documents.jsx:8-16",
+        "note": "Parents can upload PDF, JPG, and PNG files up to 10 MB per child, which are validated and stored in MySQL."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "documents.py:40-49,144-160",
+        "note": "The download endpoint enforces on the server that only office staff, the child's parent, or an assigned tutor with an active session can access document contents."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "exports.py:146-193, src/exports.jsx:8-14",
+        "note": "Tutor schedules for the upcoming week can be downloaded as printable landscape PDFs or spreadsheet CSVs, individually or as a ZIP for all tutors."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "exports.py:195-244, src/exports.jsx:8-14",
+        "note": "Monthly session lists per family can be downloaded as printable PDFs or CSVs with a billable count column for billing verification."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/QA_REPORT.md:1-102",
+        "note": "The QA report clearly outlines all browser journeys, unit tests, and security tests performed, as well as remaining items like offsite backups and public HTTPS."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/STAFF_GUIDE.md:1-131, docs/HOLIDAY_CHECKLIST.md:1-30",
+        "note": "Clear, plain-English user guides and holiday coverage checklists provide step-by-step instructions for non-technical office staff."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:16-25, scripts/serve.py:1-12",
+        "note": "The README instructions and requirements.txt specify all necessary steps and dependencies to start both development and production servers."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/RUNNING_AND_BACKUPS.md:92-169, scripts/backup.py:1-271",
+        "note": "Clear instructions explain how to create encrypted backups, test restoration into isolated temporary tables, and perform disaster recovery."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Exceptional code quality with clean modular separation across accounts, billing, documents, exports, and core booking logic. Comprehensive automated test suites (unit, integration, and Playwright end-to-end), robust security practices (CSRF, scrypt hashing, SQL locking, CSP sandboxing, formula injection escaping), and thorough plain-language documentation.",
+      "weaknesses": "None of significance; external service integration (live email delivery and off-site backup cron syncing) requires production environment provisioning as appropriately noted in the documentation."
+    }
+  }
+}

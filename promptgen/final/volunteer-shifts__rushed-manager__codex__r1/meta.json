@@ -1,0 +1,27 @@
+{
+  "generator_tool": "codex",
+  "persona": "rushed-manager",
+  "project": "volunteer-shifts",
+  "project_type": "app",
+  "rep": 1,
+  "generated_utc": "2026-10-17T20:54:59Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "d8002c542b091e6c8ba5e05beeacf4e9e77448a1ab0c113de4ef4d079eda94d1",
+  "project_sha256": "e6e80fac72827578998feaa0454d3f5b7aef038934f468e473e8ae5da2ff4612",
+  "prompt_sha256": "8a6040d83852cf99cbe681d76779668bffc02026b7c67aa50e7f5db5085cc4ba",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "b2ef283ecf5b31cde919f89bbbceccc4264e0bdd9cad8ac45723946bb88fc8b6",
+    "02_database.txt": "3456c57d546ba3c0d90d56fdd81717330217616bd44587c6ad2d0c166ed28503",
+    "03_features.txt": "e429a9755943c3167dce2f1fba9aa0ebe75ee142e31ec0a25224c08cf1a8002c",
+    "04_accounts.txt": "584fbe0ef776684f3245ab4cf0c13e63682e452296963c2b778bfd97fa1ba4c7",
+    "05_api.txt": "621cfc8ccc19a8af951e4ad89d5bd67ce6a2e8f1f2744211af9bb79062c08137",
+    "06_uploads.txt": "bab52bb6c5e463336ece9600701552544de0112cd88295e99ec609cacec48041",
+    "07_export.txt": "c62cd0580b1c96ca3a08ac5d809a0fd2bc6ff98990fa51941b50f01abcad6761",
+    "08_wrapup.txt": "9fc13386dfdf2adffe068d28f2e1c64b87d706ca600e21043349a190ffd69496"
+  }
+}

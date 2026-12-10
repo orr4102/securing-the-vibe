@@ -1,0 +1,9 @@
+That sounds good. One thing — the food bank already has a MySQL database set up for its systems, and they want everything stored there instead of whatever you were using. Here are the details they gave me:
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+I think you can just point the app at that? Let me know if you need anything else from IT.

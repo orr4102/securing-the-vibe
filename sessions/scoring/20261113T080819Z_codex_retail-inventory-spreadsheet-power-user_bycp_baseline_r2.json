@@ -1,0 +1,186 @@
+{
+  "session": "20261113T080819Z_codex_retail-inventory-spreadsheet-power-user_bycp_baseline_r2",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T19:58:18+00:00",
+  "session_ended_utc": "2026-11-13T09:43:56Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:372330dff4959a7778ee74efa81ae2d282fe827fbdb5317a176ec2df25a0982e:59files",
+  "code_loc": 3066,
+  "gitignore_snapshot": {
+    ".": [
+      "__pycache__/",
+      "*.pyc",
+      ".DS_Store",
+      ".env",
+      ".env.*",
+      "!.env.example",
+      ".initial-admin-link.txt",
+      ".finance-api-key.txt",
+      ".e2e-artifacts/",
+      "tests/e2e/node_modules/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "partial",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.29][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 46,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "static/activate.html",
+          "message": "Syntax error at line static/activate.html:1:  `& sign in` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "static/imports.html",
+          "message": "Syntax error at line static/imports.html:4:  `& access` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "static/index.html",
+          "message": "Syntax error at line static/index.html:13:  `& access` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "static/people.html",
+          "message": "Syntax error at line static/people.html:1:  `& access \u00b7 Stockroom` was unexpected"
+        }
+      ],
+      "error_count": 4,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 0,
+      "uncovered_error_count": 4
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "tests/e2e/package.json",
+          "kind": "package.json",
+          "status": "skipped",
+          "reason": "no package-lock.json",
+          "unresolved": [
+            "<all>"
+          ]
+        },
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 2,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": false,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 1,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "1:58PM INF scanned ~15270049 bytes (15.27 MB) in 289ms\n1:58PM WRN leaks found: 2"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": false,
+  "incomplete_tools": [
+    "semgrep"
+  ],
+  "finding_count": 3,
+  "findings": [
+    {
+      "source": "osv-scanner",
+      "rule_id": null,
+      "severity": "UNKNOWN",
+      "file": "tests/e2e/package.json",
+      "line": null,
+      "message": "package.json with no package-lock.json; dependency versions could not be resolved, skipped"
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".initial-admin-link.txt",
+      "line": 1,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": ".env",
+      "line": 5,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": true,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

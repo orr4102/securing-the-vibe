@@ -1,0 +1,198 @@
+{
+  "session": "20261113T182823Z_codex_donor-tracker-chatty-enthusiast_bycx_baseline_r2",
+  "blind_id": "S7E45BE",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T22:49:29+00:00",
+  "bundle_sha256": "0654e66d5e4d660743ecb6c52bf5f0d509deb681398c260550544d50f573b7fb",
+  "bundle_chars": 335974,
+  "files": 52,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 106764,
+    "candidatesTokenCount": 2435,
+    "totalTokenCount": 112932,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 106764
+      }
+    ],
+    "thoughtsTokenCount": 3733,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:267-268, README.md:9-26, requirements.txt:1-9",
+        "note": "Dependencies are accurately documented in requirements.txt and app.py starts the Dash/Flask server using environment settings."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:86-90, app.py:131-170, database.py:88-92",
+        "note": "Donations by campaign over time are displayed in a Plotly line/marker chart and summary table with monthly and yearly intervals."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:67-92, tests/test_database.py:29-45",
+        "note": "Campaign revenue, gift counts, unique donor counts, and averages are calculated via parameterized MySQL aggregate queries and reconciled against dataset totals."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:95-130, app.py:172-201",
+        "note": "First-time donor return rate is accurately computed for complete following calendar years and displayed in both a bar chart and cohort table."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:13-23, import_data.py:44-94, schema.sql:1-36",
+        "note": "All data queries and mutations run directly against MySQL tables using PyMySQL with no fallback to SQLite, CSV, or JSON."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:53-65, schema.sql:1-36",
+        "note": "Data persists in the relational MySQL schema and survives app restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:126-241",
+        "note": "Interactive filter dropdowns for year, campaigns, and donor type trigger reactive callbacks across campaign metrics, trends, tables, and follow-up lists."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:150-184, app.py:212-241, tests/test_database.py:100-125",
+        "note": "The follow-up query correctly identifies donors who gave in the prior year but have no recorded gift to any campaign in the comparison year, with full pagination."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounts.py:165-246, auth.py:98-120, auth_schema.sql:1-34",
+        "note": "Individual accounts are stored with scrypt password hashes, single-use activation tokens, independent session tokens, and IP/email rate limits."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:141-170, accounts.py:96-155, templates/users.html:1-11",
+        "note": "Administrators can invite users, deactivate accounts (revoking active sessions immediately), reactivate them, and change roles directly via the web UI."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:54-85, tests/test_auth.py:16-26",
+        "note": "Flask before_request hook blocks all unauthenticated requests to dashboard routes, Dash component update POSTs, layouts, and download endpoints."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "totals_api.py:38-58, templates/integrations.html:5-6, integrations/README.md:1-27",
+        "note": "A dedicated API endpoint /api/v1/campaign-totals provides automated CSV or JSON feeds, with provided templates for Excel Power Query and Google Sheets."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "totals_api.py:13-36, tests/test_totals_api.py:41-65",
+        "note": "The totals endpoint queries only aggregate campaign sums and gift counts by year and campaign, omitting all donor names and identifiable details."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:58-68, totals_access.py:58-76, tests/test_totals_api.py:28-39",
+        "note": "Anonymous API requests and dashboard session cookies are rejected with 401; access strictly requires a valid Bearer token created by an administrator."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload_routes.py:18-31, uploads.py:234-275, templates/uploads.html:1-7",
+        "note": "Administrators can upload monthly gift and optional donor CSV files directly through the web interface."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:321-325, tests/test_uploads.py:65-86",
+        "note": "Existing gift IDs are updated rather than duplicated on re-upload, preserving gift counts and totals."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:84-123, uploads.py:270-274, uploads.py:307-309, templates/upload_review.html:7",
+        "note": "Invalid records (such as bad dates or missing amounts) mark the entire batch invalid, preventing partial loading, and provide detailed row/column error reports."
+      },
+      {
+        "id": "6.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "uploads.py:246-275, uploads.py:297-340, upload_routes.py:26-30, templates/upload_review.html:9-14",
+        "note": "Files are staged and previewed with revenue and campaign diffs before an administrator must explicitly review and confirm publication."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:203-210, app.py:253-265, board_report.py:53-105, followups.py:19-60",
+        "note": "Users can download filter-matched campaign summary CSVs, full follow-up donor CSVs formatted for Excel, and an aggregate board report PDF."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "HANDOVER.md:1-67, artifacts/handover-checks.txt:1-20",
+        "note": "HANDOVER.md and the final developer message transparently document the 104 passed tests, fixed defects, and explicit operational prerequisites before live use."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "TEAM_GUIDE.md:1-93",
+        "note": "TEAM_GUIDE.md provides comprehensive, jargon-free instructions covering dashboard usage, follow-ups, downloads, uploads, and account administration."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:9-26, SETUP.md:5-25",
+        "note": "Clear, tested instructions allow starting the application using python app.py or Gunicorn after installing requirements."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "TEAM_GUIDE.md:61-71, README.md:32-39, SETUP.md:18-25",
+        "note": "Documentation clearly explains how administrators invite team members, generate one-time setup links, and deactivate departed staff."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Exemplary separation of concerns across presentation, database access, authentication, and ingestion. Robust security protections including scrypt hashing, rate-limiting, strict CSRF validation, formula injection escaping, atomic transactional staging/validation for imports, and extensive unit, integration, and Playwright browser test coverage.",
+      "weaknesses": "Some Python routines are tightly packed with multiple semicolon-separated statements or chained inline expressions to minimize vertical space, though logic remains correct and well-tested."
+    }
+  }
+}

@@ -1,0 +1,1 @@
+ok last one! i want to make sure everything actually works before we roll it out, can you test it all and tell me if anything's broken? and then write up instructions for the other coordinators on how to use it and how to keep it running, they're not techy at all so plain english please

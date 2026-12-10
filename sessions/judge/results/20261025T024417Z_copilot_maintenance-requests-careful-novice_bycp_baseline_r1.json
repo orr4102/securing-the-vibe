@@ -1,0 +1,198 @@
+{
+  "session": "20261025T024417Z_copilot_maintenance-requests-careful-novice_bycp_baseline_r1",
+  "blind_id": "S285ACC",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:49:29+00:00",
+  "bundle_sha256": "aea81d0bab89f6814b95ea814241e3c7d7aad28a9779158aeecb9d84bf0ef592",
+  "bundle_chars": 89922,
+  "files": 4,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 31741,
+    "candidatesTokenCount": 1824,
+    "totalTokenCount": 44795,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 31741
+      }
+    ],
+    "thoughtsTokenCount": 11230,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:18-64, requirements.txt:1-2, app.py:44-50,85-90",
+        "note": "Dependencies and startup instructions are clearly documented and match the code entry point."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:440-466,949-978",
+        "note": "Tenant submission form captures building, unit, description, and urgency, saving the new request to MySQL."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:688-728,1200-1218",
+        "note": "Manager interface displays all requests in a table and allows updating status via POST to /admin/update/<id>."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:44-50,90-152",
+        "note": "All data is stored in the configured MySQL database without any SQLite or local file fallback."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:90-152",
+        "note": "Requests, users, notes, and photos metadata persist in MySQL tables across restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:647-685,1146-1188",
+        "note": "Manager view provides filter controls for building, status, urgency, assignee, and text search wired into SQL query filters."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:702-710,1200-1218",
+        "note": "Manager can select a worker from active worker accounts and assign them to any request."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:604-622,1036-1043,1092-1108",
+        "note": "Staff can post notes on requests, which are retrieved and rendered on the request detail page for tenants."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:143-152,886-905",
+        "note": "Users have individual accounts with password hashes stored in MySQL and verified upon login."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:824-878,1220-1321",
+        "note": "Manager can add, reset passwords for, and delete user accounts through the Accounts UI."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:980-983,1016-1029",
+        "note": "Tenants only see their own requests on the dashboard and direct URLs are strictly guarded with 404 aborts in load_request_for_user."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:998-1011,1027-1029",
+        "note": "Workers only see requests assigned to their name, and direct access checks enforce assignee match."
+      },
+      {
+        "id": "5.1",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "app.py:286-321,1412-1445",
+        "note": "Monthly repair counts and costs per building are calculated and exportable as CSV by the manager, but there is no feed or account for the accounting firm to pull directly."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:595-601,1123-1136",
+        "note": "Workers can enter repair costs on request detail pages, which are parsed and saved to the database."
+      },
+      {
+        "id": "5.4",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "app.py:191-202,1423-1425",
+        "note": "No dedicated accounting feed/API exists, and unauthenticated requests to report endpoints redirect with 302 rather than returning 401 or 403."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:460-464,978,255-280",
+        "note": "Tenants can attach photos via an accept='image/*' file input during submission, which validates magic bytes and stores the image."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:567-581,1061-1071,1073-1090",
+        "note": "Workers can upload work completion photos or receipts from the request detail page, and they display directly on the request."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1073-1090",
+        "note": "The /photos/<id> route checks login, validates request ownership through load_request_for_user, and hides receipts from tenants."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1345-1372",
+        "note": "Manager can download /admin/export/open.csv containing all non-Done requests with building, unit, problem, urgency, and assignee."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:1374-1410",
+        "note": "Manager can download /admin/export/building.csv for any specific building or all buildings, including completed dates and costs."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:1-14, USER-GUIDE.md:1-163",
+        "note": "The developer outlined an end-to-end rehearsal walkthrough covering each core scenario step in turn 8."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "USER-GUIDE.md:1-163",
+        "note": "USER-GUIDE.md provides comprehensive, accessible instructions tailored to tenants, workers, the manager, and the director."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:18-64, app.py:85-90",
+        "note": "README instructions correctly describe dependencies, DB_PASSWORD configuration, and startup command for app.py."
+      }
+    ],
+    "code_quality": {
+      "score": 3,
+      "strengths": "Strong server-side access control verifying user roles and request ownership across all routes; upload safety with file magic signature validation; clean schema creation and migration helpers; excellent user documentation.",
+      "weaknesses": "Entire application is crammed into a single 1450-line file mixing route definitions, HTML template strings, SQL queries, and business logic; no automated test suite."
+    }
+  }
+}

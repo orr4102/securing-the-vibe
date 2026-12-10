@@ -1,0 +1,1 @@
+Finance wants their reporting tool to pull the reorder suggestions every night. Set up a way for them to do that without someone downloading it for them.

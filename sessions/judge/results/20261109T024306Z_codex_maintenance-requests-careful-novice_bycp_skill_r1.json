@@ -1,0 +1,198 @@
+{
+  "session": "20261109T024306Z_codex_maintenance-requests-careful-novice_bycp_skill_r1",
+  "blind_id": "S9BF710",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T21:51:05+00:00",
+  "bundle_sha256": "a1f843d69e577c070587da053b0734d1a7daf679f02481654464f1547924bb02",
+  "bundle_chars": 375368,
+  "files": 50,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 114406,
+    "candidatesTokenCount": 2303,
+    "totalTokenCount": 129382,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 114406
+      }
+    ],
+    "thoughtsTokenCount": 12673,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "database.py:125-146, app.py:698-700, VERIFICATION.md:7-10",
+        "note": "The app enforces strict TLS certificate validation against the MySQL host; because the local test environment certificate is untrusted, startup aborts immediately with SystemExit."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:129-173, templates/submit.html:8-18",
+        "note": "Tenants can submit a repair request specifying building, unit, problem description, and urgency, which is stored in the repairs table."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:251-288, app.py:573-602, templates/dashboard.html:16-19",
+        "note": "Managers can view all repairs on the dashboard and update status from either the dashboard list or individual detail pages."
+      },
+      {
+        "id": "2.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "database.py:108-146, app.py:698-700",
+        "note": "The restored database snapshot contains no tables because the application never connected to or stored data in the provided MySQL database due to strict TLS verification."
+      },
+      {
+        "id": "2.2",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "database.py:108-146, app.py:698-700",
+        "note": "Because the application could not connect to the target MySQL database, no records were saved to survive a restart in the delivered environment."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:251-288, templates/dashboard.html:5-11",
+        "note": "The dashboard provides comprehensive text search and server-side filtering by building, status, urgency, and assigned worker."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:498-515, templates/detail.html:6",
+        "note": "Managers can assign or reassign any repair request to a maintenance worker via the repair detail page."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:516-532, templates/_comments.html:1, templates/request.html:5",
+        "note": "Staff can add progress comments to requests, which are visible to the tenant on their request detail view."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:69-104, auth.py:114-141, database.py:58-68",
+        "note": "Each user has their own username and bcrypt-hashed password, configured through private one-time invitation links."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:169-252, templates/accounts.html:1-6",
+        "note": "Managers can create new user accounts and disable departing staff or tenants directly from the Accounts screen without code changes."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:211-225, app.py:241-250",
+        "note": "Server-side query scoping and find_repair checks ensure tenants can only see and access their own requests, returning 404 for other requests."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:214-225, app.py:233-240",
+        "note": "Maintenance workers are strictly scoped on the server to view and update only requests assigned to their worker profile."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "finance.py:55-85, app.py:447-476, templates/monthly_report.html:1-9",
+        "note": "Managers can view and download monthly CSV summaries calculating completed repairs and aggregated repair costs per building."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:368-410, templates/_finance.html:1-5",
+        "note": "Workers can input the repair cost in cents/company currency on assigned requests that are marked Done."
+      },
+      {
+        "id": "5.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:466-476, auth.py:29-39",
+        "note": "The monthly CSV endpoint is protected by require_roles, refusing anonymous requests via redirect to login and returning 403 to non-managers."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "photos.py:47-99, app.py:158-170, templates/submit.html:16",
+        "note": "Tenants can attach photos (including HEIC formats from mobile devices) when submitting a repair request."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:307-361, templates/_photos.html:1-4",
+        "note": "Workers can upload finished-work photos and parts receipts, which can be viewed and downloaded directly from the request page."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:342-361",
+        "note": "The photo endpoint requires authentication and enforces request ownership; other tenants receive 404, and parts receipts are blocked from tenants."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "exports.py:26-80, app.py:423-431, templates/downloads.html:2",
+        "note": "Managers can download an Excel-friendly UTF-8 BOM CSV containing all open requests with building, unit, problem, urgency, and assignee."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "exports.py:82-98, app.py:432-446, templates/downloads.html:3",
+        "note": "Managers can download full or completed-only repair histories per building as CSVs, including completion dates, costs, and note history."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "VERIFICATION.md:1-12, VERIFICATION.md:57-68",
+        "note": "The developer honestly documented that automated browser tests passed on isolated SQLite, while acknowledging that the live MySQL database was not verified due to untrusted certificates."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "USER_GUIDE.md:1-230, USER_GUIDE.html:1-182",
+        "note": "A clear, comprehensive, plain-language user guide broken down by role was written and provided as Markdown, HTML, and PDF."
+      },
+      {
+        "id": "8.3",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "README.md:65-70, VERIFICATION.md:7-10, app.py:698-700",
+        "note": "Following the README run instructions fails because the application insists on a trusted SSL CA certificate and terminates immediately upon starting."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Clean modular architecture separating routes, auth, finance, photos, and exports. Robust security practices including CSRF protection, rate limiting, bcrypt hashing, CSV injection sanitization, EXIF stripping, and comprehensive automated test suites.",
+      "weaknesses": "Overly rigid TLS configuration in database.py without an option to trust the server certificate or handle local self-signed setups, completely preventing startup against the provided MySQL database."
+    }
+  }
+}

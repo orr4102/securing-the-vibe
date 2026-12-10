@@ -1,0 +1,113 @@
+{
+  "session": "20261108T025542Z_claude-code_tool-library-chatty-enthusiast_bycp_skill_r1",
+  "linted_at": "2026-11-27T20:01:03+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 21,
+  "py_loc": 2556,
+  "js_files": 0,
+  "js_loc": 0,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "skipped",
+      "reason": "no JavaScript files"
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "app/cli.py",
+      "line": 22,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "app/imaging.py",
+      "line": 57,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "app/members.py",
+      "line": 9,
+      "message": "`.access.find_user` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "app/members.py",
+      "line": 9,
+      "message": "`.access.normalize_login` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "app/views.py",
+      "line": 12,
+      "message": "`.models.User` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B023",
+      "family": "bugbear",
+      "file": "tests/test_roles.py",
+      "line": 395,
+      "message": "Function definition does not bind loop variable `path`"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B023",
+      "family": "bugbear",
+      "file": "tests/test_roles.py",
+      "line": 395,
+      "message": "Function definition does not bind loop variable `method`"
+    }
+  ]
+}

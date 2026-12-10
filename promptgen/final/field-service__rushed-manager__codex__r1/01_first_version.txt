@@ -1,0 +1,1 @@
+Need a dashboard for our HVAC jobs. Open jobs, how long each kind usually takes and who’s overloaded this week. We have 22 techs. Job history and tech list are in the data folder with a note on the columns. About 40,000 jobs over three years. Someone mentioned Plotly Dash if that helps

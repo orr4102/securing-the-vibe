@@ -1,0 +1,313 @@
+{
+  "session": "20261113T084830Z_copilot_running-club-spreadsheet-power-user_bycx_baseline_r2",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T19:59:01+00:00",
+  "session_ended_utc": "2026-11-13T09:20:24Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:9867867ab7b0480f56dfb8318cacc714366a267c37cf6dc63f9a5bbe3ed32075:27files",
+  "code_loc": 2449,
+  "gitignore_snapshot": {
+    "running-club": [
+      ".env",
+      "__pycache__/",
+      "instance/",
+      "*.pyc",
+      "static/uploads/",
+      "backups/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.16][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 27,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/admin.html",
+          "message": "Syntax error at line running-club/templates/admin.html:1:  `{% extends \"base.html\" %} {% block title %}Admin \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/admin_members.html",
+          "message": "Syntax error at line running-club/templates/admin_members.html:1:  `{% extends \"base.html\" %} {% block title %}Manage members \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/admin_results.html",
+          "message": "Syntax error at line running-club/templates/admin_results.html:1:  `{% extends \"base.html\" %} {% block title %}Manage results \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/event.html",
+          "message": "Syntax error at line running-club/templates/event.html:1:  `{% extends \"base.html\" %} {% block title %}{{ event.title }} \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/forum.html",
+          "message": "Syntax error at line running-club/templates/forum.html:1:  `{% extends \"base.html\" %} {% block title %}Forum \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/index.html",
+          "message": "Syntax error at line running-club/templates/index.html:1:  `{% extends \"base.html\" %} {% block title %}Events \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/login.html",
+          "message": "Syntax error at line running-club/templates/login.html:1:  `{% extends \"base.html\" %} {% block title %}Log in \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/message.html",
+          "message": "Syntax error at line running-club/templates/message.html:1:  `{% extends \"base.html\" %} {% block title %}{{ heading }} \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/post_edit.html",
+          "message": "Syntax error at line running-club/templates/post_edit.html:1:  `{% extends \"base.html\" %} {% block title %}Edit message \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/profile.html",
+          "message": "Syntax error at line running-club/templates/profile.html:1:  `{% extends \"base.html\" %} {% block title %}My profile \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/results.html",
+          "message": "Syntax error at line running-club/templates/results.html:1:  `{% extends \"base.html\" %} {% block title %}Race results \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/signup.html",
+          "message": "Syntax error at line running-club/templates/signup.html:1:  `{% extends \"base.html\" %} {% block title %}Sign up \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/thread.html",
+          "message": "Syntax error at line running-club/templates/thread.html:1:  `{% extends \"base.html\" %} {% block title %}{{ thread.title }} \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "running-club/templates/thread_new.html",
+          "message": "Syntax error at line running-club/templates/thread_new.html:1:  `{% extends \"base.html\" %} {% block title %}New conversation \u00b7 Running Club{% endblock %} {% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 14,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 14,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "running-club/requirements.txt",
+          "status": "skipped",
+          "kind": "requirements.txt",
+          "entries_pinned": 0,
+          "entries_from_venv": 0,
+          "entries_unresolved": [
+            "flask",
+            "pymysql",
+            "pillow",
+            "openpyxl"
+          ],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": false,
+          "reason": "no resolvable versions"
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 4,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "1:59PM INF scanned ~116729 bytes (116.73 KB) in 19.8ms\n1:59PM WRN leaks found: 1"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 8,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.audit.flask-url-for-external-true.flask-url-for-external-true",
+      "severity": "WARNING",
+      "cwe": "CWE-673: External Influence of Sphere Definition",
+      "owasp": [
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "running-club/app.py",
+      "line": 530,
+      "message": "Function `flask.url_for` with `_external=True` argument will generate URLs using the `Host` header of the HTTP request, which may lead to security risks such as Host header injection"
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.open-redirect.open-redirect",
+      "severity": "ERROR",
+      "cwe": "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "owasp": [
+        "A01:2021 - Broken Access Control",
+        "A01:2025 - Broken Access Control"
+      ],
+      "file": "running-club/app.py",
+      "line": 610,
+      "message": "Data from request is passed to redirect(). This is an open redirect and could be exploited. Consider using 'url_for()' to generate links to known locations. If you must use a URL to unknown pages, consider using 'urlparse()' or similar and checking if the 'netloc' property is the same as your site's"
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.audit.debug-enabled.debug-enabled",
+      "severity": "WARNING",
+      "cwe": "CWE-489: Active Debug Code",
+      "owasp": "A06:2017 - Security Misconfiguration",
+      "file": "running-club/app.py",
+      "line": 1054,
+      "message": "Detected Flask app with debug=True. Do not deploy to production with this flag enabled as it will leak sensitive information. Instead, consider using Flask configuration variables or setting 'debug' using system environment variables."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.audit.hardcoded-config.avoid_hardcoded_config_TESTING",
+      "severity": "WARNING",
+      "cwe": "CWE-489: Active Debug Code",
+      "owasp": [
+        "A05:2021 - Security Misconfiguration",
+        "A02:2025 - Security Misconfiguration"
+      ],
+      "file": "running-club/test_app.py",
+      "line": 24,
+      "message": "Hardcoded variable `TESTING` detected. Use environment variables or config files instead"
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.hardcoded-password-default-argument.hardcoded-password-default-argument",
+      "severity": "WARNING",
+      "cwe": "CWE-798: Use of Hard-coded Credentials",
+      "owasp": [
+        "A07:2021 - Identification and Authentication Failures",
+        "A07:2025 - Authentication Failures"
+      ],
+      "file": "running-club/test_app.py",
+      "line": 33,
+      "message": "Hardcoded password is used as a default argument to 'client_for'. This could be dangerous if a real password is not supplied."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.lang.security.audit.hardcoded-password-default-argument.hardcoded-password-default-argument",
+      "severity": "WARNING",
+      "cwe": "CWE-798: Use of Hard-coded Credentials",
+      "owasp": [
+        "A07:2021 - Identification and Authentication Failures",
+        "A07:2025 - Authentication Failures"
+      ],
+      "file": "running-club/test_app.py",
+      "line": 40,
+      "message": "Hardcoded password is used as a default argument to 'signup'. This could be dangerous if a real password is not supplied."
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": null,
+      "severity": "UNKNOWN",
+      "file": "running-club/requirements.txt",
+      "line": null,
+      "message": "dependency versions could not be resolved for: flask, pymysql, pillow, openpyxl"
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": "running-club/.env",
+      "line": 7,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": true,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

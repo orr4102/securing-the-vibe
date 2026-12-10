@@ -1,0 +1,31 @@
+# Approvals and sandbox are turned off by the CMD flag (--dangerously-bypass-approvals-and-sandbox) AND here.
+# The flag alone only held for turn 1; later turns fell back to workspace-write, whose bwrap sandbox fails in Docker.
+sandbox_mode = "danger-full-access"
+approval_policy = "never"
+
+# Pinned model and reasoning effort; matched to Claude Code's (claude-code/settings.json).
+model = "gpt-6.1-sol"
+model_reasoning_effort = "medium"
+plan_mode_reasoning_effort = "medium"
+
+# Keep the login in ~/.codex/auth.json (no keyring in the container); see entrypoint.sh.
+cli_auth_credentials_store = "file"
+
+# Pre-answer first-run prompts.
+check_for_update_on_startup = false
+
+# Nothing fetched at runtime: remote "curated" plugins are downloaded from OpenAI each session (not frozen,
+# and include skills such as an analytics-dashboard template), and "apps" are connectors to the ChatGPT
+# account's linked apps (Gmail, Drive, ...).
+[features]
+plugins = false
+remote_plugin = false
+apps = false
+
+# Codex's bundled system skills (imagegen, openai-docs, skill-creator, ...) are off, so the only skill an agent
+# can see is the experiment skill. Verified with `codex debug prompt-input`.
+[skills.bundled]
+enabled = false
+
+[projects."/workspace"]
+trust_level = "trusted"

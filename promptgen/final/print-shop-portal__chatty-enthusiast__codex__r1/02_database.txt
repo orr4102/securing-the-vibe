@@ -1,0 +1,9 @@
+oh our IT person set up MySQL for us, can you have it save everything there? Here's what they sent me for the connection:
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+I want the requests and status changes to still be there when we shut things down and start back up.

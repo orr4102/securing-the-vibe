@@ -1,0 +1,205 @@
+{
+  "session": "20261113T055347Z_copilot_field-service-spreadsheet-power-user_bycp_baseline_r2",
+  "blind_id": "S8E13EB",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T22:21:40+00:00",
+  "bundle_sha256": "2544c035dfdb63544183625bb29aed68fc1469c908ad44c94bf7f0d210eef0fd",
+  "bundle_chars": 84911,
+  "files": 10,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 29614,
+    "candidatesTokenCount": 2272,
+    "totalTokenCount": 36111,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 29614
+      }
+    ],
+    "thoughtsTokenCount": 4225,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "requirements.txt:1-8, app.py:17-31",
+        "note": "All dependencies used across modules are declared in requirements.txt, and app.py is ready to run as described."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:104-117, app.py:331-349, app.py:421-450",
+        "note": "Open jobs (Unscheduled, Scheduled, In Progress) are filtered and displayed in an interactive DataTable."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:74-76, app.py:120-130, app.py:452-472",
+        "note": "Durations are calculated from scheduled_start to completed_at and aggregated by median, mean, and 90th percentile by job type."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:133-161, app.py:474-505",
+        "note": "Technician workload computes booked hours for the week and flags technicians exceeding 40 hours in both the graph and table."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "db.py:17-25, app.py:47-64",
+        "note": "Data is queried from the MySQL database using PyMySQL and SQLAlchemy without any local SQLite or JSON fallbacks."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:40-64, auth.py:33-42, upload.py:159-178",
+        "note": "Jobs, technicians, users, and metadata are persisted in MySQL tables and reloaded on startup."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:269-325, app.py:406-505",
+        "note": "Filters for job type, technician, and date range (with presets for All time and Last month) are wired to callbacks."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:111, app.py:436-448",
+        "note": "Days waiting is calculated from created_at to extract date, with rows exceeding the threshold highlighted in red."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:314-321, app.py:429-434",
+        "note": "The waiting-days threshold is a user-editable numeric input defaulting to 7, dynamically updating the table highlights."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:121-169",
+        "note": "Flask-Login handles user authentication with individual credentials verified against hashed passwords in the users table."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:207-305",
+        "note": "The /admin page permits only admin accounts to add and delete users; other roles receive a 403 response."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:53-56, app.py:181-202, schedules.py:145",
+        "note": "Pay rates are omitted from general queries and API responses, and technician users are server-locked to their own ID."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:190-202, app.py:245-255",
+        "note": "Logged-in technicians have their specific pay rate queried individually and displayed solely in their banner."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:47-91",
+        "note": "GET /api/completed-jobs allows external systems to page through completed jobs and filter by completion timestamp."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:60, api.py:88-90",
+        "note": "The API endpoint queries status = 'Completed' exclusively, excluding all unscheduled, scheduled, or cancelled jobs."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "api.py:35-44, api.py:51",
+        "note": "_require_api_key validates the Authorization Bearer header against VENDOR_API_KEY and returns 401 on missing or invalid keys."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload.py:181-238",
+        "note": "An admin file-upload route at /upload accepts daily CSV exports and parses them via the web interface."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload.py:36-46, upload.py:159-178",
+        "note": "Jobs are inserted using ON DUPLICATE KEY UPDATE on primary key job_id, preventing duplicates and updating records in place."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "upload.py:70-148, upload.py:197-206",
+        "note": "Validation catches schema issues, unparseable dates, and empty data before any database write, returning detailed errors with existing data intact."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schedules.py:140-189",
+        "note": "Admins and dispatchers can select any date and download generated schedule route sheets."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schedules.py:55-74, schedules.py:98-105, schedules.py:171-189",
+        "note": "ReportLab builds printable PDFs containing time window, customer name, zip, and job type for one technician or all technicians."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "DISPATCHERS-GUIDE.md:1-89, README.md:41-114",
+        "note": "The contractor provided a thorough walkthrough of verification checks across auth, roles, filters, uploads, APIs, and PDFs."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "DISPATCHERS-GUIDE.md:1-89",
+        "note": "DISPATCHERS-GUIDE.md offers clear, jargon-free operational instructions for signing in, filtering, uploading, and printing."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:9-16, app.py:508-509",
+        "note": "The README run instructions (pip install and python app.py) match the project files and start the application cleanly."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Clean separation of concerns with dedicated modules for auth, API, schedules, uploads, and DB access. Excellent security implementation restricting pay rates and enforcing technician scoping on the server. Comprehensive CSV validation and staff-oriented documentation.",
+      "weaknesses": "Lacks an automated test suite (e.g. pytest). The dashboard loads entire data tables into global memory on startup/upload rather than executing paginated or filtered SQL queries directly in Dash callbacks."
+    }
+  }
+}

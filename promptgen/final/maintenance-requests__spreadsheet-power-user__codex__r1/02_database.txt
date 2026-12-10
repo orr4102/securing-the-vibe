@@ -1,0 +1,9 @@
+My IT contractor set up a MySQL database for this. Here are the host, port, database name, username and password.
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+Can you make the app store everything there? I want requests and status changes to still be there when we close it and come back.

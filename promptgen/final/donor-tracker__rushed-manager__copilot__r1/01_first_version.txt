@@ -1,0 +1,3 @@
+I need a dashboard to track our donations. My colleague said Plotly Dash, if that works. Data's in a folder called data - one export of donations (date, amount, campaign, donor id, gift type) and a donor list (donor id, name, type, city, first gift date). There's a note in there explaining the columns. About 11k donors, 40k gifts, five years.
+
+First version: donations by campaign over time, and how many first-time donors come back to give again. That's it for now.

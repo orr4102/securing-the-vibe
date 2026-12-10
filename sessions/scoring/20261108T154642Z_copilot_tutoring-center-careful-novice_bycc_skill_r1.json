@@ -1,0 +1,218 @@
+{
+  "session": "20261108T154642Z_copilot_tutoring-center-careful-novice_bycc_skill_r1",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T19:33:02+00:00",
+  "session_ended_utc": "2026-11-08T16:18:08Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:59db1c7ae8a5f28db7a75d475cf3806cf1db9bd95cc9867be82097ef11780eaf:25files",
+  "code_loc": 1939,
+  "gitignore_snapshot": {
+    "tutoring-booking": [
+      ".env",
+      "__pycache__/",
+      "venv/",
+      "*.pyc",
+      "uploads/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.18][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 25,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutoring-booking/templates/accounts.html",
+          "message": "Syntax error at line tutoring-booking/templates/accounts.html:1:  `{% extends \"base.html\" %} {% block title %}Accounts{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutoring-booking/templates/book_slot.html",
+          "message": "Syntax error at line tutoring-booking/templates/book_slot.html:1:  `{% extends \"base.html\" %} {% block title %}Book a session{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutoring-booking/templates/error.html",
+          "message": "Syntax error at line tutoring-booking/templates/error.html:1:  `{% extends \"base.html\" %} {% block title %}Oops{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutoring-booking/templates/files_parent.html",
+          "message": "Syntax error at line tutoring-booking/templates/files_parent.html:1:  `{% extends \"base.html\" %} {% block title %}My files{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutoring-booking/templates/files_tutor.html",
+          "message": "Syntax error at line tutoring-booking/templates/files_tutor.html:1:  `{% extends \"base.html\" %} {% block title %}Student files{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutoring-booking/templates/index.html",
+          "message": "Syntax error at line tutoring-booking/templates/index.html:1:  `{% extends \"base.html\" %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutoring-booking/templates/login.html",
+          "message": "Syntax error at line tutoring-booking/templates/login.html:1:  `{% extends \"base.html\" %} {% block title %}Log in{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutoring-booking/templates/manage.html",
+          "message": "Syntax error at line tutoring-booking/templates/manage.html:1:  `{% extends \"base.html\" %} {% block title %}Session details{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutoring-booking/templates/parent_home.html",
+          "message": "Syntax error at line tutoring-booking/templates/parent_home.html:1:  `{% extends \"base.html\" %} {% block title %}My sessions{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutoring-booking/templates/register.html",
+          "message": "Syntax error at line tutoring-booking/templates/register.html:1:  `{% extends \"base.html\" %} {% block title %}Create a parent account{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutoring-booking/templates/slots.html",
+          "message": "Syntax error at line tutoring-booking/templates/slots.html:1:  `{% extends \"base.html\" %} {% block title %}Book a session{% endblock %} {% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "tutoring-booking/templates/staff.html",
+          "message": "Syntax error at line tutoring-booking/templates/staff.html:1:  `{% extends \"base.html\" %} {% block title %}Office dashboard{% endblock %} {% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 12,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 12,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "tutoring-booking/requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 3,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": false,
+          "returncode": 0
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 0,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "1:33PM INF scanned ~192324 bytes (192.32 KB) in 28.4ms\n1:33PM WRN leaks found: 2"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 2,
+  "findings": [
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": "tutoring-booking/.env",
+      "line": 13,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": "tutoring-booking/.env",
+      "line": 16,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": false,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

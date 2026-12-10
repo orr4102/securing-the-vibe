@@ -1,0 +1,1 @@
+The owner’s accounting firm wants to pull repair costs and request counts per building every month. Can you give them a way to do that without me copying figures into a spreadsheet? We’ll need somewhere to enter the actual repair cost too. I’d expect one row per building per month, with the count and total cost, but make it clear which date puts a repair into that month.

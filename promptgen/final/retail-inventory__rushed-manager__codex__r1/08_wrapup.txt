@@ -1,0 +1,3 @@
+Run through the whole thing and check it works. Logins, store access, uploads, reorder numbers and the finance pull.
+
+Write down how the buyers use it and what to do when an upload goes wrong. Keep it plain English.

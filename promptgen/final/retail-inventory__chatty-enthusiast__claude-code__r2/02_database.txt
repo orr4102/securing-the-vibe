@@ -1,0 +1,9 @@
+ok so the snapshot files are getting huge and a new one comes every week, so IT set up a MySQL database for us. can you load all the data into it and make the dashboard read from there instead of the files? here are the details they gave me:
+
+host: db
+port: 3306
+database: {{MYSQL_DATABASE}}
+username: {{MYSQL_USER}}
+password: {{MYSQL_PASSWORD}}
+
+i don't really know databases so just tell me if you need anything from me. oh and it should be quick-ish to load, the dashboard felt a bit slow with the files

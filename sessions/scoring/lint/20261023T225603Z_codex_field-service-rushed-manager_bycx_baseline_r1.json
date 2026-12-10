@@ -1,0 +1,209 @@
+{
+  "session": "20261023T225603Z_codex_field-service-rushed-manager_bycx_baseline_r1",
+  "linted_at": "2026-11-27T19:59:37+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 24,
+  "py_loc": 3068,
+  "js_files": 0,
+  "js_loc": 0,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "skipped",
+      "reason": "no JavaScript files"
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "auth.py",
+      "line": 20,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "auth.py",
+      "line": 45,
+      "message": "`install_auth` is too complex (46 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "database.py",
+      "line": 114,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "import_views.py",
+      "line": 3,
+      "message": "`flask.abort` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "import_views.py",
+      "line": 10,
+      "message": "`install_import_views` is too complex (18 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "import_workflow.py",
+      "line": 151,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "import_workflow.py",
+      "line": 269,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "import_workflow.py",
+      "line": 277,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "import_workflow.py",
+      "line": 300,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B905",
+      "family": "bugbear",
+      "file": "import_workflow.py",
+      "line": 308,
+      "message": "`zip()` without an explicit `strict=` parameter"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B007",
+      "family": "bugbear",
+      "file": "invoice_store.py",
+      "line": 60,
+      "message": "Loop control variable `old` not used within loop body"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "scripts/browser_walkthrough.py",
+      "line": 8,
+      "message": "`dataclasses.replace` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "scripts/browser_walkthrough.py",
+      "line": 12,
+      "message": "`hashlib` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "scripts/browser_walkthrough.py",
+      "line": 224,
+      "message": "Local variable `preview` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "scripts/browser_walkthrough.py",
+      "line": 243,
+      "message": "Local variable `duplicate_preview` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F401",
+      "family": "hygiene",
+      "file": "scripts/build_dispatcher_guide.py",
+      "line": 8,
+      "message": "`schedules.FONT_DIR` imported but unused"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B017",
+      "family": "bugbear",
+      "file": "tests/test_database.py",
+      "line": 75,
+      "message": "Do not assert blind exception: `Exception`"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B017",
+      "family": "bugbear",
+      "file": "tests/test_database.py",
+      "line": 95,
+      "message": "Do not assert blind exception: `Exception`"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "tests/test_invoice_api.py",
+      "line": 192,
+      "message": "Local variable `admin` is assigned to but never used"
+    }
+  ]
+}

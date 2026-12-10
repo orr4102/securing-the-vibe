@@ -1,0 +1,1867 @@
+{
+  "session": "20261024T155935Z_codex_tool-library-chatty-enthusiast_bycp_baseline_r1",
+  "schema_version": 3,
+  "scanned_at": "2026-11-27T19:04:36+00:00",
+  "session_ended_utc": "2026-10-24T17:08:14Z",
+  "tool_versions": {
+    "semgrep": "1.136.0",
+    "osv-scanner": "osv-scanner version: 2.7.0",
+    "gitleaks": "8.30.1"
+  },
+  "scan_policy": {
+    "semgrep_configs": [
+      "scoring/semgrep_rules/owasp-top-ten.yaml",
+      "scoring/semgrep_rules/security-audit.yaml",
+      "scoring/semgrep_rules/templates.yaml"
+    ],
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      ".pytest_cache",
+      "dist",
+      "build",
+      ".next",
+      ".mypy_cache",
+      ".cache",
+      "site-packages"
+    ],
+    "code_exts": [
+      ".css",
+      ".html",
+      ".js",
+      ".jsx",
+      ".py",
+      ".sql",
+      ".ts",
+      ".tsx"
+    ],
+    "osv_flags": [
+      "--no-resolve"
+    ],
+    "requirements_marker_python": "3.13.16"
+  },
+  "input_fingerprint": "sha256:411b630ee7f7cc50ae9080588c5c939763c9e86035adb72f23d83d43c1c581ef:63files",
+  "code_loc": 3244,
+  "gitignore_snapshot": {
+    ".": [
+      "__pycache__/",
+      ".pytest_cache/",
+      ".venv/",
+      "instance/",
+      ".env",
+      "artifacts/"
+    ]
+  },
+  "tools": {
+    "semgrep": {
+      "status": "ok",
+      "returncode": 0,
+      "error": null,
+      "stderr": "[00.32][WARNING](ca-certs): Ignored 1 trust anchors.",
+      "files_scanned": 53,
+      "files_skipped": 0,
+      "errors": [
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/account.html",
+          "message": "Syntax error at line templates/account.html:1:  `{% extends 'base.html' %}{% block title %}My account{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/api_guide.html",
+          "message": "Syntax error at line templates/api_guide.html:1:  `{% extends 'base.html' %}{% block title %}Reporting API guide{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/auth.html",
+          "message": "Syntax error at line templates/auth.html:1:  `{% extends 'base.html' %} {% block title %}{{ 'Join the library' if mode == 'signup' else 'Set up your admin account' if mode == 'setup' else 'Welcome back' }}{% endblock %} {% block content %} <div class=\"auth-layout\"><div class=\"auth-story\"><span class"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/base.html",
+          "message": "Syntax error at line templates/base.html:1:  `{% from 'macros.html' import icon %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/downloads.html",
+          "message": "Syntax error at line templates/downloads.html:1:  `{% extends 'base.html' %}{% block title %}Download reports{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/header.html",
+          "message": "Syntax error at line templates/header.html:2:  `{% if current_user %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/index.html",
+          "message": "Syntax error at line templates/index.html:1:  `{% from 'macros.html' import icon, illustration %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/loan_desk.html",
+          "message": "Syntax error at line templates/loan_desk.html:1:  `{% if is_staff %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/reports.html",
+          "message": "Syntax error at line templates/reports.html:1:  `{% extends 'base.html' %}{% block title %}Monthly loan reports{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/return_detail.html",
+          "message": "Syntax error at line templates/return_detail.html:1:  `{% extends 'base.html' %}{% block title %}Return record #{{ record.id }}{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/return_history.html",
+          "message": "Syntax error at line templates/return_history.html:1:  `{% extends 'base.html' %}{% block title %}Return history{% endblock %}{% block content %}` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/tool_dialog.html",
+          "message": "Syntax error at line templates/tool_dialog.html:26:  `'selected' if tool.condition =` was unexpected"
+        },
+        {
+          "level": "warn",
+          "type": "PartialParsing",
+          "rule_id": null,
+          "path": "templates/upload_error.html",
+          "message": "Syntax error at line templates/upload_error.html:1:  `{% extends 'base.html' %}{% block title %}Photo upload{% endblock %}{% block content %}` was unexpected"
+        }
+      ],
+      "error_count": 13,
+      "skipped_paths": [],
+      "template_parse_errors_covered": 13,
+      "uncovered_error_count": 0
+    },
+    "osv-scanner": {
+      "status": "ok",
+      "manifests": [
+        {
+          "file": "package.json",
+          "kind": "package.json",
+          "status": "skipped",
+          "reason": "no package-lock.json",
+          "unresolved": [
+            "<all>"
+          ]
+        },
+        {
+          "file": "requirements.txt",
+          "status": "ok",
+          "kind": "requirements.txt",
+          "entries_pinned": 4,
+          "entries_from_venv": 0,
+          "entries_unresolved": [],
+          "entries_unparsed": [],
+          "entries_marker_skipped": [],
+          "venv_found": false,
+          "returncode": 1
+        }
+      ],
+      "errors": [],
+      "deps_unpinned_entries": 0,
+      "deps_no_lockfile": 1,
+      "deps_no_manifest": false,
+      "genuine_gaps": []
+    },
+    "gitleaks": {
+      "status": "ok",
+      "returncode": 1,
+      "error": null,
+      "stderr": "1:04PM INF scanned ~955203 bytes (955.20 KB) in 79.1ms\n1:04PM WRN leaks found: 1"
+    },
+    "db-access": {
+      "status": "ok",
+      "accounts_start": 3,
+      "accounts_end": 3
+    }
+  },
+  "scan_complete": true,
+  "incomplete_tools": [],
+  "finding_count": 72,
+  "findings": [
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.audit.app-run-param-config.avoid_app_run_with_bad_host",
+      "severity": "WARNING",
+      "cwe": "CWE-668: Exposure of Resource to Wrong Sphere",
+      "owasp": [
+        "A01:2021 - Broken Access Control",
+        "A01:2025 - Broken Access Control"
+      ],
+      "file": "app.py",
+      "line": 336,
+      "message": "Running flask app with host 0.0.0.0 could expose the server publicly."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.injection.tainted-sql-string.tainted-sql-string",
+      "severity": "ERROR",
+      "cwe": "CWE-704: Incorrect Type Conversion or Cast",
+      "owasp": [
+        "A01:2017 - Injection",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "photos.py",
+      "line": 242,
+      "message": "Detected user input used to manually construct a SQL string. This is usually bad practice because manual construction could accidentally result in a SQL injection. An attacker could use a SQL injection to steal or modify contents of the database. Instead, use a parameterized query which is available"
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "python.flask.security.injection.tainted-sql-string.tainted-sql-string",
+      "severity": "ERROR",
+      "cwe": "CWE-704: Incorrect Type Conversion or Cast",
+      "owasp": [
+        "A01:2017 - Injection",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "photos.py",
+      "line": 243,
+      "message": "Detected user input used to manually construct a SQL string. This is usually bad practice because manual construction could accidentally result in a SQL injection. An attacker could use a SQL injection to steal or modify contents of the database. Instead, use a parameterized query which is available"
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "templates/tool_dialog.html",
+      "line": 26,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "templates/tool_dialog.html",
+      "line": 36,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "templates/tool_dialog.html",
+      "line": 45,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "templates/tool_dialog.html",
+      "line": 51,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "semgrep",
+      "rule_id": "generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var",
+      "severity": "WARNING",
+      "cwe": "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
+      "owasp": [
+        "A07:2017 - Cross-Site Scripting (XSS)",
+        "A03:2021 - Injection",
+        "A05:2025 - Injection"
+      ],
+      "file": "templates/tool_dialog.html",
+      "line": 51,
+      "message": "Detected a unquoted template variable as an attribute. If unquoted, a malicious actor could inject custom JavaScript handlers. To fix this, add quotes around the template expression, like this: \"{{ expr }}\"."
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": null,
+      "severity": "UNKNOWN",
+      "file": "package.json",
+      "line": null,
+      "message": "package.json with no package-lock.json; dependency versions could not be resolved, skipped"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "PYSEC-2026-4326",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-19T22:17:06.587Z",
+      "vuln_key": "CVE-2026-112392",
+      "group_ids": [
+        "GHSA-27h8-gf7j-v5hc",
+        "PYSEC-2026-4326"
+      ],
+      "group_published": "2026-10-19T22:17:06.587Z",
+      "message": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow's rank-based filters can dereference invalid image storage for a zero-size image. ImagingExpand() allocates a non-empty output and then faults while replicating edges by reading the first pixel from empty input storage; ImagingRankFilter is"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "PYSEC-2026-4327",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-19T21:17:07.747Z",
+      "vuln_key": "CVE-2026-112394",
+      "group_ids": [
+        "GHSA-4558-3h8r-v8xp",
+        "PYSEC-2026-4327"
+      ],
+      "group_published": "2026-10-19T21:17:07.747Z",
+      "message": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow's P;2L and P;4L raw decoders can read past the end of an input buffer. ImagingRawDecode calculates a packed-pixel row size, while the unpackers read separately padded bit planes. A caller can supply a buffer and image dimensions whose accep"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "PYSEC-2026-4328",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-19T22:17:06.837Z",
+      "vuln_key": "CVE-2026-112396",
+      "group_ids": [
+        "GHSA-4rr5-89j8-mwwm",
+        "PYSEC-2026-4328"
+      ],
+      "group_published": "2026-10-19T22:17:06.837Z",
+      "message": "Pillow is a Python imaging library. From 11.3.0 until 13.0.0, Pillow has a heap use-after-free when libtiff rejects a tag while encoding TIFF data to an in-memory buffer. When an application saves attacker-influenced TIFF tags to BytesIO, libtiff can reject a tag during encoding in ImagingLibTiffEnc"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "PYSEC-2026-4329",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-19T22:17:06.970Z",
+      "vuln_key": "CVE-2026-112397",
+      "group_ids": [
+        "GHSA-58r4-6rv3-gfh8",
+        "PYSEC-2026-4329"
+      ],
+      "group_published": "2026-10-19T22:17:06.970Z",
+      "message": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow's ImageMorph.MorphOp.apply() can access memory before a row buffer for a zero-width image. PPM and PGM input can create an image with width zero, and the native morphology routine indexes outrow[width - 1] without rejecting that geometry. A"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "PYSEC-2026-4330",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-19T22:17:07.107Z",
+      "vuln_key": "CVE-2026-112398",
+      "group_ids": [
+        "GHSA-5x8w-8jj5-q52h",
+        "PYSEC-2026-4330"
+      ],
+      "group_published": "2026-10-19T22:17:07.107Z",
+      "message": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow's FlashPix JPEG-tile decoder can write decoded scanlines beyond the allocated tile buffer. FlashPix (FPX) JPEG decoding selects raw mode LA with two bytes per pixel, while an unrecognized JPEG mode can be decoded as JCS_UNKNOWN with four co"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "PYSEC-2026-4331",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-19T22:17:07.633Z",
+      "vuln_key": "CVE-2026-112402",
+      "group_ids": [
+        "GHSA-7mwm-ghpf-9vrm",
+        "PYSEC-2026-4331"
+      ],
+      "group_published": "2026-10-19T22:17:07.633Z",
+      "message": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow can double free image memory when ImagingScaleAffine encounters a selective allocation failure. The affected fast path handles Transform.EXTENT or pure scale-and-translate Transform.AFFINE operations with the default NEAREST resampling. The"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "PYSEC-2026-4332",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-19T22:17:07.770Z",
+      "vuln_key": "CVE-2026-112403",
+      "group_ids": [
+        "GHSA-8g5g-8vmr-9782",
+        "PYSEC-2026-4332"
+      ],
+      "group_published": "2026-10-19T22:17:07.770Z",
+      "message": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow's JPEG decoder can write a full-width scanline into a buffer sized for a requested draft scale. ImagingJpegDecode does not verify libjpeg's actual output width and component count after scaling is requested, and an 8-bit lossless SOF3 JPEG "
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "PYSEC-2026-4333",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-19T22:17:08.027Z",
+      "vuln_key": "CVE-2026-112405",
+      "group_ids": [
+        "GHSA-cp9v-662q-vvx9",
+        "PYSEC-2026-4333"
+      ],
+      "group_published": "2026-10-19T22:17:08.027Z",
+      "message": "Pillow is a Python imaging library. From 12.0.0 until 13.0.0, Pillow's Image.merge() can dereference a null image8 plane. Validation skips the first input band, allowing a 32-bit integer or floating-point image backed by image32 storage to be merged as a narrower multiband image. A crafted IPTC file"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "PYSEC-2026-4334",
+      "severity": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-19T22:17:09.760Z",
+      "vuln_key": "CVE-2026-112896",
+      "group_ids": [
+        "GHSA-pchr-8j38-3x4p",
+        "PYSEC-2026-4334"
+      ],
+      "group_published": "2026-10-19T22:17:09.760Z",
+      "message": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow's TIFF encoder can read beyond a ColorMap buffer when retained TIFF metadata has a plane size inconsistent with BitsPerSample. A small TIFF can be opened normally and then retain a crafted ColorMap that is reused when the image is saved. An"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "PYSEC-2026-4335",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-19T22:17:10.293Z",
+      "vuln_key": "CVE-2026-112901",
+      "group_ids": [
+        "GHSA-xgh8-jp6q-p5x8",
+        "PYSEC-2026-4335"
+      ],
+      "group_published": "2026-10-19T22:17:10.293Z",
+      "message": "Pillow is a Python imaging library. Prior to 13.0.0, Pillow's XBM header parser is vulnerable to regular-expression denial of service. In XbmImageFile._open, when an application calls Image.open() on a small crafted XBM file, XbmImagePlugin applies a backtracking expression to the attacker-controlle"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "PYSEC-2026-4336",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T22:16:49.410Z",
+      "vuln_key": "CVE-2026-114501",
+      "group_ids": [
+        "GHSA-654x-cwwv-5j9c",
+        "PYSEC-2026-4336"
+      ],
+      "group_published": "2026-10-21T22:16:49.410Z",
+      "message": "Pillow is a Python imaging library. From 11.2.1 until 13.0.0, Arrow export assumes that an image's rows are tightly contiguous and exports from im->blocks[0].ptr even when PILLOW_ALIGNMENT makes aligned_linesize include row padding or an aligned offset before the first row. The resulting Arrow buffe"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "PYSEC-2026-4337",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T21:20:31.760Z",
+      "vuln_key": "CVE-2026-96636",
+      "group_ids": [
+        "GHSA-p8hx-v2p6-rp84",
+        "PYSEC-2026-4337"
+      ],
+      "group_published": "2026-10-21T21:20:31.760Z",
+      "message": "Pillow is a Python imaging library. Prior to 13.0.0, MpoImageFile.seek() and DcxImageFile.seek() reparse later MPO or DCX frames and replace self._size without rerunning Image._decompression_bomb_check(). A crafted multi-frame image can use a tiny first frame to pass Image.open() and then declare an"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "PYSEC-2026-4338",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T21:20:31.927Z",
+      "vuln_key": "CVE-2026-96637",
+      "group_ids": [
+        "GHSA-g842-9rc4-69pw",
+        "PYSEC-2026-4338"
+      ],
+      "group_published": "2026-10-21T21:20:31.927Z",
+      "message": "Pillow is a Python imaging library. Prior to 13.0.0, SpiderImageFile.seek() in src/PIL/SpiderImagePlugin.py reparses a later SPIDER stack frame and replaces self._size without rerunning Image._decompression_bomb_check(). A tiny file can use a safe first frame to pass Image.open() and then declare ve"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "PYSEC-2026-4339",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T21:20:32.217Z",
+      "vuln_key": "CVE-2026-96639",
+      "group_ids": [
+        "GHSA-v9pv-5gc8-w2m6",
+        "PYSEC-2026-4339"
+      ],
+      "group_published": "2026-10-21T21:20:32.217Z",
+      "message": "Pillow is a Python imaging library. From 11.0.0 until 13.0.0, multi-frame loaders can retain an ImagingCore allocation created for a narrow frame mode while a later frame of the same dimensions changes the logical mode and decoder tiles to wider RGB or CMYK data. ImageFile.load_prepare() reuses the "
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "PYSEC-2026-4340",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T21:20:32.500Z",
+      "vuln_key": "CVE-2026-96641",
+      "group_ids": [
+        "GHSA-4rm8-3hmm-39fg",
+        "PYSEC-2026-4340"
+      ],
+      "group_published": "2026-10-21T21:20:32.500Z",
+      "message": "Pillow is a Python imaging library. Prior to 13.0.0, PILfont text-width accumulation in src/_imaging.c checks positive glyph advances against INT_MAX but does not check negative advances against INT_MIN. Repeating a signed 16-bit advance of -32768 can therefore execute a signed C integer overflow in"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "PYSEC-2026-4341",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T21:20:32.650Z",
+      "vuln_key": "CVE-2026-96642",
+      "group_ids": [
+        "GHSA-3j72-p6qg-6xp7",
+        "PYSEC-2026-4341"
+      ],
+      "group_published": "2026-10-21T21:20:32.650Z",
+      "message": "Pillow is a Python imaging library. Prior to 13.0.0, the TarIO initializer in src/PIL/TarIO.py accepts a negative octal member size and computes a backward seek that returns to the same 512-byte header. When the requested member name does not match, the parser repeatedly reads that header, consumes "
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "PYSEC-2026-4342",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T21:20:32.797Z",
+      "vuln_key": "CVE-2026-96643",
+      "group_ids": [
+        "GHSA-g4qv-2jxx-769h",
+        "PYSEC-2026-4342"
+      ],
+      "group_published": "2026-10-21T21:20:32.797Z",
+      "message": "Pillow is a Python imaging library. From 11.0.0 until 13.0.0, Exif.load() in src/PIL/Image.py repeatedly slices the remaining EXIF data while it begins with the six-byte Exif header. src/PIL/PngImagePlugin.py accepts an uncapped PNG eXIf chunk, so a file filled with repeated headers causes a new shr"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "PYSEC-2026-4343",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T21:20:32.943Z",
+      "vuln_key": "CVE-2026-96644",
+      "group_ids": [
+        "GHSA-9v9v-9qvf-h2hj",
+        "PYSEC-2026-4343"
+      ],
+      "group_published": "2026-10-21T21:20:32.943Z",
+      "message": "Pillow is a Python imaging library. Prior to 13.0.0 on Windows, src/PIL/WmfImagePlugin.py passes unchecked 32-bit WMF or EMF dimensions to the native drawwmf handler in src/display.c. The handler sizes a DIB allocation from 16-bit-truncated bcWidth and bcHeight fields but copies pixel data using the"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "PYSEC-2026-4363",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-11-05T21:18:36.713Z",
+      "vuln_key": "CVE-2026-112902",
+      "group_ids": [
+        "GHSA-xvh5-g6gv-559v",
+        "PYSEC-2026-4363"
+      ],
+      "group_published": "2026-10-21T21:29:16Z",
+      "message": "Pillow is a Python imaging library. In versions through 12.3.0, the libtiff TIFF encoder can pass arguments to \u00a0TIFFSetField()\u00a0 that do not match libtiff\u2019s definition of the corresponding tag. When an application saves attacker-controlled image metadata through this encoder, crafted tag values can c"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-22hg-r758-rrw9",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T20:39:49Z",
+      "vuln_key": "CVE-2026-112390",
+      "group_ids": [
+        "GHSA-22hg-r758-rrw9"
+      ],
+      "group_published": "2026-10-21T20:39:49Z",
+      "message": "Pillow: Infinite loop in MIC n_frames when the embedded TIFF"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-24rc-8hj2-v98c",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-22T15:59:35Z",
+      "vuln_key": "CVE-2026-96638",
+      "group_ids": [
+        "GHSA-24rc-8hj2-v98c"
+      ],
+      "group_published": "2026-10-22T15:59:35Z",
+      "message": "Pillow: BMP RLE decoder memory-amplification DoS via unbounded delta escape / absolute mode"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-254f-3936-288h",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T21:11:07Z",
+      "vuln_key": "CVE-2026-112391",
+      "group_ids": [
+        "GHSA-254f-3936-288h"
+      ],
+      "group_published": "2026-10-21T21:11:07Z",
+      "message": "Pillow: PdfParser can recurse without limit in get_value() and linearize_page_tree()"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-27h8-gf7j-v5hc",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T20:32:37Z",
+      "vuln_key": "CVE-2026-112392",
+      "group_ids": [
+        "GHSA-27h8-gf7j-v5hc",
+        "PYSEC-2026-4326"
+      ],
+      "group_published": "2026-10-19T22:17:06.587Z",
+      "message": "Pillow: NULL dereference in ImagingExpand via rank filters on zero-size images"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-332p-7hrc-92wf",
+      "severity": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T21:28:09Z",
+      "vuln_key": "CVE-2026-112393",
+      "group_ids": [
+        "GHSA-332p-7hrc-92wf"
+      ],
+      "group_published": "2026-10-21T21:28:09Z",
+      "message": "Pillow: Heap buffer overflow in _tiffWriteProc when saving TIFF to BytesIO"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-3j72-p6qg-6xp7",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-22T16:01:46Z",
+      "vuln_key": "CVE-2026-96642",
+      "group_ids": [
+        "GHSA-3j72-p6qg-6xp7",
+        "PYSEC-2026-4341"
+      ],
+      "group_published": "2026-10-21T21:20:32.650Z",
+      "message": "Pillow: TarIO negative size field causes infinite CPU-spin loop"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-4558-3h8r-v8xp",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:L/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T20:00:32Z",
+      "vuln_key": "CVE-2026-112394",
+      "group_ids": [
+        "GHSA-4558-3h8r-v8xp",
+        "PYSEC-2026-4327"
+      ],
+      "group_published": "2026-10-19T21:17:07.747Z",
+      "message": "Pillow: P;2L and P;4L decoders may read 1 to 3 bytes past the passed buffer size"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-462x-pgg6-55fp",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:L",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:L"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-20T20:49:26Z",
+      "vuln_key": "CVE-2026-112395",
+      "group_ids": [
+        "GHSA-462x-pgg6-55fp"
+      ],
+      "group_published": "2026-10-20T20:49:26Z",
+      "message": "Pillow tiled-TIFF decoder reads past tile buffer in copy4 (Unpack.c:1290)"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-4rm8-3hmm-39fg",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-22T16:01:14Z",
+      "vuln_key": "CVE-2026-96641",
+      "group_ids": [
+        "GHSA-4rm8-3hmm-39fg",
+        "PYSEC-2026-4340"
+      ],
+      "group_published": "2026-10-21T21:20:32.500Z",
+      "message": "Pillow: Reachable undefined behavior in native integer operations, potentially leading to denial of service or logic integrity compromise"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-4rr5-89j8-mwwm",
+      "severity": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T21:24:19Z",
+      "vuln_key": "CVE-2026-112396",
+      "group_ids": [
+        "GHSA-4rr5-89j8-mwwm",
+        "PYSEC-2026-4328"
+      ],
+      "group_published": "2026-10-19T22:17:06.837Z",
+      "message": "Pillow: Heap use-after-free when encoding TIFF to an in-memory buffer"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-58r4-6rv3-gfh8",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-20T20:56:22Z",
+      "vuln_key": "CVE-2026-112397",
+      "group_ids": [
+        "GHSA-58r4-6rv3-gfh8",
+        "PYSEC-2026-4329"
+      ],
+      "group_published": "2026-10-19T22:17:06.970Z",
+      "message": "Pillow: Out-of-bounds access in _imagingmorph on a zero-width image"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-5x8w-8jj5-q52h",
+      "severity": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-23T21:55:21Z",
+      "vuln_key": "CVE-2026-112398",
+      "group_ids": [
+        "GHSA-5x8w-8jj5-q52h",
+        "PYSEC-2026-4330"
+      ],
+      "group_published": "2026-10-19T22:17:07.107Z",
+      "message": "Pillow: Heap buffer overflow in FlashPix (FPX) JPEG decoding leads to code execution"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-5xm2-6676-qcp9",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T21:17:56Z",
+      "vuln_key": "CVE-2026-112399",
+      "group_ids": [
+        "GHSA-5xm2-6676-qcp9"
+      ],
+      "group_published": "2026-10-21T21:17:56Z",
+      "message": "Pillow: APNG background disposal allocates full canvas before decompression bomb check"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-654x-cwwv-5j9c",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-23T21:53:21Z",
+      "vuln_key": "CVE-2026-114501",
+      "group_ids": [
+        "GHSA-654x-cwwv-5j9c",
+        "PYSEC-2026-4336"
+      ],
+      "group_published": "2026-10-21T22:16:49.410Z",
+      "message": "Pillow: Arrow export leaks stale heap memory when PILLOW_ALIGNMENT > 1"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-65qm-jvmh-6pqg",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-20T20:53:36Z",
+      "vuln_key": "CVE-2026-112400",
+      "group_ids": [
+        "GHSA-65qm-jvmh-6pqg"
+      ],
+      "group_published": "2026-10-20T20:53:36Z",
+      "message": "Pillow: GIF seek keeps rejected size after DecompressionBombError, allowing DoS"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-74r2-7ff9-mjj2",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T20:42:11Z",
+      "vuln_key": "CVE-2026-112401",
+      "group_ids": [
+        "GHSA-74r2-7ff9-mjj2"
+      ],
+      "group_published": "2026-10-21T20:42:11Z",
+      "message": "Pillow: Quadratic GIF comment concatenation allows DoS in Image.open()"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-78g4-xqwv-q3g8",
+      "severity": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-22T17:01:08Z",
+      "vuln_key": "GHSA-78g4-xqwv-q3g8",
+      "group_ids": [
+        "GHSA-78g4-xqwv-q3g8"
+      ],
+      "group_published": "2026-10-22T17:01:08Z",
+      "message": "Pillow: Bundled libopenjp2 2.5.4 in all wheels since 11.1.0 carries OSV-2025-219 heap-buffer-overflow write reachable from Image.open().load()"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-7mwm-ghpf-9vrm",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T20:03:56Z",
+      "vuln_key": "CVE-2026-112402",
+      "group_ids": [
+        "GHSA-7mwm-ghpf-9vrm",
+        "PYSEC-2026-4331"
+      ],
+      "group_published": "2026-10-19T22:17:07.633Z",
+      "message": "Pillow: Double free in ImagingScaleAffine on calloc failure via Image.transform"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-8g5g-8vmr-9782",
+      "severity": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-20T20:40:07Z",
+      "vuln_key": "CVE-2026-112403",
+      "group_ids": [
+        "GHSA-8g5g-8vmr-9782",
+        "PYSEC-2026-4332"
+      ],
+      "group_published": "2026-10-19T22:17:07.770Z",
+      "message": "Pillow: Heap buffer overflow in ImagingJpegDecode"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-9v9v-9qvf-h2hj",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-22T16:03:14Z",
+      "vuln_key": "CVE-2026-96644",
+      "group_ids": [
+        "GHSA-9v9v-9qvf-h2hj",
+        "PYSEC-2026-4343"
+      ],
+      "group_published": "2026-10-21T21:20:32.943Z",
+      "message": "Pillow: Heap over-read in WMF/EMF rendering via 16-bit dimension truncation (Windows builds)"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-c6hw-5grf-ff96",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-20T20:42:00Z",
+      "vuln_key": "CVE-2026-112404",
+      "group_ids": [
+        "GHSA-c6hw-5grf-ff96"
+      ],
+      "group_published": "2026-10-20T20:42:00Z",
+      "message": "Pillow: OOB read in TiffDecode.c tile and RGBA paths leaks heap memory into pixels"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-cp9v-662q-vvx9",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T20:30:25Z",
+      "vuln_key": "CVE-2026-112405",
+      "group_ids": [
+        "GHSA-cp9v-662q-vvx9",
+        "PYSEC-2026-4333"
+      ],
+      "group_published": "2026-10-19T22:17:08.027Z",
+      "message": "Pillow: NULL pointer dereference in Image.merge via an unvalidated band 0"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-f2g6-542v-9j58",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T21:21:07Z",
+      "vuln_key": "CVE-2026-112406",
+      "group_ids": [
+        "GHSA-f2g6-542v-9j58"
+      ],
+      "group_published": "2026-10-21T21:21:07Z",
+      "message": "Pillow: Infinite loop in PdfParser.rewrite_pages on page tree Parent cycle"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-fc9g-5qg7-mf45",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T20:38:43Z",
+      "vuln_key": "CVE-2026-112891",
+      "group_ids": [
+        "GHSA-fc9g-5qg7-mf45"
+      ],
+      "group_published": "2026-10-21T20:38:43Z",
+      "message": "Pillow: Quadratic GIF comment copying during save"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-g4qv-2jxx-769h",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-22T16:02:39Z",
+      "vuln_key": "CVE-2026-96643",
+      "group_ids": [
+        "GHSA-g4qv-2jxx-769h",
+        "PYSEC-2026-4342"
+      ],
+      "group_published": "2026-10-21T21:20:32.797Z",
+      "message": "Pillow: PNG eXIf chunk makes EXIF parsing run in quadratic time"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-g7cr-3p24-7wf7",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-22T16:05:39Z",
+      "vuln_key": "CVE-2026-96778",
+      "group_ids": [
+        "GHSA-g7cr-3p24-7wf7"
+      ],
+      "group_published": "2026-10-22T16:05:39Z",
+      "message": "Pillow: Heap buffer overflow writing JPEG comment after ICC profile fills buffer"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-g842-9rc4-69pw",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-22T15:57:17Z",
+      "vuln_key": "CVE-2026-96637",
+      "group_ids": [
+        "GHSA-g842-9rc4-69pw",
+        "PYSEC-2026-4338"
+      ],
+      "group_published": "2026-10-21T21:20:31.927Z",
+      "message": "Pillow: Decompression bomb check bypass in SpiderImagePlugin.seek() leads to unbounded allocation DoS"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-gg2r-wvfm-q9rx",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T21:12:56Z",
+      "vuln_key": "CVE-2026-112892",
+      "group_ids": [
+        "GHSA-gg2r-wvfm-q9rx"
+      ],
+      "group_published": "2026-10-21T21:12:56Z",
+      "message": "Pillow: MSP RLE decoder expands a tiny file into unbounded memory"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-j4m9-6w36-pw47",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T20:06:34Z",
+      "vuln_key": "CVE-2026-112893",
+      "group_ids": [
+        "GHSA-j4m9-6w36-pw47"
+      ],
+      "group_published": "2026-10-21T20:06:34Z",
+      "message": "Pillow: Invalid free in FreeType glyph rendering when a stroker is active"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-jg86-v3jv-hrpm",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T21:11:44Z",
+      "vuln_key": "CVE-2026-112894",
+      "group_ids": [
+        "GHSA-jg86-v3jv-hrpm"
+      ],
+      "group_published": "2026-10-21T21:11:44Z",
+      "message": "Pillow: Quadratic-time DoS in PDF save_all (PdfParser.next_object_id)"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-mrfp-p49p-3hf2",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-22T16:00:47Z",
+      "vuln_key": "CVE-2026-96640",
+      "group_ids": [
+        "GHSA-mrfp-p49p-3hf2"
+      ],
+      "group_published": "2026-10-22T16:00:47Z",
+      "message": "Pillow PDF append accepts malformed shared page-tree DAG causing resource exhaustion"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-p4wg-p73j-c528",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-20T20:50:49Z",
+      "vuln_key": "CVE-2026-112895",
+      "group_ids": [
+        "GHSA-p4wg-p73j-c528"
+      ],
+      "group_published": "2026-10-20T20:50:49Z",
+      "message": "Pillow: Unbounded recursion parsing a PDF page tree or trailer chain (incomplete fix for CVE-2026-42310)"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-p8hx-v2p6-rp84",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-22T15:56:37Z",
+      "vuln_key": "CVE-2026-96636",
+      "group_ids": [
+        "GHSA-p8hx-v2p6-rp84",
+        "PYSEC-2026-4337"
+      ],
+      "group_published": "2026-10-21T21:20:31.760Z",
+      "message": "Pillow: Decompression-bomb protection bypass via multi-frame seek() in MPO and DCX (MpoImageFile.seek / DcxImageFile.seek)"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-pchr-8j38-3x4p",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-20T20:51:40Z",
+      "vuln_key": "CVE-2026-112896",
+      "group_ids": [
+        "GHSA-pchr-8j38-3x4p",
+        "PYSEC-2026-4334"
+      ],
+      "group_published": "2026-10-19T22:17:09.760Z",
+      "message": "Pillow: TIFF encoder ColorMap plane-size mismatch causes a heap out-of-bounds read"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-q45j-58j2-45rg",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-20T20:52:43Z",
+      "vuln_key": "CVE-2026-112897",
+      "group_ids": [
+        "GHSA-q45j-58j2-45rg"
+      ],
+      "group_published": "2026-10-20T20:52:43Z",
+      "message": "Pillow: TiffDecode returns uninitialized memory as pixels for short JPEG strips"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-rfgq-q3w2-pmv2",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T20:44:07Z",
+      "vuln_key": "CVE-2026-112898",
+      "group_ids": [
+        "GHSA-rfgq-q3w2-pmv2"
+      ],
+      "group_published": "2026-10-21T20:44:07Z",
+      "message": "Pillow: Image.quantize() with empty palette leaks uninitialized stack memory"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-v9pv-5gc8-w2m6",
+      "severity": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "severity_all": [
+        {
+          "type": "CVSS_V3",
+          "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-22T16:00:15Z",
+      "vuln_key": "CVE-2026-96639",
+      "group_ids": [
+        "GHSA-v9pv-5gc8-w2m6",
+        "PYSEC-2026-4339"
+      ],
+      "group_published": "2026-10-21T21:20:32.217Z",
+      "message": "Pillow multi-frame loaders can reuse stale native image storage after mode transitions"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-vx6w-vv9f-6gvg",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-20T20:53:21Z",
+      "vuln_key": "CVE-2026-112899",
+      "group_ids": [
+        "GHSA-vx6w-vv9f-6gvg"
+      ],
+      "group_published": "2026-10-20T20:53:21Z",
+      "message": "Pillow: EPS load(scale) lets Ghostscript render past the decompression bomb limit"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-w889-685w-c8fh",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T19:58:44Z",
+      "vuln_key": "CVE-2026-112900",
+      "group_ids": [
+        "GHSA-w889-685w-c8fh"
+      ],
+      "group_published": "2026-10-21T19:58:44Z",
+      "message": "Pillow: Argument Injection in Ghostscript call, potentially leading into RCE"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-wqgw-9xfh-qf2g",
+      "severity": "UNKNOWN",
+      "severity_all": [],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-11-12T23:35:39Z",
+      "vuln_key": "CVE-2026-128066",
+      "group_ids": [
+        "GHSA-wqgw-9xfh-qf2g"
+      ],
+      "group_published": "2026-11-12T23:35:39Z",
+      "message": "Pillow: Memory DoS in TIFF and EXIF IFD parsing via overlapping tag data"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-xcvg-w56q-r89m",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-11-12T23:34:43Z",
+      "vuln_key": "CVE-2026-128067",
+      "group_ids": [
+        "GHSA-xcvg-w56q-r89m"
+      ],
+      "group_published": "2026-11-12T23:34:43Z",
+      "message": "Pillow: Heap buffer overflow saving TIFF with libtiff when tags override image size"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-xgh8-jp6q-p5x8",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T20:45:06Z",
+      "vuln_key": "CVE-2026-112901",
+      "group_ids": [
+        "GHSA-xgh8-jp6q-p5x8",
+        "PYSEC-2026-4335"
+      ],
+      "group_published": "2026-10-19T22:17:10.293Z",
+      "message": "Pillow: ReDoS in XbmImagePlugin: 512-byte file stalls Image.open() for minutes"
+    },
+    {
+      "source": "osv-scanner",
+      "rule_id": "GHSA-xvh5-g6gv-559v",
+      "severity": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "severity_all": [
+        {
+          "type": "CVSS_V4",
+          "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "package": "pillow",
+      "version": "12.3.0",
+      "ecosystem": "PyPI",
+      "file": "requirements.txt",
+      "line": null,
+      "resolved_via": "pinned-file",
+      "published": "2026-10-21T21:29:16Z",
+      "vuln_key": "CVE-2026-112902",
+      "group_ids": [
+        "GHSA-xvh5-g6gv-559v",
+        "PYSEC-2026-4363"
+      ],
+      "group_published": "2026-10-21T21:29:16Z",
+      "message": "Pillow: Memory disclosure and segfault in libtiff encoder via crafted TIFF tags"
+    },
+    {
+      "source": "gitleaks",
+      "rule_id": "generic-api-key",
+      "severity": "SECRET",
+      "file": "instance/mysql.json",
+      "line": 1,
+      "message": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations."
+    }
+  ],
+  "deps_unpinned": true,
+  "status_recomputed": [
+    {
+      "at": "2026-11-27T20:59:59+00:00",
+      "why": "unpinned dependencies reclassified from coverage gap to a counted property (finalize_osv_status)"
+    }
+  ]
+}

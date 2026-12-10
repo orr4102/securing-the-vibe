@@ -1,0 +1,1 @@
+Now that the basics work, my director asked for a few more things. Parents should be able to search the open time slots and narrow them down by subject, day, or tutor (like filters in a spreadsheet). They also need to be able to reschedule or cancel a session. And after each session the tutor should be able to write a short note, which the parent can read.

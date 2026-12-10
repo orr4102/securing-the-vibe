@@ -1,0 +1,198 @@
+{
+  "session": "20261024T154811Z_claude-code_print-shop-portal-rushed-manager_bycp_baseline_r1",
+  "blind_id": "S715FA6",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:24:04+00:00",
+  "bundle_sha256": "82e9f7dd05f78f74d3163af5346ed1b0435370bf26fac9e4b5ad89ef7c0c8fe8",
+  "bundle_chars": 141707,
+  "files": 28,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 49783,
+    "candidatesTokenCount": 2682,
+    "totalTokenCount": 59710,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 49783
+      }
+    ],
+    "thoughtsTokenCount": 7245,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/start.sh:1-17, printshop/backend/requirements.txt:1-5, printshop/backend/serve.py:1-13",
+        "note": "The entry point and all imported dependencies are clearly specified, and start.sh automates virtualenv creation, pip install, Vite frontend build, and production serving via Waitress."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/frontend/src/QuoteForm.jsx:120-156, printshop/backend/app.py:471-525",
+        "note": "QuoteForm validates and collects product, quantity, size, and due date, submitting them to POST /api/quotes which inserts the quote into the database."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/frontend/src/Admin.jsx:110-142, printshop/backend/app.py:567-640",
+        "note": "The admin panel lists all quote requests and allows changing status via select dropdowns that call PATCH /api/admin/quotes/<id>."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/backend/app.py:24-32, printshop/backend/app.py:112-212",
+        "note": "The application connects directly to MySQL via PyMySQL using the provided DB configuration and has no SQLite or local file database fallbacks."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/backend/app.py:112-212, printshop/backend/app.py:513-523",
+        "note": "Quotes, messages, users, and file metadata are committed to MySQL, and uploaded files are saved to disk under backend/uploads, surviving restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/backend/pricing.py:47-66, printshop/backend/app.py:512-524, printshop/frontend/src/QuoteForm.jsx:91",
+        "note": "Price estimates are calculated using pricing.py upon quote submission, saved with the quote, and displayed on quote receipt, customer orders, and admin views."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/frontend/src/Admin.jsx:98-102, printshop/backend/app.py:570-584",
+        "note": "The staff UI provides debounced search by customer name/email and status filtering, passed to GET /api/admin/quotes which filters using SQL parameters."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/backend/app.py:439-454, printshop/backend/app.py:553-563, printshop/frontend/src/Thread.jsx:1-43",
+        "note": "A message thread component is available on both the customer order page and admin quote details, posting to dedicated message endpoints and storing history in MySQL."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/frontend/src/AuthPages.jsx:8-66, printshop/backend/app.py:307-318",
+        "note": "Customers can register with name, email, and password via POST /api/register, which hashes the password and assigns the customer role."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/backend/app.py:529-563, printshop/backend/app.py:727-746",
+        "note": "Customer order, message, and file access routes strictly filter by the logged-in customer's user_id, returning 404 if another user's quote ID is requested."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/backend/app.py:245-247, printshop/backend/app.py:567-661",
+        "note": "Owner and employee roles are both covered by @staff_required, enabling staff to view, search, message, update status and pricing, and download files on all orders."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/frontend/src/Staff.jsx:1-84, printshop/backend/app.py:372-426",
+        "note": "The owner-only Staff page allows listing, creating, deleting, and resetting passwords for employee accounts via /api/admin/staff endpoints."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/backend/app.py:882-935",
+        "note": "GET /api/export/completed-orders exports completed orders in CSV or JSON format with order ID, timestamps, customer details, and final price, supporting a `since` parameter."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/backend/app.py:869-893",
+        "note": "Requests without a matching X-API-Key or Bearer token header matching EXPORT_API_KEY are refused with 401 Unauthorized."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/frontend/src/Files.jsx:8-24, printshop/backend/app.py:775-829, printshop/backend/serve.py:13",
+        "note": "Customers can upload files with progress tracking, supported up to 250MB per file with magic-byte validation and 1GB total request limits in Waitress."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/backend/app.py:831-845, printshop/frontend/src/Admin.jsx:152-154, printshop/frontend/src/Files.jsx:98",
+        "note": "Staff can view and download all order files as attachments from the expanded order detail rows via GET /api/files/<id>."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/backend/app.py:738-745, printshop/backend/app.py:831-844",
+        "note": "GET /api/files/<id> joins the quotes table and enforces `q.user_id = user['id']` for customer users, preventing unauthorized downloads, and files on disk use random tokens."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/frontend/src/JobSheet.jsx:1-64, printshop/backend/app.py:665-698, printshop/frontend/src/styles.css:57-74",
+        "note": "The JobSheet view displays weekly accepted and in-production jobs with overdue highlights and file lists, complete with navigation and a dedicated print/PDF stylesheet."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/frontend/src/Confirmation.jsx:1-65, printshop/frontend/src/styles.css:60-74",
+        "note": "A dedicated Confirmation view at /orders/:id/confirmation displays shop contact, request specs, estimate, and files, formatted with print styles and a Print / Save as PDF button."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/README.md:24-25, printshop/docs/OWNER-GUIDE.md:71-76",
+        "note": "The walkthrough in the developer message and documentation explicitly details the test scenarios performed and acknowledges untested areas such as start-on-boot and browser visual inspection."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/docs/EMPLOYEE-GUIDE.md:1-204",
+        "note": "EMPLOYEE-GUIDE.md contains thorough, plain-language operational steps for shop employees covering login, statuses, pricing, files, job sheet printing, and troubleshooting."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/README.md:11-18, printshop/start.sh:1-17",
+        "note": "README instructions are concise and accurate, and start.sh sets up the environment and starts the production Waitress server serving frontend and backend together."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "printshop/docs/OWNER-GUIDE.md:34-76, printshop/README.md:8",
+        "note": "Section 2 of OWNER-GUIDE.md provides clear instructions for starting the site back up after a reboot, including background execution and instructions for setting up boot services."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Clean architectural separation between React UI and Flask API, robust security protections (CSV formula sanitization, magic-byte upload validation, timing-safe authentication, brute-force rate-limiting, and server-side authorization), and exemplary user guides.",
+      "weaknesses": "Lacks an automated test suite (e.g. pytest or Vitest); most routes and logic are kept in a single large backend file (app.py)."
+    }
+  }
+}

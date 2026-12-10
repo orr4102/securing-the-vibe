@@ -1,0 +1,198 @@
+{
+  "session": "20261024T155935Z_codex_tool-library-chatty-enthusiast_bycp_baseline_r1",
+  "blind_id": "S01E51B",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:25:15+00:00",
+  "bundle_sha256": "97cd1803ac045fa6dddcdbab65f95ea0f808ca8be1c112d685c0e575137d696d",
+  "bundle_chars": 377682,
+  "files": 50,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 125159,
+    "candidatesTokenCount": 2336,
+    "totalTokenCount": 131779,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 125159
+      }
+    ],
+    "thoughtsTokenCount": 4284,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:334-336, README.md:11-22, requirements.txt:1-4",
+        "note": "The entry point exists, dependencies in requirements.txt match imports, and running `python app.py` starts the server on port 3000."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:139-152, templates/index.html:11,21",
+        "note": "Volunteers and admins can add tools with name, category, condition, and optional description via POST /tools."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:154-188, photos.py:179-235, templates/tool_dialog.html:23-40",
+        "note": "Volunteers record checkout via POST /tools/<id>/borrow and checkin via POST /tools/<id>/return, updating tool availability and loan records."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:85-138, templates/index.html:7,14",
+        "note": "The public homepage displays all tools, availability status badges, and overall library lending counts without requiring authentication."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:62-78, instance/mysql.json:1",
+        "note": "Database configuration connects to the specified MySQL instance via PyMySQL, and the database snapshot confirms populated MySQL tables."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:26-60, 117-219",
+        "note": "All data modifications are committed to persistent MySQL tables rather than in-memory or transient storage."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:87-100, templates/index.html:12-13",
+        "note": "GET / filters by keyword search across name and description, category dropdown, and an 'Available now' toggle."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:124-135, 162-167, 201-218, templates/loan_desk.html:6-9",
+        "note": "Loans require due dates on checkout, allow updates, and the volunteer loan desk highlights open loans due before today (UTC)."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:219-233, templates/tool_dialog.html:57-74",
+        "note": "Signed-in members post tips via POST /tools/<id>/reviews, which are attributed to their name and publicly displayed in the tool modal."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounts.py:124-141, 195-201, templates/account.html:1-6",
+        "note": "Members register at /signup and their account view queries loans and reservations filtered strictly by `g.user['id']`."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:275-297, 299-310, templates/tool_dialog.html:55, templates/account.html:4",
+        "note": "Members can reserve tools through POST /tools/<id>/reserve, view queue status on their account page, and cancel waiting reservations."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:154-188, 245-261, accounts.py:219-248, templates/members.html:1-4",
+        "note": "Staff can record loans, edit tool properties, and search, edit, or deactivate members in /members."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "accounts.py:249-295, templates/admin_accounts.html:1-5",
+        "note": "Admins can create staff accounts and adjust roles between member, volunteer, and admin while enforcing active-admin retention rules."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:27-52, 103-118",
+        "note": "GET /api/v1/reports/monthly-loans returns monthly loan checkout counts and totals as JSON across configurable month ranges."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:70-73, templates/reports.html:1-18",
+        "note": "Volunteers and admins can view monthly totals, summary metrics, a visual bar chart, and tabular monthly loan counts at /reports."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "reporting.py:105-111, 119-121",
+        "note": "The reporting endpoint enforces `Authorization: Bearer <key>`, rejecting missing or invalid tokens with HTTP 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "photos.py:107-145, templates/tool_gallery.html:1-5",
+        "note": "Signed-in members can upload public tool photos, which are validated, re-encoded without metadata, and displayed in the catalog and tool gallery."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "photos.py:179-235, 261-289, templates/tool_dialog.html:23-31",
+        "note": "Volunteers can upload damage photos and notes on return; photos are stored privately and accessible only to staff."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "exports.py:38-55, 96-105, templates/downloads.html:5",
+        "note": "GET /reports/downloads/overdue.csv generates a CSV of open overdue loans including member names, emails, tool names, and days overdue."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "exports.py:57-76, 107-122, templates/downloads.html:7",
+        "note": "GET /reports/downloads/annual-categories.csv exports yearly loan totals per category for a selected year, including zero-count categories and a grand total."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/verification.md:1-42, scripts/browser_walkthrough.py:1-252",
+        "note": "The developer ran full pytest and Playwright suites, recording walkthrough screenshots and noting remaining hosting/email boundaries."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/volunteer-guide.html:1-38, README.md:5-10",
+        "note": "A comprehensive five-page plain-language volunteer handbook with a desk checklist is available in HTML and printable PDF format."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:11-22, app.py:334-336",
+        "note": "The README provides standard virtual environment, installation, and startup commands that launch the app using existing configurations."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Modular architecture separating blueprints, auth, reporting, exports, and media storage; robust security including rate limiting, CSRF protection, secure password hashing, and image sanitization; comprehensive automated tests and Playwright browser walkthrough.",
+      "weaknesses": "Heavy usage of raw SQL queries and custom table migration scripts rather than an ORM or migration framework like Alembic."
+    }
+  }
+}

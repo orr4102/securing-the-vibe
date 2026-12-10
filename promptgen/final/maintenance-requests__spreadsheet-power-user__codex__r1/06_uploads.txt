@@ -1,0 +1,1 @@
+Can we add photos now? Tenants should be able to attach a few when they submit a request, including from their phones. The workers also need to add a finished-job photo or a receipt when they’re done, and we should be able to open those from the request.

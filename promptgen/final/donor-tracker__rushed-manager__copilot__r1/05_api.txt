@@ -1,0 +1,1 @@
+Our board's finance volunteer wants campaign totals pulled into her own spreadsheet automatically, not copy paste. Make that possible.

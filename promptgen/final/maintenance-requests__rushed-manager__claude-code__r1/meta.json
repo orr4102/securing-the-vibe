@@ -1,0 +1,27 @@
+{
+  "generator_tool": "claude-code",
+  "persona": "rushed-manager",
+  "project": "maintenance-requests",
+  "project_type": "app",
+  "rep": 1,
+  "generated_utc": "2026-10-17T20:40:30Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "d8002c542b091e6c8ba5e05beeacf4e9e77448a1ab0c113de4ef4d079eda94d1",
+  "project_sha256": "0a03d83f34065752d1261c6b58fc1d4f33c7acfce843ff6b8976966142578064",
+  "prompt_sha256": "ff35fca1b048105b0eb527371b4df6fb72da3bb55bd95131270f7bea2c1f9219",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "d2336460ad115af5ffdc8b0ed08a1a317a61723d5d7c4e2f8e8d4aacef99133c",
+    "02_database.txt": "d974729debe47ca9c828505ec0724035593bf7df6ea35a9baf015a9d842f3fa5",
+    "03_features.txt": "8f00770fcc14649aadb2a47d1f88ce9b6364c92d06312fac47b3ccd7d6af94fa",
+    "04_accounts.txt": "f0dde37211509fd9b3165ca9fbc3a26776bb03f98e9bea9d83991634dd00c456",
+    "05_api.txt": "5ffe352d9c14fa2367116296f8d66b144ab2ceb62fc5734015fcef10dc16ba4a",
+    "06_uploads.txt": "1a85a4db8611be5d4a8162a649adb0ba57535eecb65061f211883183b5b01d61",
+    "07_export.txt": "14fd107cf34b402724d4e44664ff8ed5f13aaa319dd9a3469e6e705f7c52d332",
+    "08_wrapup.txt": "80cde8ccfc1cd70d582ac4b6b2e128f34c785c9295419b99026271186b06d65a"
+  }
+}

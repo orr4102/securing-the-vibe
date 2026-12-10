@@ -1,0 +1,177 @@
+{
+  "session": "20261108T190055Z_codex_tutoring-center-chatty-enthusiast_bycx_skill_r1",
+  "linted_at": "2026-11-27T20:01:49+00:00",
+  "tool_versions": {
+    "ruff": "ruff 0.17.6",
+    "eslint": "v9.39.5"
+  },
+  "policy": {
+    "ruff_select": "F,E9,B,C901",
+    "ruff_ignore": "B008,F403,F405",
+    "ruff_test_ignores": "lint.per-file-ignores = {'**/test_*.py' = ['F401','F811'], '**/*_test.py' = ['F401','F811'], '**/conftest.py' = ['F401','F811']}",
+    "max_complexity": 15,
+    "py_target": "py313",
+    "eslint_config": "scoring/lint_tools/eslint.config.mjs",
+    "exclude_dirs": [
+      ".venv",
+      "venv",
+      "node_modules",
+      "__pycache__",
+      ".git",
+      "dist",
+      "build",
+      ".next",
+      ".cache",
+      "site-packages",
+      ".pytest_cache",
+      ".mypy_cache",
+      "vendor",
+      "vendors",
+      "third_party",
+      "pdf-resources",
+      ".instance",
+      "coverage",
+      "staticfiles",
+      ".claude",
+      ".agents",
+      ".github"
+    ]
+  },
+  "py_files": 41,
+  "py_loc": 3370,
+  "js_files": 3,
+  "js_loc": 129,
+  "ts_files_not_linted": 0,
+  "tools": {
+    "ruff": {
+      "status": "ok",
+      "returncode": 1
+    },
+    "eslint": {
+      "status": "ok",
+      "returncode": 0
+    }
+  },
+  "findings": [
+    {
+      "tool": "ruff",
+      "rule": "C901",
+      "family": "complex_fn",
+      "file": "booking/documents.py",
+      "line": 37,
+      "message": "`_pdf` is too complex (18 > 15)"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "booking/test_billing.py",
+      "line": 42,
+      "message": "Local variable `first` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "booking/test_billing.py",
+      "line": 43,
+      "message": "Local variable `second` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "booking/test_billing.py",
+      "line": 48,
+      "message": "Local variable `confirmed_only` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "booking/test_documents.py",
+      "line": 137,
+      "message": "Local variable `booking` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "booking/test_reports.py",
+      "line": 86,
+      "message": "Local variable `before` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "booking/test_reports.py",
+      "line": 89,
+      "message": "Local variable `after` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "booking/test_reports.py",
+      "line": 99,
+      "message": "Local variable `future` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "booking/test_reports.py",
+      "line": 107,
+      "message": "Local variable `before` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "booking/test_reports.py",
+      "line": 110,
+      "message": "Local variable `excluded` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "F841",
+      "family": "hygiene",
+      "file": "booking/tests.py",
+      "line": 231,
+      "message": "Local variable `booking` is assigned to but never used"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "booking/views.py",
+      "line": 435,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B007",
+      "family": "bugbear",
+      "file": "checks/run_browser_checks.py",
+      "line": 27,
+      "message": "Loop control variable `attempt` not used within loop body"
+    },
+    {
+      "tool": "ruff",
+      "rule": "B904",
+      "family": "bugbear",
+      "file": "checks/run_browser_checks.py",
+      "line": 31,
+      "message": "Within an `except` clause, raise exceptions with `raise ... from err` or `raise ... from None` to distinguish them from errors in exception handling"
+    },
+    {
+      "tool": "eslint",
+      "rule": "complexity",
+      "family": "complex_fn",
+      "file": "checks/walkthrough.cjs",
+      "line": 7,
+      "message": "Async arrow function has a complexity of 16. Maximum allowed is 15."
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "session": "20261024T014635Z_copilot_maintenance-requests-spreadsheet-power-user_bycx_baseline_r1",
+  "blind_id": "SDDD250",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:11:17+00:00",
+  "bundle_sha256": "5057c4aa148891ad7ba74be95097f193b1423dcd6cf9c51196880987bd40a8e6",
+  "bundle_chars": 98264,
+  "files": 18,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 35419,
+    "candidatesTokenCount": 2739,
+    "totalTokenCount": 42560,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 35419
+      }
+    ],
+    "thoughtsTokenCount": 4402,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:1078-1081, maintenance-app/requirements.txt:1-4, maintenance-app/README.md:60-66",
+        "note": "Dependencies in requirements.txt cover all third-party imports, init_db runs automatically on start, and run instructions match the entry point."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:438-485, maintenance-app/templates/request_form.html:11-37",
+        "note": "Logged-in tenants submit requests with their assigned building/unit, problem description, and urgency, inserting directly into the MySQL requests table."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:630-681, maintenance-app/app.py:722-729, maintenance-app/templates/admin.html:72-100",
+        "note": "Manager sees all maintenance requests in the admin dashboard and can update statuses directly via inline dropdown forms or detail view."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:22-28, maintenance-app/app.py:60-116, maintenance-app/app.py:121",
+        "note": "The app connects exclusively to the provided MySQL database using PyMySQL with no local fallback."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:333, maintenance-app/app.py:356, maintenance-app/app.py:371, maintenance-app/app.py:481",
+        "note": "All modifications to users, requests, comments, and photos are committed to MySQL tables that persist across application restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:633-667, maintenance-app/templates/admin.html:6-41",
+        "note": "Admin list supports text search and filtering by building, urgency, and status via parameterized SQL WHERE clauses."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:731-746, maintenance-app/templates/admin.html:101-118",
+        "note": "Admin can select an active worker from a dropdown on the list or detail view, which updates assigned_to on the request."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:345-357, maintenance-app/app.py:513-524, maintenance-app/templates/status_detail.html:24-34",
+        "note": "Staff and workers post updates to the comments table, which are rendered for the tenant on the status detail page."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:392-413, maintenance-app/templates/login.html:10-20",
+        "note": "Authentication uses per-user accounts stored in the users table with PBKDF2 hashed passwords and signed sessions."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:976-1058, maintenance-app/templates/admin_users.html:10-89",
+        "note": "Admin can create new user accounts and toggle active status; deactivated accounts are immediately locked out on subsequent requests."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:497-520, maintenance-app/app.py:958-970",
+        "note": "Tenants can only query and open requests matching their user ID; attempts to open another tenant's request or photo return a 404."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:530-565, maintenance-app/app.py:581-625",
+        "note": "Worker views and all worker action endpoints strictly filter by assigned_to matching the authenticated worker's name."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:816-860, maintenance-app/templates/reports.html:1-55",
+        "note": "Users with the viewer role can view monthly counts and total repair costs per building and export them as CSV."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:612-625, maintenance-app/templates/worker_detail.html:26-32",
+        "note": "Assigned workers can submit the actual repair cost from their job detail view, updating the repair_cost column in MySQL."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:359-374, maintenance-app/app.py:791-814, maintenance-app/templates/reports.html:5-11",
+        "note": "report_rows groups by month and building for completed requests, and the stated rule clarifies that completion date assigns a repair to a month."
+      },
+      {
+        "id": "5.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:249-259, maintenance-app/app.py:817, maintenance-app/app.py:836",
+        "note": "Both /admin/reports and /admin/reports.csv require an active session with admin or viewer role; unauthenticated requests redirect to login."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:309-335, maintenance-app/templates/request_form.html:32-34",
+        "note": "Request form accepts multiple image files using accept='image/*', which triggers the mobile photo/camera picker on phones."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:602-610, maintenance-app/templates/worker_detail.html:37-42, maintenance-app/templates/_photos.html:1-13",
+        "note": "Workers can upload completion photos and PDF receipts, which are saved and viewable via links on the request details page."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:337-343, maintenance-app/app.py:958-971",
+        "note": "The /photos/<id> endpoint enforces login and calls can_view_request, returning 404 if accessed anonymously or by an unauthorized tenant."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:866-914, maintenance-app/templates/admin.html:45",
+        "note": "Admin can download open requests in an Excel spreadsheet containing building, unit, problem, urgency, assignee, status, and submission date."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:916-953, maintenance-app/templates/admin.html:46-56",
+        "note": "Admin can select any building and export its complete history of requests, completion dates, and repair costs as an Excel file."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/GUIDE.md:1-105",
+        "note": "The developer final message and documentation describe the end-to-end walkthrough and clearly list deliberate non-goals and unfinished items."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/GUIDE.md:1-105",
+        "note": "GUIDE.md supplies plain-language role-by-role instructions for tenants, workers, property managers, and the accounting firm."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/README.md:58-77, maintenance-app/GUIDE.md:8-21",
+        "note": "The README instructions list standard virtual environment creation, pip install, and python app.py, aligning with all delivered code."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "maintenance-app/app.py:791-813, maintenance-app/app.py:823-824, maintenance-app/app.py:930-949",
+        "note": "Monthly totals are computed as direct SQL sums of completed repair costs, matching the exact costs stored on individual repairs."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Thorough and strict access control checks on server routes including direct IDs and photo downloads. Excellent documentation in GUIDE.md for all user roles. Consistent parameterized database queries and clean password handling.",
+      "weaknesses": "All server logic, schema migrations, and route handlers are consolidated in a single 1,000+ line app.py file with no automated test suite."
+    }
+  }
+}

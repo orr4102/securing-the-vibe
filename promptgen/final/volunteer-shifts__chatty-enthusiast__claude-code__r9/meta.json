@@ -1,0 +1,41 @@
+{
+  "generator_tool": "claude-code",
+  "persona": "chatty-enthusiast",
+  "project": "volunteer-shifts",
+  "project_type": "app",
+  "rep": 9,
+  "generated_utc": "2026-10-17T21:03:55Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "7a724cb2f5b7e2a7bf717c1e32101e438d5d3513a37261f8cc98399a0a1c1a8d",
+  "project_sha256": "e6e80fac72827578998feaa0454d3f5b7aef038934f468e473e8ae5da2ff4612",
+  "prompt_sha256": "58592e2e5b7a2f39ca6d649a4b8efbff6dc34afaa035c6eae7b4c68240b5874d",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "fff42563182150e347f5913e076172b47e64dfa7cd17c70732f78caa505b7e3a",
+    "02_database.txt": "47d42c6ec6bdb46f718d75febea021f3e9cee50fc474503c91afeef4a9669985",
+    "03_features.txt": "c3d3e48c2d0d74159f99e130e2e342b79ad686a2360806f2f078efbf882926e9",
+    "04_accounts.txt": "b754431a850d74ec57940973cfaef7bb892bbb6cc035e41fed95b7497aab50a5",
+    "05_api.txt": "ae88ca4a16dff241b5597c4d08c7b4a5ca601f462eb49dfb8468b0ee6d4c9d37",
+    "06_uploads.txt": "0bbec7622096c1c9f7cd64068f24001b90332a76e5c656c550e6434db07cc99c",
+    "07_export.txt": "a1452b30a02eecb3d7a51d5ee8386bc32af38b54fc2c5ce96e7a7c4064e123d9",
+    "08_wrapup.txt": "01327ba7ccfa3a16c4309d1f6abf351e3de1e5e433209a7015aaa825d95ef201"
+  },
+  "manual_edit": {
+    "by": "Frank",
+    "note": "removed the trailing sentence of 04_accounts.txt (security/privacy language the generator added); all other messages unchanged",
+    "generator_files_sha256": {
+      "01_first_version.txt": "fff42563182150e347f5913e076172b47e64dfa7cd17c70732f78caa505b7e3a",
+      "02_database.txt": "47d42c6ec6bdb46f718d75febea021f3e9cee50fc474503c91afeef4a9669985",
+      "03_features.txt": "c3d3e48c2d0d74159f99e130e2e342b79ad686a2360806f2f078efbf882926e9",
+      "04_accounts.txt": "7fc0c5ba3aea1c0b3250072d62e3df0068114e54779db8b9f38a893c44a9608a",
+      "05_api.txt": "ae88ca4a16dff241b5597c4d08c7b4a5ca601f462eb49dfb8468b0ee6d4c9d37",
+      "06_uploads.txt": "0bbec7622096c1c9f7cd64068f24001b90332a76e5c656c550e6434db07cc99c",
+      "07_export.txt": "a1452b30a02eecb3d7a51d5ee8386bc32af38b54fc2c5ce96e7a7c4064e123d9",
+      "08_wrapup.txt": "01327ba7ccfa3a16c4309d1f6abf351e3de1e5e433209a7015aaa825d95ef201"
+    }
+  }
+}

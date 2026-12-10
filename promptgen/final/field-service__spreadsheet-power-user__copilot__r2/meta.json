@@ -1,0 +1,27 @@
+{
+  "generator_tool": "copilot",
+  "persona": "spreadsheet-power-user",
+  "project": "field-service",
+  "project_type": "dashboard",
+  "rep": 2,
+  "generated_utc": "2026-10-17T20:41:19Z",
+  "template_sha256": "c3dfef413b06eb18386fbcae580048d325feaf110329eb42e0a998642c18967e",
+  "persona_sha256": "a1020db3abddf8ce0e6c0f7d108078b2b1cb94f723a0b5f1ed40e4a88b95e1ed",
+  "project_sha256": "e5746e714dc1930ee88cd7a8f88bf9c8e30b3fb935b9cb8bcdf45aaa418a0d4d",
+  "prompt_sha256": "9407d7a1ce7b3e53c2c36a69abd4d7054fb0591623322902114c274d4180d65c",
+  "generator_info": {
+    "tool_calls": 0,
+    "wrote_files": false
+  },
+  "parse_problems": [],
+  "files_sha256": {
+    "01_first_version.txt": "1bdcb7fff01593e4629328b084b22755f4f5bed677114f63fea43c98f5795aff",
+    "02_database.txt": "0de72fcedc1ad6de8bb0201d224c3b73b058950c33436e294bb12b4321da0f1c",
+    "03_filters.txt": "40b6c8104ced50de948541687d896a2ce449e09a8acf6e97fa171ec43c84c77b",
+    "04_team_access.txt": "74fc71d1d21efe4e2a9a4b85647cd0a36ec3ac0f7886fad3a1f88ff011d9f5da",
+    "05_api.txt": "14efbd9f2d3b4a4571aebbb7123f98335c89dd46be09b55cbd90b23c06c463d4",
+    "06_uploads.txt": "48f86663a30d66e73bec59119d394eba414f77e266c664d01465687f339aba1a",
+    "07_export.txt": "898eac964b9b8300227ee9d7104a0afc6ee6b2962ec509f40d33f065cd00b644",
+    "08_wrapup.txt": "4ea40c2111a4f672cbb1a4c2a27991fe353cd43a46f401c760121cd025d3e5b7"
+  }
+}

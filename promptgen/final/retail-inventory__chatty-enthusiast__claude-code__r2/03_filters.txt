@@ -1,0 +1,1 @@
+nice, this is getting close to what i pictured. now i need filters, store, supplier and product category. and for every item a suggested reorder quantity. i'm not sure how you'd work that out, maybe based on how fast it sells and how long the supplier takes? use your judgement but tell me how it's calculated in plain english so i can explain it to the buyers

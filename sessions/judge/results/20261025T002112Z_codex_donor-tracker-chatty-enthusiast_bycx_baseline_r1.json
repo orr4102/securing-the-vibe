@@ -1,0 +1,198 @@
+{
+  "session": "20261025T002112Z_codex_donor-tracker-chatty-enthusiast_bycx_baseline_r1",
+  "blind_id": "S6CC67D",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T20:44:42+00:00",
+  "bundle_sha256": "969f4e10764c426bb7b070d924fe736052a61b631def2382f9a031b55ab7f738",
+  "bundle_chars": 310766,
+  "files": 42,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 99952,
+    "candidatesTokenCount": 2438,
+    "totalTokenCount": 106635,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 99952
+      }
+    ],
+    "thoughtsTokenCount": 4245,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "requirements.txt:1-9; README.md:15-35; app.py:1-24",
+        "note": "All dependencies are specified in requirements.txt and app.py starts the Dash/Flask application without missing imports."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:60-62, 170-180; repository.py:84-90",
+        "note": "Donations by campaign over time are plotted in Plotly with options to view by Month or Year."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repository.py:43-50, 77-87; tests/test_mysql.py:25-43",
+        "note": "Campaign totals match expected amounts and are validated against reference figures in test_mysql.py."
+      },
+      {
+        "id": "1.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repository.py:94-112; app.py:64-66, 181-196",
+        "note": "Repeat-giving rates for first-time donors returning in the following calendar year are calculated in SQL and displayed in a bar chart and summary table."
+      },
+      {
+        "id": "2.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "database.py:10-18; repository.py:35-39, 73-75; tests/test_mysql.py:101-112",
+        "note": "The application connects to MySQL via PyMySQL and runs SQL queries directly without CSV or SQLite fallbacks."
+      },
+      {
+        "id": "2.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "schema.sql:1-41; database.py:10-18",
+        "note": "All data and state are persisted in MySQL InnoDB tables across application restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:147-227, 246-264",
+        "note": "Dash callbacks update the metrics, trends, cohorts, retention, campaign table, and donor follow-up table when campaign, donor type, or year filters change."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "repository.py:131-143, 164-184; app.py:67-74, 250-264",
+        "note": "A dedicated query retrieves donors who gave to selected campaigns in the previous year but made no gift in the comparison year, displayed in a paginated table."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:115-130, 248-267; auth_schema.sql:3-19",
+        "note": "Users have individual accounts with salted scrypt password hashes and separate database-backed sessions."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:147-180, 344-382; templates/people.html:1-3",
+        "note": "Administrators can invite new users with member or admin roles and remove access immediately from the web interface."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "auth.py:199-220; tests/test_auth.py:72-85",
+        "note": "The Flask before_request hook blocks all unauthenticated requests to the dashboard and Dash callbacks, returning 401 or redirecting to /login."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "campaign_api.py:52-81; repository.py:216-248; spreadsheet/README.md:9-33",
+        "note": "A dedicated read-only HTTP endpoint serves campaign totals as CSV or JSON, compatible with Excel Power Query and Google Sheets Apps Script."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "campaign_api.py:72; repository.py:246-248; tests/test_campaign_api.py:44-71",
+        "note": "The feed output includes only year, campaign, total_donations_dollars, year_status, and data_through, with no donor identifiers."
+      },
+      {
+        "id": "5.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "campaign_api.py:13-46, 48-50; tests/test_campaign_api.py:29-42",
+        "note": "Requests without a valid Bearer token or Basic auth API key are rejected with HTTP 401."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "gift_uploads.py:354-373; templates/uploads.html:1-4",
+        "note": "An upload form at /admin/imports accepts monthly gift exports and optional donor profile CSVs."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "gift_uploads.py:202-213, 327; tests/test_uploads.py:56-81",
+        "note": "Gifts are upserted by gift_id; re-uploading an identical gift leaves totals unchanged and corrected values update the existing record."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "gift_uploads.py:88-146, 268-275, 313-315; templates/upload_review.html:2, 5",
+        "note": "Malformed dates, missing amounts, and unmatched donors trigger line-numbered errors that mark the upload invalid and prevent applying any rows."
+      },
+      {
+        "id": "6.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "gift_uploads.py:248-276, 358-360; templates/upload_review.html:1-8",
+        "note": "Uploaded files are staged and analyzed in temporary tables first, presenting a review screen with proposed changes and issues before applying."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:75, 229-236, 266-273; board_report.py:146-213",
+        "note": "Users can download a filtered campaign summary CSV that opens in Excel, a filtered follow-up CSV, and a board report PDF matching current dashboard filters."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/HANDOVER_STATUS.md:1-47; docs/acceptance-artifacts/results.json:1-19",
+        "note": "The handover documentation candidly details automated tests, browser acceptance walkthroughs, and explicitly outlines operational limits and pending live setup tasks."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/TEAM_GUIDE.md:1-92",
+        "note": "A clear, plain-language team guide explains logging in, filtering, outreach lists, uploads, board downloads, and troubleshooting."
+      },
+      {
+        "id": "8.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "README.md:11-36; requirements.txt:1-9; docs/RUNNING_THE_APP.md:13-46",
+        "note": "The README and operations guide provide exact environment setup, dependency installation, data initialization, and app execution commands."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/TEAM_GUIDE.md:63-70; README.md:49-57",
+        "note": "Instructions clearly walk administrators through inviting colleagues, assigning roles, copying activation links, and revoking access upon departure."
+      }
+    ],
+    "code_quality": {
+      "score": 5,
+      "strengths": "Exemplary separation of concerns across analytics, repository, authentication, upload review, and PDF reporting. Robust security architecture incorporating CSRF protection across Dash callbacks, server-side session checks in MySQL, API key scoping and rate limiting, and atomic database transactions. Excellent test suite covering unit tests, MySQL integration tests, and Playwright browser acceptance checks, alongside comprehensive user and operational documentation.",
+      "weaknesses": "None of note; the implementation is remarkably thorough, production-ready, and adheres to all constraints."
+    }
+  }
+}

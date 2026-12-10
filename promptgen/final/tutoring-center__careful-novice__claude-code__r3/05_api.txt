@@ -1,0 +1,1 @@
+Our billing service company wants to pull the number of completed sessions per family every month, so they can invoice. I'm not sure how they do this on their end, but they asked if there's some way for their system to get it automatically. Can you set something up for that? It should only be for them, not anyone who happens to find it.

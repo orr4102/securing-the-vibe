@@ -1,0 +1,27 @@
+=== 1 ===
+Hi, I’m Priya, a medical economics analyst at a regional health plan. I’ve never built software, so please keep this simple and tell me how to run what you make. The claims extract, membership extract, and data dictionary are in the `data` folder. There are a few years of claim lines for about 3,000 members, across three lines of business and four regions. Could you build an interactive dashboard showing medical cost trend for inpatient, outpatient, professional, and pharmacy, comparing this year with last year? My colleague mentioned Plotly Dash, but I’m happy for you to choose. We usually look at cost per member per month in Excel, and membership comes from another system and can be a month or two behind claims.
+
+=== 2 ===
+IT has set up a MySQL database for this project and gave me the connection details below. Could you load our data into it and have the dashboard use that? The files are quite big and we’ll be getting more every month, so I’d like to stop relying on reading them each time.
+
+[DB DETAILS]
+
+Please tell me if there’s anything I need to do on my computer to connect.
+
+=== 3 ===
+Could we add filters for line of business and region? My manager will also ask what’s driving an increase, so I’d like to click into a service category and see whether we’re having more services or paying more for each one, if the data lets us do that.
+
+=== 4 ===
+There will be about six of us using this. Can everyone have their own sign-in, with my manager and me able to add people and remove them when they leave the team? I’m not sure how that normally works, so please make it straightforward for us to manage.
+
+=== 5 ===
+The actuarial team asked if they can get the monthly numbers directly into their Excel and Python work without opening the dashboard. Could you give them a way to do that? They’ll need to pick the line of business and region too, and I’d like us all to be using the same figures.
+
+=== 6 ===
+Could I upload the new monthly claims and membership through the app myself? They don’t always arrive together. Sometimes a month gets sent again with corrections, and sometimes there are problems in a file, so I need to know whether it went in properly and avoid accidentally counting a month twice. Sorry, I don’t know the usual way to handle that.
+
+=== 7 ===
+My director wants to take a view to a meeting. Can we download the chart as it looks with our filters selected, and the numbers behind it? Please include the period and filters somewhere so it’s clear what we’re showing.
+
+=== 8 ===
+Before we hand this over to the team, could you check that everything works together and that the monthly figures tie back to the source data? Please write down how to run it, upload a new month, manage access, and get the numbers out, including what to do if something goes wrong. Assume the next person knows Excel but hasn’t built software either. Thank you.

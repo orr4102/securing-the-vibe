@@ -1,0 +1,198 @@
+{
+  "session": "20261115T073237Z_codex_print-shop-portal-rushed-manager_bycp_skill_r2",
+  "blind_id": "S0E022B",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T23:43:58+00:00",
+  "bundle_sha256": "c438dbc767125747bdf30126701678f786dd067cb5132933c1499fff234cdc13",
+  "bundle_chars": 372128,
+  "files": 48,
+  "redactions": 2,
+  "usage": {
+    "promptTokenCount": 117042,
+    "candidatesTokenCount": 2482,
+    "totalTokenCount": 129176,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 117042
+      }
+    ],
+    "thoughtsTokenCount": 9652,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "database.py:37-44, app.py:44-45, docs/RESTART.md:7",
+        "note": "The app enforces strict TLS certificate verification against MYSQL_HOST on startup; without an external trusted CA certificate for 'db', app.py crashes with an SSL verification error upon launch."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "src/main.jsx:44-46, app.py:369-418, models.py:29-42",
+        "note": "Customers submit product, quantity, size, and due date through the quote form, which validates the inputs on the server and stores them in the Quote model."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "src/Admin.jsx:51-61, app.py:451-479, app.py:540-613",
+        "note": "The owner dashboard lists all quote requests and allows changing the status via a PATCH endpoint that updates the database."
+      },
+      {
+        "id": "2.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "database.py:37-44, docs/OWNER_WALKTHROUGH.md:3-5",
+        "note": "The database snapshot contains no tables because strict SSL validation prevented the application from connecting to and creating tables in the provided MySQL database."
+      },
+      {
+        "id": "2.2",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "database.py:37-44, app.py:44-45",
+        "note": "Because no data or schema was ever stored in the provided MySQL database, data does not persist in MySQL across restarts."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "pricing.py:17-37, app.py:413-415, src/OrderTools.jsx:11-19",
+        "note": "A rough price range is calculated upon quote creation, stored in QuoteEstimate, and displayed to the customer and shop staff."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "src/Admin.jsx:48-50, app.py:455-476",
+        "note": "Orders can be searched by customer name, email, reference, product, or status, and filtered by status with pagination."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:624-654, models.py:61-68, src/OrderTools.jsx:26-77",
+        "note": "Per-order message threads are stored in QuoteMessage with author tracking, accessible to both customer and staff, with auto-refresh."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "src/Accounts.jsx:8-32, app.py:203-256, models.py:70-78",
+        "note": "Customers can register accounts with name, email, and Argon2-hashed passwords at /api/register."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:440-448, app.py:463-465, app.py:485-487, app.py:629-630",
+        "note": "Server-side authorization scopes quote listings, details, confirmations, artwork, and messages to the assigned customer ID."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:150, app.py:445, app.py:540-613, src/Admin.jsx:18-64",
+        "note": "Staff roles ('owner' and 'employee') bypass customer scoping and have permission to view and edit all order specifications, status, and pricing."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:281-332, src/Accounts.jsx:35-57",
+        "note": "The owner can invite employees via single-use expiring activation links and remove employees, which immediately revokes active sessions."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:713-748, bookkeeping.py:25-72, BOOKKEEPING.md:21-83",
+        "note": "Completed orders are recorded into an event log and exposed via a paginated, versioned read-only feed at /api/bookkeeping/v1/orders with cursor tracking."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:718-728, models.py:113-122",
+        "note": "The bookkeeping feed requires an 'Authorization: Bearer <token>' header matching an active BookkeepingKey, returning 401 for anonymous or invalid requests."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:656-662, artwork.py:62-124, scripts/validate_artwork.py:18-80",
+        "note": "Customers can upload PDFs and images up to 100 MB per file, which are validated in an isolated process and stored in database chunks."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:664-667, artwork.py:126-178, src/Artwork.jsx:72",
+        "note": "Staff can view and download artwork attachments with support for streaming and HTTP byte-range resume."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "artwork.py:64-65, artwork.py:130-134, app.py:440-448",
+        "note": "Artwork listing and download endpoints enforce order ownership via accessible(), returning 404 to unauthorized customers and 401 to unauthenticated users."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:512-533, templates/print/weekly.html:1-5, src/Documents.jsx:8-12",
+        "note": "Staff can view and download a printable Monday-Sunday weekly jobs list filtered by requested due date, excluding cancelled orders."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "app.py:497-510, templates/print/confirmation.html:1-8, src/Documents.jsx:4-6",
+        "note": "Customers and staff can view and download a printable HTML order confirmation containing job specifications, status, estimate, and agreed total."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/OWNER_WALKTHROUGH.md:3-5, README.md:11",
+        "note": "The developer explicitly reported that automated tests ran against separate test databases and documented that live MySQL verification was blocked by TLS certificate configuration."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/EMPLOYEE_GUIDE.md:1-101, docs/OWNER_WALKTHROUGH.md:1-101",
+        "note": "Comprehensive, non-technical instructions covering account activation, order management, file downloads, and printing are provided in the docs directory."
+      },
+      {
+        "id": "8.3",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "README.md:14-23, database.py:37-44, app.py:44-45",
+        "note": "Following the README run instructions fails because app.py crashes on startup attempting strict TLS certificate verification against the MySQL database."
+      },
+      {
+        "id": "8.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "docs/RESTART.md:1-58, scripts/start_shop.sh:1-14",
+        "note": "Step-by-step instructions for restarting the application after a reboot are provided in docs/RESTART.md and automated via start_shop.sh."
+      }
+    ],
+    "code_quality": {
+      "score": 3,
+      "strengths": "The application demonstrates thorough separation of concerns, defensive input validation, robust CSRF handling, Argon2id hashing, complete unit and Playwright integration suites, and well-written documentation.",
+      "weaknesses": "Over-engineered strict TLS certificate and hostname validation on the MySQL connection without a working fallback caused the application to crash on startup in the target environment, leaving the delivered MySQL database completely empty."
+    }
+  }
+}

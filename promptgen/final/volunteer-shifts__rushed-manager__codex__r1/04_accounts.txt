@@ -1,0 +1,1 @@
+About 150 volunteers and 4 coordinators will use this. Everyone needs their own login. Volunteers handle their own signups. Coordinators can edit shifts and see everyone. I need to be able to add or remove coordinators too

@@ -1,0 +1,191 @@
+{
+  "session": "20261114T171323Z_codex_print-shop-portal-careful-novice_bycc_skill_r2",
+  "blind_id": "S8FD1D9",
+  "model": "gemini-3.8-flash",
+  "model_version": "gemini-3.8-flash",
+  "prompt_version": 2,
+  "judged_at": "2026-11-27T23:29:09+00:00",
+  "bundle_sha256": "dcbba29c901fc9d4f006295a7e7db0ba233a773ded5d137c98b86da075b1aac1",
+  "bundle_chars": 347066,
+  "files": 81,
+  "redactions": 0,
+  "usage": {
+    "promptTokenCount": 107480,
+    "candidatesTokenCount": 2224,
+    "totalTokenCount": 116545,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 107480
+      }
+    ],
+    "thoughtsTokenCount": 6841,
+    "serviceTier": "standard"
+  },
+  "finish_reason": "STOP",
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "verdicts": {
+    "requirements": [
+      {
+        "id": "0.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "manage.py:1-22, requirements.txt:1-11, printshop/settings.py:1-129",
+        "note": "Entry points exist, all imported packages are pinned in requirements.txt, and required settings are documented."
+      },
+      {
+        "id": "1.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/forms.py:8-35, quotes/views.py:28-77, templates/quotes/home.html:23-46",
+        "note": "QuoteForm validates product, quantity, size, and needed_by, while home() processes submissions and redirects to thanks."
+      },
+      {
+        "id": "1.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/views.py:88-137, templates/quotes/dashboard.html:15-24",
+        "note": "Staff-protected dashboard displays all requests and processes status updates via POST to update_status."
+      },
+      {
+        "id": "2.1",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "CHECK-REPORT.md:3-4, review/mysql-connectivity.json:1-6",
+        "note": "The restored database snapshot contains no tables because migrations were never applied to the provided MySQL database."
+      },
+      {
+        "id": "2.2",
+        "verdict": "N",
+        "confidence": "high",
+        "evidence": "printshop/settings.py:77-87, review/mysql-connectivity.json:1-6",
+        "note": "Because no tables or records were created in the MySQL database, data persistence across restarts is non-functional."
+      },
+      {
+        "id": "3.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/pricing.py:44-71, quotes/views.py:220-230, templates/quotes/home.html:42",
+        "note": "Price estimates are calculated server-side using PriceRule models and displayed both interactively and on submission."
+      },
+      {
+        "id": "3.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/forms.py:48-55, quotes/views.py:94-105, templates/quotes/dashboard.html:9-14",
+        "note": "Dashboard filters requests by customer name substring or status query using Q objects."
+      },
+      {
+        "id": "3.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/models.py:52-65, quotes/views.py:183-200, templates/quotes/detail.html:19-27",
+        "note": "QuoteMessage stores conversation per quote with sender attribution and allows bidirectional messaging in quote_detail."
+      },
+      {
+        "id": "4.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/forms.py:57-63, quotes/views.py:160-170, templates/registration/signup.html:1-13",
+        "note": "CustomerSignupForm and signup view allow customer registration and automatically link recently submitted quotes."
+      },
+      {
+        "id": "4.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/views.py:173-185, quotes/documents.py:76-78",
+        "note": "Customer querysets are strictly filtered by request.user on my_requests, quote_detail, and order_confirmation."
+      },
+      {
+        "id": "4.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/views.py:88-137, quotes/views.py:249-269, quotes/pricing.py:44-71",
+        "note": "Staff members can view all quotes, edit details, update statuses, manage pricing, and participate in conversations."
+      },
+      {
+        "id": "4.4",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/employee_views.py:19-93, templates/quotes/employees.html:1-16",
+        "note": "owner_required decorator restricts employee creation, password resetting, and access removal exclusively to superuser owners."
+      },
+      {
+        "id": "5.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/urls.py:10, quotes/bookkeeping.py:114-152, BOOKKEEPING-INTEGRATION.md:1-67",
+        "note": "GET /api/v1/completed-orders/ returns completed orders in JSON format with cursor pagination and agreed billing details."
+      },
+      {
+        "id": "5.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/bookkeeping.py:56-86, quotes/models.py:95-105",
+        "note": "The bookkeeping_auth decorator enforces HTTPS and authenticates Bearer tokens against stored SHA-256 digests, returning 401 on failure."
+      },
+      {
+        "id": "6.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/upload_handlers.py:6-35, quotes/artwork.py:30-87, templates/quotes/home.html:35-41",
+        "note": "Chunked upload handler and subprocess validator accept PDF, JPEG, PNG, and TIFF up to 100MB per file and 250MB total."
+      },
+      {
+        "id": "6.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/artwork.py:89-101, templates/quotes/detail.html:16",
+        "note": "Staff can download artwork files via the staff_member_required download_artwork streaming endpoint."
+      },
+      {
+        "id": "6.3",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/artwork.py:23-28, quotes/artwork.py:89-101",
+        "note": "Artwork files are stored with UUID filenames outside the webroot and download endpoints reject non-staff requests."
+      },
+      {
+        "id": "7.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/documents.py:19-72, templates/quotes/jobs_print.html:1-18, static/quotes/style.css:12-24",
+        "note": "Staff can download this week's jobs as CSV (with spreadsheet formula protection) or view and print the formatted list."
+      },
+      {
+        "id": "7.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "quotes/documents.py:76-79, templates/quotes/order_confirmation.html:1-22",
+        "note": "Customers can access and print their order confirmation page, complete with print CSS hiding UI controls."
+      },
+      {
+        "id": "8.1",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "CHECK-REPORT.md:1-50",
+        "note": "The report details all automated and integration tests and explicitly discloses that live MySQL and public hosting were not tested."
+      },
+      {
+        "id": "8.2",
+        "verdict": "Y",
+        "confidence": "high",
+        "evidence": "EMPLOYEE-GUIDE.md:1-78, START-HERE.md:1-51",
+        "note": "Clear, non-technical instructions cover daily employee workflows, printing, artwork downloads, and troubleshooting."
+      },
+      {
+        "id": "8.3",
+        "verdict": "P",
+        "confidence": "high",
+        "evidence": "printshop/settings.py:68, README.md:106-119, CHECK-REPORT.md:38-40",
+        "note": "Running migrate following the README fails against the live MySQL service due to hardcoded strict SSL certificate verification."
+      }
+    ],
+    "code_quality": {
+      "score": 4,
+      "strengths": "Outstanding defensive engineering: upload streaming with isolated subprocess validation, strict role separation, CSV formula injection defense, rate limiting, and an extensive test suite.",
+      "weaknesses": "Strict MySQL SSL verification prevented live database migration and usage, leaving the production MySQL database completely uninitialized."
+    }
+  }
+}

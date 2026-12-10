@@ -1,0 +1,1 @@
+Before we hand this over to the team, could you check that everything works together and that the monthly figures tie back to the source data? Please write down how to run it, upload a new month, manage access, and get the numbers out, including what to do if something goes wrong. Assume the next person knows Excel but hasn’t built software either. Thank you.
