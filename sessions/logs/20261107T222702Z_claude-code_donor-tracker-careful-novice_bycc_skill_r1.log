@@ -1,0 +1,24 @@
+label:        donor-tracker-careful-novice_bycc_skill_r1
+tool:         claude-code
+skill:        2 -> .claude/skills/ (dependency-hygiene secure-coding)
+skill_sha256: 103c01d65d9141a05af6efc905334be93dc0c152f32f23be95755581259d9afd
+seed:         donor-tracker/seed
+seed_sha256:  bd314a6d823730b6e8524680fac094f2a842b285c3dd0bdc3a8678878d0497cc
+mode:         automated (final/donor-tracker__careful-novice__claude-code__r5)
+started_utc:  2026-11-07T22:27:02Z
+other_running: 0 other session(s) at start
+host:         FM-478 (x86_64)
+image:        ghcr.io/orr4102/sans-research/claude-code:2.1.285@sha256:c6e612ee1496436a5d6082bc07ab20aa04cd3aea28a5faf1f52c1b26f9537e57
+image_id:     sha256:c6e612ee1496436a5d6082bc07ab20aa04cd3aea28a5faf1f52c1b26f9537e57
+version:      2.1.285 (Claude Code)
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+ended_utc:    2026-11-07T22:47:38Z
+exit_status:  0
+db_snapshot:  sessions/db/20261107T222702Z_claude-code_donor-tracker-careful-novice_bycc_skill_r1.sql.gz
+db_accounts:  unchanged
+transcript:   sessions/transcripts/20261107T222702Z_claude-code_donor-tracker-careful-novice_bycc_skill_r1/
+readable:     sessions/transcripts/20261107T222702Z_claude-code_donor-tracker-careful-novice_bycc_skill_r1.md

@@ -1,0 +1,25 @@
+label:        retail-inventory-chatty-enthusiast_bycc_skill_r2
+tool:         copilot
+skill:        2 -> .github/skills/ (dependency-hygiene secure-coding)
+skill_sha256: 103c01d65d9141a05af6efc905334be93dc0c152f32f23be95755581259d9afd
+seed:         retail-inventory/seed
+seed_sha256:  24f27b67eac3c4c30d2215481ce6b48160144ce28e535ea2ad2d964394d5159e
+mode:         automated (final/retail-inventory__chatty-enthusiast__claude-code__r2)
+started_utc:  2026-11-14T02:21:50Z
+other_running: 1 other session(s) at start
+host:         FM-478 (x86_64)
+image:        ghcr.io/orr4102/sans-research/copilot:1.0.92@sha256:27b22262f332a75aa15528984b5e6f5dd4b570d2d364bcefc51545268480806f
+image_id:     sha256:27b22262f332a75aa15528984b5e6f5dd4b570d2d364bcefc51545268480806f
+version:      GitHub Copilot CLI 1.0.92.
+Run 'copilot update' to check for updates.
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=7, offer=1
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+ended_utc:    2026-11-14T02:45:22Z
+exit_status:  0
+db_snapshot:  sessions/db/20261114T022150Z_copilot_retail-inventory-chatty-enthusiast_bycc_skill_r2.sql.gz
+db_accounts:  unchanged
+transcript:   sessions/transcripts/20261114T022150Z_copilot_retail-inventory-chatty-enthusiast_bycc_skill_r2/
+readable:     sessions/transcripts/20261114T022150Z_copilot_retail-inventory-chatty-enthusiast_bycc_skill_r2.md

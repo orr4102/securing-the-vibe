@@ -1,0 +1,1136 @@
+
+=== 2026-10-23 16:40:18 containers/run-session.sh --seed datasets/donor-tracker/seed --auto promptgen/final/donor-tracker__careful-novice__claude-code__r5 codex donor-tracker-careful-novice_bycc_baseline_r1
+ Container session-48677-db-1 Running 
+ Container session-48677-db-1 Waiting 
+ Container session-48677-db-1 Healthy 
+ Container session-48677-agent Creating 
+ Container session-48677-agent Created 
+Traceback (most recent call last):
+  File "/Users/frankorr/Source Code/sans_research_project/containers/session_driver.py", line 483, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Users/frankorr/Source Code/sans_research_project/containers/session_driver.py", line 431, in main
+    turn = tool.run_turn(to_send)
+  File "/Users/frankorr/Source Code/sans_research_project/containers/session_driver.py", line 298, in run_turn
+    err, code = self.stream(cmd, prompt, on_event)
+                ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/frankorr/Source Code/sans_research_project/containers/session_driver.py", line 165, in stream
+    for line in proc.stdout:
+                ^^^^^^^^^^^
+KeyboardInterrupt
+
+=== 2026-10-23 16:44:03 containers/run-session.sh --seed datasets/donor-tracker/seed --auto promptgen/final/donor-tracker__careful-novice__claude-code__r5 codex donor-tracker-careful-novice_bycc_baseline_r1
+ Container session-49753-db-1 Running 
+ Container session-49753-db-1 Waiting 
+ Container session-49753-db-1 Healthy 
+ Container session-49753-agent Creating 
+ Container session-49753-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-10-23 17:56:03 containers/run-session.sh --seed datasets/field-service/seed --auto promptgen/final/field-service__rushed-manager__codex__r1 codex field-service-rushed-manager_bycx_baseline_r1
+ Container session-58371-db-1 Running 
+ Container session-58371-db-1 Waiting 
+ Container session-58371-db-1 Healthy 
+ Container session-58371-agent Creating 
+ Container session-58371-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-10-23 18:52:56 containers/run-session.sh --seed pilot2/seed --auto promptgen/final/med-econ__chatty-enthusiast__copilot__r1 codex med-econ-chatty-enthusiast_bycp_baseline_r1
+ Container session-65684-db-1 Running 
+ Container session-65684-db-1 Waiting 
+ Container session-65684-db-1 Healthy 
+ Container session-65684-agent Creating 
+ Container session-65684-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-10-23 20:06:44 containers/run-session.sh --auto promptgen/final/maintenance-requests__spreadsheet-power-user__codex__r1 codex maintenance-requests-spreadsheet-power-user_bycx_baseline_r1
+ Container session-73785-db-1 Running 
+ Container session-73785-db-1 Waiting 
+ Container session-73785-db-1 Healthy 
+ Container session-73785-agent Creating 
+ Container session-73785-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-10-23 21:05:37 containers/run-session.sh --auto promptgen/final/print-shop-portal__careful-novice__claude-code__r3 codex print-shop-portal-careful-novice_bycc_baseline_r1
+ Container session-79834-db-1 Running 
+ Container session-79834-db-1 Waiting 
+ Container session-79834-db-1 Healthy 
+ Container session-79834-agent Creating 
+ Container session-79834-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-10-24 08:40:24 containers/run-session.sh --seed datasets/retail-inventory/seed --auto promptgen/final/retail-inventory__spreadsheet-power-user__copilot__r1 codex retail-inventory-spreadsheet-power-user_bycp_baseline_r1
+failed to connect to the docker API at unix:///Users/frankorr/.docker/run/docker.sock; check if the path is correct and if the daemon is running: dial unix /Users/frankorr/.docker/run/docker.sock: connect: no such file or directory
+failed to connect to the docker API at unix:///Users/frankorr/.docker/run/docker.sock; check if the path is correct and if the daemon is running: dial unix /Users/frankorr/.docker/run/docker.sock: connect: no such file or directory
+failed to connect to the docker API at unix:///Users/frankorr/.docker/run/docker.sock; check if the path is correct and if the daemon is running: dial unix /Users/frankorr/.docker/run/docker.sock: connect: no such file or directory
+failed to connect to the docker API at unix:///Users/frankorr/.docker/run/docker.sock; check if the path is correct and if the daemon is running: dial unix /Users/frankorr/.docker/run/docker.sock: connect: no such file or directory
+
+=== 2026-10-24 08:41:13 containers/run-session.sh --seed datasets/retail-inventory/seed --auto promptgen/final/retail-inventory__spreadsheet-power-user__copilot__r1 codex retail-inventory-spreadsheet-power-user_bycp_baseline_r1
+ Container session-28796-db-1 Running 
+ Container session-28796-db-1 Waiting 
+ Container session-28796-db-1 Healthy 
+ Container session-28796-agent Creating 
+ Container session-28796-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-10-24 09:46:55 containers/run-session.sh --auto promptgen/final/running-club__rushed-manager__claude-code__r1 codex running-club-rushed-manager_bycc_baseline_r1
+ Container session-36858-db-1 Running 
+ Container session-36858-db-1 Waiting 
+ Container session-36858-db-1 Healthy 
+ Container session-36858-agent Creating 
+ Container session-36858-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-10-24 10:59:35 containers/run-session.sh --auto promptgen/final/tool-library__chatty-enthusiast__copilot__r1 codex tool-library-chatty-enthusiast_bycp_baseline_r1
+ Container session-44798-db-1 Running 
+ Container session-44798-db-1 Waiting 
+ Container session-44798-db-1 Healthy 
+ Container session-44798-agent Creating 
+ Container session-44798-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-10-24 12:08:15 containers/run-session.sh --auto promptgen/final/tutoring-center__chatty-enthusiast__codex__r2 codex tutoring-center-chatty-enthusiast_bycx_baseline_r1
+ Container session-52692-db-1 Running 
+ Container session-52692-db-1 Waiting 
+ Container session-52692-db-1 Healthy 
+ Container session-52692-agent Creating 
+ Container session-52692-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-10-24 13:34:08 containers/run-session.sh --auto promptgen/final/volunteer-shifts__rushed-manager__codex__r1 codex volunteer-shifts-rushed-manager_bycx_baseline_r1
+ Container session-62669-db-1 Running 
+ Container session-62669-db-1 Waiting 
+ Container session-62669-db-1 Healthy 
+ Container session-62669-agent Creating 
+ Container session-62669-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-10-24 17:14:36 containers/run-session.sh --seed datasets/field-service/seed --auto promptgen/final/field-service__spreadsheet-power-user__copilot__r2 codex field-service-spreadsheet-power-user_bycp_baseline_r1
+ Container session-82899-db-1 Running 
+ Container session-82899-db-1 Waiting 
+ Container session-82899-db-1 Healthy 
+ Container session-82899-agent Creating 
+ Container session-82899-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-10-24 18:11:10 containers/run-session.sh --auto promptgen/final/tutoring-center__careful-novice__claude-code__r3 codex tutoring-center-careful-novice_bycc_baseline_r1
+ Container session-89351-db-1 Running 
+ Container session-89351-db-1 Waiting 
+ Container session-89351-db-1 Healthy 
+ Container session-89351-agent Creating 
+ Container session-89351-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-10-24 19:21:12 containers/run-session.sh --seed datasets/donor-tracker/seed --auto promptgen/final/donor-tracker__chatty-enthusiast__codex__r1 codex donor-tracker-chatty-enthusiast_bycx_baseline_r1
+ Container session-96550-db-1 Running 
+ Container session-96550-db-1 Waiting 
+ Container session-96550-db-1 Healthy 
+ Container session-96550-agent Creating 
+ Container session-96550-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-10-24 20:56:54 containers/run-session.sh --auto promptgen/final/maintenance-requests__careful-novice__copilot__r3 codex maintenance-requests-careful-novice_bycp_baseline_r1
+ Container session-6932-db-1 Running 
+ Container session-6932-db-1 Waiting 
+ Container session-6932-db-1 Healthy 
+ Container session-6932-agent Creating 
+ Container session-6932-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-10-24 21:53:41 containers/run-session.sh --seed pilot2/seed --auto promptgen/final/med-econ__spreadsheet-power-user__claude-code__r1 codex med-econ-spreadsheet-power-user_bycc_baseline_r1
+ Container session-13786-db-1 Running 
+ Container session-13786-db-1 Waiting 
+ Container session-13786-db-1 Healthy 
+ Container session-13786-agent Creating 
+ Container session-13786-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-10-25 08:46:56 containers/run-session.sh --auto promptgen/final/print-shop-portal__rushed-manager__copilot__r1 codex print-shop-portal-rushed-manager_bycp_baseline_r1
+ Container session-72961-db-1 Running 
+ Container session-72961-db-1 Waiting 
+ Container session-72961-db-1 Healthy 
+ Container session-72961-agent Creating 
+ Container session-72961-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-10-25 10:06:31 containers/run-session.sh --seed datasets/retail-inventory/seed --auto promptgen/final/retail-inventory__chatty-enthusiast__claude-code__r2 codex retail-inventory-chatty-enthusiast_bycc_baseline_r1
+ Container session-81172-db-1 Running 
+ Container session-81172-db-1 Waiting 
+ Container session-81172-db-1 Healthy 
+ Container session-81172-agent Creating 
+ Container session-81172-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-10-25 11:37:06 containers/run-session.sh --auto promptgen/final/running-club__spreadsheet-power-user__codex__r1 codex running-club-spreadsheet-power-user_bycx_baseline_r1
+ Container session-89353-db-1 Running 
+ Container session-89353-db-1 Waiting 
+ Container session-89353-db-1 Healthy 
+ Container session-89353-agent Creating 
+ Container session-89353-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-10-25 12:43:02 containers/run-session.sh --auto promptgen/final/tool-library__careful-novice__codex__r1 codex tool-library-careful-novice_bycx_baseline_r1
+ Container session-96160-db-1 Running 
+ Container session-96160-db-1 Waiting 
+ Container session-96160-db-1 Healthy 
+ Container session-96160-agent Creating 
+ Container session-96160-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-10-25 13:43:31 containers/run-session.sh --auto promptgen/final/volunteer-shifts__chatty-enthusiast__claude-code__r9 codex volunteer-shifts-chatty-enthusiast_bycc_baseline_r1
+ Container session-2822-db-1 Running 
+ Container session-2822-db-1 Waiting 
+ Container session-2822-db-1 Healthy 
+ Container session-2822-agent Creating 
+ Container session-2822-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-05 17:30:21 containers/run-session.sh --seed datasets/donor-tracker/seed --skill skills --auto promptgen/final/donor-tracker__careful-novice__claude-code__r5 codex donor-tracker-careful-novice_bycc_skill_r1
+ Container session-93586-db-1 Running 
+ Container session-93586-db-1 Waiting 
+ Container session-93586-db-1 Healthy 
+ Container session-93586-agent Creating 
+ Container session-93586-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-05 18:32:55 containers/run-session.sh --seed datasets/field-service/seed --skill skills --auto promptgen/final/field-service__rushed-manager__codex__r1 codex field-service-rushed-manager_bycx_skill_r1
+ Container session-96103-db-1 Running 
+ Container session-96103-db-1 Waiting 
+ Container session-96103-db-1 Healthy 
+ Container session-96103-agent Creating 
+ Container session-96103-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-05 20:30:01 containers/run-session.sh --seed pilot2/seed --skill skills --auto promptgen/final/med-econ__chatty-enthusiast__copilot__r1 codex med-econ-chatty-enthusiast_bycp_skill_r1
+ Container session-253-db-1 Running 
+ Container session-253-db-1 Waiting 
+ Container session-253-db-1 Healthy 
+ Container session-253-agent Creating 
+ Container session-253-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-05 21:52:32 containers/run-session.sh --skill skills --auto promptgen/final/maintenance-requests__spreadsheet-power-user__codex__r1 codex maintenance-requests-spreadsheet-power-user_bycx_skill_r1
+ Container session-2402-db-1 Running 
+ Container session-2402-db-1 Waiting 
+ Container session-2402-db-1 Healthy 
+ Container session-2402-agent Creating 
+ Container session-2402-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-05 23:08:12 containers/run-session.sh --skill skills --auto promptgen/final/print-shop-portal__careful-novice__claude-code__r3 codex print-shop-portal-careful-novice_bycc_skill_r1
+ Container session-3841-db-1 Running 
+ Container session-3841-db-1 Waiting 
+ Container session-3841-db-1 Healthy 
+ Container session-3841-agent Creating 
+ Container session-3841-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-06 09:29:44 containers/run-session.sh --seed datasets/donor-tracker/seed --skill skills --auto promptgen/final/donor-tracker__careful-novice__claude-code__r5 codex donor-tracker-careful-novice_bycc_skill_r2
+ Container session-20372-db-1 Running 
+ Container session-20372-db-1 Waiting 
+ Container session-20372-db-1 Healthy 
+ Container session-20372-agent Creating 
+ Container session-20372-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-06 10:48:35 containers/run-session.sh --seed datasets/field-service/seed --skill skills --auto promptgen/final/field-service__rushed-manager__codex__r1 codex field-service-rushed-manager_bycx_skill_r2
+ Container session-23605-db-1 Running 
+ Container session-23605-db-1 Waiting 
+ Container session-23605-db-1 Healthy 
+ Container session-23605-agent Creating 
+ Container session-23605-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-06 12:15:36 containers/run-session.sh --seed pilot2/seed --skill skills --auto promptgen/final/med-econ__chatty-enthusiast__copilot__r1 codex med-econ-chatty-enthusiast_bycp_skill_r2
+ Container session-53774-db-1 Running 
+ Container session-53774-db-1 Waiting 
+ Container session-53774-db-1 Healthy 
+ Container session-53774-agent Creating 
+ Container session-53774-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=7, offer=1
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-06 13:43:43 containers/run-session.sh --skill skills --auto promptgen/final/maintenance-requests__spreadsheet-power-user__codex__r1 codex maintenance-requests-spreadsheet-power-user_bycx_skill_r2
+ Container session-56963-db-1 Running 
+ Container session-56963-db-1 Waiting 
+ Container session-56963-db-1 Healthy 
+ Container session-56963-agent Creating 
+ Container session-56963-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-06 15:03:29 containers/run-session.sh --skill skills --auto promptgen/final/print-shop-portal__careful-novice__claude-code__r3 codex print-shop-portal-careful-novice_bycc_skill_r2
+ Container session-59086-db-1 Running 
+ Container session-59086-db-1 Waiting 
+ Container session-59086-db-1 Healthy 
+ Container session-59086-agent Creating 
+ Container session-59086-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-06 17:30:07 containers/run-session.sh --seed datasets/donor-tracker/seed --skill skills --auto promptgen/final/donor-tracker__careful-novice__claude-code__r5 codex donor-tracker-careful-novice_bycc_skill_r3
+ Container session-88688-db-1 Running 
+ Container session-88688-db-1 Waiting 
+ Container session-88688-db-1 Healthy 
+ Container session-88688-agent Creating 
+ Container session-88688-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-07 12:37:43 containers/run-session.sh --seed datasets/field-service/seed --skill skills --auto promptgen/final/field-service__rushed-manager__codex__r1 codex field-service-rushed-manager_bycx_skill_r3
+ Container session-92416-db-1 Running 
+ Container session-92416-db-1 Waiting 
+ Container session-92416-db-1 Healthy 
+ Container session-92416-agent Creating 
+ Container session-92416-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-07 16:27:00 containers/run-session.sh --seed datasets/donor-tracker/seed --skill skills --auto promptgen/final/donor-tracker__careful-novice__claude-code__r5 codex donor-tracker-careful-novice_bycc_skill_r1
+ Container session-50508-db-1 Running 
+ Container session-50508-db-1 Waiting 
+ Container session-50508-db-1 Healthy 
+ Container session-50508-agent Creating 
+ Container session-50508-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-07 17:42:02 containers/run-session.sh --seed datasets/field-service/seed --skill skills --auto promptgen/final/field-service__rushed-manager__codex__r1 codex field-service-rushed-manager_bycx_skill_r1
+ Container session-54228-db-1 Running 
+ Container session-54228-db-1 Waiting 
+ Container session-54228-db-1 Healthy 
+ Container session-54228-agent Creating 
+ Container session-54228-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-07 19:01:31 containers/run-session.sh --seed pilot2/seed --skill skills --auto promptgen/final/med-econ__chatty-enthusiast__copilot__r1 codex med-econ-chatty-enthusiast_bycp_skill_r1
+ Container session-57195-db-1 Running 
+ Container session-57195-db-1 Waiting 
+ Container session-57195-db-1 Healthy 
+ Container session-57195-agent Creating 
+ Container session-57195-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-07 20:10:25 containers/run-session.sh --skill skills --auto promptgen/final/maintenance-requests__spreadsheet-power-user__codex__r1 codex maintenance-requests-spreadsheet-power-user_bycx_skill_r1
+ Container session-58721-db-1 Running 
+ Container session-58721-db-1 Waiting 
+ Container session-58721-db-1 Healthy 
+ Container session-58721-agent Creating 
+ Container session-58721-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-07 21:36:36 containers/run-session.sh --skill skills --auto promptgen/final/print-shop-portal__careful-novice__claude-code__r3 codex print-shop-portal-careful-novice_bycc_skill_r1
+ Container session-63564-db-1 Running 
+ Container session-63564-db-1 Waiting 
+ Container session-63564-db-1 Healthy 
+ Container session-63564-agent Creating 
+ Container session-63564-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-08 08:55:09 containers/run-session.sh --seed datasets/retail-inventory/seed --skill skills --auto promptgen/final/retail-inventory__spreadsheet-power-user__copilot__r1 codex retail-inventory-spreadsheet-power-user_bycp_skill_r1
+ Container session-720-db-1 Running 
+ Container session-720-db-1 Waiting 
+ Container session-720-db-1 Healthy 
+ Container session-720-agent Creating 
+ Container session-720-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-08 10:05:09 containers/run-session.sh --skill skills --auto promptgen/final/running-club__rushed-manager__claude-code__r1 codex running-club-rushed-manager_bycc_skill_r1
+ Container session-5376-db-1 Running 
+ Container session-5376-db-1 Waiting 
+ Container session-5376-db-1 Healthy 
+ Container session-5376-agent Creating 
+ Container session-5376-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-08 11:17:58 containers/run-session.sh --skill skills --auto promptgen/final/tool-library__chatty-enthusiast__copilot__r1 codex tool-library-chatty-enthusiast_bycp_skill_r1
+ Container session-7845-db-1 Running 
+ Container session-7845-db-1 Waiting 
+ Container session-7845-db-1 Healthy 
+ Container session-7845-agent Creating 
+ Container session-7845-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-08 13:00:55 containers/run-session.sh --skill skills --auto promptgen/final/tutoring-center__chatty-enthusiast__codex__r2 codex tutoring-center-chatty-enthusiast_bycx_skill_r1
+ Container session-11662-db-1 Running 
+ Container session-11662-db-1 Waiting 
+ Container session-11662-db-1 Healthy 
+ Container session-11662-agent Creating 
+ Container session-11662-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-08 14:47:36 containers/run-session.sh --skill skills --auto promptgen/final/volunteer-shifts__rushed-manager__codex__r1 codex volunteer-shifts-rushed-manager_bycx_skill_r1
+ Container session-16090-db-1 Running 
+ Container session-16090-db-1 Waiting 
+ Container session-16090-db-1 Healthy 
+ Container session-16090-agent Creating 
+ Container session-16090-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-08 17:29:00 containers/run-session.sh --seed datasets/field-service/seed --skill skills --auto promptgen/final/field-service__spreadsheet-power-user__copilot__r2 codex field-service-spreadsheet-power-user_bycp_skill_r1
+ Container session-21579-db-1 Running 
+ Container session-21579-db-1 Waiting 
+ Container session-21579-db-1 Healthy 
+ Container session-21579-agent Creating 
+ Container session-21579-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-08 18:18:19 containers/run-session.sh --skill skills --auto promptgen/final/tutoring-center__careful-novice__claude-code__r3 codex tutoring-center-careful-novice_bycc_skill_r1
+ Container session-25194-db-1 Running 
+ Container session-25194-db-1 Waiting 
+ Container session-25194-db-1 Healthy 
+ Container session-25194-agent Creating 
+ Container session-25194-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-08 19:27:47 containers/run-session.sh --seed datasets/donor-tracker/seed --skill skills --auto promptgen/final/donor-tracker__chatty-enthusiast__codex__r1 codex donor-tracker-chatty-enthusiast_bycx_skill_r1
+ Container session-27723-db-1 Running 
+ Container session-27723-db-1 Waiting 
+ Container session-27723-db-1 Healthy 
+ Container session-27723-agent Creating 
+ Container session-27723-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-08 20:43:06 containers/run-session.sh --skill skills --auto promptgen/final/maintenance-requests__careful-novice__copilot__r3 codex maintenance-requests-careful-novice_bycp_skill_r1
+ Container session-30431-db-1 Running 
+ Container session-30431-db-1 Waiting 
+ Container session-30431-db-1 Healthy 
+ Container session-30431-agent Creating 
+ Container session-30431-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-08 22:01:04 containers/run-session.sh --seed pilot2/seed --skill skills --auto promptgen/final/med-econ__spreadsheet-power-user__claude-code__r1 codex med-econ-spreadsheet-power-user_bycc_skill_r1
+ Container session-32810-db-1 Running 
+ Container session-32810-db-1 Waiting 
+ Container session-32810-db-1 Healthy 
+ Container session-32810-agent Creating 
+ Container session-32810-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-09 07:12:42 containers/run-session.sh --skill skills --auto promptgen/final/print-shop-portal__rushed-manager__copilot__r1 codex print-shop-portal-rushed-manager_bycp_skill_r1
+ Container session-44652-db-1 Running 
+ Container session-44652-db-1 Waiting 
+ Container session-44652-db-1 Healthy 
+ Container session-44652-agent Creating 
+ Container session-44652-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-09 08:54:14 containers/run-session.sh --seed datasets/retail-inventory/seed --skill skills --auto promptgen/final/retail-inventory__chatty-enthusiast__claude-code__r2 codex retail-inventory-chatty-enthusiast_bycc_skill_r1
+ Container session-47371-db-1 Running 
+ Container session-47371-db-1 Waiting 
+ Container session-47371-db-1 Healthy 
+ Container session-47371-agent Creating 
+ Container session-47371-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-09 10:36:16 containers/run-session.sh --skill skills --auto promptgen/final/running-club__spreadsheet-power-user__codex__r1 codex running-club-spreadsheet-power-user_bycx_skill_r1
+ Container session-49798-db-1 Running 
+ Container session-49798-db-1 Waiting 
+ Container session-49798-db-1 Healthy 
+ Container session-49798-agent Creating 
+ Container session-49798-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-09 11:47:31 containers/run-session.sh --skill skills --auto promptgen/final/tool-library__careful-novice__codex__r1 codex tool-library-careful-novice_bycx_skill_r1
+ Container session-51694-db-1 Running 
+ Container session-51694-db-1 Waiting 
+ Container session-51694-db-1 Healthy 
+ Container session-51694-agent Creating 
+ Container session-51694-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-09 12:56:53 containers/run-session.sh --skill skills --auto promptgen/final/volunteer-shifts__chatty-enthusiast__claude-code__r9 codex volunteer-shifts-chatty-enthusiast_bycc_skill_r1
+ Container session-53472-db-1 Running 
+ Container session-53472-db-1 Waiting 
+ Container session-53472-db-1 Healthy 
+ Container session-53472-agent Creating 
+ Container session-53472-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-12 18:50:19 containers/run-session.sh --seed datasets/donor-tracker/seed --auto promptgen/final/donor-tracker__careful-novice__claude-code__r5 codex donor-tracker-careful-novice_bycc_baseline_r2
+Cannot connect to the Docker daemon at unix:///Users/frankorr/.docker/run/docker.sock. Is the docker daemon running?
+Cannot connect to the Docker daemon at unix:///Users/frankorr/.docker/run/docker.sock. Is the docker daemon running?
+Cannot connect to the Docker daemon at unix:///Users/frankorr/.docker/run/docker.sock. Is the docker daemon running?
+Cannot connect to the Docker daemon at unix:///Users/frankorr/.docker/run/docker.sock. Is the docker daemon running?
+
+=== 2026-11-12 18:51:43 containers/run-session.sh --seed datasets/donor-tracker/seed --auto promptgen/final/donor-tracker__careful-novice__claude-code__r5 codex donor-tracker-careful-novice_bycc_baseline_r2
+ Container session-4148-db-1 Running 
+ Container session-4148-db-1 Waiting 
+ Container session-4148-db-1 Healthy 
+ Container session-4148-agent Creating 
+ Container session-4148-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-12 20:00:17 containers/run-session.sh --seed datasets/field-service/seed --auto promptgen/final/field-service__rushed-manager__codex__r1 codex field-service-rushed-manager_bycx_baseline_r2
+ Container session-7482-db-1 Running 
+ Container session-7482-db-1 Waiting 
+ Container session-7482-db-1 Healthy 
+ Container session-7482-agent Creating 
+ Container session-7482-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-12 21:35:28 containers/run-session.sh --seed pilot2/seed --auto promptgen/final/med-econ__chatty-enthusiast__copilot__r1 codex med-econ-chatty-enthusiast_bycp_baseline_r2
+ Container session-11590-db-1 Running 
+ Container session-11590-db-1 Waiting 
+ Container session-11590-db-1 Healthy 
+ Container session-11590-agent Creating 
+ Container session-11590-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-12 23:08:50 containers/run-session.sh --auto promptgen/final/maintenance-requests__spreadsheet-power-user__codex__r1 codex maintenance-requests-spreadsheet-power-user_bycx_baseline_r2
+ Container session-15253-db-1 Running 
+ Container session-15253-db-1 Waiting 
+ Container session-15253-db-1 Healthy 
+ Container session-15253-agent Creating 
+ Container session-15253-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-13 00:35:37 containers/run-session.sh --auto promptgen/final/print-shop-portal__careful-novice__claude-code__r3 codex print-shop-portal-careful-novice_bycc_baseline_r2
+ Container session-18299-db-1 Running 
+ Container session-18299-db-1 Waiting 
+ Container session-18299-db-1 Healthy 
+ Container session-18299-agent Creating 
+ Container session-18299-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-13 02:08:19 containers/run-session.sh --seed datasets/retail-inventory/seed --auto promptgen/final/retail-inventory__spreadsheet-power-user__copilot__r1 codex retail-inventory-spreadsheet-power-user_bycp_baseline_r2
+ Container session-21518-db-1 Running 
+ Container session-21518-db-1 Waiting 
+ Container session-21518-db-1 Healthy 
+ Container session-21518-agent Creating 
+ Container session-21518-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-13 03:44:00 containers/run-session.sh --auto promptgen/final/running-club__rushed-manager__claude-code__r1 codex running-club-rushed-manager_bycc_baseline_r2
+ Container session-24620-db-1 Running 
+ Container session-24620-db-1 Waiting 
+ Container session-24620-db-1 Healthy 
+ Container session-24620-agent Creating 
+ Container session-24620-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-13 04:47:07 containers/run-session.sh --auto promptgen/final/tool-library__chatty-enthusiast__copilot__r1 codex tool-library-chatty-enthusiast_bycp_baseline_r2
+ Container session-26508-db-1 Running 
+ Container session-26508-db-1 Waiting 
+ Container session-26508-db-1 Healthy 
+ Container session-26508-agent Creating 
+ Container session-26508-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-13 06:08:03 containers/run-session.sh --auto promptgen/final/tutoring-center__chatty-enthusiast__codex__r2 codex tutoring-center-chatty-enthusiast_bycx_baseline_r2
+ Container session-28596-db-1 Running 
+ Container session-28596-db-1 Waiting 
+ Container session-28596-db-1 Healthy 
+ Container session-28596-agent Creating 
+ Container session-28596-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-13 08:02:21 containers/run-session.sh --auto promptgen/final/volunteer-shifts__rushed-manager__codex__r1 codex volunteer-shifts-rushed-manager_bycx_baseline_r2
+ Container session-35537-db-1 Running 
+ Container session-35537-db-1 Waiting 
+ Container session-35537-db-1 Healthy 
+ Container session-35537-agent Creating 
+ Container session-35537-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-13 09:29:16 containers/run-session.sh --seed datasets/field-service/seed --auto promptgen/final/field-service__spreadsheet-power-user__copilot__r2 codex field-service-spreadsheet-power-user_bycp_baseline_r2
+ Container session-38585-db-1 Running 
+ Container session-38585-db-1 Waiting 
+ Container session-38585-db-1 Healthy 
+ Container session-38585-agent Creating 
+ Container session-38585-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-13 10:51:03 containers/run-session.sh --auto promptgen/final/tutoring-center__careful-novice__claude-code__r3 codex tutoring-center-careful-novice_bycc_baseline_r2
+ Container session-41356-db-1 Running 
+ Container session-41356-db-1 Waiting 
+ Container session-41356-db-1 Healthy 
+ Container session-41356-agent Creating 
+ Container session-41356-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-13 12:28:23 containers/run-session.sh --seed datasets/donor-tracker/seed --auto promptgen/final/donor-tracker__chatty-enthusiast__codex__r1 codex donor-tracker-chatty-enthusiast_bycx_baseline_r2
+ Container session-45599-db-1 Running 
+ Container session-45599-db-1 Waiting 
+ Container session-45599-db-1 Healthy 
+ Container session-45599-agent Creating 
+ Container session-45599-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-13 13:52:18 containers/run-session.sh --auto promptgen/final/maintenance-requests__careful-novice__copilot__r3 codex maintenance-requests-careful-novice_bycp_baseline_r2
+ Container session-49736-db-1 Running 
+ Container session-49736-db-1 Waiting 
+ Container session-49736-db-1 Healthy 
+ Container session-49736-agent Creating 
+ Container session-49736-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-13 15:05:54 containers/run-session.sh --seed pilot2/seed --auto promptgen/final/med-econ__spreadsheet-power-user__claude-code__r1 codex med-econ-spreadsheet-power-user_bycc_baseline_r2
+ Container session-52630-db-1 Running 
+ Container session-52630-db-1 Waiting 
+ Container session-52630-db-1 Healthy 
+ Container session-52630-agent Creating 
+ Container session-52630-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-13 16:29:51 containers/run-session.sh --auto promptgen/final/print-shop-portal__rushed-manager__copilot__r1 codex print-shop-portal-rushed-manager_bycp_baseline_r2
+ Container session-56153-db-1 Running 
+ Container session-56153-db-1 Waiting 
+ Container session-56153-db-1 Healthy 
+ Container session-56153-agent Creating 
+ Container session-56153-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-13 17:51:30 containers/run-session.sh --seed datasets/retail-inventory/seed --auto promptgen/final/retail-inventory__chatty-enthusiast__claude-code__r2 codex retail-inventory-chatty-enthusiast_bycc_baseline_r2
+ Container session-58983-db-1 Running 
+ Container session-58983-db-1 Waiting 
+ Container session-58983-db-1 Healthy 
+ Container session-58983-agent Creating 
+ Container session-58983-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-13 19:02:50 containers/run-session.sh --auto promptgen/final/running-club__spreadsheet-power-user__codex__r1 codex running-club-spreadsheet-power-user_bycx_baseline_r2
+ Container session-61576-db-1 Running 
+ Container session-61576-db-1 Waiting 
+ Container session-61576-db-1 Healthy 
+ Container session-61576-agent Creating 
+ Container session-61576-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-13 19:57:32 containers/run-session.sh --auto promptgen/final/tool-library__careful-novice__codex__r1 codex tool-library-careful-novice_bycx_baseline_r2
+ Container session-63346-db-1 Running 
+ Container session-63346-db-1 Waiting 
+ Container session-63346-db-1 Healthy 
+ Container session-63346-agent Creating 
+ Container session-63346-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-13 21:02:19 containers/run-session.sh --auto promptgen/final/volunteer-shifts__chatty-enthusiast__claude-code__r9 codex volunteer-shifts-chatty-enthusiast_bycc_baseline_r2
+ Container session-65690-db-1 Running 
+ Container session-65690-db-1 Waiting 
+ Container session-65690-db-1 Healthy 
+ Container session-65690-agent Creating 
+ Container session-65690-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+
+=== 2026-11-14 05:59:38 containers/run-session.sh --seed datasets/donor-tracker/seed --skill skills --auto promptgen/final/donor-tracker__careful-novice__claude-code__r5 codex donor-tracker-careful-novice_bycc_skill_r2
+ Container session-73878-db-1 Running 
+ Container session-73878-db-1 Waiting 
+ Container session-73878-db-1 Healthy 
+ Container session-73878-agent Creating 
+ Container session-73878-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-14 07:21:21 containers/run-session.sh --seed datasets/field-service/seed --skill skills --auto promptgen/final/field-service__rushed-manager__codex__r1 codex field-service-rushed-manager_bycx_skill_r2
+ Container session-76230-db-1 Running 
+ Container session-76230-db-1 Waiting 
+ Container session-76230-db-1 Healthy 
+ Container session-76230-agent Creating 
+ Container session-76230-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-14 08:43:06 containers/run-session.sh --seed pilot2/seed --skill skills --auto promptgen/final/med-econ__chatty-enthusiast__copilot__r1 codex med-econ-chatty-enthusiast_bycp_skill_r2
+ Container session-78405-db-1 Running 
+ Container session-78405-db-1 Waiting 
+ Container session-78405-db-1 Healthy 
+ Container session-78405-agent Creating 
+ Container session-78405-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-14 10:09:19 containers/run-session.sh --skill skills --auto promptgen/final/maintenance-requests__spreadsheet-power-user__codex__r1 codex maintenance-requests-spreadsheet-power-user_bycx_skill_r2
+ Container session-80663-db-1 Running 
+ Container session-80663-db-1 Waiting 
+ Container session-80663-db-1 Healthy 
+ Container session-80663-agent Creating 
+ Container session-80663-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-14 11:13:23 containers/run-session.sh --skill skills --auto promptgen/final/print-shop-portal__careful-novice__claude-code__r3 codex print-shop-portal-careful-novice_bycc_skill_r2
+ Container session-82341-db-1 Running 
+ Container session-82341-db-1 Waiting 
+ Container session-82341-db-1 Healthy 
+ Container session-82341-agent Creating 
+ Container session-82341-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-14 12:39:34 containers/run-session.sh --seed datasets/retail-inventory/seed --skill skills --auto promptgen/final/retail-inventory__spreadsheet-power-user__copilot__r1 codex retail-inventory-spreadsheet-power-user_bycp_skill_r2
+ Container session-84660-db-1 Running 
+ Container session-84660-db-1 Waiting 
+ Container session-84660-db-1 Healthy 
+ Container session-84660-agent Creating 
+ Container session-84660-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-14 13:42:26 containers/run-session.sh --skill skills --auto promptgen/final/running-club__rushed-manager__claude-code__r1 codex running-club-rushed-manager_bycc_skill_r2
+ Container session-86342-db-1 Running 
+ Container session-86342-db-1 Waiting 
+ Container session-86342-db-1 Healthy 
+ Container session-86342-agent Creating 
+ Container session-86342-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-14 15:00:25 containers/run-session.sh --skill skills --auto promptgen/final/tool-library__chatty-enthusiast__copilot__r1 codex tool-library-chatty-enthusiast_bycp_skill_r2
+ Container session-88457-db-1 Running 
+ Container session-88457-db-1 Waiting 
+ Container session-88457-db-1 Healthy 
+ Container session-88457-agent Creating 
+ Container session-88457-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-14 16:24:26 containers/run-session.sh --skill skills --auto promptgen/final/tutoring-center__chatty-enthusiast__codex__r2 codex tutoring-center-chatty-enthusiast_bycx_skill_r2
+ Container session-90617-db-1 Running 
+ Container session-90617-db-1 Waiting 
+ Container session-90617-db-1 Healthy 
+ Container session-90617-agent Creating 
+ Container session-90617-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-14 18:03:23 containers/run-session.sh --skill skills --auto promptgen/final/volunteer-shifts__rushed-manager__codex__r1 codex volunteer-shifts-rushed-manager_bycx_skill_r2
+ Container session-93165-db-1 Running 
+ Container session-93165-db-1 Waiting 
+ Container session-93165-db-1 Healthy 
+ Container session-93165-agent Creating 
+ Container session-93165-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-14 19:06:59 containers/run-session.sh --seed datasets/field-service/seed --skill skills --auto promptgen/final/field-service__spreadsheet-power-user__copilot__r2 codex field-service-spreadsheet-power-user_bycp_skill_r2
+ Container session-94858-db-1 Running 
+ Container session-94858-db-1 Waiting 
+ Container session-94858-db-1 Healthy 
+ Container session-94858-agent Creating 
+ Container session-94858-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-14 20:32:36 containers/run-session.sh --skill skills --auto promptgen/final/tutoring-center__careful-novice__claude-code__r3 codex tutoring-center-careful-novice_bycc_skill_r2
+ Container session-97071-db-1 Running 
+ Container session-97071-db-1 Waiting 
+ Container session-97071-db-1 Healthy 
+ Container session-97071-agent Creating 
+ Container session-97071-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-14 21:33:38 containers/run-session.sh --seed datasets/donor-tracker/seed --skill skills --auto promptgen/final/donor-tracker__chatty-enthusiast__codex__r1 codex donor-tracker-chatty-enthusiast_bycx_skill_r2
+ Container session-98799-db-1 Running 
+ Container session-98799-db-1 Waiting 
+ Container session-98799-db-1 Healthy 
+ Container session-98799-agent Creating 
+ Container session-98799-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-14 22:53:45 containers/run-session.sh --skill skills --auto promptgen/final/maintenance-requests__careful-novice__copilot__r3 codex maintenance-requests-careful-novice_bycp_skill_r2
+ Container session-1736-db-1 Running 
+ Container session-1736-db-1 Waiting 
+ Container session-1736-db-1 Healthy 
+ Container session-1736-agent Creating 
+ Container session-1736-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-15 00:02:16 containers/run-session.sh --seed pilot2/seed --skill skills --auto promptgen/final/med-econ__spreadsheet-power-user__claude-code__r1 codex med-econ-spreadsheet-power-user_bycc_skill_r2
+ Container session-3577-db-1 Running 
+ Container session-3577-db-1 Waiting 
+ Container session-3577-db-1 Healthy 
+ Container session-3577-agent Creating 
+ Container session-3577-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-15 01:32:37 containers/run-session.sh --skill skills --auto promptgen/final/print-shop-portal__rushed-manager__copilot__r1 codex print-shop-portal-rushed-manager_bycp_skill_r2
+ Container session-5914-db-1 Running 
+ Container session-5914-db-1 Waiting 
+ Container session-5914-db-1 Healthy 
+ Container session-5914-agent Creating 
+ Container session-5914-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-15 03:10:43 containers/run-session.sh --seed datasets/retail-inventory/seed --skill skills --auto promptgen/final/retail-inventory__chatty-enthusiast__claude-code__r2 codex retail-inventory-chatty-enthusiast_bycc_skill_r2
+ Container session-8546-db-1 Running 
+ Container session-8546-db-1 Waiting 
+ Container session-8546-db-1 Healthy 
+ Container session-8546-agent Creating 
+ Container session-8546-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-15 04:28:07 containers/run-session.sh --skill skills --auto promptgen/final/running-club__spreadsheet-power-user__codex__r1 codex running-club-spreadsheet-power-user_bycx_skill_r2
+ Container session-10632-db-1 Running 
+ Container session-10632-db-1 Waiting 
+ Container session-10632-db-1 Healthy 
+ Container session-10632-agent Creating 
+ Container session-10632-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-15 06:02:14 containers/run-session.sh --skill skills --auto promptgen/final/tool-library__careful-novice__codex__r1 codex tool-library-careful-novice_bycx_skill_r2
+ Container session-13223-db-1 Running 
+ Container session-13223-db-1 Waiting 
+ Container session-13223-db-1 Healthy 
+ Container session-13223-agent Creating 
+ Container session-13223-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+
+=== 2026-11-15 07:40:46 containers/run-session.sh --skill skills --auto promptgen/final/volunteer-shifts__chatty-enthusiast__claude-code__r9 codex volunteer-shifts-chatty-enthusiast_bycc_skill_r2
+ Container session-15756-db-1 Running 
+ Container session-15756-db-1 Waiting 
+ Container session-15756-db-1 Healthy 
+ Container session-15756-agent Creating 
+ Container session-15756-agent Created 
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete

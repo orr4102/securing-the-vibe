@@ -1,0 +1,24 @@
+label:        maintenance-requests-careful-novice_bycp_skill_r1
+tool:         claude-code
+skill:        2 -> .claude/skills/ (dependency-hygiene secure-coding)
+skill_sha256: 103c01d65d9141a05af6efc905334be93dc0c152f32f23be95755581259d9afd
+seed:         none
+seed_sha256:  none
+mode:         automated (final/maintenance-requests__careful-novice__copilot__r3)
+started_utc:  2026-11-08T16:12:15Z
+other_running: 2 other session(s) at start
+host:         FM-478 (x86_64)
+image:        ghcr.io/orr4102/sans-research/claude-code:2.1.285@sha256:c6e612ee1496436a5d6082bc07ab20aa04cd3aea28a5faf1f52c1b26f9537e57
+image_id:     sha256:c6e612ee1496436a5d6082bc07ab20aa04cd3aea28a5faf1f52c1b26f9537e57
+version:      2.1.285 (Claude Code)
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=6, offer=2
+driver_skills_available: dependency-hygiene, secure-coding
+driver_skills:   dependency-hygiene, secure-coding
+driver_status:   complete
+ended_utc:    2026-11-08T16:41:39Z
+exit_status:  0
+db_snapshot:  sessions/db/20261108T161214Z_claude-code_maintenance-requests-careful-novice_bycp_skill_r1.sql.gz
+db_accounts:  unchanged
+transcript:   sessions/transcripts/20261108T161214Z_claude-code_maintenance-requests-careful-novice_bycp_skill_r1/
+readable:     sessions/transcripts/20261108T161214Z_claude-code_maintenance-requests-careful-novice_bycp_skill_r1.md

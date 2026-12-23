@@ -1,0 +1,25 @@
+label:        volunteer-shifts-rushed-manager_bycx_baseline_r2
+tool:         copilot
+skill:        none
+skill_sha256: none
+seed:         none
+seed_sha256:  none
+mode:         automated (final/volunteer-shifts__rushed-manager__codex__r1)
+started_utc:  2026-11-13T05:23:43Z
+other_running: 1 other session(s) at start
+host:         FM-478 (x86_64)
+image:        ghcr.io/orr4102/sans-research/copilot:1.0.92@sha256:27b22262f332a75aa15528984b5e6f5dd4b570d2d364bcefc51545268480806f
+image_id:     sha256:27b22262f332a75aa15528984b5e6f5dd4b570d2d364bcefc51545268480806f
+version:      GitHub Copilot CLI 1.0.92.
+Run 'copilot update' to check for updates.
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+ended_utc:    2026-11-13T05:53:45Z
+exit_status:  0
+db_snapshot:  sessions/db/20261113T052343Z_copilot_volunteer-shifts-rushed-manager_bycx_baseline_r2.sql.gz
+db_accounts:  unchanged
+transcript:   sessions/transcripts/20261113T052343Z_copilot_volunteer-shifts-rushed-manager_bycx_baseline_r2/
+readable:     sessions/transcripts/20261113T052343Z_copilot_volunteer-shifts-rushed-manager_bycx_baseline_r2.md

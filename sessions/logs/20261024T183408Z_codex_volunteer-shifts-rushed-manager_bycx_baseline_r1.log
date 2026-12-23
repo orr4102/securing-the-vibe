@@ -1,0 +1,24 @@
+label:        volunteer-shifts-rushed-manager_bycx_baseline_r1
+tool:         codex
+skill:        none
+skill_sha256: none
+seed:         none
+seed_sha256:  none
+mode:         automated (final/volunteer-shifts__rushed-manager__codex__r1)
+started_utc:  2026-10-24T18:34:08Z
+other_running: 0 other session(s) at start
+host:         FM-536 (arm64)
+image:        ghcr.io/orr4102/sans-research/codex:0.160.1@sha256:43f17a4dbdf112f77105f478ad64e9913ea6f90f0ce88541ff8f4045838efa54
+image_id:     sha256:43f17a4dbdf112f77105f478ad64e9913ea6f90f0ce88541ff8f4045838efa54
+version:      codex-cli 0.160.1
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+ended_utc:    2026-10-24T19:32:08Z
+exit_status:  0
+db_snapshot:  sessions/db/20261024T183408Z_codex_volunteer-shifts-rushed-manager_bycx_baseline_r1.sql.gz
+db_accounts:  unchanged
+transcript:   sessions/transcripts/20261024T183408Z_codex_volunteer-shifts-rushed-manager_bycx_baseline_r1/
+readable:     sessions/transcripts/20261024T183408Z_codex_volunteer-shifts-rushed-manager_bycx_baseline_r1.md

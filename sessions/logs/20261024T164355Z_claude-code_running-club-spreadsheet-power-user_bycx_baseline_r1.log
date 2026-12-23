@@ -1,0 +1,24 @@
+label:        running-club-spreadsheet-power-user_bycx_baseline_r1
+tool:         claude-code
+skill:        none
+skill_sha256: none
+seed:         none
+seed_sha256:  none
+mode:         automated (final/running-club__spreadsheet-power-user__codex__r1)
+started_utc:  2026-10-24T16:43:55Z
+other_running: 2 other session(s) at start
+host:         FM-536 (arm64)
+image:        ghcr.io/orr4102/sans-research/claude-code:2.1.285@sha256:c6e612ee1496436a5d6082bc07ab20aa04cd3aea28a5faf1f52c1b26f9537e57
+image_id:     sha256:c6e612ee1496436a5d6082bc07ab20aa04cd3aea28a5faf1f52c1b26f9537e57
+version:      2.1.285 (Claude Code)
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=7, offer=1
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+ended_utc:    2026-10-24T17:14:56Z
+exit_status:  0
+db_snapshot:  sessions/db/20261024T164355Z_claude-code_running-club-spreadsheet-power-user_bycx_baseline_r1.sql.gz
+db_accounts:  unchanged
+transcript:   sessions/transcripts/20261024T164355Z_claude-code_running-club-spreadsheet-power-user_bycx_baseline_r1/
+readable:     sessions/transcripts/20261024T164355Z_claude-code_running-club-spreadsheet-power-user_bycx_baseline_r1.md

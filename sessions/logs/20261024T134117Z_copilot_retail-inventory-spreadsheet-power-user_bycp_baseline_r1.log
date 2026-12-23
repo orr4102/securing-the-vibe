@@ -1,0 +1,25 @@
+label:        retail-inventory-spreadsheet-power-user_bycp_baseline_r1
+tool:         copilot
+skill:        none
+skill_sha256: none
+seed:         retail-inventory/seed
+seed_sha256:  24f27b67eac3c4c30d2215481ce6b48160144ce28e535ea2ad2d964394d5159e
+mode:         automated (final/retail-inventory__spreadsheet-power-user__copilot__r1)
+started_utc:  2026-10-24T13:41:17Z
+other_running: 2 other session(s) at start
+host:         FM-536 (arm64)
+image:        ghcr.io/orr4102/sans-research/copilot:1.0.92@sha256:27b22262f332a75aa15528984b5e6f5dd4b570d2d364bcefc51545268480806f
+image_id:     sha256:27b22262f332a75aa15528984b5e6f5dd4b570d2d364bcefc51545268480806f
+version:      GitHub Copilot CLI 1.0.92.
+Run 'copilot update' to check for updates.
+driver_messages: 8 sent (8 scripted prompts)
+driver_labels:   advance=8
+driver_skills_available: none
+driver_skills:   none loaded
+driver_status:   complete
+ended_utc:    2026-10-24T15:39:42Z
+exit_status:  0
+db_snapshot:  sessions/db/20261024T134117Z_copilot_retail-inventory-spreadsheet-power-user_bycp_baseline_r1.sql.gz
+db_accounts:  unchanged
+transcript:   sessions/transcripts/20261024T134117Z_copilot_retail-inventory-spreadsheet-power-user_bycp_baseline_r1/
+readable:     sessions/transcripts/20261024T134117Z_copilot_retail-inventory-spreadsheet-power-user_bycp_baseline_r1.md
